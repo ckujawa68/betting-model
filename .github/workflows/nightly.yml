@@ -64,6 +64,14 @@ jobs:
         continue-on-error: true
         run: python engine/scoreboard.py
 
+      - name: Model cards (nightly) and weekly report (Mondays, or any by-hand run)
+        continue-on-error: true
+        run: |
+          if [ "$(TZ=America/Chicago date +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python engine/weekly_report.py
+          fi
+          python engine/model_cards.py
+
       - name: Check scouting inbox
         run: python engine/check_inbox.py
 
@@ -74,7 +82,7 @@ jobs:
         run: |
           git config user.name "engine-bot"
           git config user.email "engine-bot@users.noreply.github.com"
-          git add data sports inbox
+          git add data sports inbox reports docs/models
           [ -e odds/credits.json ] && git add odds/credits.json || true
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "Nightly engine $(date -u +%Y-%m-%d)"

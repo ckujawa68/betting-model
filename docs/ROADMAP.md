@@ -44,7 +44,7 @@ so the project can measure who actually adds value.
       they caught 3 real picks with the CLV sign flipped and an impossible -90.5 spread in the archive
 - [x] Link real and practice picks to `fct_games`: `gameKey` from saved results, backfilled nightly (Dec 3)
 - [ ] Move the scoreboard and Pattern Lab queries onto the warehouse tables
-- [ ] dbt docs published to GitHub Pages
+- [x] dbt docs published to GitHub Pages at `/warehouse-docs/`, rebuilt when the warehouse code changes (Dec 3)
 - [x] Unit tests for odds math and grading; CI on every change (Dec 3)
 - [x] Data health checks that fail the nightly run when a feed is stale (Dec 3)
 
@@ -70,10 +70,11 @@ so the project can measure who actually adds value.
 
 ### 4. Portfolio layer
 - [ ] README as a case study with an architecture diagram
-- [ ] Model cards (one page per model: data, features, test results, limits)
-- [ ] Weekly report written automatically
+- [x] Model cards (one page per model: data, method, test results, live record, limits): `docs/models/`,
+      rebuilt nightly (Dec 3)
+- [x] Weekly report written automatically on Monday nights: `reports/weekly/` (Dec 3)
 - [x] Side-by-side records on the Pick History page: real, practice, model-only (Dec 3)
-- [ ] Add the scout's leans as a fourth record
+- [x] Add the scout's leans as a fourth record (Dec 3)
 
 ## Open decisions (owner)
 - r15, college basketball home underdogs in Nov-Dec: the nine-season re-check gives about 52.5%

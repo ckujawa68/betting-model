@@ -397,3 +397,16 @@ def test_moneyline_grading_and_clv():
     g = grade_pick(p, r, -150)
     assert g["result"] == "win" and g["units"] == round(100 / 142, 3) and g["clv"] == 8.0
     assert grade_pick({**p, "side": "home", "odds": 120}, r, None)["result"] == "loss"
+
+
+# ---------- weekly report (engine/weekly_report.py) ----------
+import weekly_report as WR  # noqa: E402
+
+
+def test_weekly_report_bounds_and_records():
+    assert WR.week_bounds(dt.date(2026, 11, 30)) == (dt.date(2026, 11, 23), dt.date(2026, 11, 29))   # a Monday
+    assert WR.week_bounds(dt.date(2026, 11, 29)) == (dt.date(2026, 11, 23), dt.date(2026, 11, 29))   # the Sunday itself
+    r = WR.rec([{"result": "win", "odds": -110, "clv": 1.0, "betType": "spread"},
+                {"result": "loss", "odds": 150, "clv": 10, "betType": "moneyline"}, {"result": "pending"}])
+    assert (r["w"], r["l"], r["pending"], r["clv"], r["clvN"]) == (1, 1, 1, 1.0, 1)        # cents never mixed into points
+    assert WR.fmt(WR.rec([])) == "no graded picks"

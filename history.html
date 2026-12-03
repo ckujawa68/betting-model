@@ -57,6 +57,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .legend .sw { display: inline-block; width: 20px; height: 0; border-top: 3px solid; vertical-align: middle; margin-right: 6px; }
 .legend .sw.p { border-top-style: dashed; border-top-width: 2px; }
 .legend .sw.m { border-top-style: dotted; border-top-width: 3px; }
+.legend .sw.s { border-top-style: dashed; border-top-width: 2px; }
 .num { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
 .pos { color: var(--win); } .neg { color: var(--loss); }
 
@@ -64,6 +65,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .seg button { font: 600 1rem/1 var(--font-display); text-transform: uppercase; letter-spacing: .02em; padding: 11px 16px; border: 0; background: none; color: var(--muted); cursor: pointer; }
 .seg button + button { border-left: 1px solid var(--line); }
 .seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.seg { max-width: 100%; overflow-x: auto; }
+@media (max-width: 480px) { .seg button { padding: 10px 9px; font-size: .9rem; } }
 .modehint { font-size: .9rem; color: var(--muted); }
 
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
@@ -79,6 +82,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .svgchart .lPrac { stroke: var(--cool); stroke-width: 2; fill: none; stroke-dasharray: 6 4; }
 .svgchart .dReal { fill: var(--accent); } .svgchart .dPrac { fill: var(--cool); }
 .svgchart .lModel { stroke: var(--model); stroke-width: 2; fill: none; stroke-dasharray: 2 3; } .svgchart .dModel { fill: var(--model); }
+.svgchart .lScout { stroke: var(--pending); stroke-width: 2; fill: none; stroke-dasharray: 8 3 2 3; } .svgchart .dScout { fill: var(--pending); }
 .svgchart .tReal { fill: var(--accent); font: 600 12px var(--font-data); } .svgchart .tPrac { fill: var(--cool); font: 600 12px var(--font-data); }
 
 .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 14px; }
@@ -117,6 +121,7 @@ button.plain { font: 500 .85rem var(--font-data); background: none; border: 1px 
 .kind.real { background: var(--push-soft); color: var(--ink); }
 .kind.prac { background: var(--cool-soft); color: var(--cool); }
 .kind.model { background: var(--model-soft); color: var(--model); }
+.kind.scout { background: var(--pending-soft); color: var(--pending); }
 .res { font: 600 .72rem/1 var(--font-data); text-transform: uppercase; letter-spacing: .06em; padding: 6px 8px; border-radius: 4px; white-space: nowrap; display: inline-block; }
 .res.win { background: var(--win-soft); color: var(--win); }
 .res.loss { background: var(--loss-soft); color: var(--loss); }
@@ -134,10 +139,10 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
 <body>
 <div class="wrap">
   <header style="display:grid;gap:12px">
-    <nav class="nav"><a href="index.html">← Betting Model</a><a href="patterns.html">Pattern Lab</a></nav>
+    <nav class="nav"><a href="index.html">← Betting Model</a><a href="patterns.html">Pattern Lab</a><a href="warehouse-docs/">Warehouse docs</a><a href="reports/weekly/">Weekly reports</a></nav>
     <span class="eyebrow" id="asof">Every pick since Nov 24</span>
     <h1>Pick History</h1>
-    <p>Every pick the model has made, right or wrong. Real picks are the five a day you can bet. Practice picks are the shadow bets on dozens of other games each day: never bet, but graded the same way, so the model learns from far more games than it risks. Model-only picks are what the ratings model bets on its own, with no judgment added.</p>
+    <p>Every pick the model has made, right or wrong. Real picks are the five a day you can bet. Practice picks are the shadow bets on dozens of other games each day: never bet, but graded the same way, so the model learns from far more games than it risks. Model-only picks are what the models bet on their own, with no judgment added. Scout leans are the up-to-3 picks Muse, the research agent, suggests each morning, recorded exactly as given.</p>
   </header>
 
   <div id="loadError" class="load-error" hidden></div>
@@ -147,6 +152,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
       <button type="button" data-mode="real" aria-pressed="true">Real</button>
       <button type="button" data-mode="practice" aria-pressed="false">Practice</button>
       <button type="button" data-mode="model" aria-pressed="false">Model</button>
+      <button type="button" data-mode="scout" aria-pressed="false">Scout</button>
       <button type="button" data-mode="both" aria-pressed="false">All</button>
     </div>
     <p class="modehint" id="modeHint"></p>
@@ -166,7 +172,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
   <section class="panel">
     <div style="display:grid;gap:4px">
       <h3>Units won over time</h3>
-      <p class="muted" style="font-size:.88rem">Running total, 1 unit per pick at the listed odds, for the picks your filters select. Solid: real picks. Dashed: practice. Dotted: model-only.</p>
+      <p class="muted" style="font-size:.88rem">Running total, 1 unit per pick at the listed odds, for the picks your filters select. Solid: real picks. Dashed: practice. Dotted: model-only. Dash-dot: scout leans.</p>
     </div>
     <div id="unitsChart"></div>
   </section>
@@ -232,7 +238,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
   const recStr = (r) => `${r.w}-${r.l}${r.pu ? "-" + r.pu : ""}`;
   const resChip = (r) => { const lab = { win: "Right", loss: "Wrong", push: "Push", pending: "Pending", nobet: "No bet", void: "Void" }[r] || r; return `<span class="res ${esc(r)}">${lab}</span>`; };
   const isBlend = (p) => String(p.model || "").includes("blend");
-  const kindChip = (p) => p.kind === "model" ? (isBlend(p) ? '<span class="kind model">Blend</span>' : '<span class="kind model">Model</span>') : p.kind === "practice" ? '<span class="kind prac">Practice</span>' : p.number1 ? '<span class="kind one">#1</span>' : p.top3 ? '<span class="kind t3">Top 3</span>' : '<span class="kind real">Real</span>';
+  const kindChip = (p) => p.kind === "model" ? (isBlend(p) ? '<span class="kind model">Blend</span>' : '<span class="kind model">Model</span>') : p.kind === "practice" ? '<span class="kind prac">Practice</span>' : p.kind === "scout" ? '<span class="kind scout">Scout</span>' : p.number1 ? '<span class="kind one">#1</span>' : p.top3 ? '<span class="kind t3">Top 3</span>' : '<span class="kind real">Real</span>';
 
   function pool() { return ALL.filter((p) => mode === "both" || p.kind === mode); }
   function filtered() {
@@ -244,7 +250,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
       if (f.bets.length && !f.bets.includes(p.betType)) return false;
       if (f.results.length && !f.results.includes(p.result)) return false;
       if (f.tags.length) {
-        const t = p.kind === "model" ? "model" : p.kind === "practice" ? "practice" : p.number1 ? "one" : p.top3 ? "t3" : "other";
+        const t = p.kind === "model" ? "model" : p.kind === "practice" ? "practice" : p.kind === "scout" ? "scout" : p.number1 ? "one" : p.top3 ? "t3" : "other";
         const ok = f.tags.some((x) => x === t || (x === "t3" && t === "one"));
         if (!ok) return false;
       }
@@ -256,12 +262,15 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
   function renderTiles(list) {
     const r = rec(list.filter((p) => p.result !== "nobet"));
     const tile = (lab, rr, extra) => `<div class="tile"><span class="eyebrow">${lab}</span><span class="big">${recStr(rr)}</span><span class="detail"><span class="${rr.u >= 0 ? "pos" : "neg"}">${fmtU(rr.u)}</span> · ${rr.w + rr.l ? pct(rr.hit) : "–"} right${extra || ""}</span></div>`;
-    let html = tile(mode === "practice" ? "Practice picks" : mode === "model" ? "Model-only picks" : mode === "both" ? "Every pick" : "All real picks", r, r.clvN ? ` · CLV ${r.clv >= 0 ? "+" : ""}${r.clv.toFixed(2)} (${r.clvN})` : "");
+    let html = tile(mode === "practice" ? "Practice picks" : mode === "model" ? "Model-only picks" : mode === "scout" ? "Scout leans" : mode === "both" ? "Every pick" : "All real picks", r, r.clvN ? ` · CLV ${r.clv >= 0 ? "+" : ""}${r.clv.toFixed(2)} (${r.clvN})` : "");
     if (mode === "model") {
       const m = list.filter((p) => p.kind === "model");
       const champ = m.filter((p) => !isBlend(p));
       html = tile("Ratings models (champions)", rec(champ), "") + tile("Spread edge 5+ points", rec(champ.filter((p) => p.betType !== "moneyline" && Math.abs(p.edge) >= 5))) +
         tile("Market blends (challengers)", rec(m.filter(isBlend))) + tile("Early lines", rec(m.filter((p) => p.horizon === "early-line")));
+    } else if (mode === "scout") {
+      const s = list.filter((p) => p.kind === "scout");
+      html += tile("Same-day leans", rec(s.filter((p) => p.horizon !== "early-line"))) + tile("Spread and total leans", rec(s.filter((p) => p.betType !== "moneyline")));
     } else if (mode !== "practice") {
       const real = list.filter((p) => p.kind === "real" && p.result !== "nobet");
       html += tile("Top 3", rec(real.filter((p) => p.top3))) + tile("#1 pick", rec(real.filter((p) => p.number1)));
@@ -272,6 +281,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     $("tiles").innerHTML = html;
     $("modeHint").textContent = mode === "real" ? "The five picks a day, top 3 and #1 flagged. Old 'no bet' passes (before Dec 1) aren't counted." :
       mode === "practice" ? "Shadow bets on other games with a line, made with lighter research. Never bet: their job is to test which situations and models actually win." :
+      mode === "scout" ? "Muse's leans from the morning scouting report, recorded exactly as given and graded like any other pick. Never bet: they give the scout its own track record, so it is clear whether its picks add anything." :
       mode === "model" ? "What the models bet on their own, saved to GitHub before tip-off, no human or AI judgment. College basketball and NBA spreads, NHL moneylines. Champions: each sport's ratings model. Challengers: the market blend, which gives the model only the weight it earned in past seasons. Use the Sport filter to see one league." :
       "Real, practice and model-only picks together: the full sample the model learns from.";
   }
@@ -283,7 +293,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
       list.filter((p) => p.kind === kind && GRADED.has(p.result)).forEach((p) => by.set(p.date, (by.get(p.date) || 0) + units(p)));
       return by;
     };
-    const KINDS = [["real", "Real picks", "lReal", "dReal", "--accent", ""], ["practice", "Practice picks", "lPrac", "dPrac", "--cool", "p"], ["model", "Model-only", "lModel", "dModel", "--model", "m"]];
+    const KINDS = [["real", "Real picks", "lReal", "dReal", "--accent", ""], ["practice", "Practice picks", "lPrac", "dPrac", "--cool", "p"], ["model", "Model-only", "lModel", "dModel", "--model", "m"], ["scout", "Scout leans", "lScout", "dScout", "--pending", "s"]];
     const S = KINDS.map((k) => ({ k, m: series(k[0]) })).filter((x) => (mode === "both" || mode === x.k[0]) && x.m.size);
     const dates = [...new Set(S.flatMap((x) => [...x.m.keys()]))].sort();
     if (dates.length < 2) { host.innerHTML = '<p class="muted">Not enough graded days in this selection.</p>'; return; }
@@ -402,7 +412,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     const bets = [...new Set(ALL.map((p) => p.betType).filter(Boolean))];
     tog("fBet", bets.map((b) => [b, BET[b] || b]), "bets");
     tog("fResult", [["win", "Right"], ["loss", "Wrong"], ["push", "Push"], ["pending", "Pending"], ["nobet", "No bet"]], "results");
-    tog("fTag", [["one", "#1 pick"], ["t3", "Top 3"], ["other", "Picks 4-5"], ["practice", "Practice"], ["model", "Model-only"]], "tags");
+    tog("fTag", [["one", "#1 pick"], ["t3", "Top 3"], ["other", "Picks 4-5"], ["practice", "Practice"], ["model", "Model-only"], ["scout", "Scout leans"]], "tags");
     $("fFrom").addEventListener("change", () => { f.from = $("fFrom").value; shown = 80; render(); });
     $("fTo").addEventListener("change", () => { f.to = $("fTo").value; shown = 80; render(); });
     let t; $("fText").addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => { f.text = $("fText").value.trim(); shown = 80; render(); }, 180); });
@@ -457,7 +467,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     try {
       const [real, prac] = await Promise.all(["data/picks/real_picks.json", "data/picks/practice_picks.json"].map((u) => fetch(u, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })));
       const model = await fetch("data/picks/model_picks.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
-      ALL = real.map((p) => ({ ...p, kind: "real", uid: "r:" + p.id })).concat(prac.map((p) => ({ ...p, kind: "practice", uid: "p:" + p.id, top3: false, number1: false })),
+      ALL = real.map((p) => ({ ...p, kind: "real", uid: "r:" + p.id })).concat(prac.map((p) => ({ ...p, kind: p.src === "scout" ? "scout" : "practice", uid: "p:" + p.id, top3: false, number1: false })),
         (Array.isArray(model) ? model : []).map((p) => ({ ...p, kind: "model", uid: "m:" + p.id, top3: false, number1: false, sport: p.sport || "cbb" })));
     } catch (e) {
       $("loadError").hidden = false;
@@ -466,7 +476,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     }
     const dates = ALL.map((p) => p.date).sort();
     $("asof").textContent = `Every pick from ${niceDate(dates[0], { month: "short", day: "numeric" })} to ${niceDate(dates[dates.length - 1], { month: "short", day: "numeric" })}`;
-    $("foot").textContent = `${ALL.filter((p) => p.kind === "real").length} real and ${ALL.filter((p) => p.kind === "practice").length} practice picks through ${niceDate(dates[dates.length - 1], { month: "long", day: "numeric" })}. Estimates, not guarantees.`;
+    $("foot").textContent = `${ALL.filter((p) => p.kind === "real").length} real and ${ALL.filter((p) => p.kind === "practice").length} practice picks, ${ALL.filter((p) => p.kind === "scout").length} scout leans through ${niceDate(dates[dates.length - 1], { month: "long", day: "numeric" })}. Estimates, not guarantees.`;
     buildFilters(); render();
     fetch("data/site/scoreboard.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then(renderScoreboard).catch(() => {});
     let rz, lastW = $("unitsChart").clientWidth;

@@ -47,9 +47,12 @@ odds/            Line snapshots saved automatically by GitHub Actions
   collect_odds.py  Fetches lines from The Odds API
   lines/           One CSV per day: every game, book, market and price at each snapshot
 docs/HISTORY.md  How the model got here
+docs/models/     Model cards, one per model (rebuilt nightly by engine/model_cards.py)
+reports/weekly/  Weekly report, written Monday nights by engine/weekly_report.py
+warehouse-docs/  The warehouse's dbt docs site (tables, tests, lineage), rebuilt when warehouse/ changes
 index.html       The website (picks, record, how the model works)
 patterns.html    Pattern Lab: about 100,000 historical games across six sports; pick any bet and filter it any way
-history.html     Pick History: every real and practice pick, right or wrong, with filters and post-mortems
+history.html     Pick History: every real, practice, model-only and scout pick, with filters, post-mortems and the market scoreboard
 experiments/     Model experiments with code and written-up results
 docs/ROADMAP.md  Where this is going: the plan, the team, and what is next
 ```

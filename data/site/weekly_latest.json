@@ -1,0 +1,581 @@
+{
+ "weekStart": "2026-11-23",
+ "weekEnd": "2026-11-29",
+ "builtOn": "2026-12-03",
+ "real": {
+  "week": {
+   "w": 9,
+   "l": 13,
+   "p": 2,
+   "units": -5.16,
+   "hit": 0.409,
+   "clv": -0.2,
+   "clvN": 10,
+   "pending": 0
+  },
+  "top3": {
+   "w": 7,
+   "l": 4,
+   "p": 2,
+   "units": 2.03,
+   "hit": 0.636,
+   "clv": 0.17,
+   "clvN": 6,
+   "pending": 0
+  },
+  "number1": {
+   "w": 1,
+   "l": 3,
+   "p": 0,
+   "units": -2.09,
+   "hit": 0.25,
+   "clv": 0.5,
+   "clvN": 2,
+   "pending": 0
+  },
+  "season": {
+   "w": 17,
+   "l": 16,
+   "p": 2,
+   "units": -0.82,
+   "hit": 0.515,
+   "clv": -0.06,
+   "clvN": 17,
+   "pending": 5
+  },
+  "bySport": {
+   "cbb": {
+    "w": 6,
+    "l": 4,
+    "p": 0,
+    "units": 1.45,
+    "hit": 0.6,
+    "clv": 0.0,
+    "clvN": 4,
+    "pending": 0
+   },
+   "cfb": {
+    "w": 1,
+    "l": 2,
+    "p": 0,
+    "units": -1.09,
+    "hit": 0.333,
+    "clv": 0.0,
+    "clvN": 3,
+    "pending": 0
+   },
+   "nba": {
+    "w": 1,
+    "l": 2,
+    "p": 0,
+    "units": -1.09,
+    "hit": 0.333,
+    "clv": -0.75,
+    "clvN": 2,
+    "pending": 0
+   },
+   "nfl": {
+    "w": 0,
+    "l": 2,
+    "p": 2,
+    "units": -2.0,
+    "hit": 0.0,
+    "clv": -0.5,
+    "clvN": 1,
+    "pending": 0
+   },
+   "nhl": {
+    "w": 0,
+    "l": 1,
+    "p": 0,
+    "units": -1.0,
+    "hit": 0.0,
+    "clv": null,
+    "clvN": 0,
+    "pending": 0
+   },
+   "soccer": {
+    "w": 1,
+    "l": 2,
+    "p": 0,
+    "units": -1.43,
+    "hit": 0.333,
+    "clv": null,
+    "clvN": 0,
+    "pending": 0
+   }
+  }
+ },
+ "practice": {
+  "week": {
+   "w": 61,
+   "l": 73,
+   "p": 2,
+   "units": -14.03,
+   "hit": 0.455,
+   "clv": null,
+   "clvN": 0,
+   "pending": 0
+  },
+  "season": {
+   "w": 106,
+   "l": 119,
+   "p": 2,
+   "units": -18.14,
+   "hit": 0.471,
+   "clv": null,
+   "clvN": 0,
+   "pending": 36
+  }
+ },
+ "scout": {
+  "week": {
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "units": 0,
+   "hit": null,
+   "clv": null,
+   "clvN": 0,
+   "pending": 0
+  },
+  "season": {
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "units": 0,
+   "hit": null,
+   "clv": null,
+   "clvN": 0,
+   "pending": 0
+  }
+ },
+ "models": {
+  "cbb-ratings-v1": {
+   "week": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "hit": null,
+    "clv": null,
+    "clvN": 0,
+    "pending": 0
+   },
+   "season": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "units": 0,
+    "hit": null,
+    "clv": null,
+    "clvN": 0,
+    "pending": 16
+   }
+  }
+ },
+ "scoreboard": [
+  {
+   "id": "real",
+   "label": "Real picks",
+   "scored": 33,
+   "logLoss": 0.6798,
+   "marketLogLoss": 0.6808,
+   "skill": 0.0011,
+   "clv": -0.06
+  },
+  {
+   "id": "practice",
+   "label": "Practice picks",
+   "scored": 225,
+   "logLoss": 0.69,
+   "marketLogLoss": 0.6834,
+   "skill": -0.0066,
+   "clv": null
+  },
+  {
+   "id": "model-board-raw",
+   "label": "CBB ratings model, every game",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "model-board-blend",
+   "label": "CBB market blend, every game",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "model-picks-raw",
+   "label": "CBB ratings model, its bets",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "model-picks-blend",
+   "label": "CBB market blend, its bets",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "nba-board-raw",
+   "label": "NBA ratings model, every game",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "nba-board-blend",
+   "label": "NBA market blend, every game",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "nba-picks-raw",
+   "label": "NBA ratings model, its bets",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "nba-picks-blend",
+   "label": "NBA market blend, its bets",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "nhl-board-raw",
+   "label": "NHL ratings model, every game",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "nhl-board-blend",
+   "label": "NHL market blend, every game",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "nhl-picks-raw",
+   "label": "NHL ratings model, its bets",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  },
+  {
+   "id": "nhl-picks-blend",
+   "label": "NHL market blend, its bets",
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": null
+  }
+ ],
+ "feeds": {
+  "oddsSnapshotDays": 0,
+  "resultsDays": 7,
+  "gameLineDays": 0,
+  "scoutReports": 0
+ },
+ "healthOk": true,
+ "healthProblems": [
+  "Score feed errors: 2026-12-01 epl: 'NoneType' object has no attribute 'get'; 2026-12-02 epl: 'NoneType' object has no attribute 'get'; 2026-12-02 laliga: 'NoneType' object has no attribute 'get'"
+ ],
+ "realPicks": [
+  {
+   "date": "2026-11-24",
+   "pick": "Baylor +1.5",
+   "odds": -110,
+   "result": "win",
+   "final": "Baylor 68, Alabama 63",
+   "clv": null,
+   "top3": true,
+   "number1": null,
+   "lossReason": ""
+  },
+  {
+   "date": "2026-11-25",
+   "pick": "Penn State +3.5",
+   "odds": 104,
+   "result": "loss",
+   "final": "Memphis 83, Penn State 70",
+   "clv": null,
+   "top3": true,
+   "number1": true,
+   "lossReason": "opponent-hot-shooting"
+  },
+  {
+   "date": "2026-11-25",
+   "pick": "Timberwolves +2.5",
+   "odds": -110,
+   "result": "win",
+   "final": "Timberwolves 113, Thunder 106",
+   "clv": null,
+   "top3": true,
+   "number1": null,
+   "lossReason": ""
+  },
+  {
+   "date": "2026-11-25",
+   "pick": "Lille-Bayern Under 2.5 goals +138",
+   "odds": 138,
+   "result": "loss",
+   "final": "Lille 2, Bayern Munich 1",
+   "clv": null,
+   "top3": false,
+   "number1": null,
+   "lossReason": "opponent-hot-shooting"
+  },
+  {
+   "date": "2026-11-25",
+   "pick": "Wright State -6.5",
+   "odds": 103,
+   "result": "loss",
+   "final": "Yale 72, Wright State 70",
+   "clv": null,
+   "top3": false,
+   "number1": null,
+   "lossReason": "factor-failed"
+  },
+  {
+   "date": "2026-11-26",
+   "pick": "Iowa State-Tennessee Under 140.5",
+   "odds": -110,
+   "result": "win",
+   "final": "Tennessee 75, Iowa State 64",
+   "clv": null,
+   "top3": true,
+   "number1": true,
+   "lossReason": ""
+  },
+  {
+   "date": "2026-11-26",
+   "pick": "Bournemouth Draw No Bet (about -175)",
+   "odds": -175,
+   "result": "win",
+   "final": "Celta Vigo 1, Bournemouth 2",
+   "clv": null,
+   "top3": true,
+   "number1": false,
+   "lossReason": ""
+  },
+  {
+   "date": "2026-11-26",
+   "pick": "Chiefs +3",
+   "odds": -110,
+   "result": "push",
+   "final": "Bills 13, Chiefs 10",
+   "clv": null,
+   "top3": true,
+   "number1": false,
+   "lossReason": ""
+  },
+  {
+   "date": "2026-11-26",
+   "pick": "Bears-Lions Under 55.5",
+   "odds": -110,
+   "result": "loss",
+   "final": "Bears 39, Lions 35",
+   "clv": null,
+   "top3": false,
+   "number1": false,
+   "lossReason": "factor-failed"
+  },
+  {
+   "date": "2026-11-26",
+   "pick": "Saint Mary's +7.5",
+   "odds": -110,
+   "result": "win",
+   "final": "Saint Mary's 85, UCLA 70",
+   "clv": null,
+   "top3": false,
+   "number1": false,
+   "lossReason": ""
+  },
+  {
+   "date": "2026-11-27",
+   "pick": "Nebraska +4.5",
+   "odds": -110,
+   "result": "loss",
+   "final": "Iowa 31, Nebraska 7",
+   "clv": 1.0,
+   "top3": true,
+   "number1": true,
+   "lossReason": "model-wrong-on-team"
+  },
+  {
+   "date": "2026-11-27",
+   "pick": "Saint Mary's +8.5",
+   "odds": -110,
+   "result": "win",
+   "final": "Texas 76, Saint Mary's 73",
+   "clv": null,
+   "top3": true,
+   "number1": false,
+   "lossReason": ""
+  },
+  {
+   "date": "2026-11-27",
+   "pick": "Spurs -6",
+   "odds": -110,
+   "result": "loss",
+   "final": "Spurs 99, Lakers 96",
+   "clv": 0.5,
+   "top3": true,
+   "number1": false,
+   "lossReason": "variance-close"
+  },
+  {
+   "date": "2026-11-27",
+   "pick": "Broncos-Steelers Over 36.5",
+   "odds": -110,
+   "result": "loss",
+   "final": "Steelers 27, Broncos 5",
+   "clv": null,
+   "top3": false,
+   "number1": false,
+   "lossReason": "factor-failed"
+  },
+  {
+   "date": "2026-11-27",
+   "pick": "Predators ML +100",
+   "odds": 100,
+   "result": "loss",
+   "final": "Utah 6, Nashville 5 (SO)",
+   "clv": -3,
+   "top3": false,
+   "number1": false,
+   "lossReason": "factor-failed"
+  },
+  {
+   "date": "2026-11-27",
+   "pick": "Texas A&M +10.5",
+   "odds": -110,
+   "result": "win",
+   "final": "Texas 16, Texas A&M 6",
+   "clv": -1.0,
+   "top3": false,
+   "number1": false,
+   "lossReason": ""
+  },
+  {
+   "date": "2026-11-27",
+   "pick": "Werder Bremen ML (about -135)",
+   "odds": -135,
+   "result": "loss",
+   "final": "Werder Bremen 3, Gladbach 3",
+   "clv": 10,
+   "top3": false,
+   "number1": false,
+   "lossReason": "opponent-hot-shooting"
+  },
+  {
+   "date": "2026-11-27",
+   "pick": "Timberwolves -4.5",
+   "odds": -110,
+   "result": "loss",
+   "final": "Grizzlies 114, Timberwolves 109",
+   "clv": -2,
+   "top3": false,
+   "number1": false,
+   "lossReason": "line-moved-against"
+  },
+  {
+   "date": "2026-11-28",
+   "pick": "Michigan +10.5",
+   "odds": -110,
+   "result": "loss",
+   "final": "Ohio State 45, Michigan 0",
+   "clv": 0,
+   "top3": true,
+   "number1": true,
+   "lossReason": "factor-failed"
+  },
+  {
+   "date": "2026-11-28",
+   "pick": "Harvard +3.5",
+   "odds": -110,
+   "result": "win",
+   "final": "Fordham 63, Harvard 60",
+   "clv": 0,
+   "top3": true,
+   "number1": false,
+   "lossReason": ""
+  },
+  {
+   "date": "2026-11-28",
+   "pick": "Southern Indiana +3.5",
+   "odds": -110,
+   "result": "win",
+   "final": "Ball State 62, Southern Indiana 60",
+   "clv": 0,
+   "top3": true,
+   "number1": false,
+   "lossReason": ""
+  },
+  {
+   "date": "2026-11-28",
+   "pick": "Eastern Kentucky +4.5",
+   "odds": -110,
+   "result": "loss",
+   "final": "Tennessee Tech 95, Eastern Kentucky 70",
+   "clv": 0,
+   "top3": false,
+   "number1": false,
+   "lossReason": "opponent-hot-shooting"
+  },
+  {
+   "date": "2026-11-28",
+   "pick": "Niagara +1.5",
+   "odds": -110,
+   "result": "loss",
+   "final": "Le Moyne 83, Niagara 75",
+   "clv": 0,
+   "top3": false,
+   "number1": false,
+   "lossReason": "model-wrong-on-team"
+  },
+  {
+   "date": "2026-11-29",
+   "pick": "Saints +10",
+   "odds": -110,
+   "result": "push",
+   "final": "Bengals 19, Saints 9",
+   "clv": -0.5,
+   "top3": true,
+   "number1": false,
+   "lossReason": ""
+  }
+ ]
+}
