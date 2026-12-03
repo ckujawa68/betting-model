@@ -364,6 +364,8 @@ from grade import ml_clv, cents  # noqa: E402
 
 
 def test_pro_ratings_recover_strengths():
+    import pytest
+    pytest.importorskip("numpy")
     d = dt.date(2026, 11, 1)
     g = [(d, "A", "B", 10, False), (d, "B", "C", 10, False), (d, "C", "A", -20, False)] * 5
     m = PR.fit(g, dt.date(2026, 12, 1), lam=0.1, lam_hca=0.1, hca0=0)

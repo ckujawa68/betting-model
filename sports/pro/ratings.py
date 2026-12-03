@@ -7,11 +7,9 @@ as the starting point.
 Turned into prices with a normal spread of outcomes around the fair margin (sigma, fitted on past games):
   NBA: fair home spread = -predicted margin; P(home covers spread s) = Phi((margin + s) / sigma)
   NHL: P(home wins) = Phi(margin / sigma); ties do not exist in final scores (overtime and shootouts decide)
-Pure numpy; fits 30 teams in well under a millisecond.
+numpy is loaded only when a fit runs, so the pricing helpers work with the standard library alone.
 """
 import math
-
-import numpy as np
 
 DEFAULTS = {
     "nba": {"half_life": 60.0, "lam": 6.0, "prior_keep": 0.6, "hca0": 2.5, "lam_hca": 50.0},
