@@ -26,16 +26,19 @@ so the project can measure who actually adds value.
 ### 1. The engine (now)
 - [x] Odds snapshots twice a day (`collect-odds.yml`)
 - [x] Pick History page (`history.html`)
-- [ ] Morning odds run reliability (Dec 3's 6:30 AM snapshot did not land)
+- [x] Morning odds run reliability: new odd-minute schedule plus a backup run (Dec 3)
 - [ ] Claude gets write access, so the daily run commits picks and grades itself
-- [ ] Nightly workflow: final scores, grading, CBB model retrain, model-only picks, site data refresh
-- [ ] `inbox/muse/` with a schema check
+- [x] Nightly workflow: final scores, grading, CBB model retrain, model-only picks (Dec 3)
+- [x] `inbox/muse/` with a schema check (Dec 3)
+- [ ] Early-line board: practice picks on future games, compared with same-day picks by CLV (started Dec 4)
+- [ ] Hourly free ESPN check so new opening lines are caught within an hour
 
 ### 2. Warehouse and quality
 - [ ] DuckDB + dbt: staging tables, then `fct_games`, `fct_picks`, `fct_odds_snapshots`, `dim_teams`
 - [ ] dbt tests (unique, not null, accepted values, freshness) so stale feeds fail loudly
 - [ ] dbt docs published to GitHub Pages
-- [ ] Unit tests for odds math and grading; CI on every change
+- [x] Unit tests for odds math and grading; CI on every change (Dec 3)
+- [x] Data health checks that fail the nightly run when a feed is stale (Dec 3)
 
 ### 3. Models, one per sport
 - [x] Vector model v1, college basketball (`experiments/vector_v1_results.md`): no edge yet
@@ -50,7 +53,8 @@ so the project can measure who actually adds value.
 - [ ] README as a case study with an architecture diagram
 - [ ] Model cards (one page per model: data, features, test results, limits)
 - [ ] Weekly report written automatically
-- [ ] Side-by-side records: model-only vs scout vs Claude
+- [x] Side-by-side records on the Pick History page: real, practice, model-only (Dec 3)
+- [ ] Add the scout's leans as a fourth record
 
 ## Open decisions (owner)
 - r15, college basketball home underdogs in Nov-Dec: the nine-season re-check gives about 52.5%

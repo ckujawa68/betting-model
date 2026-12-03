@@ -1,0 +1,100 @@
+"""Grade model-only picks from saved results and odds snapshots, then write the record files.
+
+For each pending pick whose game is over: result from data/results/*.csv (matched by ESPN id), closing line
+from the last odds snapshot before tip-off (same book when possible), CLV from our side.
+Writes data/model_picks/<YYYY-MM>.json back, plus data/model_picks/summary.json and
+data/picks/model_picks.json (flat copy for the website).
+"""
+import csv
+import datetime as dt
+import glob
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import (path, read_json, write_json, now_utc, parse_ts, grade_spread, units, spread_clv,  # noqa: E402
+                    load_snapshot_rows, snapshot_events, pick_book_line)
+
+VOID_STATUSES = {"STATUS_POSTPONED", "STATUS_CANCELED", "STATUS_CANCELLED", "STATUS_FORFEIT", "STATUS_SUSPENDED"}
+
+
+def load_results(league):
+    res = {}
+    for f in sorted(glob.glob(path("data", "results", "*.csv"))):
+        with open(f, newline="") as fh:
+            for r in csv.DictReader(fh):
+                if r["league"] == league:
+                    res[str(r["espn_id"])] = r
+    return res
+
+
+def grade_pick(p, r, close_line):
+    """Pure grading step (tested in tests/). r: results row. close_line: our side's closing points or None."""
+    if r["status"] in VOID_STATUSES:
+        return {**p, "result": "void", "units": 0.0, "final": r["status"]}
+    if r["completed"] not in (True, "True") or r["home_score"] in ("", None):
+        return p
+    hs, as_ = int(float(r["home_score"])), int(float(r["away_score"]))
+    side_margin = hs - as_ if p["side"] == "home" else as_ - hs
+    result = grade_spread(side_margin, p["line"])
+    out = {**p, "result": result, "margin": side_margin, "units": units(result, p["odds"]),
+           "final": f"{r['away']} {as_}, {r['home']} {hs}"}
+    if close_line is not None:
+        out["closeLine"] = close_line
+        out["clv"] = spread_clv(p["line"], close_line)
+    return out
+
+
+def record(ps):
+    g = [p for p in ps if p["result"] in ("win", "loss", "push")]
+    w = sum(p["result"] == "win" for p in g)
+    l = sum(p["result"] == "loss" for p in g)
+    c = [p["clv"] for p in g if isinstance(p.get("clv"), (int, float))]
+    return {"w": w, "l": l, "p": len(g) - w - l, "n": len(g), "units": round(sum(p["units"] or 0 for p in g), 2),
+            "hit": round(w / (w + l), 3) if w + l else None, "avgClv": round(sum(c) / len(c), 2) if c else None,
+            "clvN": len(c), "pending": sum(p["result"] == "pending" for p in ps)}
+
+
+def main():
+    now = now_utc()
+    files = sorted(glob.glob(path("data", "model_picks", "????-??.json")))
+    res = load_results("cbb")
+    ev = snapshot_events(load_snapshot_rows("basketball_ncaab"), "spreads")
+    graded = 0
+    allp = []
+    for f in files:
+        ps = read_json(f, [])
+        out = []
+        for p in ps:
+            if p["result"] == "pending" and parse_ts(p["start"]) < now - dt.timedelta(hours=3):
+                r = res.get(str(p["espnId"]))
+                if r:
+                    close = None
+                    e = ev.get(p["oddsEventId"])
+                    if e:
+                        books = (p["book"], "draftkings", "fanduel")
+                        snap = pick_book_line(e["snaps"], books, before=parse_ts(p["start"]))
+                        if snap and p.get("oddsTeam") in snap[2]:
+                            close = snap[2][p["oddsTeam"]][0]
+                    newp = grade_pick(p, r, close)
+                    if newp["result"] != "pending":
+                        graded += 1
+                    p = newp
+            out.append(p)
+        write_json(f, out)
+        allp += out
+    allp.sort(key=lambda p: (p["date"], p["id"]))
+    bands = {"3-5": lambda e: 3 <= abs(e) < 5, "5-7": lambda e: 5 <= abs(e) < 7, "7+": lambda e: abs(e) >= 7}
+    summary = {
+        "model": "cbb-ratings-v1", "updated": now.isoformat(timespec="minutes"), "all": record(allp),
+        "byHorizon": {h: record([p for p in allp if p.get("horizon") == h]) for h in ("same-day", "early-line")},
+        "byEdge": {k: record([p for p in allp if f(p["edge"])]) for k, f in bands.items()},
+        "note": "Model-only track: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
+    }
+    write_json(path("data", "model_picks", "summary.json"), summary)
+    write_json(path("data", "picks", "model_picks.json"), allp)
+    print(f"graded {graded}; model-only record {summary['all']}")
+
+
+if __name__ == "__main__":
+    main()

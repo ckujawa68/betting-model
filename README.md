@@ -21,6 +21,15 @@ data/
   props/           Logged player props by game
   history/         One file per sport (cbb, nba, nhl, nfl, cfb, soccer): closing lines, scores and rest days, used by the Pattern Lab.
                    Rebuild with scripts/build_all_history.py
+engine/          The nightly engine (runs in GitHub Actions, see below)
+  results.py       Final scores from ESPN for every league -> data/results/
+  cbb_model.py     Refits the college basketball ratings model -> sports/cbb/fair_lines/
+  model_picks.py   Model-only picks right after the morning odds snapshot -> data/model_picks/
+  grade.py         Grades model-only picks with closing-line value -> data/model_picks/summary.json
+  check_inbox.py   Checks scouting reports in inbox/ against the agreed format
+  health.py        Data freshness report -> data/site/health.json; fails the run if a feed is stale
+tests/           Unit tests (odds math, grading, CLV sign, team-name matching, inbox format)
+inbox/           Daily scouting reports from other agents (format in inbox/README.md)
 odds/            Line snapshots saved automatically by GitHub Actions
   collect_odds.py  Fetches lines from The Odds API
   lines/           One CSV per day: every game, book, market and price at each snapshot
@@ -32,13 +41,18 @@ experiments/     Model experiments with code and written-up results
 docs/ROADMAP.md  Where this is going: the plan, the team, and what is next
 ```
 
-## How a day works
+## How a day works (Central time)
 
-1. 6:17 AM CT: GitHub Actions saves a snapshot of current lines (odds/lines), with a 6:58 AM backup
-   that only runs if the first one did not.
-2. 7:22 AM CT: the daily picks run grades yesterday, updates the lessons, and makes 5 picks
-   (top 3 and a #1), plus about 60 practice picks across all sports.
-3. 5:37 PM CT: a second snapshot captures lines near tip-off, used as closing lines.
+1. 3:47 AM: the nightly engine saves final scores, refits the college basketball model, grades the
+   model-only picks and checks every feed. If a feed is stale the run fails, and GitHub emails the owner.
+2. 6:17 AM: odds snapshot (6:58 AM backup if it did not run), then the model-only picks for every game
+   where the ratings model and the posted line differ by 3+ points, committed before tip-off.
+3. 7:22 AM: the daily picks run grades yesterday, updates the lessons and makes the 5 real picks
+   (top 3 and a #1), plus practice picks and early-line practice picks.
+4. 5:37 PM: a second snapshot captures lines near tip-off, used as closing lines.
+
+Three track records come out of this: real picks, practice picks and model-only picks. All three are
+on the Pick History page.
 
 Picks and grades are written to the Jarvis database and the record sheet. This repo holds
 the code, the model and a copy of the data.
