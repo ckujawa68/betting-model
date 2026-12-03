@@ -37,6 +37,7 @@ jobs:
         run: |
           python engine/model_picks.py
           python engine/grade.py
+          python engine/scoreboard.py
       - name: Commit snapshot
         run: |
           git config user.name "odds-bot"

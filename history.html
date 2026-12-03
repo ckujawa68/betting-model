@@ -153,6 +153,16 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     <div class="tiles" id="tiles"></div>
   </section>
 
+  <section class="panel" id="scorePanel" hidden>
+    <div style="display:grid;gap:4px">
+      <h3>Market scoreboard</h3>
+      <p class="muted" style="font-size:.88rem">Every track scored against the market's no-vig line on the same bets. Log loss: lower is better; a forecaster that only says 50% ties the market. Skill = market log loss minus the track's, so above 0 means its probabilities beat the price. CLV: points gained against the closing line. Small samples swing a lot.</p>
+    </div>
+    <div class="scroll-x"><table id="tScore"></table></div>
+    <div id="backtest" style="display:grid;gap:10px"></div>
+    <span class="muted num" style="font-size:.75rem" id="scoreAsof"></span>
+  </section>
+
   <section class="panel">
     <div style="display:grid;gap:4px">
       <h3>Units won over time</h3>
@@ -221,7 +231,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
   }
   const recStr = (r) => `${r.w}-${r.l}${r.pu ? "-" + r.pu : ""}`;
   const resChip = (r) => { const lab = { win: "Right", loss: "Wrong", push: "Push", pending: "Pending", nobet: "No bet", void: "Void" }[r] || r; return `<span class="res ${esc(r)}">${lab}</span>`; };
-  const kindChip = (p) => p.kind === "model" ? '<span class="kind model">Model</span>' : p.kind === "practice" ? '<span class="kind prac">Practice</span>' : p.number1 ? '<span class="kind one">#1</span>' : p.top3 ? '<span class="kind t3">Top 3</span>' : '<span class="kind real">Real</span>';
+  const kindChip = (p) => p.kind === "model" ? (p.model === "cbb-blend-v1" ? '<span class="kind model">Blend</span>' : '<span class="kind model">Model</span>') : p.kind === "practice" ? '<span class="kind prac">Practice</span>' : p.number1 ? '<span class="kind one">#1</span>' : p.top3 ? '<span class="kind t3">Top 3</span>' : '<span class="kind real">Real</span>';
 
   function pool() { return ALL.filter((p) => mode === "both" || p.kind === mode); }
   function filtered() {
@@ -248,7 +258,9 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     let html = tile(mode === "practice" ? "Practice picks" : mode === "model" ? "Model-only picks" : mode === "both" ? "Every pick" : "All real picks", r, r.clvN ? ` · CLV ${r.clv >= 0 ? "+" : ""}${r.clv.toFixed(2)} (${r.clvN})` : "");
     if (mode === "model") {
       const m = list.filter((p) => p.kind === "model");
-      html += tile("Edge 5+ points", rec(m.filter((p) => Math.abs(p.edge) >= 5))) + tile("Early lines", rec(m.filter((p) => p.horizon === "early-line")));
+      const champ = m.filter((p) => p.model !== "cbb-blend-v1");
+      html = tile("Ratings model (champion)", rec(champ), "") + tile("Edge 5+ points", rec(champ.filter((p) => Math.abs(p.edge) >= 5))) +
+        tile("Market blend (challenger)", rec(m.filter((p) => p.model === "cbb-blend-v1"))) + tile("Early lines", rec(m.filter((p) => p.horizon === "early-line")));
     } else if (mode !== "practice") {
       const real = list.filter((p) => p.kind === "real" && p.result !== "nobet");
       html += tile("Top 3", rec(real.filter((p) => p.top3))) + tile("#1 pick", rec(real.filter((p) => p.number1)));
@@ -259,7 +271,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     $("tiles").innerHTML = html;
     $("modeHint").textContent = mode === "real" ? "The five picks a day, top 3 and #1 flagged. Old 'no bet' passes (before Dec 1) aren't counted." :
       mode === "practice" ? "Shadow bets on other games with a line, made with lighter research. Never bet: their job is to test which situations and models actually win." :
-      mode === "model" ? "What the college basketball ratings model bets on its own: every game where its fair line differs from the posted line by 3+ points, saved to GitHub before tip-off. No human or AI judgment." :
+      mode === "model" ? "What the college basketball models bet on their own, saved to GitHub before tip-off, no human or AI judgment. Champion: the ratings model, every game where its fair line differs from the posted line by 3+ points. Challenger: the market blend, which gives the model only the weight it earned in past seasons and bets when its cover chance is 53.4%+." :
       "Real, practice and model-only picks together: the full sample the model learns from.";
   }
 
@@ -308,9 +320,9 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     $("tRole").dataset.h = "Bet · role";
     breakdown($("tRole"), g, (p) => `${BET[p.betType] || p.betType} · ${(p.situation || {}).role || "?"}${(p.situation || {}).venue ? " · " + p.situation.venue : ""}`, (k) => k);
     $("tEdge").dataset.h = "Estimated edge";
-    const band = (p) => { if (p.kind === "model") { const e = Math.abs(p.edge); return e < 5 ? "Model 3-5 pts" : e < 7 ? "Model 5-7 pts" : "Model 7+ pts"; }
+    const band = (p) => { if (p.kind === "model") { const e = Math.abs(p.edge); if (p.model === "cbb-blend-v1") return "Blend " + (e < 2 ? "1-2 pts" : "2+ pts"); return e < 5 ? "Model 3-5 pts" : e < 7 ? "Model 5-7 pts" : "Model 7+ pts"; }
       const e = edgeOf(p); if (e == null || isNaN(e)) return null; return e < 0 ? "Below 0%" : e < 0.01 ? "0-1%" : e < 0.03 ? "1-3%" : "3% or more"; };
-    breakdown($("tEdge"), g, band, (k) => k, ["Below 0%", "0-1%", "1-3%", "3% or more", "Model 3-5 pts", "Model 5-7 pts", "Model 7+ pts"]);
+    breakdown($("tEdge"), g, band, (k) => k, ["Below 0%", "0-1%", "1-3%", "3% or more", "Model 3-5 pts", "Model 5-7 pts", "Model 7+ pts", "Blend 1-2 pts", "Blend 2+ pts"]);
     const losses = new Map();
     g.filter((p) => p.result === "loss").forEach((p) => { const k = p.lossReason || "not tagged"; losses.set(k, (losses.get(k) || 0) + 1); });
     const tot = [...losses.values()].reduce((a, b) => a + b, 0);
@@ -328,7 +340,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     if (p.estCover != null) nums.push(`est. ${pct(p.estCover, 1)}`);
     const e = edgeOf(p); if (e != null && !isNaN(e)) nums.push(`edge ${(e * 100).toFixed(1)}%`);
     if (p.priorRate != null) nums.push(`history ${pct(p.priorRate, 1)}`);
-    if (p.kind === "model") nums.push(`fair home spread ${p.fairHomeSpread > 0 ? "+" : ""}${p.fairHomeSpread}`, `posted ${p.postedHomeSpread > 0 ? "+" : ""}${p.postedHomeSpread}`, `edge ${Math.abs(p.edge)} pts`, `${p.horizon || ""}`, `${p.book || ""}`);
+    if (p.kind === "model") nums.push(p.model === "cbb-blend-v1" ? "market blend (challenger)" : "ratings model (champion)", `fair home spread ${p.fairHomeSpread > 0 ? "+" : ""}${p.fairHomeSpread}`, `posted ${p.postedHomeSpread > 0 ? "+" : ""}${p.postedHomeSpread}`, `edge ${Math.abs(p.edge)} pts`, p.prob != null ? `says ${pct(p.prob, 1)}` : "", `${p.horizon || ""}`, `${p.book || ""}`);
     if (p.modelEdge != null) nums.push(`our model ${p.modelEdge > 0 ? "+" : ""}${p.modelEdge} (home)`);
     if (p.openLine != null) nums.push(`open ${p.openLine}`);
     if (p.closeLine != null) nums.push(`close ${p.closeLine}`);
@@ -403,6 +415,33 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     $("log").addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("tr.pick")) { e.preventDefault(); toggleRow(e.target); } });
   }
 
+  const seasonSpan = (s) => { if (!s || !s.length) return ""; const lab = (y) => `${y - 1}-${String(y).slice(2)}`; return s.length === 1 ? lab(s[0]) : `${lab(s[0])} to ${lab(s[s.length - 1])} seasons`; };
+  function renderScoreboard(sb) {
+    if (!sb || !Array.isArray(sb.tracks)) return;
+    const f4 = (x) => (x == null ? "–" : x.toFixed(4));
+    const sg = (x, d) => (x == null ? "–" : (x > 0 ? "+" : "") + x.toFixed(d));
+    const rows = sb.tracks.map((t) => {
+      const c = t.clv || {};
+      const clv = c.n ? `${sg(c.avgPts, 2)} (${c.n})` : c.centsN ? `${sg(c.avgCents, 1)}¢ (${c.centsN})` : "–";
+      const rec = t.graded ? `${t.w}-${t.l}${t.p ? "-" + t.p : ""}` : "–";
+      const skillCls = t.skill == null ? "" : t.skill > 0 ? "pos" : t.skill < 0 ? "neg" : "";
+      return `<tr><td style="min-width:190px"><div style="font-weight:600">${esc(t.label)}</div><div class="gm" style="font-size:.75rem;color:var(--muted)">${esc(t.note || "")}</div></td>
+        <td class="r">${t.scored || 0}</td><td class="r" style="white-space:nowrap">${rec}</td><td class="r">${f4(t.logLoss)}</td><td class="r">${f4(t.marketLogLoss)}</td>
+        <td class="r ${skillCls}">${sg(t.skill, 4)}</td><td class="r" style="white-space:nowrap">${clv}</td><td class="r hide-sm">${c.beatClose == null ? "–" : pct(c.beatClose)}</td></tr>`;
+    }).join("");
+    $("tScore").innerHTML = `<tr><th>Track</th><th class="r">Scored</th><th class="r">Record</th><th class="r">Log loss</th><th class="r">Market</th><th class="r">Skill</th><th class="r">CLV</th><th class="r hide-sm">Beat close</th></tr>` + rows;
+    const bt = sb.backtest;
+    if (bt && bt.logLoss) {
+      const cal = (bt.calibration || []).map((c) => `<tr><td>${esc(String(c.edge).replace("-+", "+"))} pts</td><td class="r">${c.games}</td><td class="r">${pct(c.modelSays, 1)}</td><td class="r">${pct(c.blendSays, 1)}</td><td class="r">${pct(c.covered, 1)}</td></tr>`).join("");
+      const lv = bt.live || {};
+      $("backtest").innerHTML = `<h3 style="font-size:1.05rem">Backtest: ${bt.games ? bt.games.toLocaleString() : ""} college basketball games the model never saw (${esc(seasonSpan(bt.testSeasons))})</h3>
+        <p class="muted" style="font-size:.85rem">Log loss against closing spreads: market ${f4(bt.logLoss.market)}, ratings model alone ${f4(bt.logLoss.modelRaw)}, market blend ${f4(bt.logLoss.blend)}. Walk-forward, the model earned a weight of about ${lv.weightEarly != null ? Math.round(lv.weightEarly * 100) : "?"}% in Nov-Dec and ${lv.weightLate != null ? Math.round(lv.weightLate * 100) : "?"}% after; its big edges cover far less often than it claims.</p>
+        <div class="scroll-x"><table><tr><th>Model edge</th><th class="r">Games</th><th class="r">Model says</th><th class="r">Blend says</th><th class="r">Covered</th></tr>${cal}</table></div>`;
+    }
+    $("scoreAsof").textContent = sb.updated ? "Scoreboard updated " + sb.updated.replace("T", " ").replace("+00:00", " UTC") + " · data/site/scoreboard.json" : "";
+    $("scorePanel").hidden = false;
+  }
+
   async function main() {
     try {
       const [real, prac] = await Promise.all(["data/picks/real_picks.json", "data/picks/practice_picks.json"].map((u) => fetch(u, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })));
@@ -418,6 +457,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
     $("asof").textContent = `Every pick from ${niceDate(dates[0], { month: "short", day: "numeric" })} to ${niceDate(dates[dates.length - 1], { month: "short", day: "numeric" })}`;
     $("foot").textContent = `${ALL.filter((p) => p.kind === "real").length} real and ${ALL.filter((p) => p.kind === "practice").length} practice picks through ${niceDate(dates[dates.length - 1], { month: "long", day: "numeric" })}. Estimates, not guarantees.`;
     buildFilters(); render();
+    fetch("data/site/scoreboard.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then(renderScoreboard).catch(() => {});
     let rz, lastW = $("unitsChart").clientWidth;
     window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { const w = $("unitsChart").clientWidth; if (Math.abs(w - lastW) > 20) { lastW = w; renderChart(filtered()); } }, 150); });
   }

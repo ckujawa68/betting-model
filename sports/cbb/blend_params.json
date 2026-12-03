@@ -1,0 +1,14 @@
+{
+ "model": "cbb-blend-v1",
+ "about": "Market-blended challenger to cbb-ratings-v1. Blended fair home spread = w * model fair + (1 - w) * posted home spread. w and sigma fitted by least squares on walk-forward model predictions against closing lines, seasons 2016-17 to 2023-24 (experiments/blend_v1.py). Early = July-December (the model is still learning the new season), late = January on.",
+ "weightEarly": 0.082,
+ "weightLate": 0.025,
+ "sigmaEarly": 11.47,
+ "sigmaLate": 10.94,
+ "betMinProb": 0.534,
+ "betRule": "Bet the blend's side when its cover probability Phi(blended edge / sigma) is at least 53.4%: break-even at -110 (52.4%) plus 1 point.",
+ "fitGames": 31242,
+ "fitSeasons": "2016-17 to 2023-24",
+ "fittedOn": "2026-12-03",
+ "refit": "Re-run experiments/blend_v1.py once a season, or when the champion model changes."
+}

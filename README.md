@@ -25,10 +25,14 @@ engine/          The nightly engine (runs in GitHub Actions, see below)
   results.py       Final scores from ESPN for every league -> data/results/
   cbb_model.py     Refits the college basketball ratings model -> sports/cbb/fair_lines/
   model_picks.py   Model-only picks right after the morning odds snapshot -> data/model_picks/
+                   (champion cbb-ratings-v1 and the market-blended challenger cbb-blend-v1)
+  blend.py         Market blend, cover probabilities, log loss, no-vig math
   grade.py         Grades model-only picks with closing-line value -> data/model_picks/summary.json
+  scoreboard.py    Scores every track (real, practice, both CBB models) by log loss and CLV against
+                   the market's no-vig line -> data/site/scoreboard.json
   check_inbox.py   Checks scouting reports in inbox/ against the agreed format
   health.py        Data freshness report -> data/site/health.json; fails the run if a feed is stale
-tests/           Unit tests (odds math, grading, CLV sign, team-name matching, inbox format)
+tests/           Unit tests (odds math, grading, CLV sign, team-name matching, inbox format, blend, scoreboard)
 inbox/           Daily scouting reports from other agents (format in inbox/README.md)
 odds/            Line snapshots saved automatically by GitHub Actions
   collect_odds.py  Fetches lines from The Odds API
@@ -45,14 +49,16 @@ docs/ROADMAP.md  Where this is going: the plan, the team, and what is next
 
 1. 3:47 AM: the nightly engine saves final scores, refits the college basketball model, grades the
    model-only picks and checks every feed. If a feed is stale the run fails, and GitHub emails the owner.
-2. 6:17 AM: odds snapshot (6:58 AM backup if it did not run), then the model-only picks for every game
-   where the ratings model and the posted line differ by 3+ points, committed before tip-off.
+2. 6:17 AM: odds snapshot (6:58 AM backup if it did not run), then the model-only picks, committed before
+   tip-off: the ratings model on every game where it and the posted line differ by 3+ points, and the
+   market blend (sports/cbb/blend_params.json) where its cover chance is 53.4%+. Then the scoreboard.
 3. 7:22 AM: the daily picks run grades yesterday, updates the lessons and makes the 5 real picks
    (top 3 and a #1), plus practice picks and early-line practice picks.
 4. 5:37 PM: a second snapshot captures lines near tip-off, used as closing lines.
 
-Three track records come out of this: real picks, practice picks and model-only picks. All three are
-on the Pick History page.
+Three track records come out of this: real picks, practice picks and model-only picks (champion and
+challenger). All are on the Pick History page, with a market scoreboard that rates each one by log loss
+and closing-line value against the no-vig line.
 
 Picks and grades are written to the Jarvis database and the record sheet. This repo holds
 the code, the model and a copy of the data.

@@ -55,6 +55,34 @@ def record(ps):
             "clvN": len(c), "pending": sum(p["result"] == "pending" for p in ps)}
 
 
+CHAMPION = "cbb-ratings-v1"
+NOTES = {
+    "cbb-ratings-v1": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
+    "cbb-blend-v1": "Challenger: the model blended with the posted line (sports/cbb/blend_params.json); bets when its cover "
+                    "probability is 53.4%+. Promoted only if it beats the champion on unseen games and on closing-line value.",
+}
+
+
+def model_summary(ps, bands):
+    return {"all": record(ps),
+            "byHorizon": {h: record([p for p in ps if p.get("horizon") == h]) for h in ("same-day", "early-line")},
+            "byEdge": {k: record([p for p in ps if f(p["edge"])]) for k, f in bands.items()}}
+
+
+def summarize(allp, now):
+    """Top level stays the champion's record (older readers use it); every model is under "models"."""
+    raw_bands = {"3-5": lambda e: 3 <= abs(e) < 5, "5-7": lambda e: 5 <= abs(e) < 7, "7+": lambda e: abs(e) >= 7}
+    blend_bands = {"0-1": lambda e: abs(e) < 1, "1-2": lambda e: 1 <= abs(e) < 2, "2+": lambda e: abs(e) >= 2}
+    ids = sorted({p.get("model", CHAMPION) for p in allp} | set(NOTES), key=lambda m: (m != CHAMPION, m))
+    models = {}
+    for m in ids:
+        ps = [p for p in allp if p.get("model", CHAMPION) == m]
+        models[m] = {**model_summary(ps, raw_bands if m == CHAMPION else blend_bands), "note": NOTES.get(m, "")}
+    champ = models[CHAMPION]
+    return {"model": CHAMPION, "updated": now.isoformat(timespec="minutes"), **{k: champ[k] for k in ("all", "byHorizon", "byEdge")},
+            "note": champ["note"], "models": models}
+
+
 def main():
     now = now_utc()
     files = sorted(glob.glob(path("data", "model_picks", "????-??.json")))
@@ -84,13 +112,7 @@ def main():
         write_json(f, out)
         allp += out
     allp.sort(key=lambda p: (p["date"], p["id"]))
-    bands = {"3-5": lambda e: 3 <= abs(e) < 5, "5-7": lambda e: 5 <= abs(e) < 7, "7+": lambda e: abs(e) >= 7}
-    summary = {
-        "model": "cbb-ratings-v1", "updated": now.isoformat(timespec="minutes"), "all": record(allp),
-        "byHorizon": {h: record([p for p in allp if p.get("horizon") == h]) for h in ("same-day", "early-line")},
-        "byEdge": {k: record([p for p in allp if f(p["edge"])]) for k, f in bands.items()},
-        "note": "Model-only track: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
-    }
+    summary = summarize(allp, now)
     write_json(path("data", "model_picks", "summary.json"), summary)
     write_json(path("data", "picks", "model_picks.json"), allp)
     print(f"graded {graded}; model-only record {summary['all']}")

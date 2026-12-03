@@ -42,11 +42,19 @@ so the project can measure who actually adds value.
 
 ### 3. Models, one per sport
 - [x] Vector model v1, college basketball (`experiments/vector_v1_results.md`): no edge yet
-- [ ] Shared interface: every model outputs a fair line and a probability per game
+- [x] Market blend v1, college basketball (`experiments/blend_v1_results.md`): walk-forward weight on the
+      ratings model is about 8% in Nov-Dec and 2.5% after; the raw model's big edges are overconfident (Dec 3)
+- [x] Market scoreboard: every track scored by log loss and CLV against the no-vig line,
+      `data/site/scoreboard.json`, shown on the Pick History page (Dec 3)
+- [ ] Shared interface: every model outputs a fair line and a probability per game (CBB models do, Dec 3)
 - [ ] Vector model v2 with injury features and morning lines
 - [ ] NBA and NHL ratings models, soccer from Pinnacle lines
-- [ ] Champion/challenger: a new model runs as practice picks and is promoted only if it beats
-      the current one on unseen data and on closing-line value
+- [x] Champion/challenger: `cbb-blend-v1` runs beside `cbb-ratings-v1` with its own picks and record (Dec 3)
+- [ ] Promotion check: challenger replaces champion after 200+ graded live bets with better log loss
+      against the market and better average CLV
+- [ ] Record the other side's price on real and practice picks (`oppOdds`) so the scoreboard uses a true
+      no-vig line instead of an assumed 4.5% margin
+- [ ] Re-fit the blend weight on our own morning-line snapshots once a season of them exists
 - [ ] Hypothesis log: every Pattern Lab idea tested is written down, so false positives are counted
 
 ### 4. Portfolio layer
@@ -61,6 +69,8 @@ so the project can measure who actually adds value.
   (54.9% since 2019-20), and vector model v1 gives "home underdog" a slightly negative weight
   once other features are included. Keep, shrink or drop?
 - Morning run time: 7:22 AM Central.
+- Blend v1 found 156 early-season games (2018-19 to 2023-24) where the blend's cover chance cleared
+  53.4%; they went 94-62. Small and partly in-sample: watch the live challenger before trusting it.
 
 ## Ground rules
 - Never pay for anything; everything here runs on free tiers.

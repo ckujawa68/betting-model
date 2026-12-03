@@ -45,8 +45,12 @@ jobs:
         continue-on-error: true
         run: python engine/cbb_model.py "$RUNNER_TEMP/mbbdata/mbb"
 
-      - name: Grade model-only picks
+      - name: Grade model-only picks (champion and challenger)
         run: python engine/grade.py
+
+      - name: Market scoreboard
+        continue-on-error: true
+        run: python engine/scoreboard.py
 
       - name: Check scouting inbox
         run: python engine/check_inbox.py
