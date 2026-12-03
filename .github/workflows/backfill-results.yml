@@ -1,0 +1,41 @@
+name: Backfill results (by hand)
+
+# Fills in final scores for a date range from ESPN, e.g. a season the models need as a starting point.
+# Actions tab > Backfill results > Run workflow. Only the leagues named are fetched; other leagues'
+# rows already in each day's file are kept.
+on:
+  workflow_dispatch:
+    inputs:
+      from: {description: "First date (YYYY-MM-DD)", required: true}
+      to: {description: "Last date (YYYY-MM-DD)", required: true}
+      leagues: {description: "Leagues, comma-separated (nba,nhl,cbb,...)", required: true, default: "nba,nhl"}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Final scores
+        env:
+          ONLY_LEAGUES: ${{ inputs.leagues }}
+        run: python engine/results.py --from "${{ inputs.from }}" --to "${{ inputs.to }}"
+      - name: Commit
+        run: |
+          git config user.name "engine-bot"
+          git config user.email "engine-bot@users.noreply.github.com"
+          git add data/results
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Backfill results ${{ inputs.leagues }} ${{ inputs.from }} to ${{ inputs.to }}"
+          git pull --rebase -q || true
+          git push

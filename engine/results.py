@@ -4,6 +4,8 @@ Writes data/results/<YYYY-MM-DD>.csv (one file per scoreboard date) and rewrites
 late finishes and postponements get corrected. Usage:
   python engine/results.py                 # yesterday and the day before (Central)
   python engine/results.py 2026-12-01 ...  # specific dates
+  python engine/results.py --from 2026-10-01 --to 2026-11-30   # a range (the backfill workflow)
+ONLY_LEAGUES=nba,nhl limits a run to those leagues and keeps the other leagues' rows already in each file.
 """
 import csv
 import datetime as dt
@@ -81,17 +83,25 @@ def parse(league, data):
     return out
 
 
+ONLY = [x for x in os.environ.get("ONLY_LEAGUES", "").split(",") if x]
+
+
 def run(dates):
     report = {"ranAt": now_utc().isoformat(timespec="minutes"), "dates": [], "errors": []}
     for d in dates:
         rows, ok = [], 0
+        p = path("data", "results", f"{d}.csv")
+        if ONLY and os.path.exists(p):      # keep the leagues this run does not fetch
+            with open(p, newline="") as fh:
+                rows = [r for r in csv.DictReader(fh) if r["league"] not in ONLY]
         for lg, (a, b, x) in LEAGUES.items():
+            if ONLY and lg not in ONLY:
+                continue
             try:
                 rows += parse(lg, fetch(URL.format(a=a, b=b, d=d.strftime("%Y%m%d"), x=x)))
                 ok += 1
             except Exception as e:
                 report["errors"].append(f"{d} {lg}: {e}")
-        p = path("data", "results", f"{d}.csv")
         if ok == 0:
             report["errors"].append(f"{d}: every league failed; kept the old file")
             continue
@@ -100,10 +110,12 @@ def run(dates):
             w = csv.DictWriter(f, fieldnames=COLS)
             w.writeheader()
             w.writerows(sorted(rows, key=lambda r: (r["league"], r["start_utc"] or "", r["espn_id"] or "")))
-        done = sum(1 for r in rows if r["completed"])
+        done = sum(1 for r in rows if r["completed"] in (True, "True"))
         report["dates"].append({"date": str(d), "games": len(rows), "final": done, "leaguesOk": ok})
-        print(f"{d}: {len(rows)} games ({done} final) from {ok}/{len(LEAGUES)} leagues")
-    write_json(path("data", "results", "last_run.json"), report)
+        print(f"{d}: {len(rows)} games ({done} final) from {ok}/{len(ONLY or LEAGUES)} leagues")
+        time.sleep(0.3)
+    if not ONLY:   # a backfill must not overwrite the nightly run's report
+        write_json(path("data", "results", "last_run.json"), report)
     for e in report["errors"]:
         print("ERROR", e)
     return report
@@ -111,7 +123,10 @@ def run(dates):
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    if args:
+    if args[:1] == ["--from"]:
+        a, b = dt.date.fromisoformat(args[1]), dt.date.fromisoformat(args[3])
+        ds = [a + dt.timedelta(days=i) for i in range((b - a).days + 1)]
+    elif args:
         ds = [dt.date.fromisoformat(a) for a in args]
     else:
         t = today_ct()
