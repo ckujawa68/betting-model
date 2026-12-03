@@ -1,0 +1,75 @@
+{
+ "model": "cbb-ratings-v1",
+ "updated": "2026-12-03T17:59+00:00",
+ "all": {
+  "w": 0,
+  "l": 0,
+  "p": 0,
+  "n": 0,
+  "units": 0,
+  "hit": null,
+  "avgClv": null,
+  "clvN": 0,
+  "pending": 0
+ },
+ "byHorizon": {
+  "same-day": {
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "n": 0,
+   "units": 0,
+   "hit": null,
+   "avgClv": null,
+   "clvN": 0,
+   "pending": 0
+  },
+  "early-line": {
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "n": 0,
+   "units": 0,
+   "hit": null,
+   "avgClv": null,
+   "clvN": 0,
+   "pending": 0
+  }
+ },
+ "byEdge": {
+  "3-5": {
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "n": 0,
+   "units": 0,
+   "hit": null,
+   "avgClv": null,
+   "clvN": 0,
+   "pending": 0
+  },
+  "5-7": {
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "n": 0,
+   "units": 0,
+   "hit": null,
+   "avgClv": null,
+   "clvN": 0,
+   "pending": 0
+  },
+  "7+": {
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "n": 0,
+   "units": 0,
+   "hit": null,
+   "avgClv": null,
+   "clvN": 0,
+   "pending": 0
+  }
+ },
+ "note": "Model-only track: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment."
+}
