@@ -34,7 +34,7 @@ LEAGUES = {
 }
 URL = "https://site.api.espn.com/apis/site/v2/sports/{a}/{b}/scoreboard?dates={d}{x}"
 COLS = ["league", "espn_id", "start_utc", "state", "status", "completed", "neutral",
-        "home", "away", "home_score", "away_score", "espn_spread", "espn_total"]
+        "home", "away", "home_score", "away_score", "espn_spread", "espn_total", "season_type"]
 
 
 def fetch(url, tries=3):
@@ -79,6 +79,7 @@ def parse(league, data):
             "away_score": a.get("score", "") if not isinstance(a.get("score"), dict) else _d(a.get("score")).get("value", ""),
             "espn_spread": odds.get("spread", ""),
             "espn_total": odds.get("overUnder", ""),
+            "season_type": _d(ev.get("season")).get("type", ""),   # 1 preseason, 2 regular season, 3 postseason
         })
     return out
 
@@ -107,7 +108,7 @@ def run(dates):
             continue
         os.makedirs(os.path.dirname(p), exist_ok=True)
         with open(p, "w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=COLS)
+            w = csv.DictWriter(f, fieldnames=COLS, extrasaction="ignore", restval="")
             w.writeheader()
             w.writerows(sorted(rows, key=lambda r: (r["league"], r["start_utc"] or "", r["espn_id"] or "")))
         done = sum(1 for r in rows if r["completed"] in (True, "True"))
