@@ -47,16 +47,22 @@ def fetch(url, tries=3):
     raise err
 
 
+def _d(x):
+    """ESPN fields are sometimes null instead of missing; treat both as empty."""
+    return x if isinstance(x, dict) else {}
+
+
 def parse(league, data):
     out = []
-    for ev in data.get("events", []):
-        comp = (ev.get("competitions") or [{}])[0]
-        teams = {c.get("homeAway"): c for c in comp.get("competitors", [])}
+    for ev in _d(data).get("events") or []:
+        ev = _d(ev)
+        comp = _d((ev.get("competitions") or [None])[0])
+        teams = {_d(c).get("homeAway"): _d(c) for c in comp.get("competitors") or []}
         h, a = teams.get("home"), teams.get("away")
         if not h or not a:
             continue
-        st = (comp.get("status") or ev.get("status") or {}).get("type", {})
-        odds = (comp.get("odds") or [{}])[0] if comp.get("odds") else {}
+        st = _d(_d(comp.get("status") or ev.get("status")).get("type"))
+        odds = _d((comp.get("odds") or [None])[0])
         out.append({
             "league": league,
             "espn_id": ev.get("id"),
@@ -65,10 +71,10 @@ def parse(league, data):
             "status": st.get("name", ""),
             "completed": bool(st.get("completed")),
             "neutral": bool(comp.get("neutralSite")),
-            "home": h.get("team", {}).get("displayName", ""),
-            "away": a.get("team", {}).get("displayName", ""),
-            "home_score": h.get("score", ""),
-            "away_score": a.get("score", ""),
+            "home": _d(h.get("team")).get("displayName", ""),
+            "away": _d(a.get("team")).get("displayName", ""),
+            "home_score": h.get("score", "") if not isinstance(h.get("score"), dict) else _d(h.get("score")).get("value", ""),
+            "away_score": a.get("score", "") if not isinstance(a.get("score"), dict) else _d(a.get("score")).get("value", ""),
             "espn_spread": odds.get("spread", ""),
             "espn_total": odds.get("overUnder", ""),
         })

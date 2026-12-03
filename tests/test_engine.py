@@ -85,3 +85,17 @@ def test_inbox_check():
     errs = check_report(bad, "2026-12-04")
     assert any("madeAt" in e for e in errs) and any("unknown type" in e for e in errs)
     assert any("source must be a link" in e for e in errs) and any("does not match" in e for e in errs)
+
+
+def test_results_parse_handles_nulls():
+    from results import parse
+    data = {"events": [
+        {"id": "1", "date": "2026-12-02T20:00Z", "status": {"type": {"name": "STATUS_FULL_TIME", "state": "post", "completed": True}},
+         "competitions": [{"odds": [None], "status": None, "competitors": [
+             {"homeAway": "home", "score": "2", "team": {"displayName": "Arsenal"}},
+             {"homeAway": "away", "score": "1", "team": {"displayName": "Brentford"}}]}]},
+        {"id": "2", "competitions": None},
+        None,
+    ]}
+    rows = parse("epl", data)
+    assert len(rows) == 1 and rows[0]["completed"] and rows[0]["home_score"] == "2" and rows[0]["status"] == "STATUS_FULL_TIME"
