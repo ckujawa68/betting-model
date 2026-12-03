@@ -34,7 +34,9 @@ jobs:
       - name: Model-only picks (morning and manual runs)
         if: github.event.schedule != '37 23 * * *'
         continue-on-error: true
-        run: python engine/model_picks.py
+        run: |
+          python engine/model_picks.py
+          python engine/grade.py
       - name: Commit snapshot
         run: |
           git config user.name "odds-bot"
