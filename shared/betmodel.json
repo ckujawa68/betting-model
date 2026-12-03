@@ -1,0 +1,1217 @@
+{
+  "about": "The betting model the daily picks task follows. It reads this before choosing picks and updates it after grading. Rules change only with evidence; every change is logged in changelog.",
+  "changelog": [
+    {
+      "change": "Model created from the research done with the owner on 2026-11-24.",
+      "date": "2026-11-24",
+      "version": 1,
+      "why": "Starting point."
+    },
+    {
+      "change": "Daily format set by the owner: 2 picks each for college basketball, NHL, NBA, soccer and college football (in season), plus a combined top 3. Added rules r9 (NHL), r10 (soccer) and r11 (picking the top 3).",
+      "date": "2026-11-24",
+      "version": 2,
+      "why": "Owner request."
+    },
+    {
+      "change": "NFL added back to the daily format (2 picks on NFL game days). Added rule r12 (NFL).",
+      "date": "2026-11-24",
+      "version": 3,
+      "why": "Owner request."
+    },
+    {
+      "change": "Added a daily #1 pick (rule r13), flagged number1 on the bet and tracked separately in the sheet.",
+      "date": "2026-11-25",
+      "version": 4,
+      "why": "Owner request."
+    },
+    {
+      "change": "Added historical priors (backtest of NFL, CFB, NBA, NHL, soccer, CBB against closing lines). Rewrote r9 (NHL goalie edge), extended r10 (soccer draw rate and Under 3.5 table) and r12 (NFL wind and key numbers); added r14 (start from priors), r15 (CBB Nov-Dec underdogs), r16 (NBA situations priced).",
+      "date": "2026-11-28",
+      "version": 5,
+      "why": "Owner asked to fine-tune the model with historical lines; thousands of games per sport replace 3-14 pick samples."
+    },
+    {
+      "change": "Season-split holdout of the backtest: removed the NFL wind Under edge from r12 and the CBB neutral-underdog bump from r15; added r17 (blend priors with our own record: K = 200 pseudo-games, real pick 1, practice 0.5; our picks from Nov 28 on are the out-of-sample test).",
+      "date": "2026-11-28",
+      "version": 6,
+      "why": "Owner asked whether training and test data were kept separate and how our record is weighted against history."
+    },
+    {
+      "change": "r17 weighting set to K = 500 with equal season weights, chosen by a walk-forward test of 27 weighting options on 45,000 games.",
+      "date": "2026-11-28",
+      "version": 7,
+      "why": "Owner asked to test different weighting scales and keep the best one."
+    },
+    {
+      "change": "Owner format change: exactly 5 real picks a day across all sports (no per-sport quota), no pass/nobet or conditional (WAITING) picks, no game-time or hourly line checks (checker task turned off); top 3 and #1 pick kept.",
+      "date": "2026-12-01",
+      "version": 8,
+      "why": "Owner request 2026-12-01."
+    }
+  ],
+  "format": "Exactly 5 real picks per day chosen across all sports; every pick is a bet (no passes, no conditions, no game-time checks); top 3 and #1 pick flagged from the 5. Practice picks, CBB model and props tracker continue for learning only.",
+  "learning": {
+    "lossCategories": [
+      "good read, bad luck (variance)",
+      "bad read (the factor we relied on did not show up)",
+      "late news (injury or lineup after the pick)",
+      "line value lost (closing line moved against us)"
+    ],
+    "minSampleToChangeRule": 15,
+    "primarySignal": "closing line value (did the line move toward our pick by game time), because wins and losses over small samples are mostly luck"
+  },
+  "lessons": [
+    {
+      "date": "2026-11-24",
+      "evidence": "Still 1-2 on rebounding-tagged picks (Baylor W, Penn State L opponent-hot-shooting, Wright State L factor-failed). CBB overall 4-2 (+1.64u) after Saint Mary's +8.5 W on Nov 27. Neutral-site tag 4-2, factor held 6 of 6 checks. No CBB closing lines found yet. Sample 3 of 15.",
+      "status": "watching",
+      "text": "CBB rebounding / Four Factors mismatches at neutral sites, especially as an underdog, may be beating the market."
+    },
+    {
+      "date": "2026-11-24",
+      "evidence": "9 conditional picks. Checked ones: Pistons pass (would have won), Heat pass (would have lost), Senators pass (would have lost), Lille Under go (lost). Unchecked (no task created): Bournemouth W (Nov 26), and all four Nov 27 waiting picks: Spurs -6 L, Wolves -4.5 L (line moved 2 points against before tip; a check would have passed), Predators ML L, Werder ML L (draw). Unchecked waiting picks 1-4. Process miss two nights running. lossReasons on them: variance-close 1, line-moved-against 1, factor-failed 1, opponent-hot-shooting 1. Cause found Nov 27: the nightly run cannot create scheduled tasks (creation needs the owner's approval in a live turn), so checks must be approved by the owner or done by hand. Nov 28 (late 4 AM run): no checks existed for the Nov 28 picks, so this run created them; 76ers +12.5 passed before any check because Embiid and LeBron James were ruled out with Jaylen Brown on the back-to-back. Real waiting picks so far: checked 4 (3 passes, 1 go that lost), unchecked 1-4; practice n/a. Nov 29 run: real waiting picks graded so far 1-5 (-4.43u) vs non-waiting 8-8-1 (-0.73u). The hourly Game-time checker task is enabled (runs at :50 each hour 6 AM-9 PM), so tonight's picks rely on it; no waiting picks were made for Nov 29.",
+      "status": "watching",
+      "text": "Waiting on news: checks have saved more than they cost; unchecked waiting picks went 1-4. Every waiting pick and every top-3 pick must get a scheduled check, verified with list_triggers before the brief goes out. Conditions must name players on the two teams in the game (Nov 27 Wolves condition named LaMelo Ball by mistake)."
+    },
+    {
+      "date": "2026-11-24",
+      "evidence": "2026-11-30: real top 3 7-4-2 (+2.03u) vs non-top-3 2-9 (-7.18u); #1 pick 1-3 (-2.09u). The ranking separates; the #1 choice has not. | 2026-12-02: real top 3 10-5-2 (+3.79u) vs non-top-3 3-10 (-7.24u); #1 pick 2-4 (-2.15u). Dec 1: #1 ACU won, top 3 3-0.",
+      "status": "watching",
+      "text": "Top 3 vs other picks: the r11 ranking is separating so far (+1.21u vs -5.18u); the #1 pick has not beaten the rest of the top 3 yet."
+    },
+    {
+      "date": "2026-11-24",
+      "evidence": "CLV now found for 6 of 18 graded picks (mixed units): Nebraska -1, Texas A&M +1, Spurs +0.5, Wolves -2 (points); Predators -3, Werder +10 (cents). Sources that worked: Fox Sports game page odds tab (last listed line), DRatings NBA 'closing spread', CBS rivalry-week line table.",
+      "status": "watching",
+      "text": "CLV tracking: record lineAtCheck at every game-time check; for the close, try the Fox Sports game page '?tab=odds', DRatings closing lines (NBA) and the CBS weekly line tables before giving up."
+    },
+    {
+      "date": "2026-11-25",
+      "evidence": "Underdogs 5-3-1 (+1.55u); favorites 1-4 (-3.43u: Wright State, Spurs, Wolves, Werder L; Bournemouth W). By band: 0-3 2-0-1, 3.5-7 0-5 (-5.00u), 7.5-12 3-0 (+2.73u). Loss reasons among favorites: factor-failed 1, variance-close 1, line-moved-against 1, opponent-hot-shooting 1. Sample 14 sides, one short of the 15 needed to change a rule. BACKTEST 2026-11-28: favorites vs underdogs are 49-51% in the NFL (1,527 games), CFB (5,320), NBA (22,555 team-games) and CBB overall (8,068); the 3.5-7 band is 50% in every sport. Our 1-4 and 0-5 are small-sample noise, except CBB Nov-Dec underdogs (now rule r15).",
+      "status": "dropped",
+      "text": "Underdogs getting points (especially 7.5-12 in CBB/CFB) have done better than favorites; favorites and the 3.5-7 band have lost. If this holds at 15+ sides, adopt a rule requiring a bigger edge for favorites laying 3.5-7."
+    },
+    {
+      "date": "2026-11-26",
+      "evidence": "Totals 1-3 (-2.09u): Lille Under L (variance), ISU-Tenn Under W, Bears-Lions Under L (factor-failed), Broncos-Steelers Over 36.5 L (factor-failed: 32 points, the weather/QB drop was right). Sample 4. BACKTEST: Unders in 15+ mph wind 61% (53-34); the market's cut for weather was right, not an overreaction. Now in r12. HOLDOUT 2026-11-28: the wind finding failed the season split (2024-26 Unders 16-18), so this lesson is back to watching; the original point (two independent reasons for NFL totals) stands.",
+      "status": "watching",
+      "text": "NFL totals: twice we bet against the market on a total built on one reason (a defensive rank; an 'overreaction' to weather and a QB change) and both failed badly. Require two independent reasons for NFL totals."
+    },
+    {
+      "date": "2026-11-26",
+      "evidence": "Chiefs +3 pushed on an exact 3; Texas A&M +10.5 covered by the half point (Texas won by 10). Key-number tag 1-1-1, factor held 2 of 3 checks. Sample 3. BACKTEST: NFL margins land on 3 in 14.9% and 7 in 7.7% of games (2021-2026). | 2026-11-30: Saints +10 pushed on an exact 10-pt loss (+9.5 would have lost). Real key-number saves: 3 of 3 (KC +3 push, A&M +10.5 win, NO +10 push).",
+      "status": "watching",
+      "text": "Key numbers: insisting on the best number (+3, +10.5) turned a loss into a push and a push into a win. Keep r12 discipline and apply it to college football too."
+    },
+    {
+      "date": "2026-11-27",
+      "evidence": "Home 1-7 (-6.09u, CLV +1.30 on 5), away 2-1-1 (+0.48u), neutral 4-2 (+1.64u). Midseason picks 2-7-1 vs early-season college 5-3. Sample 18. BACKTEST: home sides cover 49-51% in every sport tested; 1-7 is noise.",
+      "status": "dropped",
+      "text": "Home picks have done poorly (mostly home favorites in the NBA, NHL and soccer); road and neutral-site picks have held up."
+    },
+    {
+      "date": "2026-11-27",
+      "evidence": "Net-rating-gap tag 1-3 (-2.09u); factor held 2 of 6 checks (Wolves +2.5 and Pistons held; Heat, Wright State, Spurs, Wolves -4.5 failed). CLV -0.75 on 2. Sample 4 graded. BACKTEST: every NBA situational spot is 49-51% (r16), so net rating is likely priced too; keep watching with practice picks.",
+      "status": "watching",
+      "text": "NBA net-rating-gap picks keep failing their factor check; the market may already price net rating, so it needs a second reason (rest, injury the line has not caught)."
+    },
+    {
+      "date": "2026-11-27",
+      "evidence": "Werder ML (about -139) lost on a 3-3 draw; a DNB would have pushed. Bournemouth DNB W. Soccer 1-2 (-1.43u). Sample 3. BACKTEST: home favorites -101 to -149 draw 25.1% (1,376 matches); now in r10.",
+      "status": "adopted",
+      "text": "Soccer moneylines on home favorites carry draw risk; prefer draw-no-bet or Asian handicap (r10)."
+    },
+    {
+      "date": "2026-11-28",
+      "evidence": "BACKTEST 23,012 NHL games 2007-08 to 2022-23: our starter +.015 sv% or better won 53.9% at ROI -4.6%; +.025 near pick'em 48.7%, ROI -3.8%. Our own record: Predators ML lost Nov 27 with the goalie edge failing.",
+      "status": "adopted",
+      "text": "NHL goalie save-percentage edges are already priced by the closing line; only a goalie edge we get ahead of (before confirmation, line not yet moved) can be worth betting. Now in r9."
+    },
+    {
+      "date": "2026-11-28",
+      "evidence": "BACKTEST: Nov+ underdogs 7.5-12 with total 45 or less covered 33-25 (56.9%, ROI +8.3%, ci95 44-70%), while all big dogs in low totals were 48.9% (318). Real picks: Texas A&M +10.5 W; Michigan +10.5 pending. Nov 28: Michigan +10.5 lost 45-0 (factor-failed: OSU alone beat the 37.5 total). Real 1-1 in this spot; practice 0. Holdout verdict was unclear; no bump until it holds.",
+      "status": "watching",
+      "text": "College football late-season underdogs of 7.5-12 in low totals (the Michigan / Texas A&M spot) have covered more often, but the sample is small."
+    },
+    {
+      "date": "2026-11-28",
+      "evidence": "real+practice by est. edge: <1% 55-69-2 (44%, -14.2u), 1-3% 15-25-2 (38%, -11.6u), 3-5% 7-4 (64%, +2.0u), >5% 0-1. Bigger estimated edges are not winning more except a tiny 3-5% group: our edge estimates are not yet calibrated. | 2026-12-02 (real+practice): <1% 63-76-2 (-12.3u), 1-3% 17-26-2 (-10.7u), 3-5% 8-4 (+3.0u), >5% 0-1. Still only the 3-5% band is positive (n=12).",
+      "status": "watching",
+      "text": "Calibration: does a bigger estimated edge win more? Track by edge band (under 1%, 1-3%, 3-5%, over 5%) on real and practice picks together."
+    },
+    {
+      "date": "2026-11-28",
+      "evidence": "Real 0-4 (-4.00u), CLV -1.50 on 3; unchanged Nov 28 (no injury-condition picks went). Practice 0. Sample 4 of 15. | 2026-12-02: real 0-5 (-5.00u) after Avalanche-Bruins Under lost 9 goals with MacKinnon/Pastrnak out (factor-failed); practice 7-2 the other way, so combined 7-7: not consistent, no rule change. No real pick today carries this tag.",
+      "status": "watching",
+      "text": "Picks tagged injury-condition (the bet depends on who plays) have lost every time they went: the market seems to price the news faster or better than we do. Consider demanding a bigger edge or skipping picks whose case rests on a player being out."
+    },
+    {
+      "date": "2026-11-28",
+      "evidence": "Nov 28: Paderborn U3.5 -250 (table ~70% vs 71.4% needed), PSG U3.5 -137 (market Over 2.5 ~66%, table 50% vs 57.8% needed), Predators and Blues ML (goalie-only edge, no second factor). Real soccer Unders so far 0-1 (Lille). Practice 0.",
+      "status": "watching",
+      "text": "Picks made before a rule change get re-priced at the refresh. On Nov 28 the new r9 and r10 knocked out 4 of 6 picks made the night before (both NHL goalie-only moneylines and both soccer Under 3.5s, whose prices sat at or above the historical table), so check each new soccer total against the r10 table before it becomes a pick."
+    },
+    {
+      "date": "2026-11-28",
+      "evidence": "Season-split holdout run 2026-11-28; see priors.holdout_check.",
+      "status": "adopted",
+      "text": "Backtest findings must pass a season split before they change a rule: of six findings tested, three held (NHL goalie edges priced, soccer goals table, CBB Nov-Dec home dogs) and three did not or are unclear (NFL wind Unders, CBB neutral dogs, CFB low-total big dogs)."
+    },
+    {
+      "date": "2026-11-29",
+      "evidence": "Picks tagged line-move: real 0-2 (-2.00u; lossReasons opponent-hot-shooting 1, line-moved-against 1), practice 0-2. Combined 0-4. Sample 4 of 15; needs 5+ real pointing the same way and a second time period before it can change r6.",
+      "status": "watching",
+      "text": "Line moving against a situational-only pick: pass instead of shading. EKU +4.5 (moved +3.5 to +4.5 against us) lost by 25; Wolves -4.5 lost after a 2-point move against."
+    },
+    {
+      "date": "2026-11-29",
+      "evidence": "real 2-3 (South Dakota +4.5 lost Nov 30), practice 3-4 (graded: Harvard, USI won; Niagara, EKU, South Dakota lost). Prior 57% (n=472). Far from 50 of our picks; no r17 flag. | 2026-12-02: real 4-3 (+0.67u; ACU +4.5 and Troy +3.5 won Dec 1), practice 3-4. Blend now 56.9%. Split by our model: model 4+ against = real 0-1, practice 0-2 (all model-wrong-on-team); model under 4 against or agreeing = real 4-2. Today's 5 real picks all have the model agreeing (1.0 to 9.3 pts). Far from 50 picks; no r17 flag.",
+      "status": "watching",
+      "text": "CBB Nov-Dec home underdogs (r15) live check: our picks vs the 57% prior."
+    },
+    {
+      "date": "2026-11-29",
+      "evidence": "Practice CBB/CFB 12+ band 5-8-1 (-3.45u); practice lossReasons overall model-wrong-on-team 20, variance-close 7, opponent-hot-shooting 5. One night only (Nov 28). From Nov 29 the CBB practice leans come from the ratings model plus priors, which tests the model directly.",
+      "status": "watching",
+      "text": "Practice picks on big college underdogs (12+ points) mostly lost on model-wrong-on-team; base-rate leans on huge spreads look like noise."
+    },
+    {
+      "date": "2026-11-29",
+      "evidence": "Through Nov 30: siding with the model at |edge| 3+ went 12-16 (43%), at 7+ 1-3; picks tagged own-model 9-15. Real: South Dakota +4.5 (model disagreed by 4.3) lost by 12, model right. No closing lines on practice picks yet, so CLV unknown. 28 of the 200 needed for promotion. | 2026-12-02: siding with the model at |edge| 3+ 13-17 (43%), 7+ 2-3 (Iowa +1.5 real won Dec 1 with model agreeing by 7.9). No practice closing lines, so CLV unknown. 30 of 200 needed.",
+      "status": "watching",
+      "text": "CBB ratings model (second opinion) live record starts Nov 29: 42 practice CBB picks carry modelEdge."
+    },
+    {
+      "date": "2026-11-30",
+      "evidence": "real: UMass +1.5 (moved to +0.5, CLV +1, would have won by 5.5) and Texas Southern +6.5 (moved to +3.5, CLV +3, would have lost by 14.5). 1-1 would-have, +2.0 avg CLV. practice: none. Need 10+ such passes.",
+      "status": "watching",
+      "text": "Passing at the game-time check because the line moved TOWARD our pick (past worstNumber) is not evidence against the pick: it means the night-before number was the value. Owner should bet these when the brief arrives; the check protects only late bets."
+    },
+    {
+      "date": "2026-11-30",
+      "evidence": "real 0-0; practice 7-15 (Nov 28 0-1, Nov 29 5-11, Nov 30 2-3). Second period (Nov 30) also under 50% but n=5; needs December data before any rule change.",
+      "status": "watching",
+      "text": "CBB home favorites in practice picks are losing badly; check whether base-rate leans on CBB home favorites should be skipped or shaded."
+    },
+    {
+      "date": "2026-11-30",
+      "evidence": "practice 68-85-2 (44%, -18.6u); by sport cbb 28-42-1, nhl 11-8, nba 8-6, soccer 12-16-1, nfl 4-6, cfb 5-7. Nov 30 practice 7-12. lossReasons (practice): model-wrong-on-team 56, variance-close 24, opponent-hot-shooting 5. real 9-14-2. | 2026-12-02: practice 75-92-2 (45%, -17.6u); Dec 1 practice 7-7 (NBA/NHL moneylines from the sports-data model 7-4, CBB 0-2). By sport: cbb 28-44-1, nba 12-8, nhl 14-11, soccer 12-16-1.",
+      "status": "watching",
+      "text": "Practice picks as a whole are losing more than vig: 61-73-2 (46%, -14.0u), driven by CBB (24-37-1). Most losses are big misses (auto-tagged model-wrong-on-team), so the light-research leans are noise, which is what calibration should show. Keep logging; do not read situations from practice alone."
+    },
+    {
+      "date": "2026-11-30",
+      "evidence": "195 graded props from 3 games (partial feed pages): over 101-94 (51.8%); favored (shorter-price) side won 103 of 193 (53.4%) vs 54.1% no-vig implied; following the open-to-current line move 15-20. Needs 300+ and two separate weeks before calling anything a pattern. Our leans: none yet (no player history). | 2026-12-02: no new grades. Knicks-Bulls (Dec 1) props could not be graded: ESPN summary still showed the game as unplayed and the feed stores athlete ids only, while the sports-data box score has names only. Need an id-to-name map before grading works reliably.",
+      "status": "watching",
+      "text": "Props market calibration (NBA, DraftKings): first graded night."
+    },
+    {
+      "date": "2026-12-01",
+      "evidence": "real 0-1 graded (+1 would-have loss), practice: siding with model at 3+ is 12-16 overall, so the model is not proven either. Need 15+ such disagreements.",
+      "status": "watching",
+      "text": "Situational CBB picks against our own ratings model: when the model disagrees by 4+ points, the model has been right (South Dakota +4.5 lost by 12 with the model at Montana State -8.8; Texas Southern would-have lost by 21 with the model near the line). Consider passing purely situational picks that the model opposes by 4+."
+    },
+    {
+      "date": "2026-12-01",
+      "evidence": "Dec 1: NBA and soccer had no posted spreads/odds at 12:30 AM CT from ESPN or Covers; props feed empty again (as on Nov 30).",
+      "status": "watching",
+      "text": "Thin nights: when lines and news are not posted by the nightly run (Tuesday after a weekend, midweek soccer), forcing 2 picks per sport produces edges near zero. The format allows fewer picks; Dec 1 had 3 real picks, all under 2% estimated edge."
+    },
+    {
+      "date": "2026-12-02",
+      "evidence": "real night-before (lines read before 6 AM) 11-14-2 (-4.30u, CLV +0.38 on 13); late-morning 2-1 (+0.85u, no closes captured). Dec 2: all 5 picks read 11:00 AM. Need closing lines on late-morning picks before judging; sample tiny.",
+      "status": "watching",
+      "text": "Line timing: picks made late morning (owner change Dec 1) vs the night before."
+    },
+    {
+      "date": "2026-12-02",
+      "evidence": "Dec 2 slate check: every NBA/NHL/EPL moneyline was within -3% to +1% of the sports-data model's win probability. Track the day's result as one correlated block; r11's two-per-sport top-3 cap was overridden because no other sport had a positive edge.",
+      "status": "watching",
+      "text": "Concentration risk: on Dec 2 all 5 real picks are CBB Nov-Dec home underdogs (r15), because no NBA, NHL or EPL side priced more than about 1% off the sports-data model. If the r15 prior is wrong this season, these lose together."
+    }
+  ],
+  "priors": {
+    "about": "Historical base rates from a backtest run 2026-11-28 against closing (or near-closing) lines. rate = cover rate (spreads/totals, pushes excluded) or win rate (moneylines); roi per 1-unit bet at the listed odds (spreads at -110). A situation is only an edge if its ci95 lower bound is above break-even (52.4% at -110) or roi is clearly positive with a large n. Most situations are about 50%: the market already prices them.",
+    "cbb": [
+      {
+        "ci95": [
+          0.486,
+          0.508
+        ],
+        "n": 8068,
+        "rate": 0.497,
+        "roi": -0.051,
+        "situation": "all | underdog"
+      },
+      {
+        "ci95": [
+          0.525,
+          0.615
+        ],
+        "n": 472,
+        "rate": 0.57,
+        "roi": 0.088,
+        "situation": "Nov-Dec | venue | home | underdog"
+      },
+      {
+        "ci95": [
+          0.496,
+          0.575
+        ],
+        "n": 611,
+        "rate": 0.535,
+        "roi": 0.022,
+        "situation": "Nov-Dec | venue | neutral | underdog"
+      },
+      {
+        "ci95": [
+          0.484,
+          0.601
+        ],
+        "n": 282,
+        "rate": 0.543,
+        "roi": 0.036,
+        "situation": "Nov-Dec | neutral | 3.5-7 | underdog"
+      },
+      {
+        "ci95": [
+          0.385,
+          0.475
+        ],
+        "n": 472,
+        "rate": 0.43,
+        "roi": -0.179,
+        "situation": "Nov-Dec | venue | away | favorite"
+      },
+      {
+        "ci95": [
+          0.438,
+          0.502
+        ],
+        "n": 923,
+        "rate": 0.47,
+        "roi": -0.102,
+        "situation": "Nov-Dec | band | 3.5-7 | favorite"
+      },
+      {
+        "ci95": [
+          0.459,
+          0.504
+        ],
+        "n": 1908,
+        "rate": 0.482,
+        "roi": -0.08,
+        "situation": "all | band | 7.5-12 | underdog"
+      },
+      {
+        "ci95": [
+          0.483,
+          0.54
+        ],
+        "n": 1195,
+        "rate": 0.511,
+        "roi": -0.024,
+        "situation": "total | neutral | under"
+      }
+    ],
+    "cfb": [
+      {
+        "ci95": [
+          0.487,
+          0.514
+        ],
+        "n": 5320,
+        "rate": 0.5,
+        "roi": -0.044,
+        "situation": "all | underdog"
+      },
+      {
+        "ci95": [
+          0.485,
+          0.577
+        ],
+        "n": 465,
+        "rate": 0.531,
+        "roi": 0.013,
+        "situation": "Nov-Jan | band | 3.5-7 | underdog"
+      },
+      {
+        "ci95": [
+          0.475,
+          0.61
+        ],
+        "n": 215,
+        "rate": 0.542,
+        "roi": 0.035,
+        "situation": "Nov-Jan | venue | neutral | underdog"
+      },
+      {
+        "ci95": [
+          0.423,
+          0.515
+        ],
+        "n": 465,
+        "rate": 0.469,
+        "roi": -0.102,
+        "situation": "Nov-Jan | band | 3.5-7 | favorite"
+      },
+      {
+        "ci95": [
+          0.442,
+          0.696
+        ],
+        "n": 60,
+        "rate": 0.569,
+        "roi": 0.083,
+        "situation": "pace-total | Nov+ dog 7.5-12 total<=45 (Michigan/A&M spot)"
+      },
+      {
+        "ci95": [
+          0.433,
+          0.544
+        ],
+        "n": 318,
+        "rate": 0.489,
+        "roi": -0.065,
+        "situation": "pace-total | dog 7.5+ with total<=45"
+      },
+      {
+        "ci95": [
+          0.506,
+          0.553
+        ],
+        "n": 1746,
+        "rate": 0.529,
+        "roi": 0.01,
+        "situation": "total | under | high"
+      },
+      {
+        "ci95": [
+          0.471,
+          0.553
+        ],
+        "n": 589,
+        "rate": 0.512,
+        "roi": -0.022,
+        "situation": "total | total dropped 3+ from open | under"
+      }
+    ],
+    "holdout_check": {
+      "about": "2026-11-28 season-split test: each finding re-measured on seasons tested separately (and older seasons never used in the first pass). Held = same direction in every period.",
+      "dataChecks": "Spot checks: nflverse 2026 week 12 KC at BUF (BUF -3, 46.5) and DEN at PIT (DEN -4.5, 36.5) match the lines our own picks used, and the fda NFL file agrees (PIT +4.5, 36.5). CBB spread sign checked against known games (e.g. Houston -34.5 vs SMU at home). 1,128 of 9,197 CBB spread rows (12%) could not be matched to a score by team name and were dropped. Lines were not cross-checked game by game across sources; CBB lines are Covers lines that may not be exact closes; NBA 2007-2022 and NHL odds come from SportsbookReviewsOnline archives via a third-party project.",
+      "results": {
+        "NFL wind15+ under: 2015-2020 (older, never used)": {
+          "hi": 0.599,
+          "l": 62,
+          "lo": 0.425,
+          "n": 128,
+          "p": 1,
+          "pct": 0.512,
+          "roi": -0.023,
+          "w": 65
+        },
+        "NFL wind15+ under: 2021-2023": {
+          "hi": 0.822,
+          "l": 16,
+          "lo": 0.575,
+          "n": 54,
+          "p": 1,
+          "pct": 0.698,
+          "roi": 0.327,
+          "w": 37
+        },
+        "NFL wind15+ under: 2024-2026": {
+          "hi": 0.638,
+          "l": 18,
+          "lo": 0.303,
+          "n": 34,
+          "p": 0,
+          "pct": 0.471,
+          "roi": -0.102,
+          "w": 16
+        },
+        "NHL goalie +.025: seasons 2008-2015": {
+          "hi": 0.565,
+          "l": 429,
+          "lo": 0.5,
+          "n": 918,
+          "pct": 0.533,
+          "roi": -0.065,
+          "w": 489
+        },
+        "NHL goalie +.025: seasons 2016-2023": {
+          "hi": 0.596,
+          "l": 294,
+          "lo": 0.521,
+          "n": 666,
+          "pct": 0.559,
+          "roi": -0.038,
+          "w": 372
+        },
+        "Soccer 3-or-fewer goals table 2021-2023": {
+          "35-40%": [
+            0.828,
+            232
+          ],
+          "40-45%": [
+            0.784,
+            519
+          ],
+          "45-50%": [
+            0.765,
+            728
+          ],
+          "50-55%": [
+            0.687,
+            774
+          ],
+          "55-60%": [
+            0.645,
+            628
+          ],
+          "60-65%": [
+            0.593,
+            391
+          ],
+          "65-70%": [
+            0.512,
+            166
+          ],
+          "70-75%": [
+            0.45,
+            111
+          ]
+        },
+        "Soccer 3-or-fewer goals table 2024-2026": {
+          "30-35%": [
+            0.904,
+            94
+          ],
+          "35-40%": [
+            0.795,
+            220
+          ],
+          "40-45%": [
+            0.788,
+            482
+          ],
+          "45-50%": [
+            0.759,
+            557
+          ],
+          "50-55%": [
+            0.708,
+            712
+          ],
+          "55-60%": [
+            0.638,
+            563
+          ],
+          "60-65%": [
+            0.621,
+            438
+          ],
+          "65-70%": [
+            0.483,
+            238
+          ],
+          "70-75%": [
+            0.493,
+            138
+          ]
+        },
+        "Soccer table 2016-2020 (older, never used)": {
+          "35-40%": [
+            0.837,
+            123
+          ],
+          "40-45%": [
+            0.807,
+            218
+          ],
+          "45-50%": [
+            0.771,
+            266
+          ],
+          "50-55%": [
+            0.709,
+            282
+          ],
+          "55-60%": [
+            0.675,
+            280
+          ],
+          "60-65%": [
+            0.615,
+            221
+          ],
+          "65-70%": [
+            0.57,
+            135
+          ]
+        }
+      },
+      "verdicts": {
+        "CBB Nov-Dec home underdogs": "held: 54.8% (2022-23), 62.3% (2023-24)",
+        "CBB Nov-Dec neutral underdogs": "did not hold: 54.8% then 51.9%",
+        "CFB late-season 7.5-12 dog in low total": "unclear: 47.1%, 53.6%, 60.0% on about 30 games each",
+        "NFL wind 15+ Unders": "did not hold: 69.8% (2021-23), 47.1% (2024-26), 51.2% (2015-20)",
+        "NHL goalie save% edge is priced (negative ROI)": "held: ROI -6.5% (2008-15) and -3.8% (2016-23)",
+        "Soccer 3-or-fewer-goals table": "held: within about 2-3 points in 2016-20, 2021-23 and 2024-26"
+      }
+    },
+    "nba": [
+      {
+        "ci95": [
+          0.493,
+          0.507
+        ],
+        "n": 22555,
+        "rate": 0.5,
+        "roi": -0.045,
+        "situation": "all | favorite"
+      },
+      {
+        "ci95": [
+          0.486,
+          0.513
+        ],
+        "n": 5518,
+        "rate": 0.5,
+        "roi": -0.045,
+        "situation": "venue+band | home | 3.5-7 | favorite"
+      },
+      {
+        "ci95": [
+          0.481,
+          0.531
+        ],
+        "n": 1513,
+        "rate": 0.506,
+        "roi": -0.033,
+        "situation": "venue+band | away | 12+ | underdog"
+      },
+      {
+        "ci95": [
+          0.502,
+          0.551
+        ],
+        "n": 1591,
+        "rate": 0.527,
+        "roi": 0.006,
+        "situation": "venue+band | away | 7.5-12 | favorite"
+      },
+      {
+        "ci95": [
+          0.486,
+          0.511
+        ],
+        "n": 6408,
+        "rate": 0.499,
+        "roi": -0.047,
+        "situation": "rest | on back-to-back, opponent rested"
+      },
+      {
+        "ci95": [
+          0.501,
+          0.523
+        ],
+        "n": 8422,
+        "rate": 0.512,
+        "roi": -0.022,
+        "situation": "Oct-Dec | underdog"
+      },
+      {
+        "ci95": [
+          0.49,
+          0.531
+        ],
+        "n": 2316,
+        "rate": 0.51,
+        "roi": -0.026,
+        "situation": "total | under | high"
+      },
+      {
+        "ci95": [
+          0.464,
+          0.516
+        ],
+        "n": 1483,
+        "rate": 0.49,
+        "roi": -0.064,
+        "situation": "total | both teams on back-to-back | under"
+      }
+    ],
+    "nfl": [
+      {
+        "ci95": [
+          0.471,
+          0.522
+        ],
+        "n": 1527,
+        "rate": 0.496,
+        "roi": -0.051,
+        "situation": "all | favorite"
+      },
+      {
+        "ci95": [
+          0.474,
+          0.599
+        ],
+        "n": 250,
+        "rate": 0.537,
+        "roi": 0.024,
+        "situation": "band | 7.5-12 | underdog"
+      },
+      {
+        "ci95": [
+          0.449,
+          0.53
+        ],
+        "n": 592,
+        "rate": 0.49,
+        "roi": -0.064,
+        "situation": "band | 3.5-7 | favorite"
+      },
+      {
+        "ci95": [
+          0.463,
+          0.514
+        ],
+        "n": 1492,
+        "rate": 0.489,
+        "roi": -0.065,
+        "situation": "venue | home"
+      },
+      {
+        "ci95": [
+          0.477,
+          0.585
+        ],
+        "n": 332,
+        "rate": 0.531,
+        "roi": 0.013,
+        "situation": "rest | team with 3+ more rest days"
+      },
+      {
+        "ci95": [
+          0.331,
+          0.585
+        ],
+        "n": 63,
+        "rate": 0.458,
+        "roi": -0.118,
+        "situation": "pace-total | dog 7.5+ total<=41"
+      },
+      {
+        "ci95": [
+          0.507,
+          0.712
+        ],
+        "n": 88,
+        "rate": 0.609,
+        "roi": 0.161,
+        "situation": "total | under | wind15+"
+      },
+      {
+        "ci95": [
+          0.471,
+          0.562
+        ],
+        "n": 467,
+        "rate": 0.516,
+        "roi": -0.014,
+        "situation": "total | under | high"
+      },
+      {
+        "situation": "key numbers",
+        "value": {
+          "games": 1527,
+          "margin 10": 0.046,
+          "margin 3": 0.149,
+          "margin 4": 0.051,
+          "margin 6": 0.069,
+          "margin 7": 0.077
+        }
+      }
+    ],
+    "nhl": [
+      {
+        "ci95": [
+          0.519,
+          0.543
+        ],
+        "n": 6596,
+        "rate": 0.531,
+        "roi": -0.043,
+        "situation": "ml | home | fav -149 to -101"
+      },
+      {
+        "ci95": [
+          0.431,
+          0.455
+        ],
+        "n": 6862,
+        "rate": 0.443,
+        "roi": -0.023,
+        "situation": "ml | away | dog +100 to +149"
+      },
+      {
+        "ci95": [
+          0.554,
+          0.583
+        ],
+        "n": 4330,
+        "rate": 0.569,
+        "roi": -0.007,
+        "situation": "ml | rested vs back-to-back"
+      },
+      {
+        "ci95": [
+          0.525,
+          0.554
+        ],
+        "n": 4325,
+        "rate": 0.539,
+        "roi": -0.046,
+        "situation": "goalie-edge | our starter sv% +0.015 or more (season to date)"
+      },
+      {
+        "ci95": [
+          0.516,
+          0.563
+        ],
+        "n": 1718,
+        "rate": 0.54,
+        "roi": -0.057,
+        "situation": "goalie-edge | our starter sv% +0.025 or more (season to date)"
+      },
+      {
+        "ci95": [
+          0.441,
+          0.533
+        ],
+        "n": 458,
+        "rate": 0.487,
+        "roi": -0.038,
+        "situation": "goalie-edge | +.025 near pick-em (-120..+120)"
+      },
+      {
+        "ci95": [
+          0.494,
+          0.599
+        ],
+        "n": 346,
+        "rate": 0.546,
+        "roi": -0.076,
+        "situation": "goalie-edge | our starter sv% +0.040 or more (season to date)"
+      },
+      {
+        "ci95": [
+          0.517,
+          0.537
+        ],
+        "n": 9504,
+        "rate": 0.527,
+        "roi": 0.006,
+        "situation": "total | under | 5.5"
+      }
+    ],
+    "soccer": [
+      {
+        "ci95": [
+          0.518,
+          0.571
+        ],
+        "n": 1376,
+        "rate": 0.544,
+        "roi": -0.011,
+        "situation": "1x2 moneyline | home | fav -149 to -101"
+      },
+      {
+        "ci95": [
+          0.442,
+          0.5
+        ],
+        "n": 1148,
+        "rate": 0.471,
+        "roi": 0.057,
+        "situation": "1x2 moneyline | away | dog +100 to +149"
+      },
+      {
+        "ci95": [
+          0.7,
+          0.754
+        ],
+        "n": 1030,
+        "rate": 0.727,
+        "roi": -0.03,
+        "situation": "draw no bet | home | fav -149 to -101"
+      },
+      {
+        "situation": "draw rate for favorites -149 to -101",
+        "value": {
+          "away": 0.236,
+          "home": 0.251
+        }
+      },
+      {
+        "situation": "share of matches with 3 or fewer goals, by closing market over-2.5 probability",
+        "value": {
+          "30-35%": [
+            0.87,
+            215
+          ],
+          "35-40%": [
+            0.826,
+            576
+          ],
+          "40-45%": [
+            0.784,
+            1227
+          ],
+          "45-50%": [
+            0.759,
+            1578
+          ],
+          "50-55%": [
+            0.697,
+            1805
+          ],
+          "55-60%": [
+            0.634,
+            1488
+          ],
+          "60-65%": [
+            0.591,
+            1015
+          ],
+          "65-70%": [
+            0.5,
+            554
+          ],
+          "70-75%": [
+            0.467,
+            330
+          ]
+        }
+      },
+      {
+        "ci95": [
+          0.56,
+          0.615
+        ],
+        "n": 1227,
+        "rate": 0.588,
+        "roi": -0.007,
+        "situation": "under 2.5 (closing) | market over prob 40-45%"
+      }
+    ],
+    "sources": [
+      "nflverse/nfldata games.csv (NFL 2021-2026, closing spread/total, rest, wind)",
+      "matthewrichey3317/cfb-data (CFB 2021-2026, closing spread and total)",
+      "ethanbell528-cmd/fda-project-1 (NBA 2007-2026 lines; NHL moneyline/total 2007-08 to 2022-23 and goalie starts)",
+      "football-data.co.uk via huhao930422-debug/football-odds-mirror (top-5 European leagues 2021-22 to 2025-26, Pinnacle closing odds)",
+      "zachmayer/point_spreads (CBB spreads 2022-23 to 2023-24, Covers lines, may not be exact closes) joined to sportsdataverse/hoopR-mbb-data scores (8,069 games matched)"
+    ],
+    "weighting_test": {
+      "about": "2026-11-28 walk-forward test of r17 weighting options. For each test season, priors came only from earlier seasons; then each game's situation estimate was updated with that season's results so far, and a bet was placed when the estimate was 53.5%+ for either side. Brier = prediction error (0.25 = coin flip, lower is better).",
+      "results_threshold_53.5": {
+        "th=0.535 decay=0.4 K=0": {
+          "bets": 8498,
+          "l": 4239,
+          "roi": -0.056,
+          "units": -477.2,
+          "w": 4138
+        },
+        "th=0.535 decay=0.4 K=10": {
+          "bets": 7606,
+          "l": 3807,
+          "roi": -0.06,
+          "units": -453.40000000000003,
+          "w": 3689
+        },
+        "th=0.535 decay=0.4 K=100": {
+          "bets": 4292,
+          "l": 2103,
+          "roi": -0.041,
+          "units": -177.5,
+          "w": 2118
+        },
+        "th=0.535 decay=0.4 K=200": {
+          "bets": 3686,
+          "l": 1806,
+          "roi": -0.042,
+          "units": -154.3,
+          "w": 1817
+        },
+        "th=0.535 decay=0.4 K=2000": {
+          "bets": 3457,
+          "l": 1699,
+          "roi": -0.045,
+          "units": -155.29999999999998,
+          "w": 1698
+        },
+        "th=0.535 decay=0.4 K=25": {
+          "bets": 6382,
+          "l": 3203,
+          "roi": -0.062,
+          "units": -397.6,
+          "w": 3086
+        },
+        "th=0.535 decay=0.4 K=50": {
+          "bets": 5243,
+          "l": 2583,
+          "roi": -0.045,
+          "units": -235.70000000000002,
+          "w": 2582
+        },
+        "th=0.535 decay=0.4 K=500": {
+          "bets": 3457,
+          "l": 1699,
+          "roi": -0.045,
+          "units": -155.29999999999998,
+          "w": 1698
+        },
+        "th=0.535 decay=0.4 K=prior-only": {
+          "bets": 3512,
+          "l": 1694,
+          "roi": -0.028,
+          "units": -98.5,
+          "w": 1755
+        },
+        "th=0.535 decay=0.7 K=0": {
+          "bets": 8498,
+          "l": 4239,
+          "roi": -0.056,
+          "units": -477.2,
+          "w": 4138
+        },
+        "th=0.535 decay=0.7 K=10": {
+          "bets": 7540,
+          "l": 3775,
+          "roi": -0.06,
+          "units": -451.40000000000003,
+          "w": 3656
+        },
+        "th=0.535 decay=0.7 K=100": {
+          "bets": 3610,
+          "l": 1779,
+          "roi": -0.046,
+          "units": -164.5,
+          "w": 1776
+        },
+        "th=0.535 decay=0.7 K=200": {
+          "bets": 2912,
+          "l": 1431,
+          "roi": -0.043,
+          "units": -126.60000000000001,
+          "w": 1435
+        },
+        "th=0.535 decay=0.7 K=2000": {
+          "bets": 2402,
+          "l": 1190,
+          "roi": -0.053,
+          "units": -128.1,
+          "w": 1168
+        },
+        "th=0.535 decay=0.7 K=25": {
+          "bets": 6212,
+          "l": 3141,
+          "roi": -0.069,
+          "units": -431,
+          "w": 2981
+        },
+        "th=0.535 decay=0.7 K=50": {
+          "bets": 4808,
+          "l": 2386,
+          "roi": -0.052,
+          "units": -247.79999999999998,
+          "w": 2352
+        },
+        "th=0.535 decay=0.7 K=500": {
+          "bets": 2439,
+          "l": 1213,
+          "roi": -0.057,
+          "units": -138.4,
+          "w": 1182
+        },
+        "th=0.535 decay=0.7 K=prior-only": {
+          "bets": 2251,
+          "l": 1072,
+          "roi": -0.017,
+          "units": -38.300000000000004,
+          "w": 1137
+        },
+        "th=0.535 decay=1.0 K=0": {
+          "bets": 8498,
+          "l": 4239,
+          "roi": -0.056,
+          "units": -477.2,
+          "w": 4138
+        },
+        "th=0.535 decay=1.0 K=10": {
+          "bets": 7473,
+          "l": 3745,
+          "roi": -0.06,
+          "units": -451.3,
+          "w": 3623
+        },
+        "th=0.535 decay=1.0 K=100": {
+          "bets": 2963,
+          "l": 1470,
+          "roi": -0.052,
+          "units": -152.6,
+          "w": 1449
+        },
+        "th=0.535 decay=1.0 K=200": {
+          "bets": 2049,
+          "l": 1011,
+          "roi": -0.048,
+          "units": -98.30000000000001,
+          "w": 1004
+        },
+        "th=0.535 decay=1.0 K=2000": {
+          "bets": 1626,
+          "l": 792,
+          "roi": -0.038,
+          "units": -61.10000000000001,
+          "w": 804
+        },
+        "th=0.535 decay=1.0 K=25": {
+          "bets": 6013,
+          "l": 3023,
+          "roi": -0.063,
+          "units": -378.50000000000006,
+          "w": 2909
+        },
+        "th=0.535 decay=1.0 K=50": {
+          "bets": 4480,
+          "l": 2248,
+          "roi": -0.061,
+          "units": -274.3,
+          "w": 2171
+        },
+        "th=0.535 decay=1.0 K=500": {
+          "bets": 1672,
+          "l": 811,
+          "roi": -0.035,
+          "units": -58.2,
+          "w": 828
+        },
+        "th=0.535 decay=1.0 K=prior-only": {
+          "bets": 1688,
+          "l": 810,
+          "roi": -0.024,
+          "units": -40.800000000000004,
+          "w": 846
+        }
+      },
+      "test_seasons": {
+        "cbb": "2023-24",
+        "cfb": "2022-2026",
+        "nba": "2021-2025",
+        "nfl": "2022-2026"
+      },
+      "winner": "K = 500+ with equal season weights (decay 1.0); prior-only was close. Small K and recency decay lost the most."
+    }
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "since": "2026-11-24",
+      "text": "Team strength first: adjusted efficiency (KenPom/Torvik/Haslametrics for CBB, net rating for NBA, SP+/EPA for football). Bet only when my fair number differs from the posted line by a real margin."
+    },
+    {
+      "id": "r2",
+      "since": "2026-11-24",
+      "text": "Look for Four Factors (or football efficiency) mismatches that the ratings average away."
+    },
+    {
+      "id": "r3",
+      "since": "2026-11-24",
+      "text": "Venue: about 3 points home court in CBB varying by arena, less in NBA, none at neutral sites."
+    },
+    {
+      "id": "r4",
+      "since": "2026-11-24",
+      "text": "Injuries, rest, travel, altitude and letdown/lookahead spots adjust the number."
+    },
+    {
+      "id": "r5",
+      "since": "2026-11-24",
+      "text": "Early-season college ratings (Nov-Jan) are shaky; favor teams whose record overstates or understates their schedule-adjusted play."
+    },
+    {
+      "id": "r6",
+      "since": "2026-11-24",
+      "text": "Market: value is in the number before the move. Do not chase a line that has already moved through my number; shop lines."
+    },
+    {
+      "id": "r7",
+      "since": "2026-11-24",
+      "text": "Betting splits are a small tiebreaker only: CBB majority handle Nov-Jan ~47.7% ATS; NBA 70%+ bets on home side ~42.6%; NBA 59%+ handle on road ~52%; fading <=30% tickets helps mainly on road teams, heavily bet games and with line movement against the crowd (~55%)."
+    },
+    {
+      "id": "r8",
+      "since": "2026-11-24",
+      "text": "Break-even at -110 is 52.4%; a strong bet is about 54-57%. No parlays. Avoid huge spreads unless the case is strong."
+    },
+    {
+      "id": "r9",
+      "since": "2026-11-28",
+      "text": "NHL: confirm both starting goalies before betting (the biggest single line mover); use expected goals (xGF%), 5-on-5 play, special teams and goalie save quality above expected; back-to-backs and travel matter; bets are mostly moneyline (convert odds to win probability and compare with my own) or the total; take the puck line only with a clear reason. BACKTEST (2007-08 to 2022-23, 23,012 games with both goalies rated): a season save-% gap alone does not beat the closing line (gap of .025+ near pick'em won 48.7%, ROI -3.8%; .040+ won 54.6%, ROI -7.6%), and rested teams vs a back-to-back win 56.9% but at ROI -0.7%. So a goalie edge counts only when we are ahead of the news (pick made before confirmation and the line has not already moved at the check) AND another factor (xG, injuries) supports it; estCover starts at the market's no-vig probability, not above it."
+    },
+    {
+      "id": "r10",
+      "since": "2026-11-28",
+      "text": "Soccer: stick to leagues with deep markets (Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League/Europa, MLS in season); use expected goals for and against, confirmed lineups and rotation from fixture congestion, motivation (title, relegation, cup priority); remember the three-way result includes the draw, so prefer Asian handicap, draw-no-bet or totals when a team is likely but a draw is live; lines are tight, so demand a clear gap. BACKTEST (top-5 leagues 2021-2026, Pinnacle closes): home favorites -101 to -149 draw 25% of the time (DNB is the safer way to bet them); share of matches with 3 or fewer goals by the market's closing Over-2.5 probability: 40-45% -> 78%, 45-50% -> 76%, 50-55% -> 70%, 55-60% -> 63%, 60-65% -> 59%. Use this table to price Under 3.5 bets."
+    },
+    {
+      "id": "r11",
+      "since": "2026-11-24",
+      "text": "Combined top 3: rank all of the day's picks by estimated edge (estCover or win probability minus the break-even implied by the odds), then by how many independent factors agree and how stable the information is (confirmed lineups and goalies beat probable ones). Do not put more than two picks from one sport in the top 3 unless the edge is clearly larger."
+    },
+    {
+      "id": "r12",
+      "since": "2026-11-28",
+      "text": "NFL: the sharpest US market, so demand a clear gap. Respect key numbers (3 and 7 most, then 10, 6, 4, 14): a half point across 3 or 7 is worth far more than elsewhere, so note the best number and the worst one still worth betting. Use EPA per play and success rate (offense and defense, adjusted for opponents), quarterback status and offensive-line and secondary injuries, rest and travel (short weeks, Thursday games, coming off a bye, west-to-east early kickoffs), and wind and weather for totals. Division rematches and late-season motivation (resting starters) matter. Bet early in the week when my number differs from the opener, or wait for injury news when it decides the game. BACKTEST (2021-2026): final margins land on 3 in 14.9% of games and on 7 in 7.7% (10: 4.6%, 6: 6.9%, 4: 5.1%). Situational spots (favorite/underdog, spread band, home) are all 49-51%. Wind 15+ mph Unders looked strong in 2021-23 (37-16) but failed the season split (16-18 in 2024-26, 65-62 in 2015-20), so wind is not an edge on its own; just never bet an Over against the market's weather cut without a second reason."
+    },
+    {
+      "id": "r13",
+      "since": "2026-11-25",
+      "text": "Daily #1 pick: the single best bet of the day, chosen from the top 3. Pick the largest edge (estCover or win probability minus break-even) among picks that are NOT waiting on news; only use a waiting pick if its edge is clearly bigger, and then say so. Its record is kept separately."
+    },
+    {
+      "id": "r14",
+      "since": "2026-11-28",
+      "text": "Start every estCover from betmodel.priors for the matching situation (the historical rate against the closing line), not from a guess. Almost every situation is about 50%, so a pick needs information beyond the situation (injury or lineup news the line has not caught, a ratings gap, a goalie or QB change) to have an edge; the situational part is worth only what its prior says."
+    },
+    {
+      "id": "r15",
+      "since": "2026-11-28",
+      "text": "College basketball, November-December: home underdogs covered 54.8% in 2022-23 and 62.3% in 2023-24 (269-203 overall, ROI +8.8%), and road favorites covered only 43%; this held in both seasons tested separately. Add up to +2 points estCover for a Nov-Dec home underdog, and demand a clearly bigger edge before laying points with a road favorite in Nov-Dec. Neutral-site underdogs (54.8% then 51.9%) did not hold in both seasons: no bump. Only two seasons from one line source: re-check when more seasons are added."
+    },
+    {
+      "id": "r16",
+      "since": "2026-11-28",
+      "text": "NBA situational spots are fully priced: favorite/underdog, every spread band, home/away and back-to-backs all covered 49-51% over about 22,000 team-games (2007-2026). An NBA pick needs news or a ratings gap the line has not absorbed; never count rest or venue alone as an edge."
+    },
+    {
+      "id": "r17",
+      "since": "2026-11-28",
+      "text": "WEIGHTING history against our own record. For a pick's situation (same sport, bet type, role, plus band or venue as in priors), blend the historical rate with our own graded results: blended rate = (priorRate x K + ourWins) / (K + ourGraded), with K = 500 pseudo-games (or the prior's n if smaller), all past seasons weighted equally (no decay), each real pick counting 1 and each practice pick 0.5, pushes left out. Use the blended rate as the situational starting point for estCover, then add the pick's own information edge. Chosen by a walk-forward test on 45,000 games (NFL, CFB, NBA 2021-2026, CBB 2023-24): trusting recent results heavily (K = 0-50) lost 5-7% per bet on thousands of bets and predicted worst; K = 500 or more and equal season weights predicted best and lost least (about -2 to -4%); weighting recent seasons more (decay 0.7 or 0.4) made it worse. No scheme made money from situations alone, which confirms r14: the edge must come from information beyond the situation. Our graded picks from 2026-11-28 on are the out-of-sample test: in Step 1, compare each prior's rate with our results in that situation, and if they disagree by more than the prior's ci95 over 50+ of our picks, flag it in the brief and review the prior. The 0.5 weight for practice picks is untested; revisit it once 200+ practice picks are graded by comparing how well real and practice records predict later results."
+    }
+  ],
+  "sports": [
+    "cbb",
+    "nhl",
+    "nba",
+    "soccer",
+    "cfb",
+    "nfl"
+  ],
+  "updated": "2026-12-02",
+  "version": 8
+}

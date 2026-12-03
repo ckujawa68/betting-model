@@ -1,0 +1,170 @@
+[
+  {
+    "date": "2026-11-24",
+    "evidence": "Still 1-2 on rebounding-tagged picks (Baylor W, Penn State L opponent-hot-shooting, Wright State L factor-failed). CBB overall 4-2 (+1.64u) after Saint Mary's +8.5 W on Nov 27. Neutral-site tag 4-2, factor held 6 of 6 checks. No CBB closing lines found yet. Sample 3 of 15.",
+    "status": "watching",
+    "text": "CBB rebounding / Four Factors mismatches at neutral sites, especially as an underdog, may be beating the market."
+  },
+  {
+    "date": "2026-11-24",
+    "evidence": "9 conditional picks. Checked ones: Pistons pass (would have won), Heat pass (would have lost), Senators pass (would have lost), Lille Under go (lost). Unchecked (no task created): Bournemouth W (Nov 26), and all four Nov 27 waiting picks: Spurs -6 L, Wolves -4.5 L (line moved 2 points against before tip; a check would have passed), Predators ML L, Werder ML L (draw). Unchecked waiting picks 1-4. Process miss two nights running. lossReasons on them: variance-close 1, line-moved-against 1, factor-failed 1, opponent-hot-shooting 1. Cause found Nov 27: the nightly run cannot create scheduled tasks (creation needs the owner's approval in a live turn), so checks must be approved by the owner or done by hand. Nov 28 (late 4 AM run): no checks existed for the Nov 28 picks, so this run created them; 76ers +12.5 passed before any check because Embiid and LeBron James were ruled out with Jaylen Brown on the back-to-back. Real waiting picks so far: checked 4 (3 passes, 1 go that lost), unchecked 1-4; practice n/a. Nov 29 run: real waiting picks graded so far 1-5 (-4.43u) vs non-waiting 8-8-1 (-0.73u). The hourly Game-time checker task is enabled (runs at :50 each hour 6 AM-9 PM), so tonight's picks rely on it; no waiting picks were made for Nov 29.",
+    "status": "watching",
+    "text": "Waiting on news: checks have saved more than they cost; unchecked waiting picks went 1-4. Every waiting pick and every top-3 pick must get a scheduled check, verified with list_triggers before the brief goes out. Conditions must name players on the two teams in the game (Nov 27 Wolves condition named LaMelo Ball by mistake)."
+  },
+  {
+    "date": "2026-11-24",
+    "evidence": "2026-11-30: real top 3 7-4-2 (+2.03u) vs non-top-3 2-9 (-7.18u); #1 pick 1-3 (-2.09u). The ranking separates; the #1 choice has not. | 2026-12-02: real top 3 10-5-2 (+3.79u) vs non-top-3 3-10 (-7.24u); #1 pick 2-4 (-2.15u). Dec 1: #1 ACU won, top 3 3-0.",
+    "status": "watching",
+    "text": "Top 3 vs other picks: the r11 ranking is separating so far (+1.21u vs -5.18u); the #1 pick has not beaten the rest of the top 3 yet."
+  },
+  {
+    "date": "2026-11-24",
+    "evidence": "CLV now found for 6 of 18 graded picks (mixed units): Nebraska -1, Texas A&M +1, Spurs +0.5, Wolves -2 (points); Predators -3, Werder +10 (cents). Sources that worked: Fox Sports game page odds tab (last listed line), DRatings NBA 'closing spread', CBS rivalry-week line table.",
+    "status": "watching",
+    "text": "CLV tracking: record lineAtCheck at every game-time check; for the close, try the Fox Sports game page '?tab=odds', DRatings closing lines (NBA) and the CBS weekly line tables before giving up."
+  },
+  {
+    "date": "2026-11-25",
+    "evidence": "Underdogs 5-3-1 (+1.55u); favorites 1-4 (-3.43u: Wright State, Spurs, Wolves, Werder L; Bournemouth W). By band: 0-3 2-0-1, 3.5-7 0-5 (-5.00u), 7.5-12 3-0 (+2.73u). Loss reasons among favorites: factor-failed 1, variance-close 1, line-moved-against 1, opponent-hot-shooting 1. Sample 14 sides, one short of the 15 needed to change a rule. BACKTEST 2026-11-28: favorites vs underdogs are 49-51% in the NFL (1,527 games), CFB (5,320), NBA (22,555 team-games) and CBB overall (8,068); the 3.5-7 band is 50% in every sport. Our 1-4 and 0-5 are small-sample noise, except CBB Nov-Dec underdogs (now rule r15).",
+    "status": "dropped",
+    "text": "Underdogs getting points (especially 7.5-12 in CBB/CFB) have done better than favorites; favorites and the 3.5-7 band have lost. If this holds at 15+ sides, adopt a rule requiring a bigger edge for favorites laying 3.5-7."
+  },
+  {
+    "date": "2026-11-26",
+    "evidence": "Totals 1-3 (-2.09u): Lille Under L (variance), ISU-Tenn Under W, Bears-Lions Under L (factor-failed), Broncos-Steelers Over 36.5 L (factor-failed: 32 points, the weather/QB drop was right). Sample 4. BACKTEST: Unders in 15+ mph wind 61% (53-34); the market's cut for weather was right, not an overreaction. Now in r12. HOLDOUT 2026-11-28: the wind finding failed the season split (2024-26 Unders 16-18), so this lesson is back to watching; the original point (two independent reasons for NFL totals) stands.",
+    "status": "watching",
+    "text": "NFL totals: twice we bet against the market on a total built on one reason (a defensive rank; an 'overreaction' to weather and a QB change) and both failed badly. Require two independent reasons for NFL totals."
+  },
+  {
+    "date": "2026-11-26",
+    "evidence": "Chiefs +3 pushed on an exact 3; Texas A&M +10.5 covered by the half point (Texas won by 10). Key-number tag 1-1-1, factor held 2 of 3 checks. Sample 3. BACKTEST: NFL margins land on 3 in 14.9% and 7 in 7.7% of games (2021-2026). | 2026-11-30: Saints +10 pushed on an exact 10-pt loss (+9.5 would have lost). Real key-number saves: 3 of 3 (KC +3 push, A&M +10.5 win, NO +10 push).",
+    "status": "watching",
+    "text": "Key numbers: insisting on the best number (+3, +10.5) turned a loss into a push and a push into a win. Keep r12 discipline and apply it to college football too."
+  },
+  {
+    "date": "2026-11-27",
+    "evidence": "Home 1-7 (-6.09u, CLV +1.30 on 5), away 2-1-1 (+0.48u), neutral 4-2 (+1.64u). Midseason picks 2-7-1 vs early-season college 5-3. Sample 18. BACKTEST: home sides cover 49-51% in every sport tested; 1-7 is noise.",
+    "status": "dropped",
+    "text": "Home picks have done poorly (mostly home favorites in the NBA, NHL and soccer); road and neutral-site picks have held up."
+  },
+  {
+    "date": "2026-11-27",
+    "evidence": "Net-rating-gap tag 1-3 (-2.09u); factor held 2 of 6 checks (Wolves +2.5 and Pistons held; Heat, Wright State, Spurs, Wolves -4.5 failed). CLV -0.75 on 2. Sample 4 graded. BACKTEST: every NBA situational spot is 49-51% (r16), so net rating is likely priced too; keep watching with practice picks.",
+    "status": "watching",
+    "text": "NBA net-rating-gap picks keep failing their factor check; the market may already price net rating, so it needs a second reason (rest, injury the line has not caught)."
+  },
+  {
+    "date": "2026-11-27",
+    "evidence": "Werder ML (about -139) lost on a 3-3 draw; a DNB would have pushed. Bournemouth DNB W. Soccer 1-2 (-1.43u). Sample 3. BACKTEST: home favorites -101 to -149 draw 25.1% (1,376 matches); now in r10.",
+    "status": "adopted",
+    "text": "Soccer moneylines on home favorites carry draw risk; prefer draw-no-bet or Asian handicap (r10)."
+  },
+  {
+    "date": "2026-11-28",
+    "evidence": "BACKTEST 23,012 NHL games 2007-08 to 2022-23: our starter +.015 sv% or better won 53.9% at ROI -4.6%; +.025 near pick'em 48.7%, ROI -3.8%. Our own record: Predators ML lost Nov 27 with the goalie edge failing.",
+    "status": "adopted",
+    "text": "NHL goalie save-percentage edges are already priced by the closing line; only a goalie edge we get ahead of (before confirmation, line not yet moved) can be worth betting. Now in r9."
+  },
+  {
+    "date": "2026-11-28",
+    "evidence": "BACKTEST: Nov+ underdogs 7.5-12 with total 45 or less covered 33-25 (56.9%, ROI +8.3%, ci95 44-70%), while all big dogs in low totals were 48.9% (318). Real picks: Texas A&M +10.5 W; Michigan +10.5 pending. Nov 28: Michigan +10.5 lost 45-0 (factor-failed: OSU alone beat the 37.5 total). Real 1-1 in this spot; practice 0. Holdout verdict was unclear; no bump until it holds.",
+    "status": "watching",
+    "text": "College football late-season underdogs of 7.5-12 in low totals (the Michigan / Texas A&M spot) have covered more often, but the sample is small."
+  },
+  {
+    "date": "2026-11-28",
+    "evidence": "real+practice by est. edge: <1% 55-69-2 (44%, -14.2u), 1-3% 15-25-2 (38%, -11.6u), 3-5% 7-4 (64%, +2.0u), >5% 0-1. Bigger estimated edges are not winning more except a tiny 3-5% group: our edge estimates are not yet calibrated. | 2026-12-02 (real+practice): <1% 63-76-2 (-12.3u), 1-3% 17-26-2 (-10.7u), 3-5% 8-4 (+3.0u), >5% 0-1. Still only the 3-5% band is positive (n=12).",
+    "status": "watching",
+    "text": "Calibration: does a bigger estimated edge win more? Track by edge band (under 1%, 1-3%, 3-5%, over 5%) on real and practice picks together."
+  },
+  {
+    "date": "2026-11-28",
+    "evidence": "Real 0-4 (-4.00u), CLV -1.50 on 3; unchanged Nov 28 (no injury-condition picks went). Practice 0. Sample 4 of 15. | 2026-12-02: real 0-5 (-5.00u) after Avalanche-Bruins Under lost 9 goals with MacKinnon/Pastrnak out (factor-failed); practice 7-2 the other way, so combined 7-7: not consistent, no rule change. No real pick today carries this tag.",
+    "status": "watching",
+    "text": "Picks tagged injury-condition (the bet depends on who plays) have lost every time they went: the market seems to price the news faster or better than we do. Consider demanding a bigger edge or skipping picks whose case rests on a player being out."
+  },
+  {
+    "date": "2026-11-28",
+    "evidence": "Nov 28: Paderborn U3.5 -250 (table ~70% vs 71.4% needed), PSG U3.5 -137 (market Over 2.5 ~66%, table 50% vs 57.8% needed), Predators and Blues ML (goalie-only edge, no second factor). Real soccer Unders so far 0-1 (Lille). Practice 0.",
+    "status": "watching",
+    "text": "Picks made before a rule change get re-priced at the refresh. On Nov 28 the new r9 and r10 knocked out 4 of 6 picks made the night before (both NHL goalie-only moneylines and both soccer Under 3.5s, whose prices sat at or above the historical table), so check each new soccer total against the r10 table before it becomes a pick."
+  },
+  {
+    "date": "2026-11-28",
+    "evidence": "Season-split holdout run 2026-11-28; see priors.holdout_check.",
+    "status": "adopted",
+    "text": "Backtest findings must pass a season split before they change a rule: of six findings tested, three held (NHL goalie edges priced, soccer goals table, CBB Nov-Dec home dogs) and three did not or are unclear (NFL wind Unders, CBB neutral dogs, CFB low-total big dogs)."
+  },
+  {
+    "date": "2026-11-29",
+    "evidence": "Picks tagged line-move: real 0-2 (-2.00u; lossReasons opponent-hot-shooting 1, line-moved-against 1), practice 0-2. Combined 0-4. Sample 4 of 15; needs 5+ real pointing the same way and a second time period before it can change r6.",
+    "status": "watching",
+    "text": "Line moving against a situational-only pick: pass instead of shading. EKU +4.5 (moved +3.5 to +4.5 against us) lost by 25; Wolves -4.5 lost after a 2-point move against."
+  },
+  {
+    "date": "2026-11-29",
+    "evidence": "real 2-3 (South Dakota +4.5 lost Nov 30), practice 3-4 (graded: Harvard, USI won; Niagara, EKU, South Dakota lost). Prior 57% (n=472). Far from 50 of our picks; no r17 flag. | 2026-12-02: real 4-3 (+0.67u; ACU +4.5 and Troy +3.5 won Dec 1), practice 3-4. Blend now 56.9%. Split by our model: model 4+ against = real 0-1, practice 0-2 (all model-wrong-on-team); model under 4 against or agreeing = real 4-2. Today's 5 real picks all have the model agreeing (1.0 to 9.3 pts). Far from 50 picks; no r17 flag.",
+    "status": "watching",
+    "text": "CBB Nov-Dec home underdogs (r15) live check: our picks vs the 57% prior."
+  },
+  {
+    "date": "2026-11-29",
+    "evidence": "Practice CBB/CFB 12+ band 5-8-1 (-3.45u); practice lossReasons overall model-wrong-on-team 20, variance-close 7, opponent-hot-shooting 5. One night only (Nov 28). From Nov 29 the CBB practice leans come from the ratings model plus priors, which tests the model directly.",
+    "status": "watching",
+    "text": "Practice picks on big college underdogs (12+ points) mostly lost on model-wrong-on-team; base-rate leans on huge spreads look like noise."
+  },
+  {
+    "date": "2026-11-29",
+    "evidence": "Through Nov 30: siding with the model at |edge| 3+ went 12-16 (43%), at 7+ 1-3; picks tagged own-model 9-15. Real: South Dakota +4.5 (model disagreed by 4.3) lost by 12, model right. No closing lines on practice picks yet, so CLV unknown. 28 of the 200 needed for promotion. | 2026-12-02: siding with the model at |edge| 3+ 13-17 (43%), 7+ 2-3 (Iowa +1.5 real won Dec 1 with model agreeing by 7.9). No practice closing lines, so CLV unknown. 30 of 200 needed.",
+    "status": "watching",
+    "text": "CBB ratings model (second opinion) live record starts Nov 29: 42 practice CBB picks carry modelEdge."
+  },
+  {
+    "date": "2026-11-30",
+    "evidence": "real: UMass +1.5 (moved to +0.5, CLV +1, would have won by 5.5) and Texas Southern +6.5 (moved to +3.5, CLV +3, would have lost by 14.5). 1-1 would-have, +2.0 avg CLV. practice: none. Need 10+ such passes.",
+    "status": "watching",
+    "text": "Passing at the game-time check because the line moved TOWARD our pick (past worstNumber) is not evidence against the pick: it means the night-before number was the value. Owner should bet these when the brief arrives; the check protects only late bets."
+  },
+  {
+    "date": "2026-11-30",
+    "evidence": "real 0-0; practice 7-15 (Nov 28 0-1, Nov 29 5-11, Nov 30 2-3). Second period (Nov 30) also under 50% but n=5; needs December data before any rule change.",
+    "status": "watching",
+    "text": "CBB home favorites in practice picks are losing badly; check whether base-rate leans on CBB home favorites should be skipped or shaded."
+  },
+  {
+    "date": "2026-11-30",
+    "evidence": "practice 68-85-2 (44%, -18.6u); by sport cbb 28-42-1, nhl 11-8, nba 8-6, soccer 12-16-1, nfl 4-6, cfb 5-7. Nov 30 practice 7-12. lossReasons (practice): model-wrong-on-team 56, variance-close 24, opponent-hot-shooting 5. real 9-14-2. | 2026-12-02: practice 75-92-2 (45%, -17.6u); Dec 1 practice 7-7 (NBA/NHL moneylines from the sports-data model 7-4, CBB 0-2). By sport: cbb 28-44-1, nba 12-8, nhl 14-11, soccer 12-16-1.",
+    "status": "watching",
+    "text": "Practice picks as a whole are losing more than vig: 61-73-2 (46%, -14.0u), driven by CBB (24-37-1). Most losses are big misses (auto-tagged model-wrong-on-team), so the light-research leans are noise, which is what calibration should show. Keep logging; do not read situations from practice alone."
+  },
+  {
+    "date": "2026-11-30",
+    "evidence": "195 graded props from 3 games (partial feed pages): over 101-94 (51.8%); favored (shorter-price) side won 103 of 193 (53.4%) vs 54.1% no-vig implied; following the open-to-current line move 15-20. Needs 300+ and two separate weeks before calling anything a pattern. Our leans: none yet (no player history). | 2026-12-02: no new grades. Knicks-Bulls (Dec 1) props could not be graded: ESPN summary still showed the game as unplayed and the feed stores athlete ids only, while the sports-data box score has names only. Need an id-to-name map before grading works reliably.",
+    "status": "watching",
+    "text": "Props market calibration (NBA, DraftKings): first graded night."
+  },
+  {
+    "date": "2026-12-01",
+    "evidence": "real 0-1 graded (+1 would-have loss), practice: siding with model at 3+ is 12-16 overall, so the model is not proven either. Need 15+ such disagreements.",
+    "status": "watching",
+    "text": "Situational CBB picks against our own ratings model: when the model disagrees by 4+ points, the model has been right (South Dakota +4.5 lost by 12 with the model at Montana State -8.8; Texas Southern would-have lost by 21 with the model near the line). Consider passing purely situational picks that the model opposes by 4+."
+  },
+  {
+    "date": "2026-12-01",
+    "evidence": "Dec 1: NBA and soccer had no posted spreads/odds at 12:30 AM CT from ESPN or Covers; props feed empty again (as on Nov 30).",
+    "status": "watching",
+    "text": "Thin nights: when lines and news are not posted by the nightly run (Tuesday after a weekend, midweek soccer), forcing 2 picks per sport produces edges near zero. The format allows fewer picks; Dec 1 had 3 real picks, all under 2% estimated edge."
+  },
+  {
+    "date": "2026-12-02",
+    "evidence": "real night-before (lines read before 6 AM) 11-14-2 (-4.30u, CLV +0.38 on 13); late-morning 2-1 (+0.85u, no closes captured). Dec 2: all 5 picks read 11:00 AM. Need closing lines on late-morning picks before judging; sample tiny.",
+    "status": "watching",
+    "text": "Line timing: picks made late morning (owner change Dec 1) vs the night before."
+  },
+  {
+    "date": "2026-12-02",
+    "evidence": "Dec 2 slate check: every NBA/NHL/EPL moneyline was within -3% to +1% of the sports-data model's win probability. Track the day's result as one correlated block; r11's two-per-sport top-3 cap was overridden because no other sport had a positive edge.",
+    "status": "watching",
+    "text": "Concentration risk: on Dec 2 all 5 real picks are CBB Nov-Dec home underdogs (r15), because no NBA, NHL or EPL side priced more than about 1% off the sports-data model. If the r15 prior is wrong this season, these lose together."
+  }
+]

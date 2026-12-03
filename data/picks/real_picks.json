@@ -1,0 +1,3177 @@
+[
+  {
+    "betType": "spread",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-24",
+    "estCover": 0.56,
+    "factors": [
+      "four-factors-mismatch",
+      "rebounding",
+      "early-season-prior",
+      "neutral-site",
+      "underdog"
+    ],
+    "final": "Baylor 68, Alabama 63",
+    "game": "Baylor vs. Alabama (Players Era, T-Mobile Arena, neutral)",
+    "line": 1.5,
+    "lossReason": "",
+    "margin": 5,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Baylor +1.5",
+    "postmortem": {
+      "category": "good read",
+      "factorCheck": [
+        {
+          "factor": "four-factors-mismatch",
+          "held": true,
+          "note": "Baylor won second-chance points 17-6 despite shooting 33% from the field."
+        },
+        {
+          "factor": "rebounding",
+          "held": true,
+          "note": "Offensive rebound count was 10-10, but Baylor turned its misses into far more points (17-6 second chance)."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": true,
+          "note": "Unbeaten Alabama (Torvik 22nd) fell to Baylor (35th)."
+        },
+        {
+          "factor": "neutral-site",
+          "held": true,
+          "note": "T-Mobile Arena, no home edge."
+        },
+        {
+          "factor": "underdog",
+          "held": true,
+          "note": "Won outright."
+        }
+      ],
+      "lesson": "One data point for CBB rebounding mismatches on neutral floors; keep watching.",
+      "whatHappened": "Baylor won 68-63 as a +1.5 underdog at a neutral site, covering by 6.5. Closing line not found."
+    },
+    "result": "win",
+    "sheetRow": 7,
+    "side": "Baylor",
+    "situation": {
+      "band": "0-3",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "neutral"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "top3": true,
+    "why": "Baylor 7th in offensive rebound rate vs. Alabama 312th in defensive rebound rate; Alabama 5-0 against a soft schedule (one Torvik top-70 win); neutral site; getting points in a near pick'em.",
+    "id": "2026-11-24-baylor-alabama"
+  },
+  {
+    "betType": "spread",
+    "closeLine": null,
+    "clv": null,
+    "condition": "Only if Cade Cunningham plays (probable, knee); otherwise no bet.",
+    "date": "2026-11-24",
+    "decisionNote": "Cade Cunningham sat (knee), so the model's condition was not met (model grade: no bet). Owner placed it anyway with $2 and it won (Pistons by 18).",
+    "estCover": 0.54,
+    "factors": [
+      "net-rating-gap",
+      "home-struggles",
+      "road-favorite",
+      "injury-condition"
+    ],
+    "final": "Pistons 104, Magic 86",
+    "game": "Pistons at Magic (NBA Cup)",
+    "line": -1.5,
+    "lossReason": "",
+    "margin": 18,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Pistons -1.5",
+    "postmortem": {
+      "category": "late news (injury or lineup after the pick)",
+      "factorCheck": [
+        {
+          "factor": "net-rating-gap",
+          "held": true,
+          "note": "DET 1.12 vs ORL 0.91 points per possession."
+        },
+        {
+          "factor": "home-struggles",
+          "held": true,
+          "note": "Orlando shot 41% at home and lost by 18."
+        },
+        {
+          "factor": "road-favorite",
+          "held": true,
+          "note": "Covered easily."
+        },
+        {
+          "factor": "injury-condition",
+          "held": false,
+          "note": "Star sat; the depth edge carried the game anyway."
+        }
+      ],
+      "lesson": "Waiting on a star kept us out of a winner here. One case: watch whether team-depth edges survive a star's absence before making such picks conditional.",
+      "whatHappened": "Cunningham was ruled out; Detroit won by 18 anyway behind Isaiah Joe (21). Condition not met, so no bet by the model's rules. The owner's sheet marks it Win; left as he set it."
+    },
+    "result": "nobet",
+    "sheetRow": 8,
+    "side": "Pistons",
+    "situation": {
+      "band": "0-3",
+      "role": "favorite",
+      "timing": "midseason",
+      "venue": "away"
+    },
+    "sport": "nba",
+    "src": "picks",
+    "top3": true,
+    "why": "Detroit +8.9 net rating edge and 5th in defensive rating; Orlando 1-5 at home; Jalen Duren out.",
+    "id": "2026-11-24-pistons-magic"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "2026-11-25T15:00[America/Chicago]",
+    "closeLine": null,
+    "clv": null,
+    "condition": "Only if Giannis Antetokounmpo plays; no bet if he is out.",
+    "date": "2026-11-25",
+    "decision": "pass",
+    "decisionNote": "Giannis was upgraded to probable (groin) and Embiid is out (illness), but the line has moved to Heat +1.5 (-112, DraftKings), and FanDuel shows Heat -1.5, so it is past the +3 worst number; the bet was already placed at +1.5 and stays live.",
+    "estCover": 0.56,
+    "factors": [
+      "net-rating-gap",
+      "underdog",
+      "injury-condition"
+    ],
+    "final": "76ers 111, Heat 104",
+    "game": "Heat at 76ers",
+    "league": "NBA (NBA Cup)",
+    "line": 3.5,
+    "lossReason": "",
+    "margin": -7,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Heat +3.5",
+    "postmortem": {
+      "category": "late news (injury or lineup after the pick)",
+      "factorCheck": [
+        {
+          "factor": "net-rating-gap",
+          "held": false,
+          "note": "Philadelphia won by 7 even without Embiid."
+        },
+        {
+          "factor": "underdog",
+          "held": false,
+          "note": "Lost by 7."
+        },
+        {
+          "factor": "injury-condition",
+          "held": true,
+          "note": "Giannis played; the pass came from the price, not the news."
+        }
+      ],
+      "lesson": "Price discipline at the check saved a loss.",
+      "whatHappened": "Game-time check passed: the line had moved to Heat +1.5, past the +3 worst number. Philadelphia won by 7, so +3.5 would have lost. The owner bet it at +1.5 earlier; that bet lost. Model grade: no bet."
+    },
+    "result": "nobet",
+    "sheetRow": 12,
+    "side": "Heat",
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "midseason",
+      "venue": "away"
+    },
+    "sport": "nba",
+    "src": "picks",
+    "start": "2026-11-25T16:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "Giannis Antetokounmpo status (groin, questionable); also Joel Embiid (doubtful, illness)",
+    "why": "Net ratings nearly even (PHI +1.9, MIA +1.2) yet PHI lays 3.5; Embiid doubtful (illness); Giannis practiced Tuesday and said he felt great.",
+    "worstNumber": "+3 (-110)",
+    "id": "2026-11-25-heat-76ers"
+  },
+  {
+    "betType": "total",
+    "checkAt": "2026-11-25T13:00[America/Chicago]",
+    "closeLine": null,
+    "clv": null,
+    "condition": "Only if Harry Kane is out and Michael Olise does not start.",
+    "date": "2026-11-25",
+    "decision": "go",
+    "decisionNote": "Kane is out (ankle, into 2027) and Olise (bruised foot) is missing from Bulinews' 'confirmed' Bayern XI and ruled out by Athlon/Yardbarker, though the official UEFA XI wasn't up at 1pm CT; Under 2.5 last seen at +138 (bet365 11/8), above the +125 floor.",
+    "estCover": 0.46,
+    "factors": [
+      "xg-gap",
+      "injury-condition"
+    ],
+    "final": "Lille 2, Bayern Munich 1",
+    "game": "Lille vs. Bayern Munich",
+    "league": "UEFA Champions League",
+    "line": 2.5,
+    "lossReason": "opponent-hot-shooting",
+    "margin": -0.5,
+    "odds": 138,
+    "openLine": null,
+    "pick": "Lille-Bayern Under 2.5 goals +138",
+    "postmortem": {
+      "category": "good read, bad luck (variance)",
+      "factorCheck": [
+        {
+          "factor": "xg-gap",
+          "held": true,
+          "note": "Low shot volume: 21 shots and 9 on target combined; Lille finished 2 of 3 on target."
+        },
+        {
+          "factor": "injury-condition",
+          "held": true,
+          "note": "Kane and Olise were both absent from Bayern's XI."
+        }
+      ],
+      "lesson": "Condition met and the game was low-volume; lost on finishing. Variance.",
+      "whatHappened": "Bayern led 1-0 (15'), then Lille scored at 62' and 65' on only 3 shots on target all night; 3 goals beat the 2.5 line. Closing line not found."
+    },
+    "result": "loss",
+    "sheetRow": 14,
+    "side": "Under",
+    "situation": {
+      "band": "mid",
+      "role": "under",
+      "timing": "midseason",
+      "venue": "home"
+    },
+    "sport": "soccer",
+    "src": "picks",
+    "start": "2026-11-25T14:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "Bayern lineup (Kane out, Olise doubtful)",
+    "why": "Lille average 1.1 xG per UCL game and lost their last 4 home European games; Bayern without Harry Kane (ankle surgery), Olise doubtful; market prices about 64% over, xG model about 52-55% with Kane out.",
+    "worstNumber": "+125",
+    "id": "2026-11-25-lille-bayern-u25"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-25",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.56,
+    "factors": [
+      "four-factors-mismatch",
+      "rebounding",
+      "neutral-site",
+      "underdog",
+      "early-season-prior"
+    ],
+    "final": "Memphis 83, Penn State 70",
+    "game": "Penn State vs. Memphis (Battle 4 Atlantis, neutral)",
+    "league": "NCAA men's basketball",
+    "line": 3.5,
+    "lossReason": "opponent-hot-shooting",
+    "margin": -13,
+    "number1": true,
+    "odds": 104,
+    "openLine": null,
+    "pick": "Penn State +3.5",
+    "postmortem": {
+      "category": "good read, bad luck (variance)",
+      "factorCheck": [
+        {
+          "factor": "four-factors-mismatch",
+          "held": true,
+          "note": "Penn State won second-chance points 23-10."
+        },
+        {
+          "factor": "rebounding",
+          "held": true,
+          "note": "Offensive rebounds 13-10 Penn State."
+        },
+        {
+          "factor": "neutral-site",
+          "held": true,
+          "note": "Atlantis, neutral."
+        },
+        {
+          "factor": "underdog",
+          "held": false,
+          "note": "Lost by 13."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": false,
+          "note": "Memphis's defense (171st) held Penn State to 39.8% eFG."
+        }
+      ],
+      "lesson": "The rebounding edge showed up but a hot-shooting night swamped it; one data point of variance.",
+      "whatHappened": "Memphis led 49-37 at half and won by 13. Penn State won the glass as expected but Memphis shot 61.7% eFG (13-29 from three, Jayden Reid 32 on 12-15). Closing line not found."
+    },
+    "result": "loss",
+    "sheetRow": 10,
+    "side": "Penn State",
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "neutral"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-25T16:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Torvik has this about 1.5 (Memphis 89th, Penn State 101st) vs a 3.5 line; Memphis 258th in defensive rebounding vs Penn State 85th on the offensive glass; Memphis defense 171st.",
+    "worstNumber": "+2.5 (-110)",
+    "id": "2026-11-25-psu-memphis"
+  },
+  {
+    "betType": "moneyline",
+    "checkAt": "2026-11-25T16:30[America/Chicago]",
+    "closeLine": null,
+    "clv": null,
+    "condition": "Only if Linus Ullmark starts for Ottawa.",
+    "date": "2026-11-25",
+    "decision": "pass",
+    "decisionNote": "Ullmark is reported starting (Senators site via RotoWire, Markstrom likely for FLA) and Ottawa is +109 (still better than +105), but Barkov and Marchand are back in Florida's lineup per Paul Maurice, removing a key part of the edge.",
+    "estCover": 0.5,
+    "factors": [
+      "goalie-edge",
+      "underdog",
+      "injury-condition"
+    ],
+    "final": "Panthers 5, Senators 3",
+    "game": "Senators at Panthers",
+    "league": "NHL",
+    "line": null,
+    "lossReason": "",
+    "margin": -2,
+    "odds": 121,
+    "openLine": null,
+    "pick": "Senators ML +121",
+    "postmortem": {
+      "category": "late news (injury or lineup after the pick)",
+      "factorCheck": [
+        {
+          "factor": "goalie-edge",
+          "held": false,
+          "note": "Ottawa allowed 5."
+        },
+        {
+          "factor": "underdog",
+          "held": false,
+          "note": "Lost."
+        },
+        {
+          "factor": "injury-condition",
+          "held": true,
+          "note": "Florida's stars returning was the reason to pass."
+        }
+      ],
+      "lesson": "Waiting for news helped here.",
+      "whatHappened": "Passed at the check because Barkov and Marchand returned for Florida. Florida won 5-3, so waiting saved a loss. Model grade: no bet."
+    },
+    "result": "nobet",
+    "sheetRow": 13,
+    "side": "Senators",
+    "situation": {
+      "band": "dog +100 to +149",
+      "role": "underdog",
+      "timing": "midseason",
+      "venue": "away"
+    },
+    "sport": "nhl",
+    "src": "picks",
+    "start": "2026-11-25T18:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "Ottawa starting goalie (Ullmark); Florida goalie (Markstrom)",
+    "why": "Ullmark 12-1-0, .941 vs Markstrom .894; Ottawa 16-6-3 vs Florida 13-8-3; Florida without Barkov and Marchand.",
+    "worstNumber": "+105",
+    "id": "2026-11-25-senators-panthers"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-25",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.56,
+    "factors": [
+      "net-rating-gap",
+      "underdog"
+    ],
+    "final": "Timberwolves 113, Thunder 106",
+    "game": "Timberwolves at Thunder",
+    "league": "NBA",
+    "line": 2.5,
+    "lossReason": "",
+    "margin": 7,
+    "odds": -110,
+    "openLine": 2.5,
+    "pick": "Timberwolves +2.5",
+    "postmortem": {
+      "category": "good read",
+      "factorCheck": [
+        {
+          "factor": "net-rating-gap",
+          "held": true,
+          "note": "MIN 1.12 vs OKC 1.09 points per possession."
+        },
+        {
+          "factor": "underdog",
+          "held": true,
+          "note": "Won outright."
+        }
+      ],
+      "lesson": "Net-rating gap held; the early line move toward us is a good sign.",
+      "whatHappened": "Minnesota won outright by 7 as a 2.5-point underdog (17-39 from three, Jaden McDaniels 32). Closing line not found; the line was +1.5 when the owner bet, a 1-point move our way."
+    },
+    "result": "win",
+    "sheetRow": 11,
+    "side": "Timberwolves",
+    "situation": {
+      "band": "0-3",
+      "role": "underdog",
+      "timing": "midseason",
+      "venue": "away"
+    },
+    "sport": "nba",
+    "src": "picks",
+    "start": "2026-11-25T18:30[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Wolves +10.5 net rating (2nd) vs OKC +3.2 (10th), built mostly without Edwards (out since late October); 13-5, 14-4 ATS, 6-0 ATS on the road; getting points.",
+    "worstNumber": "+1.5 (-110)",
+    "id": "2026-11-25-wolves-thunder"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-25",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.53,
+    "factors": [
+      "net-rating-gap",
+      "rebounding",
+      "neutral-site",
+      "early-season-prior"
+    ],
+    "final": "Yale 72, Wright State 70",
+    "game": "Wright State vs. Yale (ESPN Events Invitational, Kissimmee, neutral)",
+    "league": "NCAA men's basketball",
+    "line": -6.5,
+    "lossReason": "factor-failed",
+    "margin": -2,
+    "odds": 103,
+    "openLine": null,
+    "pick": "Wright State -6.5",
+    "postmortem": {
+      "category": "bad read (the factor we relied on did not show up)",
+      "factorCheck": [
+        {
+          "factor": "net-rating-gap",
+          "held": false,
+          "note": "Wright State shot better (55.9% vs 52.6% eFG) but lost; the rating gap did not show."
+        },
+        {
+          "factor": "rebounding",
+          "held": false,
+          "note": "Yale won the boards 35-23 and offensive rebounds 10-5, the opposite of the read."
+        },
+        {
+          "factor": "neutral-site",
+          "held": true,
+          "note": "Kissimmee, no home edge."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": false,
+          "note": "Yale's 3-4 record undersold them."
+        }
+      ],
+      "lesson": "Early-season rebounding rates did not carry over; be careful laying 6+ with a mid-major favorite.",
+      "whatHappened": "Yale won 72-70; Wright State trailed 39-25 at half and lost outright as a 6.5-point favorite. Closing line not found."
+    },
+    "result": "loss",
+    "sheetRow": 9,
+    "side": "Wright State",
+    "situation": {
+      "band": "3.5-7",
+      "role": "favorite",
+      "timing": "early-season",
+      "venue": "neutral"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-25T11:30[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Torvik 106th vs 201st, fair about -7; Yale 3-4 and allows 35.6% offensive rebounds vs Wright State's 37% OREB; plus money on the favorite.",
+    "worstNumber": "-7 (-110)",
+    "id": "2026-11-25-wright-st-yale"
+  },
+  {
+    "betType": "total",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-26",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.54,
+    "factors": [
+      "epa-gap",
+      "pace-total"
+    ],
+    "final": "Bears 39, Lions 35",
+    "game": "Bears at Lions",
+    "league": "NFL",
+    "line": 55.5,
+    "lossReason": "factor-failed",
+    "margin": -18.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Bears-Lions Under 55.5",
+    "postmortem": {
+      "category": "bad read (the factor we relied on did not show up)",
+      "factorCheck": [
+        {
+          "factor": "epa-gap",
+          "held": false,
+          "note": "The Bears defense allowed 549 yards and 8.1 per play; the defensive edge did not exist."
+        },
+        {
+          "factor": "pace-total",
+          "held": false,
+          "note": "9 touchdowns plus a safety; both offenses moved at will."
+        }
+      ],
+      "lesson": "Fading a high total because of one team's defensive ranking failed badly; NFL Unders on the highest total of the slate need more than a defensive rank.",
+      "whatHappened": "74 points, 18.5 over the 55.5 line. Detroit ran for 246 yards (7.9 per carry) and 549 total yards; Chicago scored 29 in the second half including a TD with 9 seconds left. Closing line not found."
+    },
+    "result": "loss",
+    "sheetRow": 17,
+    "side": "Under",
+    "situation": {
+      "band": "high",
+      "role": "under",
+      "timing": "midseason",
+      "venue": "home"
+    },
+    "sport": "nfl",
+    "src": "picks",
+    "start": "2026-11-26T12:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Highest total of the slate; Bears defense top-10 in EPA/play and 6th in points allowed; SportsLine sims average 53 with the Under 58%; Under 6 of the last 10 meetings.",
+    "worstNumber": "54.5 (-110)",
+    "id": "2026-11-26-bears-lions-u555"
+  },
+  {
+    "betType": "handicap",
+    "checkAt": "2026-11-26T10:45[America/Chicago]",
+    "closeLine": null,
+    "clv": null,
+    "condition": "Only if Bournemouth start most of their regular XI (no heavy rotation).",
+    "date": "2026-11-26",
+    "decision": "",
+    "decisionNote": "No game-time check ran (the check was never scheduled). Graded from reporting: regulars Kluivert, Adli, Hill and Diakite started, so the condition looks met.",
+    "estCover": 0.67,
+    "factors": [
+      "rotation-spot",
+      "road-favorite"
+    ],
+    "final": "Celta Vigo 1, Bournemouth 2",
+    "game": "Celta Vigo vs. Bournemouth",
+    "league": "UEFA Europa League",
+    "line": 0,
+    "lossReason": "",
+    "margin": 1,
+    "number1": false,
+    "odds": -175,
+    "openLine": null,
+    "pick": "Bournemouth Draw No Bet (about -175)",
+    "postmortem": {
+      "category": "right result, lucky",
+      "factorCheck": [
+        {
+          "factor": "rotation-spot",
+          "held": true,
+          "note": "Mostly regulars started (Kluivert, Adli, Hill, Diakite) with some rotation (Adams on the bench)."
+        },
+        {
+          "factor": "road-favorite",
+          "held": false,
+          "note": "Down to ten men from the 23rd minute and outplayed in the first half; the win came from subs late."
+        }
+      ],
+      "lesson": "Win, but a red card and a 9-3 first-half shot deficit mean the read did not play out; luck. Also: the check task was missing, so make sure every waiting pick gets one.",
+      "whatHappened": "Bournemouth won 2-1 despite a red card (Diakite, 23'), Rodriguez scoring at 47' and sub Rayan winning it at 78'. Celta outshot them 9-3 in the first half. The game-time check never ran, so the lineup condition was not confirmed before kickoff. Closing line not found."
+    },
+    "result": "win",
+    "sheetRow": 19,
+    "side": "Bournemouth",
+    "situation": {
+      "band": "fav -150+",
+      "role": "favorite",
+      "timing": "midseason",
+      "venue": "away"
+    },
+    "sport": "soccer",
+    "src": "picks",
+    "start": "2026-11-26T11:45[America/Chicago]",
+    "top3": true,
+    "waitingOn": "Bournemouth starting lineup (rotation before the Premier League weekend)",
+    "why": "Bournemouth have won 9 straight in all competitions conceding 2; Celta 1 win in 6 and create little; the draw is live, so draw-no-bet (price estimated from the +105 moneyline: confirm at your book).",
+    "worstNumber": "-185",
+    "id": "2026-11-26-bournemouth-celta-dnb"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-26",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.54,
+    "factors": [
+      "weather-total",
+      "key-number",
+      "underdog"
+    ],
+    "final": "Bills 13, Chiefs 10",
+    "game": "Chiefs at Bills",
+    "league": "NFL",
+    "line": 3,
+    "lossReason": "",
+    "margin": 0,
+    "number1": false,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Chiefs +3",
+    "postmortem": {
+      "category": "good read",
+      "factorCheck": [
+        {
+          "factor": "weather-total",
+          "held": true,
+          "note": "23 total points, far under the 46.5 total."
+        },
+        {
+          "factor": "key-number",
+          "held": true,
+          "note": "Landed exactly on 3; +2.5 would have lost, so insisting on the full 3 saved the stake."
+        },
+        {
+          "factor": "underdog",
+          "held": false,
+          "note": "Lost by 3; no cover."
+        }
+      ],
+      "lesson": "Key-number discipline paid: refusing +2.5 turned a loss into a push.",
+      "whatHappened": "Bills won by exactly 3 in a 23-point game: push at +3. The weather kept it low-scoring as expected, and the full 3 was exactly the number that mattered. Closing line not found."
+    },
+    "result": "push",
+    "sheetRow": 18,
+    "side": "Chiefs",
+    "situation": {
+      "band": "0-3",
+      "role": "underdog",
+      "timing": "midseason",
+      "venue": "away"
+    },
+    "sport": "nfl",
+    "src": "picks",
+    "start": "2026-11-26T19:20[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Rain and 15-25 mph wind cut the total from 50.5 to 46.5 but the spread stayed at 3; in a lower-scoring game the full 3 is worth more; Mahomes back and the Chiefs 8-2.",
+    "worstNumber": "+3 (-118); do not take +2.5",
+    "id": "2026-11-26-chiefs-bills"
+  },
+  {
+    "betType": "total",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-26",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.56,
+    "factors": [
+      "pace-total",
+      "neutral-site",
+      "early-season-prior"
+    ],
+    "final": "Tennessee 75, Iowa State 64",
+    "game": "Iowa State vs. Tennessee (Las Vegas, neutral)",
+    "league": "NCAA men's basketball",
+    "line": 140.5,
+    "lossReason": "",
+    "margin": 1.5,
+    "number1": true,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Iowa State-Tennessee Under 140.5",
+    "postmortem": {
+      "category": "good read",
+      "factorCheck": [
+        {
+          "factor": "pace-total",
+          "held": true,
+          "note": "Iowa State shot 30.6% FG and 37.5% eFG; Tennessee's defense did its job. The 89-point second half shows the margin was thin."
+        },
+        {
+          "factor": "neutral-site",
+          "held": true,
+          "note": "Las Vegas, neutral."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": true,
+          "note": "Iowa State's poor shooting held up (2-for-11 Lipsey, 29% on twos)."
+        }
+      ],
+      "lesson": "Two elite defenses plus a poor-shooting offense is a sound Under read, but late fouling and a 45-point half nearly cost it; still a good read.",
+      "whatHappened": "139 total points, under 140.5 by 1.5. Tennessee led 31-19 at half; the second half went 44-45, so the Under nearly slipped late. Closing line not found."
+    },
+    "result": "win",
+    "sheetRow": 15,
+    "side": "Under",
+    "situation": {
+      "band": "mid",
+      "role": "under",
+      "timing": "early-season",
+      "venue": "neutral"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-26T14:30[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Two top-10 defenses (Tennessee allows 70.8 per 100, 2nd; Iowa State 73.5, 7th) and two poor shooting teams (Iowa State 25.0% from three, 356th; Tennessee 30.8%); projections near 135.",
+    "worstNumber": "139.5 (-110)",
+    "id": "2026-11-26-isu-tenn-u1405"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-26",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.54,
+    "factors": [
+      "underdog",
+      "neutral-site",
+      "early-season-prior"
+    ],
+    "final": "Saint Mary's 85, UCLA 70",
+    "game": "Saint Mary's vs. UCLA (San Diego, neutral)",
+    "league": "NCAA men's basketball",
+    "line": 7.5,
+    "lossReason": "",
+    "margin": 22.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Saint Mary's +7.5",
+    "postmortem": {
+      "category": "good read",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": true,
+          "note": "Won outright."
+        },
+        {
+          "factor": "neutral-site",
+          "held": true,
+          "note": "San Diego, neutral."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": true,
+          "note": "Saint Mary's offense showed up: 15-28 from three, 71.3% eFG. The shooting was hotter than any projection, so part of the margin was luck."
+        }
+      ],
+      "lesson": "Getting a big number with the better offense at a neutral site worked; the margin was inflated by 53.6% three-point shooting.",
+      "whatHappened": "Saint Mary's won outright by 15 as a 7.5-point underdog, leading 45-35 at half. Closing line not found."
+    },
+    "result": "win",
+    "sheetRow": 16,
+    "side": "Saint Mary's",
+    "situation": {
+      "band": "7.5-12",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "neutral"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-26T16:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Saint Mary's offense 9th (114.4 per 100) and 41.5% from three; neutral floor; 7.5 is a lot in a projected two-possession game (one projection 82-80).",
+    "worstNumber": "+7 (-110)",
+    "id": "2026-11-26-smc-ucla"
+  },
+  {
+    "betType": "total",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-27",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.53,
+    "factors": [
+      "line-move",
+      "weather-total",
+      "qb-status"
+    ],
+    "final": "Steelers 27, Broncos 5",
+    "game": "Broncos at Steelers",
+    "league": "NFL",
+    "line": 36.5,
+    "lossReason": "factor-failed",
+    "margin": -4.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": 39.5,
+    "pick": "Broncos-Steelers Over 36.5",
+    "postmortem": {
+      "category": "bad read (the factor we relied on did not show up)",
+      "factorCheck": [
+        {
+          "factor": "line-move",
+          "held": false,
+          "note": "The drop from 39.5 to 36.5 was right, not an overreaction."
+        },
+        {
+          "factor": "weather-total",
+          "held": false,
+          "note": "Rain and wind kept Denver's offense down, as the market expected."
+        },
+        {
+          "factor": "qb-status",
+          "held": false,
+          "note": "The QB change did not produce the points the projection assumed."
+        }
+      ],
+      "lesson": "Fading a weather/QB-driven total drop failed; when the market cuts a total for weather and a QB change, both reasons were real here.",
+      "whatHappened": "32 total points, 4.5 under 36.5. Pittsburgh scored 27 but Denver managed only 5; the Over needed both offenses. No game-time check ran and no closing line was found (opened 39.5)."
+    },
+    "result": "loss",
+    "sheetRow": 22,
+    "side": "Over",
+    "situation": {
+      "band": "low",
+      "role": "over",
+      "timing": "midseason",
+      "venue": "home"
+    },
+    "sport": "nfl",
+    "src": "picks",
+    "start": "2026-11-27T14:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Total fell from 39.5-40.5 to 36.5 on the Rodgers benching and rain/wind (17 mph, gusts 28); SportsLine's model projects about 40 with the Over 57%; Denver has scored 26+ in four straight. Small edge against an overreaction.",
+    "worstNumber": "37 (-110)",
+    "id": "2026-11-27-den-pit-o365"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "",
+    "closeLine": 3.5,
+    "clv": -1,
+    "condition": "",
+    "date": "2026-11-27",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.55,
+    "factors": [
+      "epa-gap",
+      "underdog",
+      "key-number"
+    ],
+    "final": "Iowa 31, Nebraska 7",
+    "game": "Nebraska at Iowa",
+    "league": "NCAA football (Big Ten)",
+    "line": 4.5,
+    "lossReason": "model-wrong-on-team",
+    "margin": -19.5,
+    "number1": true,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Nebraska +4.5",
+    "postmortem": {
+      "category": "bad read (the factor we relied on did not show up)",
+      "factorCheck": [
+        {
+          "factor": "epa-gap",
+          "held": false,
+          "note": "Nebraska's efficiency edge did not exist on the day; 7 points."
+        },
+        {
+          "factor": "underdog",
+          "held": false,
+          "note": "Lost by 24."
+        },
+        {
+          "factor": "key-number",
+          "held": false,
+          "note": "Margin far past any key number."
+        }
+      ],
+      "lesson": "#1 pick lost with negative CLV: the market read Iowa better. Road CFB underdogs on a fair-line edge of 2 points are thin.",
+      "whatHappened": "Iowa won by 24. The line moved from Nebraska +4.5 to +3.5 before kickoff (Fox Sports/CBS listing; may not be the exact close), so the market disagreed with us too."
+    },
+    "result": "loss",
+    "sheetRow": 20,
+    "side": "Nebraska",
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "away"
+    },
+    "sport": "cfb",
+    "src": "picks",
+    "start": "2026-11-27T11:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Nebraska 20th in adjusted EPA/play and 9th in success rate allowed, both a notch ahead of Iowa; three of four losses by one score; 40.5 total makes 4.5 points worth more; fair line about Iowa -2.5 with home field.",
+    "worstNumber": "+3.5 (-110)",
+    "id": "2026-11-27-nebraska-iowa"
+  },
+  {
+    "betType": "moneyline",
+    "checkAt": "2026-11-27T10:30[America/Chicago]",
+    "closeLine": 103,
+    "clv": -3,
+    "condition": "Only if Nashville starts its No. 1 goalie and Utah does not start a clearly better goalie.",
+    "date": "2026-11-27",
+    "decision": "",
+    "decisionNote": "No game-time check ran (the check was never scheduled). Goalie condition could not be confirmed afterward; graded as a bet because nothing shows the condition failed.",
+    "estCover": 0.52,
+    "factors": [
+      "underdog",
+      "goalie-edge",
+      "injury-condition"
+    ],
+    "final": "Utah 6, Nashville 5 (SO)",
+    "game": "Utah Mammoth at Nashville Predators",
+    "league": "NHL",
+    "line": null,
+    "lossReason": "factor-failed",
+    "margin": -1,
+    "number1": false,
+    "odds": 100,
+    "openLine": null,
+    "pick": "Predators ML +100",
+    "postmortem": {
+      "category": "bad read (the factor we relied on did not show up)",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": false,
+          "note": "Lost in the shootout."
+        },
+        {
+          "factor": "goalie-edge",
+          "held": false,
+          "note": "5 goals on 35 shots; outshot 35-21."
+        },
+        {
+          "factor": "injury-condition",
+          "held": false,
+          "note": "Starting goalies never confirmed (no check ran)."
+        }
+      ],
+      "lesson": "Thin NHL pick (no xG source) lost and was outplayed; do not bet NHL sides without a goalie or xG edge confirmed.",
+      "whatHappened": "Lost 6-5 in a shootout. Utah outshot Nashville 35-21 and Nashville's goalie allowed 5 on 35. Utah closed about -123 (Preds about +103), a small move against us. The check task was never created."
+    },
+    "result": "loss",
+    "sheetRow": 26,
+    "side": "Predators",
+    "situation": {
+      "band": "dog +100 to +149",
+      "role": "underdog",
+      "timing": "midseason",
+      "venue": "home"
+    },
+    "sport": "nhl",
+    "src": "picks",
+    "start": "2026-11-27T12:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "Both starting goalies",
+    "why": "Home team with the better record (13-6 vs 13-10) priced as an underdog; Nashville won at Dallas Wednesday; both teams on one day of rest. Thin data: no xG source reached tonight.",
+    "worstNumber": "-110",
+    "id": "2026-11-27-preds-utah"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-27",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.55,
+    "factors": [
+      "underdog",
+      "neutral-site",
+      "early-season-prior"
+    ],
+    "final": "Texas 76, Saint Mary's 73",
+    "game": "Saint Mary's vs. Texas (Las Vegas, neutral)",
+    "league": "NCAA men's basketball (Players Era final)",
+    "line": 8.5,
+    "lossReason": "",
+    "margin": 5.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": 8.5,
+    "pick": "Saint Mary's +8.5",
+    "postmortem": {
+      "category": "good read",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": true,
+          "note": "Lost by only 3."
+        },
+        {
+          "factor": "neutral-site",
+          "held": true,
+          "note": "Las Vegas, neutral."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": true,
+          "note": "Saint Mary's offense again kept a ranked opponent close."
+        }
+      ],
+      "lesson": "Second straight Saint Mary's cover as a 7.5+ neutral-site underdog; big CBB underdogs at neutral sites now 2-0.",
+      "whatHappened": "Texas won by 3 in the Players Era final; Saint Mary's +8.5 covered by 5.5. Closing line not found."
+    },
+    "result": "win",
+    "sheetRow": 23,
+    "side": "Saint Mary's",
+    "situation": {
+      "band": "7.5-12",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "neutral"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-27T16:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Line posted at +8.5 (owner report, Nov 26 11:53 PM), 2 points better than the ~6.5 the Kalshi market (Texas 76%) implied. Saint Mary's offense (9th) just beat UCLA by 15; Texas gave up 83 to Georgetown, center Vokietaitis fouled out in 13 minutes, Lewis and Clark out.",
+    "worstNumber": "+6.5 (-110)",
+    "id": "2026-11-27-smc-texas"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "2026-11-27T19:30[America/Chicago]",
+    "closeLine": -6.5,
+    "clv": 0.5,
+    "condition": "Only if Victor Wembanyama plays (an injury was reported after his 44-point game Wednesday) and De'Aaron Fox is not ruled out.",
+    "date": "2026-11-27",
+    "decision": "",
+    "decisionNote": "No game-time check ran (the check was never scheduled). Wembanyama (25 pts, 16 reb) and Fox (12) both played, so the condition was met.",
+    "estCover": 0.54,
+    "factors": [
+      "net-rating-gap",
+      "injury-condition"
+    ],
+    "final": "Spurs 99, Lakers 96",
+    "game": "Lakers at Spurs",
+    "league": "NBA (NBA Cup)",
+    "line": -6,
+    "lossReason": "variance-close",
+    "margin": -3,
+    "number1": false,
+    "odds": -110,
+    "openLine": -5.5,
+    "pick": "Spurs -6",
+    "postmortem": {
+      "category": "good read, bad luck (variance)",
+      "factorCheck": [
+        {
+          "factor": "net-rating-gap",
+          "held": false,
+          "note": "Spurs won but only by 3; 1.01 vs 0.97 points per possession."
+        },
+        {
+          "factor": "injury-condition",
+          "held": true,
+          "note": "Wembanyama and Fox both played."
+        }
+      ],
+      "lesson": "Positive CLV and the condition met, lost on a slow start: variance. But check the opponent's injury list at game time too (Reaves played).",
+      "whatHappened": "Spurs won by 3 after trailing by 20; they scored 14 in the first quarter and committed 19 turnovers. Closed -6.5 (DRatings), half a point better than our -6. Austin Reaves, listed as out when we picked, played and scored 21."
+    },
+    "result": "loss",
+    "sheetRow": 24,
+    "side": "Spurs",
+    "situation": {
+      "band": "3.5-7",
+      "role": "favorite",
+      "timing": "midseason",
+      "venue": "home"
+    },
+    "sport": "nba",
+    "src": "picks",
+    "start": "2026-11-27T20:30[America/Chicago]",
+    "top3": true,
+    "waitingOn": "Victor Wembanyama status (reported injury) and De'Aaron Fox (shin, day-to-day)",
+    "why": "Spurs +11.4 net rating (1st) vs Lakers +6.7; Austin Reaves out (heel); fair line about Spurs -8 at home.",
+    "worstNumber": "-6.5 (-110)",
+    "id": "2026-11-27-spurs-lakers"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "",
+    "closeLine": 11.5,
+    "clv": 1,
+    "condition": "",
+    "date": "2026-11-27",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.53,
+    "factors": [
+      "underdog",
+      "key-number",
+      "pace-total"
+    ],
+    "final": "Texas 16, Texas A&M 6",
+    "game": "Texas at Texas A&M",
+    "league": "NCAA football (SEC)",
+    "line": 10.5,
+    "lossReason": "",
+    "margin": 0.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Texas A&M +10.5",
+    "postmortem": {
+      "category": "good read",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": true,
+          "note": "Lost by 10 with 10.5."
+        },
+        {
+          "factor": "key-number",
+          "held": true,
+          "note": "Covered by the hook over 10."
+        },
+        {
+          "factor": "pace-total",
+          "held": true,
+          "note": "22 total points; Texas held to 16, field goals not touchdowns."
+        }
+      ],
+      "lesson": "Big number in a low total held, with positive CLV; the margin was the thinnest possible.",
+      "whatHappened": "Texas won by 10, A&M +10.5 covered by half a point. The line moved to +11.5 (Fox Sports/CBS listing; may not be the exact close), a point our way."
+    },
+    "result": "win",
+    "sheetRow": 21,
+    "side": "Texas A&M",
+    "situation": {
+      "band": "7.5-12",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cfb",
+    "src": "picks",
+    "start": "2026-11-27T18:30[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "10.5 points is a quarter of a 40.5 total; A&M's red-zone defense is 5th nationally (21 of 30 trips scored), so Texas drives end in field goals; Dimers projects Texas by 11, so this is a small edge only.",
+    "worstNumber": "+10 (-110)",
+    "id": "2026-11-27-tamu-texas"
+  },
+  {
+    "betType": "moneyline",
+    "checkAt": "2026-11-27T12:30[America/Chicago]",
+    "closeLine": -145,
+    "clv": 10,
+    "condition": "Only if Werder's usual front line starts and the price is -145 or better.",
+    "date": "2026-11-27",
+    "decision": "",
+    "decisionNote": "Owner saw -160 at his book (Nov 26, 11:56 PM), past the -145 worst number. No game-time check ran (the check was never scheduled). Pre-match prices were about -139 (Betano) to -149 (bet365), around the -145 limit, while the owner saw -160 at his book; graded as a bet at the best price.",
+    "estCover": 0.59,
+    "factors": [
+      "xg-gap",
+      "rotation-spot"
+    ],
+    "final": "Werder Bremen 3, Gladbach 3",
+    "game": "Werder Bremen vs. Borussia Monchengladbach",
+    "league": "Bundesliga",
+    "line": null,
+    "lossReason": "opponent-hot-shooting",
+    "margin": 0,
+    "number1": false,
+    "odds": -135,
+    "openLine": null,
+    "pick": "Werder Bremen ML (about -135)",
+    "postmortem": {
+      "category": "good read, bad luck (variance)",
+      "factorCheck": [
+        {
+          "factor": "xg-gap",
+          "held": false,
+          "note": "Werder conceded 3 to the league's 18th-placed side."
+        },
+        {
+          "factor": "rotation-spot",
+          "held": true,
+          "note": "No sign of rotation in the reporting found."
+        }
+      ],
+      "lesson": "The draw was live, as r10 warns; a draw-no-bet would have pushed. Prefer DNB for home favorites around -140.",
+      "whatHappened": "3-3 draw, so the moneyline lost. Gladbach (5 away goals in 5 games before this) scored 3. Werder's price shortened from about -135 to about -145 before kickoff, a move our way. The check task was never created."
+    },
+    "result": "loss",
+    "sheetRow": 27,
+    "side": "Werder Bremen",
+    "situation": {
+      "band": "fav -149 to -101",
+      "role": "favorite",
+      "timing": "midseason",
+      "venue": "home"
+    },
+    "sport": "soccer",
+    "src": "picks",
+    "start": "2026-11-27T13:30[America/Chicago]",
+    "top3": false,
+    "waitingOn": "Werder and Gladbach lineups",
+    "why": "Werder 6th, unbeaten at home (4-1-0, 14:5 goals); Gladbach 18th with 4 points and 1-0-4 away (5:15); markets give Werder about 57%.",
+    "worstNumber": "-145",
+    "id": "2026-11-27-werder-gladbach"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "2026-11-27T18:30[America/Chicago]",
+    "closeLine": -2.5,
+    "clv": -2,
+    "condition": "Only if LaMelo Ball (ankle) plays and Memphis's Zach Edey is not a surprise full-go upgrade that moves the line past -5.",
+    "date": "2026-11-27",
+    "decision": "",
+    "decisionNote": "No game-time check ran (the check was never scheduled). Edey played (limited, fouled out); the LaMelo Ball part of the condition was an error (he is not on either team), so graded as a bet.",
+    "estCover": 0.53,
+    "factors": [
+      "net-rating-gap",
+      "injury-condition"
+    ],
+    "final": "Grizzlies 114, Timberwolves 109",
+    "game": "Grizzlies at Timberwolves",
+    "league": "NBA (NBA Cup)",
+    "line": -4.5,
+    "lossReason": "line-moved-against",
+    "margin": -9.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Timberwolves -4.5",
+    "postmortem": {
+      "category": "line value lost (closing line moved against us)",
+      "factorCheck": [
+        {
+          "factor": "net-rating-gap",
+          "held": false,
+          "note": "MIN 1.10 vs MEM 1.18 points per possession."
+        },
+        {
+          "factor": "injury-condition",
+          "held": false,
+          "note": "The condition named the wrong player (LaMelo Ball); Edey played."
+        }
+      ],
+      "lesson": "The market moved 2 points against us before tip: a game-time check would have passed. Conditions must name players on the two teams.",
+      "whatHappened": "Memphis won by 5. The line fell from Wolves -4.5 to about -2.5 before tip (DRatings), and Memphis got 53 bench points and 25 second-chance points (15 offensive rebounds)."
+    },
+    "result": "loss",
+    "sheetRow": 25,
+    "side": "Timberwolves",
+    "situation": {
+      "band": "3.5-7",
+      "role": "favorite",
+      "timing": "midseason",
+      "venue": "home"
+    },
+    "sport": "nba",
+    "src": "picks",
+    "start": "2026-11-27T19:30[America/Chicago]",
+    "top3": false,
+    "waitingOn": "LaMelo Ball status (ankle, day-to-day); Zach Edey (ankle)",
+    "why": "Wolves +10.4 net rating (2nd) at home; Memphis without Pippen, Boozer, Grant and Jackson, Edey day-to-day; numberFire gives Minnesota 77%.",
+    "worstNumber": "-5 (-110)",
+    "id": "2026-11-27-wolves-grizzlies"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "Only at +11 or better, and no bet if Philadelphia also rules out Tyrese Maxey or rests most starters on the back-to-back.",
+    "date": "2026-11-28",
+    "decision": "pass",
+    "decisionNote": "Refreshed 4:30 AM: Embiid (foot management) and LeBron James (sciatica) ruled out with Jaylen Brown on the back-to-back, so most of Philadelphia's top players sit and the condition fails; no bet.",
+    "estCover": 0.55,
+    "factors": [
+      "underdog",
+      "injury-condition",
+      "rest-spot"
+    ],
+    "final": "Rockets 131, 76ers 93",
+    "game": "76ers at Rockets",
+    "league": "NBA",
+    "line": 12.5,
+    "lineAtCheck": null,
+    "lossReason": "",
+    "margin": null,
+    "number1": false,
+    "odds": -110,
+    "openLine": null,
+    "pick": "76ers +12.5",
+    "postmortem": null,
+    "result": "nobet",
+    "sheetRow": 32,
+    "side": "76ers",
+    "similar": [
+      {
+        "id": "2026-11-25-wolves-thunder",
+        "result": "win",
+        "why": "NBA road underdog; factor held."
+      },
+      {
+        "id": "2026-11-25-heat-76ers",
+        "result": "nobet",
+        "why": "NBA road underdog waiting on news; the check passed on price."
+      }
+    ],
+    "situation": {
+      "band": "12+",
+      "role": "underdog",
+      "timing": "midseason",
+      "venue": "away"
+    },
+    "sport": "nba",
+    "src": "picks",
+    "start": "2026-11-28T19:30[America/Chicago]",
+    "top3": false,
+    "waitingOn": "Joel Embiid (questionable, illness) and 76ers back-to-back rest decisions; Jaylen Brown out",
+    "why": "76ers are 16-4 and won by 24 at Indiana Friday; a 12.5-point line implies about an 85-88% Houston win but SportRadar gives Houston 81% (fair about -9) and one model projects Houston by 5. Line seen at MyBookie; confirm at your book. Back-to-back is the risk.",
+    "worstNumber": "+11 (-110)",
+    "id": "2026-11-28-76ers-rockets"
+  },
+  {
+    "betType": "moneyline",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "Only if Joel Hofer starts for St. Louis (no bet with Binnington, .847) and Washington starts Thompson or a lesser goalie.",
+    "date": "2026-11-28",
+    "decision": "pass",
+    "decisionNote": "Passed under r9 as rewritten Nov 28: the case was the Hofer-Thompson save-% gap plus home/road records with no xG or injury edge, so estCover starts at the no-vig ~50% and there is no edge at -112.",
+    "estCover": 0.55,
+    "factors": [
+      "goalie-edge",
+      "injury-condition"
+    ],
+    "final": "Capitals 4, Blues 1",
+    "game": "Capitals at Blues",
+    "league": "NHL",
+    "line": null,
+    "lineAtCheck": null,
+    "lossReason": "",
+    "margin": null,
+    "number1": false,
+    "odds": -112,
+    "openLine": null,
+    "pick": "Blues ML (-112)",
+    "postmortem": null,
+    "result": "nobet",
+    "sheetRow": 31,
+    "side": "Blues",
+    "similar": [],
+    "situation": {
+      "band": "fav -149 to -101",
+      "role": "favorite",
+      "timing": "midseason",
+      "venue": "home"
+    },
+    "sport": "nhl",
+    "src": "picks",
+    "start": "2026-11-28T18:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "Both starting goalies (both teams played Friday afternoon)",
+    "why": "Hofer .919 vs Logan Thompson .879; Blues 9-3-1 at home, Capitals 3-5-0 on the road; priced near even. Lowered 1 pt for the home-favorite lesson (home picks 1-7).",
+    "worstNumber": "-125",
+    "id": "2026-11-28-blues-caps"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.57,
+    "checkAt": "2026-11-28T14:15[America/Chicago]",
+    "closeLine": 4.5,
+    "closeNote": "closeLine is the 2:52 PM check line, not a true close.",
+    "clv": 0,
+    "condition": "",
+    "date": "2026-11-28",
+    "decision": "go",
+    "decisionNote": "2:52 PM check: Eastern Kentucky +4.5 in the iHeart listing and +5.5 (-105) at BetMGM, both better than the +4 worst number; no waiting news.",
+    "estCover": 0.54,
+    "factors": [
+      "underdog",
+      "early-season-prior",
+      "line-move"
+    ],
+    "final": "Tennessee Tech 95, Eastern Kentucky 70",
+    "game": "Tennessee Tech at Eastern Kentucky",
+    "league": "NCAA men's basketball",
+    "line": 4.5,
+    "lineAtCheck": 4.5,
+    "lineAtCheckTime": "2026-11-28T14:52[America/Chicago]",
+    "linePick": 4.5,
+    "linePickTime": "2026-11-28T05:35[America/Chicago]",
+    "lossReason": "opponent-hot-shooting",
+    "margin": -25,
+    "number1": false,
+    "odds": -110,
+    "openLine": 3.5,
+    "pick": "Eastern Kentucky +4.5",
+    "postmortem": {
+      "category": "bad read (the factor we relied on did not show up)",
+      "factorCheck": [
+        {
+          "factor": "early-season-prior",
+          "held": null,
+          "note": "Base rate only; nothing in a box score to check."
+        },
+        {
+          "factor": "line-move",
+          "held": true,
+          "note": "The market moved against EKU (+3.5 to +4.5) and the market was right."
+        }
+      ],
+      "lesson": "Second time a pick that went against the line move lost (Wolves -4.5 Nov 27). When the line moves against a situational-only pick, pass instead of shading.",
+      "whatHappened": "Lost by 25; Tennessee Tech scored 95, far above a normal game for these teams."
+    },
+    "priorRate": 0.57,
+    "result": "loss",
+    "sheetRow": 38,
+    "side": "Eastern Kentucky",
+    "similar": [],
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-28T15:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Rule r15: Nov-Dec CBB home underdog (57% historically). But the line moved from +3.5 to +4.5 against EKU, so the market leans the other way (r6); cut to 54%. The weakest of today's picks.",
+    "worstNumber": "+4 (-110)",
+    "id": "2026-11-28-eku-tntech"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.57,
+    "checkAt": "2026-11-28T12:15[America/Chicago]",
+    "closeLine": 3.5,
+    "closeNote": "closeLine is the 12:55 PM check line.",
+    "clv": 0,
+    "condition": "",
+    "date": "2026-11-28",
+    "decision": "go",
+    "decisionNote": "12:55 PM check: Harvard +3.5 is the consensus (DK/FD -120, Bet365 -119, Hard Rock -115), +3 at Caesars/Fanatics and +2.5 only at BetMGM, so it's still better than the +2.5 worst number; no waiting news.",
+    "estCover": 0.56,
+    "factors": [
+      "underdog",
+      "early-season-prior"
+    ],
+    "final": "Fordham 63, Harvard 60",
+    "game": "Fordham at Harvard (Lavietes Pavilion)",
+    "league": "NCAA men's basketball",
+    "line": 3.5,
+    "lineAtCheck": 3.5,
+    "lineAtCheckTime": "2026-11-28T12:55[America/Chicago]",
+    "linePick": 3.5,
+    "linePickTime": "2026-11-28T05:35[America/Chicago]",
+    "lossReason": "",
+    "margin": 0.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": 2.5,
+    "pick": "Harvard +3.5",
+    "postmortem": {
+      "category": "right result, lucky",
+      "factorCheck": [
+        {
+          "factor": "early-season-prior",
+          "held": null,
+          "note": "Base rate only."
+        }
+      ],
+      "lesson": "Taking the +3.5 (not +2.5) was the difference.",
+      "whatHappened": "Lost by 3 as a +3.5 home dog; covered by the half point."
+    },
+    "priorRate": 0.57,
+    "result": "win",
+    "sheetRow": 35,
+    "side": "Harvard",
+    "similar": [],
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-28T13:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Rule r15: Nov-Dec CBB home underdogs covered 57% (269-203, held in both seasons tested). Line opened Harvard +2.5 and FanDuel now has +3.5 (DraftKings +2.5), so take the +3.5. Shaded to 56% because the edge is situational only, from two seasons of one line source.",
+    "worstNumber": "+2.5 (-110)",
+    "id": "2026-11-28-harvard-fordham"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "2026-11-28T10:15[America/Chicago]",
+    "closeLine": 10.5,
+    "closeNote": "No true close found; closeLine is the 10:52 AM check line (+10.5).",
+    "clv": 0,
+    "condition": "",
+    "date": "2026-11-28",
+    "decision": "go",
+    "decisionNote": "Covers at 10:52 AM: Michigan +10.5 at 7 of 9 books (DK/FD/Caesars about -115) and +11.5 (-120) at BetRivers and Hard Rock, still better than the +10 worst number; no waiting news.",
+    "estCover": 0.55,
+    "factors": [
+      "underdog",
+      "key-number",
+      "pace-total"
+    ],
+    "final": "Ohio State 45, Michigan 0",
+    "game": "Michigan at Ohio State",
+    "league": "NCAA football (Big Ten)",
+    "line": 10.5,
+    "lineAtCheck": 10.5,
+    "lineAtCheckTime": "2026-11-28T10:52[America/Chicago]",
+    "lossReason": "factor-failed",
+    "margin": -45,
+    "number1": true,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Michigan +10.5",
+    "postmortem": {
+      "category": "bad read (the factor we relied on did not show up)",
+      "factorCheck": [
+        {
+          "factor": "pace-total",
+          "held": false,
+          "note": "Low-total thesis failed: OSU alone scored 45 against a 37.5 total."
+        },
+        {
+          "factor": "key-number",
+          "held": false,
+          "note": "Lost by 45; the half point was irrelevant."
+        },
+        {
+          "factor": "underdog",
+          "held": false,
+          "note": "Not competitive."
+        }
+      ],
+      "lesson": "The CFB low-total big-dog spot (n=60 history, unclear in the holdout) is now 1-1 for us; a blowout like this is what the wide ci95 allows. Keep it at watching, no bump.",
+      "whatHappened": "Ohio State won 45-0; the 37.5 total was blown by one team alone."
+    },
+    "result": "loss",
+    "sheetRow": 28,
+    "side": "Michigan",
+    "similar": [
+      {
+        "id": "2026-11-27-tamu-texas",
+        "result": "win",
+        "why": "Same thesis: 10.5 points in a ~40 total, rivalry underdog; covered by the half point with +1 CLV."
+      },
+      {
+        "id": "2026-11-27-nebraska-iowa",
+        "result": "loss",
+        "why": "CFB road underdog; lost on model-wrong-on-team, a different factor (EPA edge)."
+      },
+      {
+        "id": "2026-11-26-smc-ucla",
+        "result": "win",
+        "why": "Spread underdog in the 7.5-12 band (CBB); band is 3-0."
+      }
+    ],
+    "situation": {
+      "band": "7.5-12",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "away"
+    },
+    "sport": "cfb",
+    "src": "picks",
+    "start": "2026-11-28T11:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "10.5 points is 28% of a 37.5 total, so most Ohio State wins land inside it; Ohio State is only 7-4 (lost to Nebraska) and Michigan 6-5, yet the line implies a 78% favorite; same low-total big-number spot as Texas A&M +10.5 (won Friday). Raised 1 pt for the 7.5-12 underdog lesson. Note 76% of tickets are on Michigan (small minus under r7).",
+    "worstNumber": "+10 (-110)",
+    "id": "2026-11-28-michigan-osu"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.57,
+    "checkAt": "2026-11-28T12:15[America/Chicago]",
+    "closeLine": 1.5,
+    "closeNote": "closeLine is the 12:55 PM check line.",
+    "clv": 0,
+    "condition": "",
+    "date": "2026-11-28",
+    "decision": "go",
+    "decisionNote": "12:55 PM check: Niagara +1.5 at every listed book (-110 at most, DK -113, Fanatics -115), better than the +1 worst number; no waiting news.",
+    "estCover": 0.555,
+    "factors": [
+      "underdog",
+      "early-season-prior"
+    ],
+    "final": "Le Moyne 83, Niagara 75",
+    "game": "Le Moyne at Niagara",
+    "league": "NCAA men's basketball",
+    "line": 1.5,
+    "lineAtCheck": 1.5,
+    "lineAtCheckTime": "2026-11-28T12:55[America/Chicago]",
+    "linePick": 1.5,
+    "linePickTime": "2026-11-28T05:35[America/Chicago]",
+    "lossReason": "model-wrong-on-team",
+    "margin": -6.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Niagara +1.5",
+    "postmortem": {
+      "category": "bad read (the factor we relied on did not show up)",
+      "factorCheck": [
+        {
+          "factor": "early-season-prior",
+          "held": null,
+          "note": "Base rate only."
+        }
+      ],
+      "lesson": "Home-dog base rate is a coin flip with a small tilt; expect losses like this.",
+      "whatHappened": "Lost by 8 at home as a +1.5 dog."
+    },
+    "priorRate": 0.57,
+    "result": "loss",
+    "sheetRow": 37,
+    "side": "Niagara",
+    "similar": [],
+    "situation": {
+      "band": "0-3",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-28T13:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Rule r15: Nov-Dec CBB home underdog (57% historically, held in both seasons). Near pick'em, so +1.5 also covers a 1-point loss. Situational edge only, shaded to 55.5%; no opening line found.",
+    "worstNumber": "+1 (-110)",
+    "id": "2026-11-28-niagara-lemoyne"
+  },
+  {
+    "betType": "total",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-28",
+    "decision": "pass",
+    "decisionNote": "Re-priced at the 4:30 AM refresh with the new r10 table: Over 2.5 is about 53% (1.80/2.00), where 69.7% of matches stay at 3 goals or fewer, below the 71.4% that -250 needs; no edge.",
+    "estCover": 0.74,
+    "factors": [
+      "xg-gap",
+      "pace-total"
+    ],
+    "final": "Paderborn 8, Schalke 1",
+    "game": "Paderborn vs. Schalke 04",
+    "league": "Bundesliga",
+    "line": 3.5,
+    "lineAtCheck": null,
+    "lossReason": "",
+    "margin": null,
+    "number1": false,
+    "odds": -250,
+    "openLine": null,
+    "pick": "Paderborn-Schalke Under 3.5 goals (-250)",
+    "postmortem": null,
+    "result": "nobet",
+    "sheetRow": 29,
+    "side": "Under",
+    "similar": [
+      {
+        "id": "2026-11-25-lille-bayern-u25",
+        "result": "loss",
+        "why": "Soccer Under; lost on opponent finishing (2 goals on 3 shots on target) with the factor holding, so not held against this pick."
+      }
+    ],
+    "situation": {
+      "band": "high",
+      "role": "under",
+      "timing": "midseason",
+      "venue": "home"
+    },
+    "sport": "soccer",
+    "src": "picks",
+    "start": "2026-11-28T08:30[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Projected xG only 1.17 vs 0.89 (about 2.1 goals); the model has Over 2.5 at 43% and Under 3.5 at 76% vs 71% implied by 1.40; two evenly matched sides (draw 27%). Lowered 2 pts because the read rests on one model.",
+    "worstNumber": "-275",
+    "id": "2026-11-28-paderborn-schalke-u35"
+  },
+  {
+    "betType": "moneyline",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "Only if Juuse Saros starts for Nashville and John Gibson starts for Detroit; no bet with a backup in Nashville's net.",
+    "date": "2026-11-28",
+    "decision": "pass",
+    "decisionNote": "Passed under r9 as rewritten Nov 28 (save-% edges alone lose against the close over 23,000 games): this pick had no second factor, and Detroit is projected to start Tarasov, not Gibson as the condition required; line -109.",
+    "estCover": 0.55,
+    "factors": [
+      "goalie-edge",
+      "injury-condition"
+    ],
+    "final": "Predators 3, Red Wings 2",
+    "game": "Predators at Red Wings",
+    "league": "NHL",
+    "line": null,
+    "lineAtCheck": null,
+    "lossReason": "",
+    "margin": null,
+    "number1": false,
+    "odds": -109,
+    "openLine": null,
+    "pick": "Predators ML (-109)",
+    "postmortem": null,
+    "result": "nobet",
+    "sheetRow": 30,
+    "side": "Predators",
+    "similar": [
+      {
+        "id": "2026-11-27-preds-utah",
+        "result": "loss",
+        "why": "NHL moneyline on goalie-edge; lost with the factor failing (outshot 35-21). One failure, so a small cut only."
+      }
+    ],
+    "situation": {
+      "band": "fav -149 to -101",
+      "role": "pickem",
+      "timing": "midseason",
+      "venue": "away"
+    },
+    "sport": "nhl",
+    "src": "picks",
+    "start": "2026-11-28T18:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "Both starting goalies (Saros likely played Friday's matinee; both teams on a back-to-back)",
+    "why": "Coin-flip price (-109/-113) but a big goalie gap if they start: Saros .918 vs Gibson .862; both teams played Friday afternoon. Lowered 1 pt for the failed goalie-edge pick Friday.",
+    "worstNumber": "-120",
+    "id": "2026-11-28-preds-wings"
+  },
+  {
+    "betType": "total",
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-11-28",
+    "decision": "pass",
+    "decisionNote": "Re-priced with the new r10 table: the market has Over 2.5 near 66% (4/9 vs 7/4), where only about 50% of matches stay at 3 goals or fewer, well below the 57.8% that -137 needs; no edge.",
+    "estCover": 0.6,
+    "factors": [
+      "xg-gap"
+    ],
+    "final": "PSG 2, Lorient 0",
+    "game": "PSG vs. Lorient",
+    "league": "Ligue 1",
+    "line": 3.5,
+    "lineAtCheck": null,
+    "lossReason": "",
+    "margin": null,
+    "number1": false,
+    "odds": -137,
+    "openLine": null,
+    "pick": "PSG-Lorient Under 3.5 goals (-137)",
+    "postmortem": null,
+    "result": "nobet",
+    "sheetRow": 33,
+    "side": "Under",
+    "similar": [
+      {
+        "id": "2026-11-25-lille-bayern-u25",
+        "result": "loss",
+        "why": "Soccer Under lost on finishing variance with the factor holding; not held against."
+      }
+    ],
+    "situation": {
+      "band": "high",
+      "role": "under",
+      "timing": "midseason",
+      "venue": "home"
+    },
+    "sport": "soccer",
+    "src": "picks",
+    "start": "2026-11-28T13:45[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Model xG 2.04 vs 0.76 (about 2.8 goals) puts Under 3.5 at 62% vs 58% implied by 1.73; Lorient rarely add goals. Lowered 2 pts because it rests on one model and PSG can run up scores. Kickoff time per the model's listing; confirm.",
+    "worstNumber": "-150",
+    "id": "2026-11-28-psg-lorient-u35"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.57,
+    "checkAt": "2026-11-28T12:15[America/Chicago]",
+    "closeLine": 3.5,
+    "closeNote": "closeLine is the 12:55 PM check line.",
+    "clv": 0,
+    "condition": "",
+    "date": "2026-11-28",
+    "decision": "go",
+    "decisionNote": "12:55 PM check: Southern Indiana +3.5 at every listed book (DK -108, Caesars/Hard Rock -110, FD -120), better than the +3 worst number; no waiting news.",
+    "estCover": 0.555,
+    "factors": [
+      "underdog",
+      "early-season-prior"
+    ],
+    "final": "Ball State 62, Southern Indiana 60",
+    "game": "Ball State at Southern Indiana",
+    "league": "NCAA men's basketball",
+    "line": 3.5,
+    "lineAtCheck": 3.5,
+    "lineAtCheckTime": "2026-11-28T12:55[America/Chicago]",
+    "linePick": 3.5,
+    "linePickTime": "2026-11-28T05:35[America/Chicago]",
+    "lossReason": "",
+    "margin": 1.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": 3.5,
+    "pick": "Southern Indiana +3.5",
+    "postmortem": {
+      "category": "right result, lucky",
+      "factorCheck": [
+        {
+          "factor": "early-season-prior",
+          "held": null,
+          "note": "Base rate only."
+        }
+      ],
+      "lesson": "Close cover; situational-only picks win and lose close games mostly.",
+      "whatHappened": "Lost by 2 as a +3.5 home dog."
+    },
+    "priorRate": 0.57,
+    "result": "win",
+    "sheetRow": 36,
+    "side": "Southern Indiana",
+    "similar": [],
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-28T13:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Rule r15: Nov-Dec CBB home underdog (57% historically, held in both seasons). Line steady at +3.5 since it opened (DraftKings and FanDuel), so the market is not pushing against it. Situational edge only, shaded to 55.5%.",
+    "worstNumber": "+3 (-110)",
+    "id": "2026-11-28-usi-ballst"
+  },
+  {
+    "betType": "spread",
+    "checkAt": "2026-11-29T11:15[America/Chicago]",
+    "closeLine": 10.5,
+    "clv": -0.5,
+    "condition": "",
+    "date": "2026-11-29",
+    "decision": "go",
+    "decisionNote": "Covers (10:34 AM ET today) has Saints +10.5, better than the +9.5 worst number; Etienne back for NO, Tee Higgins questionable for CIN, nothing else major changed.",
+    "estCover": 0.535,
+    "factors": [
+      "underdog",
+      "rest-spot",
+      "key-number"
+    ],
+    "final": "Bengals 19, Saints 9",
+    "game": "Saints at Bengals",
+    "league": "NFL",
+    "line": 10,
+    "lineAtCheck": 10.5,
+    "lineAtCheckTime": "2026-11-29T11:53-06:00",
+    "lossReason": "",
+    "margin": 0,
+    "number1": false,
+    "odds": -110,
+    "openLine": 6.5,
+    "pick": "Saints +10",
+    "postmortem": {
+      "category": "push on the key number",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": false,
+          "note": "Saints scored 9 and never threatened the cover; the dog angle did not show up."
+        },
+        {
+          "factor": "rest-spot",
+          "held": false,
+          "note": "Short-week Bengals won comfortably; no visible fatigue edge."
+        },
+        {
+          "factor": "key-number",
+          "held": true,
+          "note": "Margin landed on 10, the exact key number we insisted on; turned a loss into a push."
+        }
+      ],
+      "lesson": "Third time key-number discipline (+3, +10.5, +10) saved a result; keep naming the worst number on every NFL side.",
+      "whatHappened": "Cincinnati won by exactly 10, so Saints +10 pushed; +9.5 would have lost. Latest known line +10.5 at the 11:53 AM check (not the true close), so CLV about -0.5."
+    },
+    "refreshNote": "Refreshed 12:05 AM Nov 29: consensus now Saints +9.5 (DK/FD/BetMGM), opened +6.5; still at the +9.5 worst number, so the pick stands (we hold +10). No longer the #1 pick: two CBB picks have bigger edges.",
+    "result": "push",
+    "sheetRow": 34,
+    "side": "Saints",
+    "similar": [
+      {
+        "id": "2026-11-26-chiefs-bills",
+        "result": "push",
+        "why": "NFL road spread underdog; pushed on the exact key number 3 with the factor holding."
+      }
+    ],
+    "situation": {
+      "band": "7.5-12",
+      "role": "underdog",
+      "timing": "late-season",
+      "venue": "away"
+    },
+    "sport": "nfl",
+    "src": "picks",
+    "start": "2026-11-29T12:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Start: NFL 7.5-12 underdog prior 53.7% (n=250; r17 blend unchanged, no graded picks of ours in this spot). FPI has Cincinnati by 8.7 and Dimers by 10, straddling the number, so no ratings edge; small bump for Cincinnati's short week (played Monday night) vs New Orleans on normal rest. 10 is a key number (4.6% of margins), so take +10 and stop at +9.5. Line opened Bengals -6.5 (ESPN; may be a lookahead) and is now -9.5 to -10.",
+    "worstNumber": "+9.5 (-110); not +9",
+    "id": "2026-11-29-saints-bengals"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.569,
+    "checkAt": "2026-11-29T14:15[America/Chicago]",
+    "closeLine": 3.5,
+    "clv": 3,
+    "condition": "",
+    "date": "2026-11-29",
+    "decision": "pass",
+    "decisionNote": "Line has moved hard against us: Covers shows Texas Southern +3.5 (DraftKings/BetMGM/Caesars) to +4.5 (FanDuel/bet365), well past the +6 worst number; no notable injury news found.",
+    "estCover": 0.56,
+    "factors": [
+      "underdog",
+      "early-season-prior",
+      "own-model"
+    ],
+    "final": "Tarleton State 76, Texas Southern 55",
+    "game": "Tarleton State at Texas Southern",
+    "league": "NCAA basketball",
+    "line": 6.5,
+    "lineAtCheck": 3.5,
+    "lineAtCheckTime": "2026-11-29T14:53-06:00",
+    "linePick": 6.5,
+    "linePickTime": "2026-11-29T00:05[America/Chicago]",
+    "lossReason": "",
+    "margin": -14.5,
+    "modelEdge": 5.5,
+    "modelFairSpread": 1,
+    "number1": true,
+    "odds": -110,
+    "openLine": 6.5,
+    "pick": "Texas Southern +6.5",
+    "postmortem": {
+      "category": "nobet (passed at check)",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": false,
+          "note": "Lost by 21."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": false,
+          "note": "Home dog spot failed."
+        },
+        {
+          "factor": "own-model",
+          "held": false,
+          "note": "Model had Tarleton by only 1; Tarleton won by 21."
+        }
+      ],
+      "lesson": "Big CLV, big loss: one game. Would-have-been record of the two passed picks: 1-1, both with positive CLV.",
+      "whatHappened": "Passed at 2:53 PM because the line moved toward Texas Southern (+6.5 to +3.5), past the +6 worst number. Texas Southern lost by 21, so the pick at +6.5 would have lost badly despite about +3 of CLV (latest known line, not the true close)."
+    },
+    "priorRate": 0.57,
+    "result": "nobet",
+    "sheetRow": 40,
+    "side": "Texas Southern",
+    "similar": [
+      {
+        "id": "2026-11-28-harvard-fordham",
+        "result": "win",
+        "why": "CBB Nov-Dec home dog +3.5; covered by the half point (base-rate pick only)."
+      },
+      {
+        "id": "2026-11-28-usi-ballst",
+        "result": "win",
+        "why": "CBB Nov-Dec home dog +3.5; lost by 2, covered."
+      },
+      {
+        "id": "2026-11-28-eku-tntech",
+        "result": "loss",
+        "why": "CBB home dog +4.5 against a line move; lossReason opponent-hot-shooting (TTU 95 pts)."
+      },
+      {
+        "id": "2026-11-28-niagara-lemoyne",
+        "result": "loss",
+        "why": "CBB home dog +1.5; lossReason model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-28-p-niu-eiu",
+        "result": "win",
+        "why": "practice: CBB home dog +10.5, covered."
+      },
+      {
+        "id": "2026-11-28-p-tntc-eky",
+        "result": "loss",
+        "why": "practice: same EKU game as the real loss."
+      }
+    ],
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-29T15:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Start: CBB Nov-Dec home underdog prior 57% (r15; r17 blend 56.9%); the other side is a Nov-Dec road favorite, which covered only 43% historically. Line has held at +6.5 since open (no move against us, unlike EKU). Our ratings model has Tarleton by only 1 (agrees by 5.5 pts; second opinion, not a trigger). 56%.",
+    "worstNumber": "+6 (-110)",
+    "id": "2026-11-29-txso-tarleton"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.569,
+    "checkAt": "2026-11-29T11:15[America/Chicago]",
+    "closeLine": 0.5,
+    "clv": 1,
+    "condition": "",
+    "date": "2026-11-29",
+    "decision": "pass",
+    "decisionNote": "Latest line found is UMass +0.5 (-105, BetRivers via Dimers, 3:11 AM ET today), worse than the +1 worst number; no new UMass injury news found (Loyola's Donald Hand already out for season).",
+    "estCover": 0.555,
+    "factors": [
+      "underdog",
+      "early-season-prior",
+      "own-model"
+    ],
+    "final": "UMass 66, Loyola Chicago 62",
+    "game": "Loyola Chicago at UMass",
+    "league": "NCAA basketball",
+    "line": 1.5,
+    "lineAtCheck": 0.5,
+    "lineAtCheckTime": "2026-11-29T11:53-06:00",
+    "linePick": 1.5,
+    "linePickTime": "2026-11-29T00:05[America/Chicago]",
+    "lossReason": "",
+    "margin": 5.5,
+    "modelEdge": 3.9,
+    "modelFairSpread": -2.4,
+    "number1": false,
+    "odds": -110,
+    "openLine": 1.5,
+    "pick": "UMass +1.5",
+    "postmortem": {
+      "category": "nobet (passed at check)",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": true,
+          "note": "Home dog won outright."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": true,
+          "note": "Nov-Dec home dog covered."
+        },
+        {
+          "factor": "own-model",
+          "held": true,
+          "note": "Model had UMass -2.4; UMass won by 4."
+        }
+      ],
+      "lesson": "A pass because the market moved TOWARD our pick is not a bad sign about the pick; it means the night-before number was the value. Bet these when the brief comes out.",
+      "whatHappened": "Passed at 11:53 AM because the line moved toward UMass (+1.5 to +0.5), past our +1 worst number. UMass won by 4: the pick at +1.5 would have covered. CLV of the night-before number was about +1 (latest known line, not the true close)."
+    },
+    "priorRate": 0.57,
+    "result": "nobet",
+    "sheetRow": 39,
+    "side": "UMass",
+    "similar": [
+      {
+        "id": "2026-11-28-harvard-fordham",
+        "result": "win",
+        "why": "CBB Nov-Dec home dog +3.5; covered by the half point (base-rate pick only)."
+      },
+      {
+        "id": "2026-11-28-usi-ballst",
+        "result": "win",
+        "why": "CBB Nov-Dec home dog +3.5; lost by 2, covered."
+      },
+      {
+        "id": "2026-11-28-eku-tntech",
+        "result": "loss",
+        "why": "CBB home dog +4.5 against a line move; lossReason opponent-hot-shooting (TTU 95 pts)."
+      },
+      {
+        "id": "2026-11-28-niagara-lemoyne",
+        "result": "loss",
+        "why": "CBB home dog +1.5; lossReason model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-28-p-niu-eiu",
+        "result": "win",
+        "why": "practice: CBB home dog +10.5, covered."
+      },
+      {
+        "id": "2026-11-28-p-tntc-eky",
+        "result": "loss",
+        "why": "practice: same EKU game as the real loss."
+      }
+    ],
+    "situation": {
+      "band": "0-3",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-29T12:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Start: CBB Nov-Dec home underdog prior 57% (n=472, held in both seasons; r17 blend 56.9% with our 2-2 real and 1-1 practice in this spot). Line steady at UMass +1.5 since it opened. Our ratings model (second opinion only) makes UMass a 2.4-pt favorite, agreeing by 3.9 pts. Shaded to 55.5% because the edge is mostly situational; similar spots 2-2 with no repeated factor failure.",
+    "worstNumber": "+1 (-110); pass at pick'em or worse",
+    "id": "2026-11-29-umass-loyola"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.568,
+    "checkAt": "2026-11-30T17:45[America/Chicago]",
+    "closeLine": 4.5,
+    "clv": 0,
+    "condition": "",
+    "date": "2026-11-30",
+    "decision": "go",
+    "decisionNote": "No injury news found; South Dakota still +4.5 (-110) at BetMGM and Dunkel (ML about +165), no worse than the +4 limit.",
+    "estCover": 0.55,
+    "factors": [
+      "underdog",
+      "early-season-prior"
+    ],
+    "final": "Montana State 84, South Dakota 72",
+    "game": "Montana State at South Dakota",
+    "league": "NCAA basketball",
+    "line": 4.5,
+    "lineAtCheck": 4.5,
+    "lineAtCheckTime": "2026-11-30T17:52[America/Chicago]",
+    "linePick": 4.5,
+    "linePickTime": "2026-11-30T00:05[America/Chicago]",
+    "lossReason": "model-wrong-on-team",
+    "margin": -7.5,
+    "modelEdge": -4.3,
+    "modelFairSpread": 8.8,
+    "number1": true,
+    "odds": -110,
+    "openLine": 4.5,
+    "pick": "South Dakota +4.5",
+    "postmortem": {
+      "category": "bad read (the factor we relied on did not show up)",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": false,
+          "note": "Home-dog situational prior (r15) did not show up; Montana State was simply better."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": false,
+          "note": "Pick was situational only; our ratings model made Montana State an 8.8-pt favorite and was right."
+        }
+      ],
+      "lesson": "Second real pick in this spot where our own ratings model disagreed by 4+ and was right; a purely situational home-dog pick against the model should be passed or downgraded.",
+      "whatHappened": "Montana State won 84-72 at South Dakota; South Dakota lost by 12 and missed +4.5 by 7.5. Line held at +4.5 from open to the 5:52 PM check (no true close found), so CLV about 0."
+    },
+    "priorRate": 0.57,
+    "result": "loss",
+    "sheetRow": 41,
+    "side": "South Dakota",
+    "similar": [
+      {
+        "id": "2026-11-28-harvard-fordham",
+        "result": "win",
+        "why": "CBB Nov-Dec home dog +3.5; covered by the half point."
+      },
+      {
+        "id": "2026-11-28-usi-ballst",
+        "result": "win",
+        "why": "CBB Nov-Dec home dog +3.5; lost by 2, covered."
+      },
+      {
+        "id": "2026-11-28-eku-tntech",
+        "result": "loss",
+        "why": "CBB home dog +4.5 after a line move against; opponent-hot-shooting."
+      },
+      {
+        "id": "2026-11-28-niagara-lemoyne",
+        "result": "loss",
+        "why": "CBB home dog +1.5; model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-29-txso-tarleton",
+        "result": "nobet",
+        "why": "CBB home dog +6.5, passed at check after the line moved to +3.5; lost by 21 (would-have loss, +3 CLV)."
+      },
+      {
+        "id": "2026-11-29-umass-loyola",
+        "result": "nobet",
+        "why": "CBB home dog +1.5, passed at check after a move to +0.5; won by 4 (would-have win, +1 CLV)."
+      },
+      {
+        "id": "2026-11-29-p-newhampshi-holycross",
+        "result": "loss",
+        "why": "practice: CBB home dog +4.5, lost by 6 (variance-close)."
+      },
+      {
+        "id": "2026-11-29-p-utahstate-newmexico",
+        "result": "win",
+        "why": "practice: CBB home dog +1.5, won outright."
+      },
+      {
+        "id": "2026-11-29-p-vermont-hofstra",
+        "result": "win",
+        "why": "practice: CBB home dog +1.5, won by 18."
+      },
+      {
+        "id": "2026-11-29-p-fgcu-neworleans",
+        "result": "loss",
+        "why": "practice: CBB home dog +2.5, lost by 9 (model-wrong-on-team)."
+      }
+    ],
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-11-30T19:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Start: CBB Nov-Dec home underdog prior 57% (n=472, held in both test seasons, r15); r17 blend 56.8% with our 5-6 (real 2-2, practice 3-4) in this spot. Line has sat at +4.5 since it opened (ML +164 to +160), so no move against us (Nov 29 lesson). Our ratings model makes Montana State a 8.8-pt favorite, disagreeing by 4.3 (second opinion, 9-11 live at 3+ edges), so shaded to 55%. Similar-spot losses were hot shooting and model-wrong, not a repeated factor failure. Edge is situational only: bet it small.",
+    "worstNumber": "+4 (-110); pass at +3.5 or worse",
+    "id": "2026-11-30-sdakota-montanast"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.558,
+    "checkAt": "",
+    "closeLine": 4.5,
+    "clv": null,
+    "condition": "",
+    "date": "2026-12-01",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.55,
+    "factors": [
+      "underdog",
+      "early-season-prior"
+    ],
+    "final": "Abilene Christian 71, Pepperdine 62",
+    "game": "Pepperdine at Abilene Christian",
+    "league": "NCAA basketball",
+    "line": 4.5,
+    "lineAtCheck": null,
+    "lineAtCheckTime": null,
+    "linePick": 4.5,
+    "linePickTime": "2026-12-01T11:20[America/Chicago]",
+    "lossReason": "",
+    "margin": 13.5,
+    "modelEdge": -1.2,
+    "modelFairSpread": 5.7,
+    "number1": true,
+    "odds": -106,
+    "openLine": null,
+    "pick": "Abilene Christian +4.5",
+    "postmortem": {
+      "category": "good read",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": true,
+          "note": "Nov-Dec home dog (r15) won outright."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": true,
+          "note": "Dimers (58%) agreed and was right."
+        }
+      ],
+      "lesson": "#1 pick won; home dog with outside model agreeing and our model only 1.2 against.",
+      "whatHappened": "Abilene Christian beat Pepperdine 71-62 outright; covered +4.5 by 13.5. Close: latest known line (pick-time); true close not found."
+    },
+    "priorRate": 0.57,
+    "result": "win",
+    "sheetRow": 45,
+    "side": "Abilene Christian",
+    "similar": [
+      {
+        "id": "2026-11-28-harvard-fordham",
+        "result": "win",
+        "why": "real: Nov-Dec CBB home dog +3.5, lucky cover by 0.5."
+      },
+      {
+        "id": "2026-11-28-usi-ballst",
+        "result": "win",
+        "why": "real: CBB home dog +3.5, covered by 1.5."
+      },
+      {
+        "id": "2026-11-28-eku-tntech",
+        "result": "loss",
+        "why": "real: CBB home dog +4.5 after line moved against, lost by 25."
+      },
+      {
+        "id": "2026-11-30-sdakota-montanast",
+        "result": "loss",
+        "why": "real: CBB home dog +4.5 with our model 4.3 against, model-wrong-on-team."
+      }
+    ],
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-12-01T19:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "#1 PICK. Nov-Dec CBB home underdogs cover 57% (n=472, r15); r17 blend with our 2-3 real / 3-4 practice is 55.8%. Dimers model has ACU covering 58.4% (+7% edge at FanDuel -106). Our ratings model is only 1.2 pts toward Pepperdine, well under the 4-pt disagreement that sank South Dakota. Best number: +4.",
+    "worstNumber": "+4 (-110)",
+    "id": "2026-12-01-acu-pepperdine"
+  },
+  {
+    "betType": "total",
+    "blendedRate": 0.529,
+    "checkAt": "",
+    "closeLine": 5.5,
+    "clv": null,
+    "condition": "",
+    "date": "2026-12-01",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.535,
+    "factors": [
+      "pace-total",
+      "injury-condition",
+      "goalie-edge"
+    ],
+    "final": "Avalanche 6, Bruins 3",
+    "game": "Avalanche at Bruins",
+    "league": "NHL",
+    "line": 5.5,
+    "lineAtCheck": null,
+    "lineAtCheckTime": null,
+    "linePick": 5.5,
+    "linePickTime": "2026-12-01T11:20[America/Chicago]",
+    "lossReason": "factor-failed",
+    "margin": -3.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Avalanche-Bruins Under 5.5 (about -110)",
+    "postmortem": {
+      "category": "bad read (the factor we relied on did not show up)",
+      "factorCheck": [
+        {
+          "factor": "pace-total",
+          "held": false,
+          "note": "Missing top scorers did not suppress scoring."
+        },
+        {
+          "factor": "injury-condition",
+          "held": false,
+          "note": "Injury-based case failed again (now 0-6 real)."
+        },
+        {
+          "factor": "goalie-edge",
+          "held": false,
+          "note": "Goalies allowed 9."
+        }
+      ],
+      "lesson": "Sixth straight loss for injury-tagged real picks: the market prices absent players at least as well as we do.",
+      "whatHappened": "Colorado won 6-3; 9 goals beat Under 5.5 by 3.5. Close: latest known line (pick-time); true close not found."
+    },
+    "priorRate": 0.527,
+    "result": "loss",
+    "sheetRow": 44,
+    "side": "Under",
+    "similar": [
+      {
+        "id": "2026-11-28-p-jets-devils",
+        "result": "win",
+        "why": "practice: NHL Under 6.5, won."
+      },
+      {
+        "id": "2026-11-28-p-senators-hurricanes",
+        "result": "win",
+        "why": "practice: NHL Under 6.5, won."
+      },
+      {
+        "id": "2026-11-28-p-mapleleafs-penguins",
+        "result": "win",
+        "why": "practice: NHL Under 6.5, won."
+      },
+      {
+        "id": "2026-11-28-p-lightning-panthers",
+        "result": "win",
+        "why": "practice: NHL Under 6.5, won."
+      }
+    ],
+    "situation": {
+      "band": "mid",
+      "role": "under",
+      "timing": "midseason",
+      "venue": "away"
+    },
+    "sport": "nhl",
+    "src": "picks",
+    "start": "2026-12-01T19:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Corrected 11:20 AM: DraftKings total is 5.5 (the 6.5 recorded overnight came from a recent-games table, not this game). Prior: NHL Under 5.5 hits 52.7% (n=9,504); blend 52.9%. Top scorers out on both sides (MacKinnon; Pastrnak, Lindholm on IR). Blackwood expected for COL, Swayman for BOS. No condition (owner rule: every pick is a bet).",
+    "worstNumber": "Under 5.5 to -125",
+    "id": "2026-12-01-col-bos-u65"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.528,
+    "checkAt": "",
+    "closeLine": 4.5,
+    "clv": null,
+    "condition": "",
+    "date": "2026-12-01",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.535,
+    "factors": [
+      "underdog",
+      "early-season-prior",
+      "rebounding"
+    ],
+    "final": "Duke 74, Florida 63",
+    "game": "Duke at Florida (ACC/SEC Challenge)",
+    "league": "NCAA basketball",
+    "line": 4.5,
+    "lineAtCheck": null,
+    "lineAtCheckTime": null,
+    "linePick": 4.5,
+    "linePickTime": "2026-12-01T00:40[America/Chicago]",
+    "lossReason": "",
+    "margin": 15.5,
+    "modelEdge": -1.7,
+    "modelFairSpread": -2.8,
+    "number1": false,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Duke +4.5",
+    "postmortem": {
+      "category": "good read",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": true,
+          "note": "Won outright."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": true,
+          "note": "Road dog 3.5-7 spot (Nov-Dec favorites 47%) held."
+        },
+        {
+          "factor": "rebounding",
+          "held": null,
+          "note": "Box score not checked."
+        }
+      ],
+      "lesson": "Road dog where our model leaned our way (1.7) won comfortably; one result, no rule change.",
+      "whatHappened": "Duke won outright 74-63 at Florida, covering +4.5 by 15.5. Close: latest known line (pick-time); true close not found."
+    },
+    "priorRate": 0.53,
+    "result": "win",
+    "sheetRow": 42,
+    "side": "Duke",
+    "similar": [
+      {
+        "id": "2026-11-30-p-bing-fdu",
+        "result": "loss",
+        "why": "practice: CBB road dog +3.5, lost by 6 (variance-close)."
+      },
+      {
+        "id": "2026-11-28-p-troy-chat",
+        "result": "loss",
+        "why": "practice: CBB road dog +4.5, model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-29-p-rice-arkansasst",
+        "result": "win",
+        "why": "practice: CBB road dog +6.5 with the model agreeing, won."
+      }
+    ],
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "away"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-12-01T20:30[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Start: Nov-Dec CBB 3.5-7 favorites cover only 47% (n=923), so the dog side is about 53%; r17 blend 52.8% with our 4-7 (practice-weighted) in this band. Our ratings model has Florida by only 2.8 (leans Duke by 1.7, under the 3-pt own-model bar). Duke won the glass 43-26 vs UConn. Edge is thin (about +1 pt over break-even): bet small.",
+    "worstNumber": "+4 (-110); pass at +3.5 or worse",
+    "id": "2026-12-01-duke-florida"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.496,
+    "checkAt": "",
+    "closeLine": 1.5,
+    "clv": null,
+    "condition": "",
+    "date": "2026-12-01",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.52,
+    "factors": [
+      "underdog",
+      "early-season-prior",
+      "own-model"
+    ],
+    "final": "Iowa 67, Purdue 66",
+    "game": "Iowa at Purdue",
+    "league": "NCAA basketball",
+    "line": 1.5,
+    "lineAtCheck": null,
+    "lineAtCheckTime": null,
+    "linePick": 1.5,
+    "linePickTime": "2026-12-01T00:40[America/Chicago]",
+    "lossReason": "",
+    "margin": 2.5,
+    "modelEdge": -7.9,
+    "modelFairSpread": 6.4,
+    "number1": false,
+    "odds": -106,
+    "openLine": null,
+    "pick": "Iowa +1.5",
+    "postmortem": {
+      "category": "good read, close result",
+      "factorCheck": [
+        {
+          "factor": "own-model",
+          "held": true,
+          "note": "Model had Iowa by 6.4: right side, size overstated (actual Iowa by 1)."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": true,
+          "note": "Purdue's weak start was real."
+        },
+        {
+          "factor": "underdog",
+          "held": true,
+          "note": "Won outright."
+        }
+      ],
+      "lesson": "First real pick siding with the model at 7+ edge won; the model's 7+ record is still tiny.",
+      "whatHappened": "Iowa won 67-66 at Purdue, covering +1.5 by 2.5. Close: latest known line (pick-time); true close not found."
+    },
+    "priorRate": 0.497,
+    "result": "win",
+    "sheetRow": 43,
+    "side": "Iowa",
+    "similar": [
+      {
+        "id": "2026-11-28-p-nccu-webb",
+        "result": "loss",
+        "why": "practice: CBB road dog +1.5, model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-28-p-lmu-ucsd",
+        "result": "loss",
+        "why": "practice: CBB road dog +2, model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-29-p-westgeorgi-uscupstate",
+        "result": "loss",
+        "why": "practice: CBB road dog +1.5, model-wrong-on-team."
+      }
+    ],
+    "situation": {
+      "band": "0-3",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "away"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-12-01T18:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Start: CBB underdogs 49.7% (n=8,068); r17 blend 49.6%. Information: early-season record vs reputation (r5): Purdue 4-4 with losses to DePaul and Oklahoma, Iowa 5-2 shooting 55% FG / 40% 3P with a road win at Xavier; our ratings model has Iowa by 6.4, a 7.9-pt gap from the posted line (model unproven: 12-16 at 3+ edges, 1-3 at 7+, so it is a second opinion only). Similar road-dog spots 0-3 in practice (all model-wrong). Smallest edge of the three: bet small or skip.",
+    "worstNumber": "+1 (-110) or Iowa ML +100; pass at pick-em",
+    "id": "2026-12-01-iowa-purdue"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.558,
+    "checkAt": "",
+    "closeLine": 3.5,
+    "clv": 0,
+    "condition": "",
+    "date": "2026-12-01",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.54,
+    "factors": [
+      "underdog",
+      "early-season-prior"
+    ],
+    "final": "Troy 76, Furman 70",
+    "game": "Furman at Troy",
+    "league": "NCAA basketball",
+    "line": 3.5,
+    "lineAtCheck": null,
+    "lineAtCheckTime": null,
+    "linePick": 3.5,
+    "linePickTime": "2026-12-01T11:20[America/Chicago]",
+    "lossReason": "",
+    "margin": 9.5,
+    "modelEdge": -2.6,
+    "modelFairSpread": 6.1,
+    "number1": false,
+    "odds": -110,
+    "openLine": null,
+    "pick": "Troy +3.5",
+    "postmortem": {
+      "category": "good read",
+      "factorCheck": [
+        {
+          "factor": "underdog",
+          "held": true,
+          "note": "Nov-Dec home dog won outright."
+        },
+        {
+          "factor": "early-season-prior",
+          "held": true,
+          "note": "Our model leaned Furman by 2.6 and was wrong this time."
+        }
+      ],
+      "lesson": "Small model disagreement (under 4) did not sink a home dog; keep the 4+ cutoff in the watching lesson.",
+      "whatHappened": "Troy beat Furman 76-70 outright; covered +3.5 by 9.5. ESPN/DraftKings close +3.5 (open +3.5), CLV 0."
+    },
+    "priorRate": 0.57,
+    "result": "win",
+    "sheetRow": 46,
+    "side": "Troy",
+    "similar": [
+      {
+        "id": "2026-11-28-harvard-fordham",
+        "result": "win",
+        "why": "real: Nov-Dec CBB home dog +3.5, lucky cover by 0.5."
+      },
+      {
+        "id": "2026-11-28-usi-ballst",
+        "result": "win",
+        "why": "real: CBB home dog +3.5, covered by 1.5."
+      },
+      {
+        "id": "2026-11-28-eku-tntech",
+        "result": "loss",
+        "why": "real: CBB home dog +4.5 after line moved against, lost by 25."
+      },
+      {
+        "id": "2026-11-30-sdakota-montanast",
+        "result": "loss",
+        "why": "real: CBB home dog +4.5 with our model 4.3 against, model-wrong-on-team."
+      }
+    ],
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-12-01T18:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Nov-Dec CBB home underdog (57% historically, r15); blend 55.8%. Dimers has Troy covering 58.4% (+6% edge at Caesars -110). Our ratings model leans Furman by 2.6, so shaded to 54%. Best number: +3.",
+    "worstNumber": "+3 (-110)",
+    "id": "2026-12-01-troy-furman"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.569,
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-12-02",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.555,
+    "factors": [
+      "underdog",
+      "early-season-prior"
+    ],
+    "final": "",
+    "game": "Campbell at Longwood",
+    "league": "NCAA basketball",
+    "line": 1.5,
+    "linePick": 1.5,
+    "linePickTime": "2026-12-02T11:00[America/Chicago]",
+    "lossReason": "",
+    "margin": null,
+    "modelEdge": 1.7,
+    "modelFairSpread": -0.2,
+    "number1": false,
+    "odds": -110,
+    "openLine": 1.5,
+    "pick": "Longwood +1.5",
+    "postmortem": null,
+    "priorRate": 0.57,
+    "result": "pending",
+    "sheetRow": 49,
+    "side": "Longwood",
+    "similar": [
+      {
+        "id": "2026-11-28-niagara-lemoyne",
+        "result": "loss",
+        "why": "real: CBB home dog +1.5, model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-29-p-vermont-hofstra",
+        "result": "win",
+        "why": "practice: CBB home dog +1.5 with model agreeing 0.9, won by 18."
+      },
+      {
+        "id": "2026-11-29-p-utahstate-newmexico",
+        "result": "win",
+        "why": "practice: CBB home dog +1.5, won outright."
+      },
+      {
+        "id": "2026-11-29-p-davidson-floridaatl",
+        "result": "loss",
+        "why": "practice: CBB home dog +1.5, model 4.5 against, model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-29-p-fgcu-neworleans",
+        "result": "loss",
+        "why": "practice: CBB home dog +2.5, model 3.8 against, model-wrong-on-team."
+      }
+    ],
+    "situation": {
+      "band": "0-3",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-12-02T18:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Top 3. Nov-Dec CBB home underdog (57% prior, blend 56.9%); our model has the game a pick'em (agrees by 1.7); line unchanged at +1.5 since open. Best number: +1 (-110); Longwood ML about -105 is near the same price.",
+    "id": "2026-12-02-longwood-campbell"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.569,
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-12-02",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.55,
+    "factors": [
+      "underdog",
+      "early-season-prior",
+      "own-model",
+      "line-move"
+    ],
+    "final": "",
+    "game": "UNC Wilmington at Marshall",
+    "league": "NCAA basketball",
+    "line": 3.5,
+    "linePick": 3.5,
+    "linePickTime": "2026-12-02T11:00[America/Chicago]",
+    "lossReason": "",
+    "margin": null,
+    "modelEdge": 9.3,
+    "modelFairSpread": -5.8,
+    "number1": false,
+    "odds": -110,
+    "openLine": 2.5,
+    "pick": "Marshall +3.5",
+    "postmortem": null,
+    "priorRate": 0.57,
+    "result": "pending",
+    "sheetRow": 50,
+    "side": "Marshall",
+    "similar": [
+      {
+        "id": "2026-12-01-acu-pepperdine",
+        "result": "win",
+        "why": "real: CBB Nov-Dec home dog +4.5, won by 9 (model 1.2 against)."
+      },
+      {
+        "id": "2026-12-01-troy-furman",
+        "result": "win",
+        "why": "real: CBB Nov-Dec home dog +3.5, won by 6 (model 2.6 against)."
+      },
+      {
+        "id": "2026-11-30-sdakota-montanast",
+        "result": "loss",
+        "why": "real: CBB home dog +4.5, model-wrong-on-team (model 4.3 against)."
+      },
+      {
+        "id": "2026-11-28-eku-tntech",
+        "result": "loss",
+        "why": "real: CBB home dog +4.5 after a line move against, opponent-hot-shooting."
+      },
+      {
+        "id": "2026-11-28-harvard-fordham",
+        "result": "win",
+        "why": "real: CBB home dog +3.5, covered by 0.5."
+      },
+      {
+        "id": "2026-11-28-usi-ballst",
+        "result": "win",
+        "why": "real: CBB home dog +3.5, covered by 1.5."
+      }
+    ],
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-12-02T18:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Nov-Dec CBB home underdog (blend 56.9%); our ratings model makes Marshall a 5.8-pt favorite (agrees by 9.3, model unproven: 2-3 at 7+). Lowered 1.5 pts because the line moved against Marshall (+2.5 to +3.5; line-move tag 0-4 so far). Best number: +3 (-110) or ML +145.",
+    "id": "2026-12-02-marshall-uncw"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.569,
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-12-02",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.555,
+    "factors": [
+      "underdog",
+      "early-season-prior"
+    ],
+    "final": "",
+    "game": "Navy at NJIT",
+    "league": "NCAA basketball",
+    "line": 1.5,
+    "linePick": 1.5,
+    "linePickTime": "2026-12-02T11:00[America/Chicago]",
+    "lossReason": "",
+    "margin": null,
+    "modelEdge": 2.4,
+    "modelFairSpread": -0.9,
+    "number1": false,
+    "odds": -110,
+    "openLine": 1.5,
+    "pick": "NJIT +1.5",
+    "postmortem": null,
+    "priorRate": 0.57,
+    "result": "pending",
+    "sheetRow": 48,
+    "side": "NJIT",
+    "similar": [
+      {
+        "id": "2026-11-28-niagara-lemoyne",
+        "result": "loss",
+        "why": "real: CBB home dog +1.5, model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-29-p-vermont-hofstra",
+        "result": "win",
+        "why": "practice: CBB home dog +1.5 with model agreeing 0.9, won by 18."
+      },
+      {
+        "id": "2026-11-29-p-utahstate-newmexico",
+        "result": "win",
+        "why": "practice: CBB home dog +1.5, won outright."
+      },
+      {
+        "id": "2026-11-29-p-davidson-floridaatl",
+        "result": "loss",
+        "why": "practice: CBB home dog +1.5, model 4.5 against, model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-29-p-fgcu-neworleans",
+        "result": "loss",
+        "why": "practice: CBB home dog +2.5, model 3.8 against, model-wrong-on-team."
+      }
+    ],
+    "situation": {
+      "band": "0-3",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-12-02T18:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "Top 3. Nov-Dec CBB home underdog (57% prior, blend 56.9%); our model has NJIT by 0.9 (agrees by 2.4, under the 3-pt own-model bar); line steady at +1.5 since open, total down 2. Small-spread home dogs lost when the model disagreed by 4+; here it agrees. Best number: +1 (-110) or NJIT ML +110.",
+    "id": "2026-12-02-njit-navy"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.569,
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-12-02",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.55,
+    "factors": [
+      "underdog",
+      "early-season-prior"
+    ],
+    "final": "",
+    "game": "Winthrop at South Carolina State",
+    "league": "NCAA basketball",
+    "line": 1.5,
+    "linePick": 1.5,
+    "linePickTime": "2026-12-02T11:00[America/Chicago]",
+    "lossReason": "",
+    "margin": null,
+    "modelEdge": 1,
+    "modelFairSpread": 0.5,
+    "number1": false,
+    "odds": -110,
+    "openLine": 2.5,
+    "pick": "South Carolina State +1.5",
+    "postmortem": null,
+    "priorRate": 0.57,
+    "result": "pending",
+    "sheetRow": 51,
+    "side": "South Carolina State",
+    "similar": [
+      {
+        "id": "2026-11-28-niagara-lemoyne",
+        "result": "loss",
+        "why": "real: CBB home dog +1.5, model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-29-p-vermont-hofstra",
+        "result": "win",
+        "why": "practice: CBB home dog +1.5 with model agreeing 0.9, won by 18."
+      },
+      {
+        "id": "2026-11-29-p-utahstate-newmexico",
+        "result": "win",
+        "why": "practice: CBB home dog +1.5, won outright."
+      },
+      {
+        "id": "2026-11-29-p-davidson-floridaatl",
+        "result": "loss",
+        "why": "practice: CBB home dog +1.5, model 4.5 against, model-wrong-on-team."
+      },
+      {
+        "id": "2026-11-29-p-fgcu-neworleans",
+        "result": "loss",
+        "why": "practice: CBB home dog +2.5, model 3.8 against, model-wrong-on-team."
+      }
+    ],
+    "situation": {
+      "band": "0-3",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-12-02T18:00[America/Chicago]",
+    "top3": false,
+    "waitingOn": "",
+    "why": "Nov-Dec CBB home underdog (blend 56.9%); our model is near the line (agrees by 1.0). The market already moved our way (+2.5 to +1.5), so some value is gone: lowest-ranked pick. Best number: +1 (-110).",
+    "id": "2026-12-02-scst-winthrop"
+  },
+  {
+    "betType": "spread",
+    "blendedRate": 0.569,
+    "checkAt": "",
+    "closeLine": null,
+    "clv": null,
+    "condition": "",
+    "date": "2026-12-02",
+    "decision": "",
+    "decisionNote": "",
+    "estCover": 0.56,
+    "factors": [
+      "underdog",
+      "early-season-prior",
+      "own-model"
+    ],
+    "final": "",
+    "game": "Harvard at New Hampshire",
+    "league": "NCAA basketball",
+    "line": 4.5,
+    "linePick": 4.5,
+    "linePickTime": "2026-12-02T11:00[America/Chicago]",
+    "lossReason": "",
+    "margin": null,
+    "modelEdge": 5.5,
+    "modelFairSpread": -1,
+    "number1": true,
+    "odds": -110,
+    "openLine": 4.5,
+    "pick": "New Hampshire +4.5",
+    "postmortem": null,
+    "priorRate": 0.57,
+    "result": "pending",
+    "sheetRow": 47,
+    "side": "New Hampshire",
+    "similar": [
+      {
+        "id": "2026-12-01-acu-pepperdine",
+        "result": "win",
+        "why": "real: CBB Nov-Dec home dog +4.5, won by 9 (model 1.2 against)."
+      },
+      {
+        "id": "2026-12-01-troy-furman",
+        "result": "win",
+        "why": "real: CBB Nov-Dec home dog +3.5, won by 6 (model 2.6 against)."
+      },
+      {
+        "id": "2026-11-30-sdakota-montanast",
+        "result": "loss",
+        "why": "real: CBB home dog +4.5, model-wrong-on-team (model 4.3 against)."
+      },
+      {
+        "id": "2026-11-28-eku-tntech",
+        "result": "loss",
+        "why": "real: CBB home dog +4.5 after a line move against, opponent-hot-shooting."
+      },
+      {
+        "id": "2026-11-28-harvard-fordham",
+        "result": "win",
+        "why": "real: CBB home dog +3.5, covered by 0.5."
+      },
+      {
+        "id": "2026-11-28-usi-ballst",
+        "result": "win",
+        "why": "real: CBB home dog +3.5, covered by 1.5."
+      }
+    ],
+    "situation": {
+      "band": "3.5-7",
+      "role": "underdog",
+      "timing": "early-season",
+      "venue": "home"
+    },
+    "sport": "cbb",
+    "src": "picks",
+    "start": "2026-12-02T17:00[America/Chicago]",
+    "top3": true,
+    "waitingOn": "",
+    "why": "#1 PICK. Nov-Dec CBB home underdog: 57% historically (n=472, held in both test seasons, r15); r17 blend with our 5.5-5 weighted record = 56.9%. Our ratings model makes UNH a 1-pt favorite (agrees by 5.5; the one disagreement that sank South Dakota was the other way). UNH holds opponents to 25% from three; Harvard is 1-6 ATS. Against: BetMGM's model leans Harvard 57.6%, so shaded to 56%. Line held at +4.5 since open (BetMGM showed +5.5: shop it). Best number still worth taking: +4 (-110).",
+    "id": "2026-12-02-unh-harvard"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "method": "Walk-forward: each game predicted only from games before its date; settings chosen on 2022-23 by accuracy (not profit) and then run once on 2023-24. Lines from zachmayer/point_spreads (Covers; may not be exact closes).",
+  "testSeason2023_24": {
+    "edge3": {
+      "bets": 1152,
+      "l": 553,
+      "pct": 0.52,
+      "roi": -0.007,
+      "w": 599
+    },
+    "edge5": {
+      "bets": 530,
+      "l": 257,
+      "pct": 0.515,
+      "roi": -0.017,
+      "w": 273
+    },
+    "edge7": {
+      "bets": 265,
+      "l": 131,
+      "pct": 0.506,
+      "roi": -0.035,
+      "w": 134
+    },
+    "maeLine": 8.72,
+    "maeModel": 9.24,
+    "totalEdge8": {
+      "bets": 453,
+      "l": 214,
+      "pct": 0.528,
+      "roi": 0.007,
+      "w": 239
+    }
+  },
+  "tuneSeason2022_23": {
+    "edge3": {
+      "bets": 1701,
+      "l": 847,
+      "pct": 0.502,
+      "roi": -0.042,
+      "w": 854
+    },
+    "edge5": {
+      "bets": 817,
+      "l": 411,
+      "pct": 0.497,
+      "roi": -0.051,
+      "w": 406
+    },
+    "edge7": {
+      "bets": 454,
+      "l": 226,
+      "pct": 0.502,
+      "roi": -0.041,
+      "w": 228
+    },
+    "maeLine": 8.84,
+    "maeModel": 9.44,
+    "totalEdge8": {
+      "bets": 703,
+      "l": 350,
+      "pct": 0.502,
+      "roi": -0.041,
+      "w": 353
+    }
+  },
+  "verdict": "The betting line is more accurate than the model (about 9.3 vs 8.8 points average miss). Big disagreements cover about 50-52%, no better than break-even. An earlier version showed 54% on 7+ point disagreements, but that came from distorted ratings (games vs non-D1 teams) and disappeared once fixed. Use the model's fair line as one input and track it live; promote it only if its practice record beats the closing line over 200+ picks."
+}

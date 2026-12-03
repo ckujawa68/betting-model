@@ -1,0 +1,50 @@
+[
+  {
+    "change": "Model created from the research done with the owner on 2026-11-24.",
+    "date": "2026-11-24",
+    "version": 1,
+    "why": "Starting point."
+  },
+  {
+    "change": "Daily format set by the owner: 2 picks each for college basketball, NHL, NBA, soccer and college football (in season), plus a combined top 3. Added rules r9 (NHL), r10 (soccer) and r11 (picking the top 3).",
+    "date": "2026-11-24",
+    "version": 2,
+    "why": "Owner request."
+  },
+  {
+    "change": "NFL added back to the daily format (2 picks on NFL game days). Added rule r12 (NFL).",
+    "date": "2026-11-24",
+    "version": 3,
+    "why": "Owner request."
+  },
+  {
+    "change": "Added a daily #1 pick (rule r13), flagged number1 on the bet and tracked separately in the sheet.",
+    "date": "2026-11-25",
+    "version": 4,
+    "why": "Owner request."
+  },
+  {
+    "change": "Added historical priors (backtest of NFL, CFB, NBA, NHL, soccer, CBB against closing lines). Rewrote r9 (NHL goalie edge), extended r10 (soccer draw rate and Under 3.5 table) and r12 (NFL wind and key numbers); added r14 (start from priors), r15 (CBB Nov-Dec underdogs), r16 (NBA situations priced).",
+    "date": "2026-11-28",
+    "version": 5,
+    "why": "Owner asked to fine-tune the model with historical lines; thousands of games per sport replace 3-14 pick samples."
+  },
+  {
+    "change": "Season-split holdout of the backtest: removed the NFL wind Under edge from r12 and the CBB neutral-underdog bump from r15; added r17 (blend priors with our own record: K = 200 pseudo-games, real pick 1, practice 0.5; our picks from Nov 28 on are the out-of-sample test).",
+    "date": "2026-11-28",
+    "version": 6,
+    "why": "Owner asked whether training and test data were kept separate and how our record is weighted against history."
+  },
+  {
+    "change": "r17 weighting set to K = 500 with equal season weights, chosen by a walk-forward test of 27 weighting options on 45,000 games.",
+    "date": "2026-11-28",
+    "version": 7,
+    "why": "Owner asked to test different weighting scales and keep the best one."
+  },
+  {
+    "change": "Owner format change: exactly 5 real picks a day across all sports (no per-sport quota), no pass/nobet or conditional (WAITING) picks, no game-time or hourly line checks (checker task turned off); top 3 and #1 pick kept.",
+    "date": "2026-12-01",
+    "version": 8,
+    "why": "Owner request 2026-12-01."
+  }
+]

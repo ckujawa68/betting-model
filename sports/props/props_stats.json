@@ -1,0 +1,868 @@
+{
+  "about": "Running props tracker totals (learning only). favored = shorter-priced side; favImp = sum of its no-vig implied probability (compare favW/favN to favImp/favN). move = open-to-current line change, follow = bet the direction the line moved.",
+  "lastRun": "2026-12-02",
+  "lastRunNote": "No new grades or logs on Dec 2. Knicks-Bulls (Dec 1, 65 pairs) left ungraded: ESPN summary still showed the game unplayed and props store athlete ids only, while the available box score has names only. Today's props were not logged (time spent on picks; grading pipeline needs an id-to-name map first). Totals unchanged: 195 graded NBA props from one night.",
+  "leans": {
+    "graded": 0,
+    "record": "0-0",
+    "units": 0
+  },
+  "nba": {
+    "byStat": {
+      "assists": {
+        "favImp": 20.055,
+        "favN": 36,
+        "favW": 20,
+        "graded": 36,
+        "logged": 36,
+        "moveN": 3,
+        "moveW": 1,
+        "over": 24,
+        "push": 0,
+        "under": 12,
+        "void": 0
+      },
+      "points": {
+        "favImp": 19.664,
+        "favN": 38,
+        "favW": 14,
+        "graded": 40,
+        "logged": 40,
+        "moveN": 14,
+        "moveW": 7,
+        "over": 22,
+        "push": 0,
+        "under": 18,
+        "void": 0
+      },
+      "points+assists": {
+        "favImp": 18.002,
+        "favN": 35,
+        "favW": 19,
+        "graded": 35,
+        "logged": 35,
+        "moveN": 6,
+        "moveW": 3,
+        "over": 18,
+        "push": 0,
+        "under": 17,
+        "void": 0
+      },
+      "points+rebounds": {
+        "favImp": 4.09,
+        "favN": 8,
+        "favW": 6,
+        "graded": 8,
+        "logged": 8,
+        "moveN": 1,
+        "moveW": 0,
+        "over": 2,
+        "push": 0,
+        "under": 6,
+        "void": 0
+      },
+      "rebounds": {
+        "favImp": 20.617,
+        "favN": 38,
+        "favW": 18,
+        "graded": 38,
+        "logged": 38,
+        "moveN": 5,
+        "moveW": 2,
+        "over": 16,
+        "push": 0,
+        "under": 22,
+        "void": 0
+      },
+      "threes": {
+        "favImp": 22.003,
+        "favN": 38,
+        "favW": 26,
+        "graded": 38,
+        "logged": 38,
+        "moveN": 6,
+        "moveW": 2,
+        "over": 19,
+        "push": 0,
+        "under": 19,
+        "void": 0
+      }
+    },
+    "gamesGraded": 3,
+    "nightsGraded": [
+      "2026-11-29"
+    ],
+    "total": {
+      "favImp": 104.431,
+      "favN": 193,
+      "favW": 103,
+      "graded": 195,
+      "logged": 195,
+      "moveN": 35,
+      "moveW": 15,
+      "over": 101,
+      "push": 0,
+      "under": 94,
+      "void": 0
+    }
+  },
+  "nhl": {
+    "note": "No two-sided NHL player props seen in the DraftKings feed at fetch time (11-12 PM CT) on Nov 29 or Nov 30.",
+    "total": {
+      "graded": 0,
+      "logged": 0
+    }
+  },
+  "players": {
+    "3992": {
+      "assists": [
+        9
+      ],
+      "games": 1,
+      "name": "James Harden",
+      "points": [
+        20
+      ],
+      "points+assists": [
+        29
+      ],
+      "rebounds": [
+        4
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "4251": {
+      "assists": [
+        4
+      ],
+      "games": 1,
+      "name": "Paul George",
+      "points": [
+        12
+      ],
+      "points+assists": [
+        16
+      ],
+      "points+rebounds": [
+        15
+      ],
+      "rebounds": [
+        3
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "6475": {
+      "assists": [
+        1
+      ],
+      "games": 1,
+      "name": "Klay Thompson",
+      "points": [
+        17
+      ],
+      "points+assists": [
+        18
+      ],
+      "threes": [
+        3
+      ]
+    },
+    "3032977": {
+      "assists": [
+        4
+      ],
+      "games": 1,
+      "name": "Giannis Antetokounmpo",
+      "points": [
+        36
+      ],
+      "points+assists": [
+        40
+      ],
+      "rebounds": [
+        9
+      ],
+      "threes": [
+        0
+      ]
+    },
+    "3059319": {
+      "assists": [
+        2
+      ],
+      "games": 1,
+      "name": "Andrew Wiggins",
+      "points": [
+        9
+      ],
+      "points+assists": [
+        11
+      ],
+      "rebounds": [
+        2
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "3078576": {
+      "assists": [
+        5
+      ],
+      "games": 1,
+      "name": "Derrick White",
+      "points": [
+        14
+      ],
+      "points+assists": [
+        19
+      ],
+      "points+rebounds": [
+        19
+      ],
+      "rebounds": [
+        5
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "3907498": {
+      "games": 1,
+      "name": "Matisse Thybulle",
+      "points": [
+        3
+      ],
+      "points+assists": [
+        3
+      ],
+      "rebounds": [
+        2
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "3908809": {
+      "assists": [
+        9
+      ],
+      "games": 1,
+      "name": "Donovan Mitchell",
+      "points": [
+        27
+      ],
+      "points+assists": [
+        36
+      ],
+      "rebounds": [
+        4
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "3945274": {
+      "assists": [
+        6
+      ],
+      "games": 1,
+      "name": "Luka Doncic",
+      "points": [
+        38
+      ],
+      "points+assists": [
+        44
+      ],
+      "rebounds": [
+        7
+      ],
+      "threes": [
+        6
+      ]
+    },
+    "4065648": {
+      "assists": [
+        7
+      ],
+      "games": 1,
+      "name": "Jayson Tatum",
+      "points": [
+        23
+      ],
+      "points+assists": [
+        30
+      ],
+      "points+rebounds": [
+        30
+      ],
+      "rebounds": [
+        7
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "4065733": {
+      "assists": [
+        4
+      ],
+      "games": 1,
+      "name": "Ty Jerome",
+      "points": [
+        11
+      ],
+      "points+assists": [
+        15
+      ],
+      "rebounds": [
+        3
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "4065804": {
+      "games": 1,
+      "name": "Sam Hauser",
+      "points+rebounds": [
+        13
+      ],
+      "rebounds": [
+        5
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "4066259": {
+      "assists": [
+        3
+      ],
+      "games": 1,
+      "name": "De'Aaron Fox",
+      "points": [
+        2
+      ],
+      "points+assists": [
+        5
+      ],
+      "points+rebounds": [
+        2
+      ],
+      "rebounds": [
+        0
+      ],
+      "threes": [
+        0
+      ]
+    },
+    "4066261": {
+      "assists": [
+        3
+      ],
+      "games": 1,
+      "name": "Bam Adebayo",
+      "points": [
+        19
+      ],
+      "points+assists": [
+        22
+      ],
+      "rebounds": [
+        9
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "4066328": {
+      "assists": [
+        2
+      ],
+      "games": 1,
+      "name": "Jarrett Allen",
+      "points": [
+        21
+      ],
+      "points+assists": [
+        23
+      ],
+      "rebounds": [
+        11
+      ],
+      "threes": [
+        0
+      ]
+    },
+    "4066354": {
+      "assists": [
+        9
+      ],
+      "games": 1,
+      "name": "Payton Pritchard",
+      "points": [
+        9
+      ],
+      "points+assists": [
+        18
+      ],
+      "points+rebounds": [
+        11
+      ],
+      "rebounds": [
+        2
+      ],
+      "threes": [
+        3
+      ]
+    },
+    "4066457": {
+      "assists": [
+        6
+      ],
+      "games": 1,
+      "name": "Austin Reaves",
+      "points": [
+        27
+      ],
+      "points+assists": [
+        33
+      ],
+      "rebounds": [
+        8
+      ],
+      "threes": [
+        3
+      ]
+    },
+    "4066757": {
+      "assists": [
+        2
+      ],
+      "games": 1,
+      "name": "Sam Merrill",
+      "points": [
+        3
+      ],
+      "points+assists": [
+        5
+      ],
+      "rebounds": [
+        1
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "4278053": {
+      "assists": [
+        9
+      ],
+      "games": 1,
+      "name": "Davion Mitchell",
+      "points": [
+        14
+      ],
+      "points+assists": [
+        23
+      ],
+      "rebounds": [
+        1
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "4395630": {
+      "assists": [
+        3
+      ],
+      "games": 1,
+      "name": "Devin Vassell",
+      "points": [
+        8
+      ],
+      "points+assists": [
+        11
+      ],
+      "points+rebounds": [
+        10
+      ],
+      "rebounds": [
+        2
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "4395723": {
+      "games": 1,
+      "name": "Keldon Johnson",
+      "points": [
+        9
+      ],
+      "points+rebounds": [
+        11
+      ],
+      "rebounds": [
+        2
+      ]
+    },
+    "4397014": {
+      "assists": [
+        0
+      ],
+      "games": 1,
+      "name": "Quentin Grimes",
+      "points": [
+        7
+      ],
+      "points+assists": [
+        7
+      ],
+      "rebounds": [
+        1
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "4397424": {
+      "assists": [
+        0
+      ],
+      "games": 1,
+      "name": "Neemias Queta",
+      "points": [
+        12
+      ],
+      "points+assists": [
+        12
+      ],
+      "rebounds": [
+        6
+      ]
+    },
+    "4432810": {
+      "games": 1,
+      "name": "Isaiah Stewart",
+      "points": [
+        14
+      ],
+      "points+assists": [
+        14
+      ],
+      "rebounds": [
+        7
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "4433083": {
+      "assists": [
+        6
+      ],
+      "games": 1,
+      "name": "Cam Spencer",
+      "points": [
+        6
+      ],
+      "points+assists": [
+        12
+      ],
+      "rebounds": [
+        4
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "4433136": {
+      "assists": [
+        2
+      ],
+      "games": 1,
+      "name": "Walker Kessler",
+      "points": [
+        11
+      ],
+      "points+assists": [
+        13
+      ],
+      "rebounds": [
+        16
+      ]
+    },
+    "4433137": {
+      "assists": [
+        0
+      ],
+      "games": 1,
+      "name": "Ziaire Williams",
+      "points": [
+        5
+      ],
+      "points+assists": [
+        5
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "4576087": {
+      "assists": [
+        1
+      ],
+      "games": 1,
+      "name": "Peyton Watson",
+      "points": [
+        11
+      ],
+      "points+assists": [
+        12
+      ],
+      "rebounds": [
+        2
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "4592479": {
+      "assists": [
+        0
+      ],
+      "games": 1,
+      "name": "Julian Champagnie",
+      "points": [
+        14
+      ],
+      "rebounds": [
+        10
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "4592691": {
+      "assists": [
+        2
+      ],
+      "games": 1,
+      "name": "Jake LaRavia",
+      "points": [
+        5
+      ],
+      "points+assists": [
+        7
+      ],
+      "rebounds": [
+        6
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "4594326": {
+      "assists": [
+        3
+      ],
+      "games": 1,
+      "name": "Kris Murray",
+      "points": [
+        15
+      ],
+      "points+assists": [
+        18
+      ],
+      "rebounds": [
+        1
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "4601025": {
+      "assists": [
+        5
+      ],
+      "games": 1,
+      "name": "Pelle Larsson",
+      "points": [
+        12
+      ],
+      "points+assists": [
+        17
+      ],
+      "rebounds": [
+        4
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "4683747": {
+      "assists": [
+        3
+      ],
+      "games": 1,
+      "name": "Jaylon Tyson",
+      "points": [
+        4
+      ],
+      "rebounds": [
+        4
+      ],
+      "threes": [
+        0
+      ]
+    },
+    "4684806": {
+      "games": 1,
+      "name": "Taylor Hendricks",
+      "points": [
+        14
+      ],
+      "points+assists": [
+        14
+      ],
+      "rebounds": [
+        3
+      ],
+      "threes": [
+        3
+      ]
+    },
+    "4845367": {
+      "assists": [
+        9
+      ],
+      "games": 1,
+      "name": "Stephon Castle",
+      "points": [
+        17
+      ],
+      "points+assists": [
+        26
+      ],
+      "rebounds": [
+        4
+      ],
+      "threes": [
+        3
+      ]
+    },
+    "4903027": {
+      "assists": [
+        4
+      ],
+      "games": 1,
+      "name": "Cedric Coward",
+      "points": [
+        16
+      ],
+      "points+assists": [
+        20
+      ],
+      "rebounds": [
+        13
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "5037871": {
+      "assists": [
+        6
+      ],
+      "games": 1,
+      "name": "Dylan Harper",
+      "points": [
+        21
+      ],
+      "points+assists": [
+        27
+      ],
+      "rebounds": [
+        5
+      ],
+      "threes": [
+        3
+      ]
+    },
+    "5041951": {
+      "assists": [
+        2
+      ],
+      "games": 1,
+      "name": "Meleek Thomas",
+      "points": [
+        18
+      ],
+      "rebounds": [
+        1
+      ],
+      "threes": [
+        3
+      ]
+    },
+    "5104157": {
+      "assists": [
+        3
+      ],
+      "games": 1,
+      "name": "Victor Wembanyama",
+      "points": [
+        40
+      ],
+      "points+assists": [
+        43
+      ],
+      "rebounds": [
+        10
+      ],
+      "threes": [
+        1
+      ]
+    },
+    "5107157": {
+      "assists": [
+        3
+      ],
+      "games": 1,
+      "name": "Ryan Conwell",
+      "points": [
+        6
+      ],
+      "threes": [
+        2
+      ]
+    },
+    "5112087": {
+      "assists": [
+        1
+      ],
+      "games": 1,
+      "name": "Jaylen Wells",
+      "points": [
+        13
+      ],
+      "points+assists": [
+        14
+      ],
+      "rebounds": [
+        4
+      ],
+      "threes": [
+        3
+      ]
+    }
+  },
+  "updated": "2026-11-30"
+}

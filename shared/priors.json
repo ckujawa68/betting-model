@@ -1,0 +1,886 @@
+{
+  "about": "Historical base rates from a backtest run 2026-11-28 against closing (or near-closing) lines. rate = cover rate (spreads/totals, pushes excluded) or win rate (moneylines); roi per 1-unit bet at the listed odds (spreads at -110). A situation is only an edge if its ci95 lower bound is above break-even (52.4% at -110) or roi is clearly positive with a large n. Most situations are about 50%: the market already prices them.",
+  "cbb": [
+    {
+      "ci95": [
+        0.486,
+        0.508
+      ],
+      "n": 8068,
+      "rate": 0.497,
+      "roi": -0.051,
+      "situation": "all | underdog"
+    },
+    {
+      "ci95": [
+        0.525,
+        0.615
+      ],
+      "n": 472,
+      "rate": 0.57,
+      "roi": 0.088,
+      "situation": "Nov-Dec | venue | home | underdog"
+    },
+    {
+      "ci95": [
+        0.496,
+        0.575
+      ],
+      "n": 611,
+      "rate": 0.535,
+      "roi": 0.022,
+      "situation": "Nov-Dec | venue | neutral | underdog"
+    },
+    {
+      "ci95": [
+        0.484,
+        0.601
+      ],
+      "n": 282,
+      "rate": 0.543,
+      "roi": 0.036,
+      "situation": "Nov-Dec | neutral | 3.5-7 | underdog"
+    },
+    {
+      "ci95": [
+        0.385,
+        0.475
+      ],
+      "n": 472,
+      "rate": 0.43,
+      "roi": -0.179,
+      "situation": "Nov-Dec | venue | away | favorite"
+    },
+    {
+      "ci95": [
+        0.438,
+        0.502
+      ],
+      "n": 923,
+      "rate": 0.47,
+      "roi": -0.102,
+      "situation": "Nov-Dec | band | 3.5-7 | favorite"
+    },
+    {
+      "ci95": [
+        0.459,
+        0.504
+      ],
+      "n": 1908,
+      "rate": 0.482,
+      "roi": -0.08,
+      "situation": "all | band | 7.5-12 | underdog"
+    },
+    {
+      "ci95": [
+        0.483,
+        0.54
+      ],
+      "n": 1195,
+      "rate": 0.511,
+      "roi": -0.024,
+      "situation": "total | neutral | under"
+    }
+  ],
+  "cfb": [
+    {
+      "ci95": [
+        0.487,
+        0.514
+      ],
+      "n": 5320,
+      "rate": 0.5,
+      "roi": -0.044,
+      "situation": "all | underdog"
+    },
+    {
+      "ci95": [
+        0.485,
+        0.577
+      ],
+      "n": 465,
+      "rate": 0.531,
+      "roi": 0.013,
+      "situation": "Nov-Jan | band | 3.5-7 | underdog"
+    },
+    {
+      "ci95": [
+        0.475,
+        0.61
+      ],
+      "n": 215,
+      "rate": 0.542,
+      "roi": 0.035,
+      "situation": "Nov-Jan | venue | neutral | underdog"
+    },
+    {
+      "ci95": [
+        0.423,
+        0.515
+      ],
+      "n": 465,
+      "rate": 0.469,
+      "roi": -0.102,
+      "situation": "Nov-Jan | band | 3.5-7 | favorite"
+    },
+    {
+      "ci95": [
+        0.442,
+        0.696
+      ],
+      "n": 60,
+      "rate": 0.569,
+      "roi": 0.083,
+      "situation": "pace-total | Nov+ dog 7.5-12 total<=45 (Michigan/A&M spot)"
+    },
+    {
+      "ci95": [
+        0.433,
+        0.544
+      ],
+      "n": 318,
+      "rate": 0.489,
+      "roi": -0.065,
+      "situation": "pace-total | dog 7.5+ with total<=45"
+    },
+    {
+      "ci95": [
+        0.506,
+        0.553
+      ],
+      "n": 1746,
+      "rate": 0.529,
+      "roi": 0.01,
+      "situation": "total | under | high"
+    },
+    {
+      "ci95": [
+        0.471,
+        0.553
+      ],
+      "n": 589,
+      "rate": 0.512,
+      "roi": -0.022,
+      "situation": "total | total dropped 3+ from open | under"
+    }
+  ],
+  "holdout_check": {
+    "about": "2026-11-28 season-split test: each finding re-measured on seasons tested separately (and older seasons never used in the first pass). Held = same direction in every period.",
+    "dataChecks": "Spot checks: nflverse 2026 week 12 KC at BUF (BUF -3, 46.5) and DEN at PIT (DEN -4.5, 36.5) match the lines our own picks used, and the fda NFL file agrees (PIT +4.5, 36.5). CBB spread sign checked against known games (e.g. Houston -34.5 vs SMU at home). 1,128 of 9,197 CBB spread rows (12%) could not be matched to a score by team name and were dropped. Lines were not cross-checked game by game across sources; CBB lines are Covers lines that may not be exact closes; NBA 2007-2022 and NHL odds come from SportsbookReviewsOnline archives via a third-party project.",
+    "results": {
+      "NFL wind15+ under: 2015-2020 (older, never used)": {
+        "hi": 0.599,
+        "l": 62,
+        "lo": 0.425,
+        "n": 128,
+        "p": 1,
+        "pct": 0.512,
+        "roi": -0.023,
+        "w": 65
+      },
+      "NFL wind15+ under: 2021-2023": {
+        "hi": 0.822,
+        "l": 16,
+        "lo": 0.575,
+        "n": 54,
+        "p": 1,
+        "pct": 0.698,
+        "roi": 0.327,
+        "w": 37
+      },
+      "NFL wind15+ under: 2024-2026": {
+        "hi": 0.638,
+        "l": 18,
+        "lo": 0.303,
+        "n": 34,
+        "p": 0,
+        "pct": 0.471,
+        "roi": -0.102,
+        "w": 16
+      },
+      "NHL goalie +.025: seasons 2008-2015": {
+        "hi": 0.565,
+        "l": 429,
+        "lo": 0.5,
+        "n": 918,
+        "pct": 0.533,
+        "roi": -0.065,
+        "w": 489
+      },
+      "NHL goalie +.025: seasons 2016-2023": {
+        "hi": 0.596,
+        "l": 294,
+        "lo": 0.521,
+        "n": 666,
+        "pct": 0.559,
+        "roi": -0.038,
+        "w": 372
+      },
+      "Soccer 3-or-fewer goals table 2021-2023": {
+        "35-40%": [
+          0.828,
+          232
+        ],
+        "40-45%": [
+          0.784,
+          519
+        ],
+        "45-50%": [
+          0.765,
+          728
+        ],
+        "50-55%": [
+          0.687,
+          774
+        ],
+        "55-60%": [
+          0.645,
+          628
+        ],
+        "60-65%": [
+          0.593,
+          391
+        ],
+        "65-70%": [
+          0.512,
+          166
+        ],
+        "70-75%": [
+          0.45,
+          111
+        ]
+      },
+      "Soccer 3-or-fewer goals table 2024-2026": {
+        "30-35%": [
+          0.904,
+          94
+        ],
+        "35-40%": [
+          0.795,
+          220
+        ],
+        "40-45%": [
+          0.788,
+          482
+        ],
+        "45-50%": [
+          0.759,
+          557
+        ],
+        "50-55%": [
+          0.708,
+          712
+        ],
+        "55-60%": [
+          0.638,
+          563
+        ],
+        "60-65%": [
+          0.621,
+          438
+        ],
+        "65-70%": [
+          0.483,
+          238
+        ],
+        "70-75%": [
+          0.493,
+          138
+        ]
+      },
+      "Soccer table 2016-2020 (older, never used)": {
+        "35-40%": [
+          0.837,
+          123
+        ],
+        "40-45%": [
+          0.807,
+          218
+        ],
+        "45-50%": [
+          0.771,
+          266
+        ],
+        "50-55%": [
+          0.709,
+          282
+        ],
+        "55-60%": [
+          0.675,
+          280
+        ],
+        "60-65%": [
+          0.615,
+          221
+        ],
+        "65-70%": [
+          0.57,
+          135
+        ]
+      }
+    },
+    "verdicts": {
+      "CBB Nov-Dec home underdogs": "held: 54.8% (2022-23), 62.3% (2023-24)",
+      "CBB Nov-Dec neutral underdogs": "did not hold: 54.8% then 51.9%",
+      "CFB late-season 7.5-12 dog in low total": "unclear: 47.1%, 53.6%, 60.0% on about 30 games each",
+      "NFL wind 15+ Unders": "did not hold: 69.8% (2021-23), 47.1% (2024-26), 51.2% (2015-20)",
+      "NHL goalie save% edge is priced (negative ROI)": "held: ROI -6.5% (2008-15) and -3.8% (2016-23)",
+      "Soccer 3-or-fewer-goals table": "held: within about 2-3 points in 2016-20, 2021-23 and 2024-26"
+    }
+  },
+  "nba": [
+    {
+      "ci95": [
+        0.493,
+        0.507
+      ],
+      "n": 22555,
+      "rate": 0.5,
+      "roi": -0.045,
+      "situation": "all | favorite"
+    },
+    {
+      "ci95": [
+        0.486,
+        0.513
+      ],
+      "n": 5518,
+      "rate": 0.5,
+      "roi": -0.045,
+      "situation": "venue+band | home | 3.5-7 | favorite"
+    },
+    {
+      "ci95": [
+        0.481,
+        0.531
+      ],
+      "n": 1513,
+      "rate": 0.506,
+      "roi": -0.033,
+      "situation": "venue+band | away | 12+ | underdog"
+    },
+    {
+      "ci95": [
+        0.502,
+        0.551
+      ],
+      "n": 1591,
+      "rate": 0.527,
+      "roi": 0.006,
+      "situation": "venue+band | away | 7.5-12 | favorite"
+    },
+    {
+      "ci95": [
+        0.486,
+        0.511
+      ],
+      "n": 6408,
+      "rate": 0.499,
+      "roi": -0.047,
+      "situation": "rest | on back-to-back, opponent rested"
+    },
+    {
+      "ci95": [
+        0.501,
+        0.523
+      ],
+      "n": 8422,
+      "rate": 0.512,
+      "roi": -0.022,
+      "situation": "Oct-Dec | underdog"
+    },
+    {
+      "ci95": [
+        0.49,
+        0.531
+      ],
+      "n": 2316,
+      "rate": 0.51,
+      "roi": -0.026,
+      "situation": "total | under | high"
+    },
+    {
+      "ci95": [
+        0.464,
+        0.516
+      ],
+      "n": 1483,
+      "rate": 0.49,
+      "roi": -0.064,
+      "situation": "total | both teams on back-to-back | under"
+    }
+  ],
+  "nfl": [
+    {
+      "ci95": [
+        0.471,
+        0.522
+      ],
+      "n": 1527,
+      "rate": 0.496,
+      "roi": -0.051,
+      "situation": "all | favorite"
+    },
+    {
+      "ci95": [
+        0.474,
+        0.599
+      ],
+      "n": 250,
+      "rate": 0.537,
+      "roi": 0.024,
+      "situation": "band | 7.5-12 | underdog"
+    },
+    {
+      "ci95": [
+        0.449,
+        0.53
+      ],
+      "n": 592,
+      "rate": 0.49,
+      "roi": -0.064,
+      "situation": "band | 3.5-7 | favorite"
+    },
+    {
+      "ci95": [
+        0.463,
+        0.514
+      ],
+      "n": 1492,
+      "rate": 0.489,
+      "roi": -0.065,
+      "situation": "venue | home"
+    },
+    {
+      "ci95": [
+        0.477,
+        0.585
+      ],
+      "n": 332,
+      "rate": 0.531,
+      "roi": 0.013,
+      "situation": "rest | team with 3+ more rest days"
+    },
+    {
+      "ci95": [
+        0.331,
+        0.585
+      ],
+      "n": 63,
+      "rate": 0.458,
+      "roi": -0.118,
+      "situation": "pace-total | dog 7.5+ total<=41"
+    },
+    {
+      "ci95": [
+        0.507,
+        0.712
+      ],
+      "n": 88,
+      "rate": 0.609,
+      "roi": 0.161,
+      "situation": "total | under | wind15+"
+    },
+    {
+      "ci95": [
+        0.471,
+        0.562
+      ],
+      "n": 467,
+      "rate": 0.516,
+      "roi": -0.014,
+      "situation": "total | under | high"
+    },
+    {
+      "situation": "key numbers",
+      "value": {
+        "games": 1527,
+        "margin 10": 0.046,
+        "margin 3": 0.149,
+        "margin 4": 0.051,
+        "margin 6": 0.069,
+        "margin 7": 0.077
+      }
+    }
+  ],
+  "nhl": [
+    {
+      "ci95": [
+        0.519,
+        0.543
+      ],
+      "n": 6596,
+      "rate": 0.531,
+      "roi": -0.043,
+      "situation": "ml | home | fav -149 to -101"
+    },
+    {
+      "ci95": [
+        0.431,
+        0.455
+      ],
+      "n": 6862,
+      "rate": 0.443,
+      "roi": -0.023,
+      "situation": "ml | away | dog +100 to +149"
+    },
+    {
+      "ci95": [
+        0.554,
+        0.583
+      ],
+      "n": 4330,
+      "rate": 0.569,
+      "roi": -0.007,
+      "situation": "ml | rested vs back-to-back"
+    },
+    {
+      "ci95": [
+        0.525,
+        0.554
+      ],
+      "n": 4325,
+      "rate": 0.539,
+      "roi": -0.046,
+      "situation": "goalie-edge | our starter sv% +0.015 or more (season to date)"
+    },
+    {
+      "ci95": [
+        0.516,
+        0.563
+      ],
+      "n": 1718,
+      "rate": 0.54,
+      "roi": -0.057,
+      "situation": "goalie-edge | our starter sv% +0.025 or more (season to date)"
+    },
+    {
+      "ci95": [
+        0.441,
+        0.533
+      ],
+      "n": 458,
+      "rate": 0.487,
+      "roi": -0.038,
+      "situation": "goalie-edge | +.025 near pick-em (-120..+120)"
+    },
+    {
+      "ci95": [
+        0.494,
+        0.599
+      ],
+      "n": 346,
+      "rate": 0.546,
+      "roi": -0.076,
+      "situation": "goalie-edge | our starter sv% +0.040 or more (season to date)"
+    },
+    {
+      "ci95": [
+        0.517,
+        0.537
+      ],
+      "n": 9504,
+      "rate": 0.527,
+      "roi": 0.006,
+      "situation": "total | under | 5.5"
+    }
+  ],
+  "soccer": [
+    {
+      "ci95": [
+        0.518,
+        0.571
+      ],
+      "n": 1376,
+      "rate": 0.544,
+      "roi": -0.011,
+      "situation": "1x2 moneyline | home | fav -149 to -101"
+    },
+    {
+      "ci95": [
+        0.442,
+        0.5
+      ],
+      "n": 1148,
+      "rate": 0.471,
+      "roi": 0.057,
+      "situation": "1x2 moneyline | away | dog +100 to +149"
+    },
+    {
+      "ci95": [
+        0.7,
+        0.754
+      ],
+      "n": 1030,
+      "rate": 0.727,
+      "roi": -0.03,
+      "situation": "draw no bet | home | fav -149 to -101"
+    },
+    {
+      "situation": "draw rate for favorites -149 to -101",
+      "value": {
+        "away": 0.236,
+        "home": 0.251
+      }
+    },
+    {
+      "situation": "share of matches with 3 or fewer goals, by closing market over-2.5 probability",
+      "value": {
+        "30-35%": [
+          0.87,
+          215
+        ],
+        "35-40%": [
+          0.826,
+          576
+        ],
+        "40-45%": [
+          0.784,
+          1227
+        ],
+        "45-50%": [
+          0.759,
+          1578
+        ],
+        "50-55%": [
+          0.697,
+          1805
+        ],
+        "55-60%": [
+          0.634,
+          1488
+        ],
+        "60-65%": [
+          0.591,
+          1015
+        ],
+        "65-70%": [
+          0.5,
+          554
+        ],
+        "70-75%": [
+          0.467,
+          330
+        ]
+      }
+    },
+    {
+      "ci95": [
+        0.56,
+        0.615
+      ],
+      "n": 1227,
+      "rate": 0.588,
+      "roi": -0.007,
+      "situation": "under 2.5 (closing) | market over prob 40-45%"
+    }
+  ],
+  "sources": [
+    "nflverse/nfldata games.csv (NFL 2021-2026, closing spread/total, rest, wind)",
+    "matthewrichey3317/cfb-data (CFB 2021-2026, closing spread and total)",
+    "ethanbell528-cmd/fda-project-1 (NBA 2007-2026 lines; NHL moneyline/total 2007-08 to 2022-23 and goalie starts)",
+    "football-data.co.uk via huhao930422-debug/football-odds-mirror (top-5 European leagues 2021-22 to 2025-26, Pinnacle closing odds)",
+    "zachmayer/point_spreads (CBB spreads 2022-23 to 2023-24, Covers lines, may not be exact closes) joined to sportsdataverse/hoopR-mbb-data scores (8,069 games matched)"
+  ],
+  "weighting_test": {
+    "about": "2026-11-28 walk-forward test of r17 weighting options. For each test season, priors came only from earlier seasons; then each game's situation estimate was updated with that season's results so far, and a bet was placed when the estimate was 53.5%+ for either side. Brier = prediction error (0.25 = coin flip, lower is better).",
+    "results_threshold_53.5": {
+      "th=0.535 decay=0.4 K=0": {
+        "bets": 8498,
+        "l": 4239,
+        "roi": -0.056,
+        "units": -477.2,
+        "w": 4138
+      },
+      "th=0.535 decay=0.4 K=10": {
+        "bets": 7606,
+        "l": 3807,
+        "roi": -0.06,
+        "units": -453.40000000000003,
+        "w": 3689
+      },
+      "th=0.535 decay=0.4 K=100": {
+        "bets": 4292,
+        "l": 2103,
+        "roi": -0.041,
+        "units": -177.5,
+        "w": 2118
+      },
+      "th=0.535 decay=0.4 K=200": {
+        "bets": 3686,
+        "l": 1806,
+        "roi": -0.042,
+        "units": -154.3,
+        "w": 1817
+      },
+      "th=0.535 decay=0.4 K=2000": {
+        "bets": 3457,
+        "l": 1699,
+        "roi": -0.045,
+        "units": -155.29999999999998,
+        "w": 1698
+      },
+      "th=0.535 decay=0.4 K=25": {
+        "bets": 6382,
+        "l": 3203,
+        "roi": -0.062,
+        "units": -397.6,
+        "w": 3086
+      },
+      "th=0.535 decay=0.4 K=50": {
+        "bets": 5243,
+        "l": 2583,
+        "roi": -0.045,
+        "units": -235.70000000000002,
+        "w": 2582
+      },
+      "th=0.535 decay=0.4 K=500": {
+        "bets": 3457,
+        "l": 1699,
+        "roi": -0.045,
+        "units": -155.29999999999998,
+        "w": 1698
+      },
+      "th=0.535 decay=0.4 K=prior-only": {
+        "bets": 3512,
+        "l": 1694,
+        "roi": -0.028,
+        "units": -98.5,
+        "w": 1755
+      },
+      "th=0.535 decay=0.7 K=0": {
+        "bets": 8498,
+        "l": 4239,
+        "roi": -0.056,
+        "units": -477.2,
+        "w": 4138
+      },
+      "th=0.535 decay=0.7 K=10": {
+        "bets": 7540,
+        "l": 3775,
+        "roi": -0.06,
+        "units": -451.40000000000003,
+        "w": 3656
+      },
+      "th=0.535 decay=0.7 K=100": {
+        "bets": 3610,
+        "l": 1779,
+        "roi": -0.046,
+        "units": -164.5,
+        "w": 1776
+      },
+      "th=0.535 decay=0.7 K=200": {
+        "bets": 2912,
+        "l": 1431,
+        "roi": -0.043,
+        "units": -126.60000000000001,
+        "w": 1435
+      },
+      "th=0.535 decay=0.7 K=2000": {
+        "bets": 2402,
+        "l": 1190,
+        "roi": -0.053,
+        "units": -128.1,
+        "w": 1168
+      },
+      "th=0.535 decay=0.7 K=25": {
+        "bets": 6212,
+        "l": 3141,
+        "roi": -0.069,
+        "units": -431,
+        "w": 2981
+      },
+      "th=0.535 decay=0.7 K=50": {
+        "bets": 4808,
+        "l": 2386,
+        "roi": -0.052,
+        "units": -247.79999999999998,
+        "w": 2352
+      },
+      "th=0.535 decay=0.7 K=500": {
+        "bets": 2439,
+        "l": 1213,
+        "roi": -0.057,
+        "units": -138.4,
+        "w": 1182
+      },
+      "th=0.535 decay=0.7 K=prior-only": {
+        "bets": 2251,
+        "l": 1072,
+        "roi": -0.017,
+        "units": -38.300000000000004,
+        "w": 1137
+      },
+      "th=0.535 decay=1.0 K=0": {
+        "bets": 8498,
+        "l": 4239,
+        "roi": -0.056,
+        "units": -477.2,
+        "w": 4138
+      },
+      "th=0.535 decay=1.0 K=10": {
+        "bets": 7473,
+        "l": 3745,
+        "roi": -0.06,
+        "units": -451.3,
+        "w": 3623
+      },
+      "th=0.535 decay=1.0 K=100": {
+        "bets": 2963,
+        "l": 1470,
+        "roi": -0.052,
+        "units": -152.6,
+        "w": 1449
+      },
+      "th=0.535 decay=1.0 K=200": {
+        "bets": 2049,
+        "l": 1011,
+        "roi": -0.048,
+        "units": -98.30000000000001,
+        "w": 1004
+      },
+      "th=0.535 decay=1.0 K=2000": {
+        "bets": 1626,
+        "l": 792,
+        "roi": -0.038,
+        "units": -61.10000000000001,
+        "w": 804
+      },
+      "th=0.535 decay=1.0 K=25": {
+        "bets": 6013,
+        "l": 3023,
+        "roi": -0.063,
+        "units": -378.50000000000006,
+        "w": 2909
+      },
+      "th=0.535 decay=1.0 K=50": {
+        "bets": 4480,
+        "l": 2248,
+        "roi": -0.061,
+        "units": -274.3,
+        "w": 2171
+      },
+      "th=0.535 decay=1.0 K=500": {
+        "bets": 1672,
+        "l": 811,
+        "roi": -0.035,
+        "units": -58.2,
+        "w": 828
+      },
+      "th=0.535 decay=1.0 K=prior-only": {
+        "bets": 1688,
+        "l": 810,
+        "roi": -0.024,
+        "units": -40.800000000000004,
+        "w": 846
+      }
+    },
+    "test_seasons": {
+      "cbb": "2023-24",
+      "cfb": "2022-2026",
+      "nba": "2021-2025",
+      "nfl": "2022-2026"
+    },
+    "winner": "K = 500+ with equal season weights (decay 1.0); prior-only was close. Small K and recency decay lost the most."
+  }
+}

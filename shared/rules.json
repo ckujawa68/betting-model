@@ -1,0 +1,87 @@
+[
+  {
+    "id": "r1",
+    "since": "2026-11-24",
+    "text": "Team strength first: adjusted efficiency (KenPom/Torvik/Haslametrics for CBB, net rating for NBA, SP+/EPA for football). Bet only when my fair number differs from the posted line by a real margin."
+  },
+  {
+    "id": "r2",
+    "since": "2026-11-24",
+    "text": "Look for Four Factors (or football efficiency) mismatches that the ratings average away."
+  },
+  {
+    "id": "r3",
+    "since": "2026-11-24",
+    "text": "Venue: about 3 points home court in CBB varying by arena, less in NBA, none at neutral sites."
+  },
+  {
+    "id": "r4",
+    "since": "2026-11-24",
+    "text": "Injuries, rest, travel, altitude and letdown/lookahead spots adjust the number."
+  },
+  {
+    "id": "r5",
+    "since": "2026-11-24",
+    "text": "Early-season college ratings (Nov-Jan) are shaky; favor teams whose record overstates or understates their schedule-adjusted play."
+  },
+  {
+    "id": "r6",
+    "since": "2026-11-24",
+    "text": "Market: value is in the number before the move. Do not chase a line that has already moved through my number; shop lines."
+  },
+  {
+    "id": "r7",
+    "since": "2026-11-24",
+    "text": "Betting splits are a small tiebreaker only: CBB majority handle Nov-Jan ~47.7% ATS; NBA 70%+ bets on home side ~42.6%; NBA 59%+ handle on road ~52%; fading <=30% tickets helps mainly on road teams, heavily bet games and with line movement against the crowd (~55%)."
+  },
+  {
+    "id": "r8",
+    "since": "2026-11-24",
+    "text": "Break-even at -110 is 52.4%; a strong bet is about 54-57%. No parlays. Avoid huge spreads unless the case is strong."
+  },
+  {
+    "id": "r9",
+    "since": "2026-11-28",
+    "text": "NHL: confirm both starting goalies before betting (the biggest single line mover); use expected goals (xGF%), 5-on-5 play, special teams and goalie save quality above expected; back-to-backs and travel matter; bets are mostly moneyline (convert odds to win probability and compare with my own) or the total; take the puck line only with a clear reason. BACKTEST (2007-08 to 2022-23, 23,012 games with both goalies rated): a season save-% gap alone does not beat the closing line (gap of .025+ near pick'em won 48.7%, ROI -3.8%; .040+ won 54.6%, ROI -7.6%), and rested teams vs a back-to-back win 56.9% but at ROI -0.7%. So a goalie edge counts only when we are ahead of the news (pick made before confirmation and the line has not already moved at the check) AND another factor (xG, injuries) supports it; estCover starts at the market's no-vig probability, not above it."
+  },
+  {
+    "id": "r10",
+    "since": "2026-11-28",
+    "text": "Soccer: stick to leagues with deep markets (Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Champions League/Europa, MLS in season); use expected goals for and against, confirmed lineups and rotation from fixture congestion, motivation (title, relegation, cup priority); remember the three-way result includes the draw, so prefer Asian handicap, draw-no-bet or totals when a team is likely but a draw is live; lines are tight, so demand a clear gap. BACKTEST (top-5 leagues 2021-2026, Pinnacle closes): home favorites -101 to -149 draw 25% of the time (DNB is the safer way to bet them); share of matches with 3 or fewer goals by the market's closing Over-2.5 probability: 40-45% -> 78%, 45-50% -> 76%, 50-55% -> 70%, 55-60% -> 63%, 60-65% -> 59%. Use this table to price Under 3.5 bets."
+  },
+  {
+    "id": "r11",
+    "since": "2026-11-24",
+    "text": "Combined top 3: rank all of the day's picks by estimated edge (estCover or win probability minus the break-even implied by the odds), then by how many independent factors agree and how stable the information is (confirmed lineups and goalies beat probable ones). Do not put more than two picks from one sport in the top 3 unless the edge is clearly larger."
+  },
+  {
+    "id": "r12",
+    "since": "2026-11-28",
+    "text": "NFL: the sharpest US market, so demand a clear gap. Respect key numbers (3 and 7 most, then 10, 6, 4, 14): a half point across 3 or 7 is worth far more than elsewhere, so note the best number and the worst one still worth betting. Use EPA per play and success rate (offense and defense, adjusted for opponents), quarterback status and offensive-line and secondary injuries, rest and travel (short weeks, Thursday games, coming off a bye, west-to-east early kickoffs), and wind and weather for totals. Division rematches and late-season motivation (resting starters) matter. Bet early in the week when my number differs from the opener, or wait for injury news when it decides the game. BACKTEST (2021-2026): final margins land on 3 in 14.9% of games and on 7 in 7.7% (10: 4.6%, 6: 6.9%, 4: 5.1%). Situational spots (favorite/underdog, spread band, home) are all 49-51%. Wind 15+ mph Unders looked strong in 2021-23 (37-16) but failed the season split (16-18 in 2024-26, 65-62 in 2015-20), so wind is not an edge on its own; just never bet an Over against the market's weather cut without a second reason."
+  },
+  {
+    "id": "r13",
+    "since": "2026-11-25",
+    "text": "Daily #1 pick: the single best bet of the day, chosen from the top 3. Pick the largest edge (estCover or win probability minus break-even) among picks that are NOT waiting on news; only use a waiting pick if its edge is clearly bigger, and then say so. Its record is kept separately."
+  },
+  {
+    "id": "r14",
+    "since": "2026-11-28",
+    "text": "Start every estCover from betmodel.priors for the matching situation (the historical rate against the closing line), not from a guess. Almost every situation is about 50%, so a pick needs information beyond the situation (injury or lineup news the line has not caught, a ratings gap, a goalie or QB change) to have an edge; the situational part is worth only what its prior says."
+  },
+  {
+    "id": "r15",
+    "since": "2026-11-28",
+    "text": "College basketball, November-December: home underdogs covered 54.8% in 2022-23 and 62.3% in 2023-24 (269-203 overall, ROI +8.8%), and road favorites covered only 43%; this held in both seasons tested separately. Add up to +2 points estCover for a Nov-Dec home underdog, and demand a clearly bigger edge before laying points with a road favorite in Nov-Dec. Neutral-site underdogs (54.8% then 51.9%) did not hold in both seasons: no bump. Only two seasons from one line source: re-check when more seasons are added."
+  },
+  {
+    "id": "r16",
+    "since": "2026-11-28",
+    "text": "NBA situational spots are fully priced: favorite/underdog, every spread band, home/away and back-to-backs all covered 49-51% over about 22,000 team-games (2007-2026). An NBA pick needs news or a ratings gap the line has not absorbed; never count rest or venue alone as an edge."
+  },
+  {
+    "id": "r17",
+    "since": "2026-11-28",
+    "text": "WEIGHTING history against our own record. For a pick's situation (same sport, bet type, role, plus band or venue as in priors), blend the historical rate with our own graded results: blended rate = (priorRate x K + ourWins) / (K + ourGraded), with K = 500 pseudo-games (or the prior's n if smaller), all past seasons weighted equally (no decay), each real pick counting 1 and each practice pick 0.5, pushes left out. Use the blended rate as the situational starting point for estCover, then add the pick's own information edge. Chosen by a walk-forward test on 45,000 games (NFL, CFB, NBA 2021-2026, CBB 2023-24): trusting recent results heavily (K = 0-50) lost 5-7% per bet on thousands of bets and predicted worst; K = 500 or more and equal season weights predicted best and lost least (about -2 to -4%); weighting recent seasons more (decay 0.7 or 0.4) made it worse. No scheme made money from situations alone, which confirms r14: the edge must come from information beyond the situation. Our graded picks from 2026-11-28 on are the out-of-sample test: in Step 1, compare each prior's rate with our results in that situation, and if they disagree by more than the prior's ci95 over 50+ of our picks, flag it in the brief and review the prior. The 0.5 weight for practice picks is untested; revisit it once 200+ practice picks are graded by comparing how well real and practice records predict later results."
+  }
+]

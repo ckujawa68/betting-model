@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pattern Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one big field of dots (every game), a guided tour that filters it step by step,
+   then free filters, a season check, and tonight's picks placed among their neighbors. */
+:root {
+  --bg: #eef2f5; --surface: #ffffff; --ink: #15212c; --muted: #586877; --line: #d3dbe2;
+  --accent: #d4581a; --accent-soft: #fbe7da; --dot-off: #9aa8b5;
+  --win: #1d8048; --win-soft: #def2e6; --loss: #bf3a31; --loss-soft: #f8e1df;
+  --pending: #8a6a12; --pending-soft: #f6eccd; --cool: #2f6fb0;
+  --font-display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e151c; --surface: #16202a; --ink: #e5ecf2; --muted: #93a3b2; --line: #283543;
+    --accent: #ff8b4f; --accent-soft: #3b2417; --dot-off: #4d5d6c;
+    --win: #45c27b; --win-soft: #15301f; --loss: #f0736b; --loss-soft: #3a1c1a;
+    --pending: #e0bb52; --pending-soft: #33290f; --cool: #6aa7e8;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e151c; --surface: #16202a; --ink: #e5ecf2; --muted: #93a3b2; --line: #283543;
+  --accent: #ff8b4f; --accent-soft: #3b2417; --dot-off: #4d5d6c;
+  --win: #45c27b; --win-soft: #15301f; --loss: #f0736b; --loss-soft: #3a1c1a;
+  --pending: #e0bb52; --pending-soft: #33290f; --cool: #6aa7e8;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--font-body); -webkit-font-smoothing: antialiased; }
+[hidden] { display: none !important; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 56px; display: grid; gap: 36px; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.05; margin: 0; text-wrap: balance; letter-spacing: .01em; }
+h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); text-transform: uppercase; }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.1rem); text-transform: uppercase; }
+h3 { font-size: 1.3rem; }
+p { margin: 0; max-width: 68ch; }
+a { color: var(--accent); }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.eyebrow { font: 500 .74rem/1 var(--font-data); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
+.muted { color: var(--muted); }
+section { display: grid; gap: 16px; min-width: 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: grid; gap: 14px; min-width: 0; }
+.back { font: 500 .85rem var(--font-data); text-decoration: none; }
+
+/* Tour */
+.tour { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; }
+.tour button { scroll-snap-align: start; flex: 0 0 auto; display: grid; gap: 3px; text-align: left; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; cursor: pointer; min-width: 150px; }
+.tour button .k { font: 600 .7rem/1 var(--font-data); color: var(--accent); letter-spacing: .08em; }
+.tour button .l { font: 600 1.05rem/1.1 var(--font-display); text-transform: uppercase; }
+.tour button[aria-pressed="true"] { border: 2px solid var(--accent); padding: 9px 11px; background: var(--accent-soft); }
+.caption { font-size: .98rem; min-height: 3.2em; }
+
+/* Main view */
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 16px; align-items: start; }
+@media (max-width: 860px) { .main { grid-template-columns: 1fr; } }
+.chartbox { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px; min-width: 0; }
+canvas#field { display: block; width: 100%; height: 470px; touch-action: none; }
+@media (max-width: 560px) { canvas#field { height: 380px; } }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--surface); font: .78rem/1.4 var(--font-data); padding: 8px 10px; border-radius: 6px; max-width: 260px; z-index: 2; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font: .78rem/1.3 var(--font-data); color: var(--muted); padding: 6px 6px 2px; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: -1px; margin-right: 5px; }
+.summary { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); }
+.big { font: 600 3.2rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.big.edge { color: var(--win); }
+.sub { font: .82rem/1.4 var(--font-data); color: var(--muted); }
+.verdict { font: 600 .78rem/1 var(--font-data); text-transform: uppercase; letter-spacing: .08em; padding: 7px 9px; border-radius: 4px; justify-self: start; }
+.verdict.yes { background: var(--win-soft); color: var(--win); }
+.verdict.maybe { background: var(--pending-soft); color: var(--pending); }
+.verdict.no { background: var(--loss-soft); color: var(--loss); }
+.cibar { display: block; width: 100%; height: auto; }
+.cibar .track { fill: var(--bg); stroke: var(--line); }
+.cibar .band { fill: var(--accent-soft); stroke: var(--accent); }
+.cibar .mid { fill: var(--accent); }
+.cibar .be { stroke: var(--loss); stroke-width: 2; stroke-dasharray: 3 2; }
+.cibar .fifty { stroke: var(--muted); stroke-width: 1; }
+.cibar text { font: 10.5px var(--font-data); fill: var(--muted); }
+.cibar text.ber { fill: var(--loss); }
+
+/* Filters */
+.filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px 22px; }
+fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; min-width: 0; }
+legend { font: 500 .72rem/1 var(--font-data); text-transform: uppercase; letter-spacing: .1em; color: var(--muted); padding: 0; margin-bottom: 8px; }
+.toggles { display: flex; flex-wrap: wrap; gap: 6px; }
+.toggles label { position: relative; cursor: pointer; }
+.toggles input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.toggles span { display: inline-block; font: 500 .82rem/1 var(--font-data); padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--muted); }
+.toggles input:checked + span { background: var(--accent-soft); border-color: var(--accent); color: var(--ink); }
+.toggles input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tries { font: .82rem/1.45 var(--font-data); color: var(--muted); }
+.tries b { color: var(--ink); }
+
+/* Seasons and picks */
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.season-row { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; align-items: center; }
+.season-row .lbl { font: 500 .82rem var(--font-data); }
+.picks { display: flex; flex-wrap: wrap; gap: 8px; }
+.picks button { font: 600 1rem/1.1 var(--font-display); text-transform: uppercase; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 9px 12px; cursor: pointer; }
+.picks button[aria-pressed="true"] { border: 2px solid var(--cool); padding: 8px 11px; }
+.picks button small { display: block; font: .72rem var(--font-data); color: var(--muted); text-transform: none; margin-top: 3px; }
+.explain { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.explain .panel p { font-size: .92rem; }
+.load-error { background: var(--loss-soft); color: var(--loss); padding: 14px 16px; border-radius: 8px; }
+footer { color: var(--muted); font-size: .82rem; border-top: 1px solid var(--line); padding-top: 16px; display: grid; gap: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header style="display:grid;gap:10px">
+    <a class="back" href="index.html">← Betting Model</a>
+    <span class="eyebrow">College basketball · 2022-23 and 2023-24 seasons</span>
+    <h1>Pattern Lab</h1>
+    <p>Every dot is one real game, <b id="nGames">8,131</b> in all. Across, how many points the underdog was getting. Up and down, how much the underdog beat or missed that spread by. Dots above the line are games where betting the underdog won. A pattern is a group of games where noticeably more than half the dots sit above the line.</p>
+  </header>
+
+  <div id="loadError" class="load-error" hidden></div>
+
+  <section>
+    <div class="tour" id="tour" role="group" aria-label="Guided tour"></div>
+    <p class="caption" id="caption"></p>
+  </section>
+
+  <div class="main">
+    <div class="chartbox">
+      <canvas id="field" aria-label="Scatter of every game: underdog points across, result against the spread up and down"></canvas>
+      <div class="tip" id="tip" hidden></div>
+      <div class="legend">
+        <span><i class="sw" style="background:var(--accent)"></i>In the group, underdog covered</span>
+        <span><i class="sw" style="background:var(--ink)"></i>In the group, underdog missed</span>
+        <span><i class="sw" style="background:var(--dot-off)"></i>Filtered out</span>
+        <span id="ourLegend"><i class="sw" style="background:transparent;border:2px solid var(--cool)"></i>Our own picks</span>
+      </div>
+    </div>
+    <aside class="panel summary" aria-live="polite">
+      <span class="eyebrow">This group</span>
+      <div><span class="big" id="rate">–</span></div>
+      <span class="sub" id="counts"></span>
+      <svg class="cibar" id="ci" viewBox="0 0 260 64" role="img" aria-label="Cover rate with its 95% range against break-even"></svg>
+      <span class="verdict" id="verdict"></span>
+      <span class="sub" id="verdictWhy"></span>
+    </aside>
+  </div>
+
+  <section class="panel">
+    <div style="display:grid;gap:4px">
+      <h3>Build your own group</h3>
+      <p class="muted" style="font-size:.9rem">Pick any combination. The dots, the rate and the season check update as you go.</p>
+    </div>
+    <div class="filters">
+      <fieldset><legend>Where the underdog plays</legend><div class="toggles" id="fVenue"></div></fieldset>
+      <fieldset><legend>Month</legend><div class="toggles" id="fMonth"></div></fieldset>
+      <fieldset><legend>Underdog getting</legend><div class="toggles" id="fBand"></div></fieldset>
+      <fieldset><legend>Season</legend><div class="toggles" id="fSeason"></div></fieldset>
+    </div>
+    <p class="tries" id="tries"></p>
+  </section>
+
+  <div class="two">
+    <section class="panel">
+      <div style="display:grid;gap:4px">
+        <h3>Does it hold up every season?</h3>
+        <p class="muted" style="font-size:.9rem">A real pattern should show up in each season on its own. One that only appears in one season is usually luck.</p>
+      </div>
+      <div id="seasons" style="display:grid;gap:10px"></div>
+      <span class="sub" id="seasonVerdict"></span>
+    </section>
+    <section class="panel">
+      <div style="display:grid;gap:4px">
+        <h3>Tonight's picks among their neighbors</h3>
+        <p class="muted" style="font-size:.9rem">Tap a pick to see the historical games most like it: same venue, same time of year, same size of spread.</p>
+      </div>
+      <div class="picks" id="picks"></div>
+      <p id="pickText" style="font-size:.92rem"></p>
+    </section>
+  </div>
+
+  <section>
+    <h2>What "finding a pattern" means here</h2>
+    <div class="explain">
+      <div class="panel"><span class="eyebrow">Group, then count</span><p>The model doesn't hunt for correlations between random numbers. It sorts past games into situations a bettor could act on before tip-off (home or road underdog, month, size of spread) and counts how often the bet won in each one.</p></div>
+      <div class="panel"><span class="eyebrow">Bigger than luck?</span><p>Flip a coin 100 times and you'll often get 55 heads. So a group only counts if its whole 95% range clears 52.4%, the rate you need to profit at -110. Small groups have wide ranges and rarely qualify.</p></div>
+      <div class="panel"><span class="eyebrow">Test on games it hasn't seen</span><p>Slice the data enough ways and something will look great by chance. That's why every pattern is re-checked season by season, and why our own picks from Nov 28 on count as the true test.</p></div>
+      <div class="panel"><span class="eyebrow">Why this one might be real</span><p>One explanation, not proven: early in the season, lines lean on preseason reputation, and teams playing at home in front of their own fans get undersold. By January the market has caught up, and the edge disappears in the data.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Data: closing spreads from Covers (zachmayer/point_spreads) matched to final scores (sportsdataverse hoopR). Games that couldn't be matched by team name were dropped. Covers lines may not be exact closes.</span>
+    <span>Estimates, not guarantees.</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const BE = 0.5238;
+  const VEN = [["0", "Home"], ["1", "Road"], ["2", "Neutral site"]];
+  const MON = [["11", "Nov"], ["12", "Dec"], ["1", "Jan"], ["2", "Feb"], ["3", "Mar-Apr"]];
+  const BAND = [["a", "0-3"], ["b", "3.5-7"], ["c", "7.5-12"], ["d", "12+"]];
+  const SEA = [["0", "2022-23"], ["1", "2023-24"]];
+  const TOUR = [
+    { k: "Step 1", l: "Every game", f: { v: ["0", "1", "2"], m: ["11", "12", "1", "2", "3"], b: ["a", "b", "c", "d"], s: ["0", "1"] },
+      c: "All 8,131 games. Betting the underdog wins about half the time, which is what you'd expect: the spread is set to split the action. No bias here." },
+    { k: "Step 2", l: "Home underdogs", f: { v: ["0"], m: ["11", "12", "1", "2", "3"], b: ["a", "b", "c", "d"], s: ["0", "1"] },
+      c: "Keep only underdogs playing at home. A little better than half, but the range still crosses break-even. Not enough to bet on." },
+    { k: "Step 3", l: "In Nov and Dec", f: { v: ["0"], m: ["11", "12"], b: ["a", "b", "c", "d"], s: ["0", "1"] },
+      c: "Now only November and December. The orange dots pile up above the line: about 57% of these underdogs covered, and the whole range clears 52.4%. This is the pattern the model bets." },
+    { k: "Step 4", l: "Check each season", f: { v: ["0"], m: ["11", "12"], b: ["a", "b", "c", "d"], s: ["0", "1"] }, focusSeasons: true,
+      c: "Same group, split by season (see the season check below). It's above break-even in both, 2022-23 and 2023-24. A pattern that survives in each season on its own is much less likely to be luck." },
+    { k: "Step 5", l: "A pattern that failed", f: { v: ["2"], m: ["11", "12"], b: ["a", "b", "c", "d"], s: ["0", "1"] }, focusSeasons: true,
+      c: "Neutral-site underdogs in Nov-Dec looked good at first (about 53%). But it was 55% in one season and 51% in the next, so the model dropped it. This is what a fake pattern looks like." },
+    { k: "Step 6", l: "After New Year", f: { v: ["0"], m: ["1", "2", "3"], b: ["a", "b", "c", "d"], s: ["0", "1"] },
+      c: "The same home underdogs from January on: back to about 50%. The edge belongs to the early season, so the model will stop leaning on it in January." },
+  ];
+
+  let G = null, OUR = [], TODAY = [], state = null, tries = new Set(), focusPick = null, hoverIdx = -1;
+  const canvas = $("field"), ctx = canvas.getContext("2d");
+  let geom = null, pts = null, grid = null;
+
+  function colors() {
+    const cs = getComputedStyle(document.documentElement);
+    const g = (n) => cs.getPropertyValue(n).trim();
+    return { accent: g("--accent"), ink: g("--ink"), off: g("--dot-off"), line: g("--line"), muted: g("--muted"), loss: g("--loss"), cool: g("--cool"), surface: g("--surface") };
+  }
+  function band(p) { return p <= 3 ? "a" : p <= 7 ? "b" : p <= 12 ? "c" : "d"; }
+  function monthOf(day) { const d = new Date(G.t0dt.getTime() + day * 864e5); return d.getUTCMonth() + 1; }
+  function mkey(m) { return m === 4 ? "3" : String(m); }
+  function wilson(w, n) {
+    if (!n) return [0, 0];
+    const z = 1.96, p = w / n, d = 1 + z * z / n, c = p + z * z / (2 * n), r = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n));
+    return [(c - r) / d, (c + r) / d];
+  }
+  const pct = (x, d = 1) => (x * 100).toFixed(d) + "%";
+
+  function inGroup(i, f) {
+    return f.v.includes(String(G.v[i])) && f.m.includes(G.mk[i]) && f.b.includes(G.bd[i]) && f.s.includes(String(G.s[i]));
+  }
+  function statsFor(f, extra) {
+    let w = 0, n = 0, push = 0;
+    for (let i = 0; i < G.N; i++) {
+      if (!inGroup(i, f) || (extra && !extra(i))) continue;
+      if (G.cov2[i] === 0) { push++; continue; }
+      n++; if (G.cov2[i] > 0) w++;
+    }
+    return { w, n, push, rate: n ? w / n : 0, ci: wilson(w, n) };
+  }
+
+  // ---------- drawing ----------
+  function layout() {
+    const r = canvas.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+    canvas.width = Math.round(r.width * dpr); canvas.height = Math.round(r.height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const W = r.width, H = r.height, L = 44, R = 12, T = 14, B = 34;
+    geom = { W, H, L, R, T, B, x0: 0, x1: 32, y0: -36, y1: 36 };
+    geom.x = (v) => L + ((Math.min(v, geom.x1) - geom.x0) / (geom.x1 - geom.x0)) * (W - L - R);
+    geom.y = (v) => T + ((geom.y1 - Math.max(geom.y0, Math.min(geom.y1, v))) / (geom.y1 - geom.y0)) * (H - T - B);
+    pts = new Float32Array(G.N * 2);
+    grid = new Map();
+    for (let i = 0; i < G.N; i++) {
+      const jx = ((i * 9301 + 49297) % 233280) / 233280 - 0.5;
+      const px = geom.x(G.pts2[i] / 2 + jx * 0.42), py = geom.y(G.cov2[i] / 2);
+      pts[i * 2] = px; pts[i * 2 + 1] = py;
+      const key = ((px / 8) | 0) + "," + ((py / 8) | 0);
+      if (!grid.has(key)) grid.set(key, []);
+      grid.get(key).push(i);
+    }
+  }
+  function draw() {
+    const c = colors(), { W, H, L, R, T, B } = geom;
+    ctx.clearRect(0, 0, W, H);
+    ctx.font = "11px 'IBM Plex Mono', monospace"; ctx.fillStyle = c.muted; ctx.strokeStyle = c.line; ctx.lineWidth = 1;
+    for (let v = -30; v <= 30; v += 10) {
+      const y = geom.y(v); ctx.beginPath(); ctx.moveTo(L, y); ctx.lineTo(W - R, y); ctx.stroke();
+      ctx.textAlign = "right"; ctx.fillText((v > 0 ? "+" : "") + v, L - 6, y + 4);
+    }
+    for (let v = 0; v <= 30; v += 5) { ctx.textAlign = "center"; ctx.fillText("+" + v, geom.x(v), H - B + 16); }
+    ctx.textAlign = "left"; ctx.fillText("Underdog getting (points) →", L + 4, H - 4);
+    ctx.save(); ctx.translate(11, T + 4); ctx.rotate(Math.PI / 2); ctx.fillText("", 0, 0); ctx.restore();
+    // zero line
+    const y0 = geom.y(0);
+    // dots: filtered out first, then group
+    const f = state;
+    const inG = new Uint8Array(G.N);
+    for (let i = 0; i < G.N; i++) inG[i] = inGroup(i, f) ? 1 : 0;
+    ctx.globalAlpha = 0.22; ctx.fillStyle = c.off;
+    for (let i = 0; i < G.N; i++) if (!inG[i]) { ctx.beginPath(); ctx.arc(pts[i * 2], pts[i * 2 + 1], 1.6, 0, 6.283); ctx.fill(); }
+    const focus = focusPick ? (i) => Math.abs(G.pts2[i] / 2 - focusPick.line) <= 1.5 : null;
+    for (let pass = 0; pass < 2; pass++) {
+      for (let i = 0; i < G.N; i++) {
+        if (!inG[i]) continue;
+        const up = G.cov2[i] > 0;
+        if ((pass === 0) !== !up) continue;
+        const near = focus ? focus(i) : true;
+        ctx.globalAlpha = near ? (up ? 0.8 : 0.55) : 0.18;
+        ctx.fillStyle = up ? c.accent : c.ink;
+        ctx.beginPath(); ctx.arc(pts[i * 2], pts[i * 2 + 1], near && focus ? 3 : 2.4, 0, 6.283); ctx.fill();
+      }
+    }
+    ctx.globalAlpha = 1;
+    ctx.strokeStyle = c.ink; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(L, y0); ctx.lineTo(W - R, y0); ctx.stroke();
+    ctx.fillStyle = c.ink; ctx.font = "600 11px 'IBM Plex Mono', monospace"; ctx.textAlign = "right";
+    ctx.fillText("THE SPREAD", W - R - 4, y0 - 6);
+    ctx.fillStyle = c.accent; ctx.textAlign = "left"; ctx.fillText("▲ underdog covered", L + 6, T + 12);
+    ctx.fillStyle = c.muted; ctx.fillText("▼ favorite covered", L + 6, H - B - 8);
+    // focus band
+    if (focusPick) {
+      ctx.fillStyle = c.cool; ctx.globalAlpha = 0.1;
+      ctx.fillRect(geom.x(focusPick.line - 1.5), T, geom.x(focusPick.line + 1.5) - geom.x(focusPick.line - 1.5), H - T - B);
+      ctx.globalAlpha = 1; ctx.strokeStyle = c.cool; ctx.lineWidth = 2; ctx.setLineDash([4, 3]);
+      ctx.beginPath(); ctx.moveTo(geom.x(focusPick.line), T); ctx.lineTo(geom.x(focusPick.line), H - B); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = c.cool; ctx.textAlign = "center"; ctx.fillText(focusPick.name, Math.min(Math.max(geom.x(focusPick.line), L + 60), W - R - 60), T + 28);
+    }
+    // our picks
+    if ($("ourLegend")) {
+      ctx.strokeStyle = c.cool;
+      OUR.forEach((p) => {
+        const x = geom.x(p.line), y = geom.y(p.margin);
+        ctx.lineWidth = p.real ? 2.5 : 1.2; ctx.globalAlpha = p.real ? 1 : 0.7;
+        ctx.beginPath(); ctx.arc(x, y, p.real ? 5.5 : 3.5, 0, 6.283); ctx.stroke();
+      });
+      ctx.globalAlpha = 1;
+    }
+    if (hoverIdx >= 0) {
+      ctx.strokeStyle = c.ink; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(pts[hoverIdx * 2], pts[hoverIdx * 2 + 1], 5, 0, 6.283); ctx.stroke();
+    }
+  }
+
+  // ---------- summary panels ----------
+  function ciBar(el, r, label) {
+    const W = 260, x0 = 0.38, x1 = 0.70, X = (v) => 8 + ((Math.max(x0, Math.min(x1, v)) - x0) / (x1 - x0)) * (W - 16);
+    el.innerHTML = `<rect class="track" x="8" y="18" width="${W - 16}" height="16" rx="3"/>
+      <rect class="band" x="${X(r.ci[0])}" y="18" width="${Math.max(2, X(r.ci[1]) - X(r.ci[0]))}" height="16" rx="3"/>
+      <rect class="mid" x="${X(r.rate) - 1.5}" y="14" width="3" height="24"/>
+      <line class="fifty" x1="${X(0.5)}" x2="${X(0.5)}" y1="12" y2="40"/><text x="${X(0.5)}" y="52" text-anchor="middle">50%</text>
+      <line class="be" x1="${X(BE)}" x2="${X(BE)}" y1="10" y2="42"/><text class="ber" x="${X(BE) + 3}" y="9">52.4%</text>
+      ${label ? `<text x="8" y="62">${label}</text>` : ""}`;
+  }
+  function verdictOf(r) {
+    if (r.n < 30) return ["no", "Too few games", "Under 30 games is too small to say anything."];
+    if (r.ci[0] > BE) return ["yes", "Real edge", "The whole 95% range is above 52.4%."];
+    if (r.rate > BE) return ["maybe", "Not proven", "Above break-even, but the range dips below it, so luck could explain it."];
+    return ["no", "No edge", "At or below what you need to profit at -110."];
+  }
+  function update() {
+    const r = statsFor(state);
+    $("rate").textContent = r.n ? pct(r.rate) : "–";
+    $("rate").className = "big" + (r.n >= 30 && r.ci[0] > BE ? " edge" : "");
+    $("counts").textContent = `${r.w.toLocaleString()} covered of ${r.n.toLocaleString()} games${r.push ? ` (${r.push} pushes left out)` : ""}`;
+    ciBar($("ci"), r, `95% range: ${pct(r.ci[0])} to ${pct(r.ci[1])}`);
+    const [cls, txt, why] = verdictOf(r);
+    $("verdict").className = "verdict " + cls; $("verdict").textContent = txt; $("verdictWhy").textContent = why;
+    // seasons
+    const rows = SEA.map(([k, lab]) => ({ lab, r: statsFor({ ...state, s: [k] }) }));
+    $("seasons").innerHTML = rows.map((x, i) => `<div class="season-row"><span class="lbl">${x.lab}</span><div><svg class="cibar" id="sci${i}" viewBox="0 0 260 64"></svg></div></div>`).join("");
+    rows.forEach((x, i) => ciBar($("sci" + i), x.r, `${pct(x.r.rate)} of ${x.r.n} games`));
+    const both = rows.every((x) => x.r.n >= 30 && x.r.rate > BE), none = rows.every((x) => x.r.rate <= BE);
+    $("seasonVerdict").textContent = rows.some((x) => x.r.n < 30) ? "At least one season has too few games to judge." :
+      both ? "Above break-even in both seasons: consistent." : none ? "Below break-even in both seasons." : "Above break-even in one season only: inconsistent, likely luck.";
+    // tries
+    tries.add(JSON.stringify(state));
+    const t = tries.size;
+    $("tries").innerHTML = `Groups you've looked at: <b>${t}</b>. ${t >= 5 ? `At a 95% standard, about 1 in 20 groups with no real edge will still look like one by luck, so after ${t} tries, roughly ${(t / 20).toFixed(1)} "edges" could be flukes. That's why the season check matters.` : "Try a few. The more groups you check, the more likely one looks good by luck."}`;
+    draw();
+  }
+  function syncToggles() {
+    [["fVenue", "v"], ["fMonth", "m"], ["fBand", "b"], ["fSeason", "s"]].forEach(([id, key]) => {
+      $(id).querySelectorAll("input").forEach((inp) => { inp.checked = state[key].includes(inp.value); });
+    });
+  }
+  function buildToggles() {
+    const mk = (id, key, opts) => {
+      $(id).innerHTML = opts.map(([v, lab]) => `<label><input type="checkbox" id="${id}-${v}" value="${v}"><span>${lab}</span></label>`).join("");
+      $(id).querySelectorAll("input").forEach((inp) => inp.addEventListener("change", () => {
+        const set = new Set(state[key]); inp.checked ? set.add(inp.value) : set.delete(inp.value);
+        if (!set.size) { inp.checked = true; return; }
+        state = { ...state, [key]: [...set] }; setTour(-1); focusPick = null; markPicks(); update();
+      }));
+    };
+    mk("fVenue", "v", VEN); mk("fMonth", "m", MON); mk("fBand", "b", BAND); mk("fSeason", "s", SEA);
+  }
+  function setTour(i) {
+    $("tour").querySelectorAll("button").forEach((b, j) => b.setAttribute("aria-pressed", String(j === i)));
+    if (i >= 0) { $("caption").textContent = TOUR[i].c; }
+    else { $("caption").textContent = "Your own group. Watch the rate, its range, and whether it holds in both seasons."; }
+  }
+  function buildTour() {
+    $("tour").innerHTML = TOUR.map((t, i) => `<button type="button" aria-pressed="false" data-i="${i}"><span class="k">${t.k}</span><span class="l">${t.l}</span></button>`).join("");
+    $("tour").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+      const i = +b.dataset.i; state = JSON.parse(JSON.stringify(TOUR[i].f)); focusPick = null; markPicks();
+      setTour(i); syncToggles(); update();
+      if (TOUR[i].focusSeasons) $("seasons").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+    }));
+  }
+
+  // ---------- picks ----------
+  function markPicks() { $("picks").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(focusPick && b.dataset.id === focusPick.id))); if (!focusPick) $("pickText").textContent = ""; }
+  function buildPicks() {
+    if (!TODAY.length) { $("picks").innerHTML = '<p class="muted">No college basketball underdog picks on the latest day.</p>'; return; }
+    $("picks").innerHTML = TODAY.map((p) => `<button type="button" data-id="${esc(p.id)}" aria-pressed="false">${esc(p.pick)}<small>${esc(p.date)} · ${p.venueLabel}</small></button>`).join("");
+    $("picks").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+      const p = TODAY.find((x) => x.id === b.dataset.id);
+      focusPick = { id: p.id, line: p.line, name: p.pick };
+      state = { v: [p.v], m: [p.mk], b: [band(p.line)], s: ["0", "1"] };
+      setTour(-1); syncToggles(); markPicks(); update();
+      const near = statsFor(state, (i) => Math.abs(G.pts2[i] / 2 - p.line) <= 1.5);
+      const grp = statsFor(state);
+      $("pickText").innerHTML = `<b>${esc(p.pick)}</b> joins <b>${grp.n}</b> past games with a ${p.venueLabel.toLowerCase()} underdog in ${MON.find((m) => m[0] === p.mk)[1]} getting ${BAND.find((x) => x[0] === band(p.line))[1]} points: <b>${pct(grp.rate)}</b> covered. Within 1.5 points of its exact spread (the blue band): <b>${near.n}</b> games, <b>${near.n ? pct(near.rate) : "–"}</b>. ${grp.n < 100 ? "That's a small group, so treat the number loosely." : ""}`;
+    }));
+  }
+
+  // ---------- hover ----------
+  function nearest(mx, my) {
+    let best = -1, bd = 64;
+    const gx = (mx / 8) | 0, gy = (my / 8) | 0;
+    for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) {
+      (grid.get((gx + dx) + "," + (gy + dy)) || []).forEach((i) => {
+        if (!inGroup(i, state)) return;
+        const d = (pts[i * 2] - mx) ** 2 + (pts[i * 2 + 1] - my) ** 2; if (d < bd) { bd = d; best = i; }
+      });
+    }
+    return best;
+  }
+  function onMove(e) {
+    const r = canvas.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+    const i = nearest(mx, my);
+    if (i === hoverIdx) return;
+    hoverIdx = i; draw();
+    const tip = $("tip");
+    if (i < 0) { tip.hidden = true; return; }
+    const d = new Date(G.t0dt.getTime() + G.day[i] * 864e5);
+    const pts_ = G.pts2[i] / 2, cov = G.cov2[i] / 2, dogMargin = cov - pts_;
+    const where = G.v[i] === 0 ? "at home vs" : G.v[i] === 1 ? "at" : "vs (neutral)";
+    const res = dogMargin > 0 ? `won by ${dogMargin}` : dogMargin < 0 ? `lost by ${-dogMargin}` : "tied";
+    tip.innerHTML = `${d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })}<br><b>${esc(G.teams[G.dog[i]])} +${pts_}</b> ${where} ${esc(G.teams[G.fav[i]])}<br>Underdog ${res} · ${cov > 0 ? "covered by " + cov : cov < 0 ? "missed by " + (-cov) : "push"}`;
+    tip.hidden = false;
+    const box = canvas.parentElement.getBoundingClientRect();
+    let left = e.clientX - box.left + 14, top = e.clientY - box.top + 14;
+    if (left + 260 > box.width) left = e.clientX - box.left - 270;
+    tip.style.left = Math.max(4, left) + "px"; tip.style.top = top + "px";
+  }
+
+  async function main() {
+    let games, real, practice;
+    try {
+      games = await (await fetch("data/history/cbb_games.json")).json();
+      [real, practice] = await Promise.all([
+        fetch("data/picks/real_picks.json").then((r) => r.ok ? r.json() : []).catch(() => []),
+        fetch("data/picks/practice_picks.json").then((r) => r.ok ? r.json() : []).catch(() => []),
+      ]);
+    } catch (e) {
+      $("loadError").hidden = false;
+      $("loadError").textContent = "Couldn't load the game data. Open this page from GitHub Pages or the published link; opening the file directly blocks it.";
+      return;
+    }
+    G = games; G.N = G.day.length; G.t0dt = new Date(G.t0 + "T00:00:00Z");
+    G.mk = G.day.map((d) => mkey(monthOf(d))); G.bd = G.pts2.map((p) => band(p / 2));
+    $("nGames").textContent = G.N.toLocaleString();
+    // our graded cbb underdog spread picks
+    const isDog = (p) => p.sport === "cbb" && p.betType === "spread" && (p.situation || {}).role === "underdog" && typeof p.line === "number" && p.line > 0;
+    OUR = real.filter((p) => isDog(p) && typeof p.margin === "number" && ["win", "loss", "push"].includes(p.result)).map((p) => ({ line: p.line, margin: p.margin, real: true }))
+      .concat(practice.filter((p) => isDog(p) && typeof p.margin === "number" && ["win", "loss", "push"].includes(p.result)).map((p) => ({ line: p.line, margin: p.margin, real: false })));
+    const latest = real.map((p) => p.date).sort().pop();
+    TODAY = real.filter((p) => p.date === latest && isDog(p)).map((p) => {
+      const ven = (p.situation || {}).venue; const v = ven === "home" ? "0" : ven === "away" ? "1" : "2";
+      return { id: p.id, pick: p.pick, line: p.line, date: p.date, v, mk: mkey(+p.date.slice(5, 7)), venueLabel: ven === "home" ? "Home" : ven === "away" ? "Road" : "Neutral site" };
+    });
+    buildTour(); buildToggles(); buildPicks();
+    state = JSON.parse(JSON.stringify(TOUR[2].f)); setTour(2); syncToggles();
+    layout(); update();
+    canvas.addEventListener("pointermove", onMove);
+    canvas.addEventListener("pointerleave", () => { hoverIdx = -1; $("tip").hidden = true; draw(); });
+    let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { layout(); draw(); }, 120); });
+    matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+    new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  }
+  main();
+})();
+</script>
+</body>
+</html>
