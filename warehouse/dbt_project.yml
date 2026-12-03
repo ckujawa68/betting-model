@@ -1,0 +1,24 @@
+name: betting_warehouse
+version: "1.0.0"
+config-version: 2
+profile: betting_warehouse
+
+# Run from the repo root (paths to the raw files are relative to it):
+#   dbt build --project-dir warehouse --profiles-dir warehouse
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  betting_warehouse:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: table
+
+flags:
+  send_anonymous_usage_stats: false

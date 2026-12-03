@@ -1,0 +1,132 @@
+version: 2
+
+models:
+  - name: fct_games
+    description: >
+      One row per game, historical (2006 on, closing lines from public archives) and live (ESPN finals with
+      opening and closing lines from our own snapshots). The grain every model and backtest should start from.
+    columns:
+      - name: game_key
+        description: "Live: <league>|<espn id>. History: hash of sport, date and teams."
+        data_tests: [not_null, unique]
+      - name: source
+        data_tests:
+          - accepted_values: {arguments: {values: [history, live]}}
+      - name: sport
+        data_tests:
+          - not_null
+          - accepted_values: {arguments: {values: [cbb, nba, nhl, nfl, cfb, soccer]}}
+      - name: game_date
+        data_tests: [not_null]
+      - name: home_team
+        data_tests: [not_null]
+      - name: away_team
+        data_tests: [not_null]
+      - name: spread_cover
+        data_tests:
+          - accepted_values: {arguments: {values: [home, away, push]}}
+      - name: close_home_spread
+        description: Home team's closing spread. Sanity range catches a sign flip or a total in the wrong column.
+        data_tests:
+          - expression_is_true:
+              arguments: {expression: "abs(close_home_spread) <= 60"}
+              config: {where: "close_home_spread is not null"}
+      - name: home_score
+        data_tests:
+          - expression_is_true:
+              arguments: {expression: "home_score is not null"}
+              config: {where: "completed"}
+
+  - name: fct_picks
+    description: Every pick from every track (real, practice, scout, model), with units recomputed from result and odds.
+    columns:
+      - name: pick_id
+        data_tests: [not_null, unique]
+      - name: track
+        data_tests:
+          - not_null
+          - accepted_values: {arguments: {values: [real, practice, scout, model]}}
+      - name: model
+        data_tests:
+          - accepted_values: {arguments: {values: [cbb-ratings-v1, cbb-blend-v1]}}
+          - expression_is_true:
+              arguments: {expression: "model is not null"}
+              config: {where: "track = 'model'"}
+      - name: sport
+        data_tests:
+          - not_null
+          - accepted_values: {arguments: {values: [cbb, nba, nhl, nfl, cfb, soccer]}}
+      - name: bet_type
+        data_tests:
+          - not_null
+          - accepted_values: {arguments: {values: [spread, total, moneyline, puckline, handicap]}}
+      - name: result
+        data_tests:
+          - not_null
+          - accepted_values: {arguments: {values: [pending, win, loss, push, nobet, void]}}
+      - name: odds
+        data_tests:
+          - not_null
+          - expression_is_true: {arguments: {expression: "odds <= -100 or odds >= 100"}}
+      - name: est_prob
+        data_tests:
+          - expression_is_true:
+              arguments: {expression: "est_prob > 0 and est_prob < 1"}
+              config: {where: "est_prob is not null"}
+      - name: loss_reason
+        description: Every graded real loss is tagged, so the post-mortem tallies are complete.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [factor-failed, opponent-hot-shooting, our-cold-shooting, late-news, line-moved-against,
+                         garbage-time, officiating-or-fluke, model-wrong-on-team, variance-close]
+          - expression_is_true:
+              arguments: {expression: "loss_reason is not null"}
+              config: {where: "track = 'real' and result = 'loss'", severity: warn}
+      - name: game_date
+        description: "Only one #1 pick and at most three top-3 picks per day (the top-3 rule started Dec 1, 2026)."
+        data_tests:
+          - at_most_n_per:
+              arguments: {n: 1}
+              config: {where: "track = 'real' and number1"}
+          - at_most_n_per:
+              name: at_most_3_top3_per_day
+              arguments: {n: 3}
+              config: {where: "track = 'real' and top3 and game_date >= date '2026-12-01'"}
+      - name: game_key
+        data_tests:
+          - relationships:
+              arguments: {to: ref('fct_games'), field: game_key}
+              config: {where: "game_key is not null and is_graded", severity: warn}
+
+  - name: fct_odds_snapshots
+    description: Every saved price with its ESPN game, side, no-vig probability and opening/closing flags.
+    columns:
+      - name: snapshot_line_id
+        data_tests: [not_null, unique]
+      - name: side
+        data_tests:
+          - not_null:
+              config: {where: "game_key is not null"}
+          - accepted_values: {arguments: {values: [home, away, draw, over, under]}}
+      - name: no_vig_prob
+        data_tests:
+          - expression_is_true: {arguments: {expression: "no_vig_prob > 0 and no_vig_prob < 1"}}
+      - name: overround
+        description: Book margin in the market. Outside 0-15% usually means a missing or stale side.
+        data_tests:
+          - expression_is_true:
+              arguments: {expression: "overround between -0.005 and 0.15"}
+              config: {severity: warn}
+    data_tests:
+      - dbt_utils_free_unique_combination:
+          arguments: {columns: [snapshot_utc, event_id, book, market, outcome]}
+
+  - name: dim_teams
+    description: Every team name per source and sport; odds names linked to ESPN names through matched games.
+    columns:
+      - name: team_key
+        data_tests: [not_null, unique]
+      - name: source
+        data_tests:
+          - accepted_values: {arguments: {values: [espn, history, odds]}}

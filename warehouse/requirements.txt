@@ -1,0 +1,5 @@
+# Warehouse (DuckDB + dbt). Pinned so a dbt release can't break the nightly run.
+dbt-core==1.12.8
+dbt-duckdb==1.11.1
+duckdb==2.0.1
+pandas

@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt -r warehouse/requirements.txt
 
       - name: Final scores (ESPN, all leagues)
         continue-on-error: true
@@ -68,5 +68,21 @@ jobs:
           git pull --rebase -q || true
           git push
 
+      - name: Warehouse build and tests (dbt)
+        id: dbt_build
+        continue-on-error: true
+        run: dbt build --project-dir warehouse --profiles-dir warehouse
+
+      - name: Warehouse freshness (dbt)
+        id: dbt_fresh
+        continue-on-error: true
+        run: dbt source freshness --project-dir warehouse --profiles-dir warehouse
+
       - name: Fail loudly if a feed is stale
         run: python engine/health.py --check
+
+      - name: Fail loudly if a warehouse test or freshness check failed
+        if: steps.dbt_build.outcome == 'failure' || steps.dbt_fresh.outcome == 'failure'
+        run: |
+          echo "dbt build: ${{ steps.dbt_build.outcome }}, dbt source freshness: ${{ steps.dbt_fresh.outcome }}"
+          exit 1

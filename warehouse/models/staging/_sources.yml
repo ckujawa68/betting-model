@@ -1,0 +1,44 @@
+version: 2
+
+# Raw files in this repo, read in place by DuckDB (dbt-duckdb external sources).
+# Paths are relative to the repo root, where dbt is run from.
+sources:
+  - name: raw
+    description: Files the pipelines write. Never edited by the warehouse.
+    tables:
+      - name: odds_lines
+        description: Odds snapshots from The Odds API (DraftKings, FanDuel), one row per snapshot, event, book, market and outcome.
+        meta:
+          external_location: "read_csv('odds/lines/*.csv', header=true, union_by_name=true, all_varchar=true, filename=true)"
+        loaded_at_field: "cast(snapshot_utc as timestamptz)"
+        freshness:
+          warn_after: {count: 14, period: hour}    # snapshots run at 6:17 AM and 5:37 PM Central
+          error_after: {count: 26, period: hour}
+      - name: results
+        description: Final scores from ESPN for every league (engine/results.py).
+        meta:
+          external_location: "read_csv('data/results/*.csv', header=true, union_by_name=true, all_varchar=true, filename=true)"
+        loaded_at_field: "cast(start_utc as timestamptz)"
+        freshness:
+          warn_after: {count: 36, period: hour}
+          error_after: {count: 72, period: hour}
+      - name: real_picks
+        description: The 5 real picks a day, copied from the Jarvis database (one JSON object per pick).
+        meta:
+          external_location: "read_json_objects('data/picks/real_picks.json', format='array')"
+      - name: practice_picks
+        description: Practice and scout picks (src 'practice' or 'scout'), copied from the Jarvis database.
+        meta:
+          external_location: "read_json_objects('data/picks/practice_picks.json', format='array')"
+      - name: model_picks
+        description: Model-only picks committed before tip-off (engine/model_picks.py), one file per month.
+        meta:
+          external_location: "read_json_objects('data/model_picks/????-??.json', format='array', filename=true)"
+      - name: model_board
+        description: Every college basketball game the models saw each morning, with both models' edges.
+        meta:
+          external_location: "read_json_objects('data/model_board/*.json', filename=true)"
+      - name: history
+        description: Historical games by sport (closing lines, scores, rest days) for the Pattern Lab, stored column-wise.
+        meta:
+          external_location: "read_json('data/history/*.json', format='auto', maximum_object_size=100000000)"

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.live_tmp.json
+# dbt warehouse: rebuilt from the repo's files on every run
+warehouse/betting.duckdb
+warehouse/betting.duckdb.wal
+warehouse/target/
+warehouse/dbt_packages/
+warehouse/logs/
+logs/

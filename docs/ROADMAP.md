@@ -34,8 +34,12 @@ so the project can measure who actually adds value.
 - [ ] Hourly free ESPN check so new opening lines are caught within an hour
 
 ### 2. Warehouse and quality
-- [ ] DuckDB + dbt: staging tables, then `fct_games`, `fct_picks`, `fct_odds_snapshots`, `dim_teams`
-- [ ] dbt tests (unique, not null, accepted values, freshness) so stale feeds fail loudly
+- [x] DuckDB + dbt (`warehouse/`): staging tables, then `fct_games`, `fct_picks`, `fct_odds_snapshots`, `dim_teams` (Dec 3)
+- [x] dbt tests (unique, not null, accepted values, CLV sign, no-vig math, freshness); the nightly run
+      fails loudly and the Tests workflow builds the warehouse on every push (Dec 3). On their first run
+      they caught 3 real picks with the CLV sign flipped and an impossible -90.5 spread in the archive
+- [ ] Link real and practice picks to `fct_games` (they carry no game id yet)
+- [ ] Move the scoreboard and Pattern Lab queries onto the warehouse tables
 - [ ] dbt docs published to GitHub Pages
 - [x] Unit tests for odds math and grading; CI on every change (Dec 3)
 - [x] Data health checks that fail the nightly run when a feed is stale (Dec 3)

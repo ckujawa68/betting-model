@@ -32,6 +32,8 @@ engine/          The nightly engine (runs in GitHub Actions, see below)
                    the market's no-vig line -> data/site/scoreboard.json
   check_inbox.py   Checks scouting reports in inbox/ against the agreed format
   health.py        Data freshness report -> data/site/health.json; fails the run if a feed is stale
+warehouse/       DuckDB + dbt: the raw files as tested tables (fct_games, fct_picks, fct_odds_snapshots,
+                 dim_teams). See warehouse/README.md
 tests/           Unit tests (odds math, grading, CLV sign, team-name matching, inbox format, blend, scoreboard)
 inbox/           Daily scouting reports from other agents (format in inbox/README.md)
 odds/            Line snapshots saved automatically by GitHub Actions
@@ -48,7 +50,8 @@ docs/ROADMAP.md  Where this is going: the plan, the team, and what is next
 ## How a day works (Central time)
 
 1. 3:47 AM: the nightly engine saves final scores, refits the college basketball model, grades the
-   model-only picks and checks every feed. If a feed is stale the run fails, and GitHub emails the owner.
+   model-only picks, rebuilds the warehouse and runs its dbt tests, and checks every feed. If a feed is
+   stale or a test fails, the run fails and GitHub emails the owner.
 2. 6:17 AM: odds snapshot (6:58 AM backup if it did not run), then the model-only picks, committed before
    tip-off: the ratings model on every game where it and the posted line differ by 3+ points, and the
    market blend (sports/cbb/blend_params.json) where its cover chance is 53.4%+. Then the scoreboard.

@@ -1,0 +1,9 @@
+betting_warehouse:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: warehouse/betting.duckdb   # built fresh from the repo's files; not committed
+      threads: 4
+      settings:
+        TimeZone: UTC

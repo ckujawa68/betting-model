@@ -1,0 +1,79 @@
+version: 2
+
+models:
+  - name: stg_odds_lines
+    description: Odds snapshot rows, typed.
+    columns:
+      - name: snapshot_utc
+        data_tests: [not_null]
+      - name: event_id
+        data_tests: [not_null]
+      - name: sport
+        data_tests:
+          - accepted_values: {arguments: {values: [cbb, nba, nhl, nfl, cfb, soccer]}}
+      - name: book
+        data_tests:
+          - accepted_values: {arguments: {values: [draftkings, fanduel]}}
+      - name: market
+        data_tests:
+          - accepted_values: {arguments: {values: [spreads, totals, h2h]}}
+      - name: price
+        description: American odds. Never between -100 and +100.
+        data_tests:
+          - not_null
+          - expression_is_true: {arguments: {expression: "price <= -100 or price >= 100"}}
+      - name: point
+        data_tests:
+          - expression_is_true:
+              arguments: {expression: "point is not null"}
+              config: {where: "market in ('spreads', 'totals')"}
+
+  - name: stg_results
+    description: ESPN final scores, one row per league and game.
+    columns:
+      - name: espn_id
+        data_tests: [not_null]
+      - name: start_utc
+        data_tests: [not_null]
+      - name: home_score
+        data_tests:
+          - expression_is_true:
+              arguments: {expression: "home_score is not null and away_score is not null and home_score >= 0 and away_score >= 0"}
+              config: {where: "completed"}
+    data_tests:
+      - dbt_utils_free_unique_combination:
+          arguments: {columns: [league, espn_id]}
+
+  - name: stg_picks
+    columns:
+      - name: pick_id
+        data_tests: [not_null, unique]
+      - name: game_date
+        data_tests: [not_null]
+      - name: odds
+        data_tests: [not_null]
+
+  - name: stg_model_picks
+    columns:
+      - name: pick_id
+        data_tests: [not_null, unique]
+      - name: espn_id
+        data_tests: [not_null]
+
+  - name: stg_history_games
+    columns:
+      - name: game_date
+        data_tests: [not_null]
+      - name: home_team
+        description: Null would mean a team index outside the file's team list.
+        data_tests: [not_null]
+      - name: away_team
+        data_tests: [not_null]
+      - name: season
+        data_tests: [not_null]
+      - name: line_suspect
+        description: Archive line blanked as impossible. More than a handful means a broken import.
+        data_tests:
+          - expression_is_true:
+              arguments: {expression: "not line_suspect"}
+              config: {where: "line_suspect", severity: warn, warn_if: ">10"}

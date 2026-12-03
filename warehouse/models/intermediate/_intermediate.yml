@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: int_odds_event_map
+    description: Odds API event -> ESPN game, matched by team names and start time with engine/common.py match_game.
+    columns:
+      - name: event_id
+        data_tests: [not_null, unique]
+      - name: game_key
+        description: Null until the game's final score is saved (results lag the odds by a day).
+        data_tests:
+          - unique:
+              config: {where: "game_key is not null"}
+  - name: int_live_lines
+    description: Opening and closing numbers per ESPN game from our snapshots.
+    columns:
+      - name: game_key
+        data_tests: [not_null, unique]
