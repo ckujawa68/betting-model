@@ -7,7 +7,7 @@ with human as (
         coalesce(pick_line, line) as pick_line, line_pick_utc, close_line, clv, horizon, hours_to_start,
         top3, number1, result, final_score, margin, loss_reason, factors,
         situation_role, situation_band, situation_venue, situation_timing,
-        cbb_model_edge as model_edge, cast(null as varchar) as game_key, why
+        cbb_model_edge as model_edge, game_key, odds_event_id, why
     from {{ ref('stg_picks') }}
 ), model as (
     select
@@ -18,7 +18,7 @@ with human as (
         cast(null as varchar[]) as factors,
         case when line < 0 then 'favorite' when line > 0 then 'underdog' else 'pickem' end as situation_role,
         cast(null as varchar) as situation_band, side as situation_venue, cast(null as varchar) as situation_timing,
-        edge as model_edge, 'cbb|' || espn_id as game_key, why
+        edge as model_edge, 'cbb|' || espn_id as game_key, odds_event_id, why
     from {{ ref('stg_model_picks') }}
 )
 select

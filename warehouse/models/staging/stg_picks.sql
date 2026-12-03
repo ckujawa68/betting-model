@@ -44,6 +44,9 @@ select
     j->'situation'->>'venue'                                     as situation_venue,
     j->'situation'->>'timing'                                    as situation_timing,
     try_cast(j->>'modelEdge' as double)                          as cbb_model_edge,
+    j->>'gameKey'                                                as game_key,
+    j->>'espnId'                                                 as espn_id,
+    j->>'oddsEventId'                                            as odds_event_id,
     j->>'why'                                                    as why,
     j                                                            as raw_json
 from raw

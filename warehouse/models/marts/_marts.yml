@@ -94,10 +94,23 @@ models:
               arguments: {n: 3}
               config: {where: "track = 'real' and top3 and game_date >= date '2026-12-01'"}
       - name: game_key
+        description: >
+          The ESPN game (fct_games). Model picks carry it from the start; real and practice picks get it from
+          engine/picks_sync.py once the final score is saved. A key that points at no game is an error.
         data_tests:
           - relationships:
               arguments: {to: ref('fct_games'), field: game_key}
-              config: {where: "game_key is not null and is_graded", severity: warn}
+              config: {where: "game_key is not null and track <> 'model'"}
+          - relationships:
+              name: model_pick_game_saved
+              arguments: {to: ref('fct_games'), field: game_key}
+              config: {where: "track = 'model' and is_graded", severity: warn}
+      - name: opp_odds
+        description: The other side's price at pick time, so the market's no-vig probability is exact.
+        data_tests:
+          - expression_is_true:
+              arguments: {expression: "opp_odds <= -100 or opp_odds >= 100"}
+              config: {where: "opp_odds is not null"}
 
   - name: fct_odds_snapshots
     description: Every saved price with its ESPN game, side, no-vig probability and opening/closing flags.

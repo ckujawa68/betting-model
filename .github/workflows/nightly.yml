@@ -48,6 +48,10 @@ jobs:
       - name: Grade model-only picks (champion and challenger)
         run: python engine/grade.py
 
+      - name: Link picks to games (ESPN ids, odds events, other side's price)
+        continue-on-error: true
+        run: python engine/picks_sync.py --enrich
+
       - name: Market scoreboard
         continue-on-error: true
         run: python engine/scoreboard.py

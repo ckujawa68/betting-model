@@ -191,3 +191,73 @@ def test_board_items_grades_every_game_and_clv():
     bl = board_items(board, results, events, "blend")
     assert bl[0]["p"] == 0.535 and bl[0]["result"] == "win"
     assert board_items(board, {}, events, "raw") == []                       # not played yet
+
+
+# ---------- picks sync (engine/picks_sync.py) ----------
+import picks_sync as PS  # noqa: E402
+
+
+def _rp(**kw):
+    p = {"id": "2026-12-04-iowa-purdue", "date": "2026-12-04", "sport": "cbb", "game": "Iowa at Purdue", "pick": "Iowa +7.5",
+         "betType": "spread", "line": 7.5, "odds": -110, "estCover": 0.55, "result": "pending", "src": "picks"}
+    p.update(kw)
+    return p
+
+
+def test_validate_pick():
+    assert PS.validate(_rp(), "real") == []
+    errs = PS.validate(_rp(id="Bad Id", sport="golf", odds=-50, estCover=1.2, result="lost", src="practice"), "real")
+    text = " ".join(errs)
+    for want in ("bad id", "sport", "American odds", "estCover", "result", "src"):
+        assert want in text, want
+    # CLV sign rule: took +4.5, closed +3.5 -> +1; a stored -1 is rejected
+    assert PS.validate(_rp(line=4.5, closeLine=3.5, clv=1.0), "real") == []
+    assert any("wrong sign" in e for e in PS.validate(_rp(line=4.5, closeLine=3.5, clv=-1.0), "real"))
+    # scout leans may have no estCover
+    assert PS.validate(_rp(id="2026-12-04-s-iowa", src="scout", estCover=None), "practice") == []
+
+
+def test_day_rules():
+    day = [_rp(id=f"2026-12-04-p{i}", top3=i < 4, number1=i < 2) for i in range(5)]
+    errs = PS.validate_day_rules(day)
+    assert any("#1" in e for e in errs) and any("top 3" in e for e in errs)
+
+
+def test_merge_keeps_repo_links_and_never_deletes():
+    old = [_rp(gameKey="cbb|1", oppOdds=-110), _rp(id="2026-12-04-other")]
+    new = PS.merge(old, [_rp(result="win", gameKey=None), _rp(id="2026-12-04-new")])
+    by = {p["id"]: p for p in new}
+    assert len(new) == 3 and by["2026-12-04-iowa-purdue"]["result"] == "win"
+    assert by["2026-12-04-iowa-purdue"]["gameKey"] == "cbb|1" and by["2026-12-04-iowa-purdue"]["oppOdds"] == -110
+    assert "stake" not in PS.merge([], [_rp(stake=50, placed=True)])[0]          # private fields never reach the repo
+
+
+def test_team_parsing_and_matching():
+    assert PS.teams_from_game("Duke at Florida (ACC/SEC Challenge)") == ("Duke", "Florida")
+    assert PS.teams_from_game("Baylor vs. Alabama (Players Era, neutral)") == ("Baylor", "Alabama")
+    assert PS.teams_from_game("Bears-Lions") == ("Bears", "Lions")
+    assert PS._part_of("Hawks", "Atlanta Hawks") and PS._part_of("Iowa", "Iowa Hawkeyes")
+    assert PS._part_of("Texas A&M", "Texas A&M Aggies") and not PS._part_of("Iowa", "Iowa State Cyclones")
+    assert not PS._part_of("Purdue", "Purdue Fort Wayne Mastodons") and PS._part_of("Purdue", "Purdue Boilermakers")
+    t = parse_ts("2026-12-02T00:30Z")
+    res = {"nba": [{"home": "Miami Heat", "away": "Atlanta Hawks", "start": t, "league": "nba", "espn_id": "401910070"},
+                   {"home": "Miami Heat Reserves", "away": "Atlanta Hawks", "start": t + dt.timedelta(days=2), "league": "nba", "espn_id": "9"}]}
+    p = {"sport": "nba", "game": "Hawks at Heat", "start": "2026-12-01T18:30[America/Chicago]"}
+    assert PS.link_game(p, res) == ("nba|401910070", "401910070")
+    assert PS.link_game({**p, "start": "2026-12-05T18:30[America/Chicago]"}, res) == (None, None)
+    assert PS.link_game({**p, "game": "Heat at Hawks"}, res) == (None, None)     # 'at' means the order matters
+
+
+def test_opposite_price():
+    t = parse_ts("2026-12-04T12:17Z")
+    e = {"snaps": [(t, "draftkings", {"Iowa Hawkeyes": (7.5, -105), "Purdue Boilermakers": (-7.5, -115)}, "spreads"),
+                   (t, "draftkings", {"Over": (150.5, -110), "Under": (150.5, -110)}, "totals")]}
+    p = _rp(odds=-105, linePickTime="2026-12-04T06:20[America/Chicago]")
+    assert PS.opposite_price(p, e) == -115
+    assert PS.opposite_price(_rp(odds=-120), e) is None          # price not in the snapshot -> no guess
+
+
+def test_repo_pick_files_are_valid():
+    real = PS.read_json(PS.path("data", "picks", "real_picks.json"), [])
+    prac = PS.read_json(PS.path("data", "picks", "practice_picks.json"), [])
+    assert PS.check_all(real, prac) == []

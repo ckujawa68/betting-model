@@ -37,6 +37,8 @@ Run both from the repo root. The result is `warehouse/betting.duckdb`; query it 
 - odds math: prices never between -100 and +100; no-vig probabilities add to 1 in every market
 - the CLV sign rule: a spread pick's CLV is its line minus the closing line, from our side
 - the pick rules: at most one #1 pick and three top-3 picks a day (from Dec 1, 2026)
+- links: a pick's `game_key` must point at a game of the same sport within a day, and a linked spread
+  pick's cover margin and grade must fit the ESPN final
 - sanity: closing spreads within 60 points, completed games have scores, estimated probabilities in (0, 1)
 
 Warnings (shown, don't fail): 5 real picks a day since Dec 1, graded picks without a final score,
@@ -48,6 +50,8 @@ newest final score is over 72 hours old (warns at 36). The nightly run does both
 the Tests workflow runs `dbt build` on every push.
 
 ## Known gaps
-- Real and practice picks have no game id, so they aren't linked to `fct_games` yet (model picks are).
+- Real and practice picks get their `game_key` from `engine/picks_sync.py` once the final score is saved,
+  so the newest day's picks are unlinked until the next nightly run. Soccer, NFL and college football
+  picks link only when the results feed covers them.
 - Live closing lines only exist for games our snapshots cover (college basketball, NBA, NHL).
 - Results land a day after the odds, so today's odds events show `game_key` null until tomorrow's run.

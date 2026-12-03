@@ -27,7 +27,9 @@ so the project can measure who actually adds value.
 - [x] Odds snapshots twice a day (`collect-odds.yml`)
 - [x] Pick History page (`history.html`)
 - [x] Morning odds run reliability: new odd-minute schedule plus a backup run (Dec 3)
-- [ ] Claude gets write access, so the daily run commits picks and grades itself
+- [x] Claude gets write access, so the daily run commits picks and grades itself: the 7:22 AM run exports
+      Jarvis's bets and practice docs and commits them through `engine/picks_sync.py`, which validates every
+      pick and links it to its ESPN game, odds event and the other side's price (Dec 3)
 - [x] Nightly workflow: final scores, grading, CBB model retrain, model-only picks (Dec 3)
 - [x] `inbox/muse/` with a schema check (Dec 3)
 - [ ] Early-line board: practice picks on future games, compared with same-day picks by CLV (started Dec 4)
@@ -38,7 +40,7 @@ so the project can measure who actually adds value.
 - [x] dbt tests (unique, not null, accepted values, CLV sign, no-vig math, freshness); the nightly run
       fails loudly and the Tests workflow builds the warehouse on every push (Dec 3). On their first run
       they caught 3 real picks with the CLV sign flipped and an impossible -90.5 spread in the archive
-- [ ] Link real and practice picks to `fct_games` (they carry no game id yet)
+- [x] Link real and practice picks to `fct_games`: `gameKey` from saved results, backfilled nightly (Dec 3)
 - [ ] Move the scoreboard and Pattern Lab queries onto the warehouse tables
 - [ ] dbt docs published to GitHub Pages
 - [x] Unit tests for odds math and grading; CI on every change (Dec 3)
@@ -56,8 +58,8 @@ so the project can measure who actually adds value.
 - [x] Champion/challenger: `cbb-blend-v1` runs beside `cbb-ratings-v1` with its own picks and record (Dec 3)
 - [ ] Promotion check: challenger replaces champion after 200+ graded live bets with better log loss
       against the market and better average CLV
-- [ ] Record the other side's price on real and practice picks (`oppOdds`) so the scoreboard uses a true
-      no-vig line instead of an assumed 4.5% margin
+- [x] Record the other side's price on real and practice picks (`oppOdds`) so the scoreboard uses a true
+      no-vig line instead of an assumed 4.5% margin (Dec 3; older picks only where a snapshot covers them)
 - [ ] Re-fit the blend weight on our own morning-line snapshots once a season of them exists
 - [ ] Hypothesis log: every Pattern Lab idea tested is written down, so false positives are counted
 

@@ -30,6 +30,8 @@ engine/          The nightly engine (runs in GitHub Actions, see below)
   grade.py         Grades model-only picks with closing-line value -> data/model_picks/summary.json
   scoreboard.py    Scores every track (real, practice, both CBB models) by log loss and CLV against
                    the market's no-vig line -> data/site/scoreboard.json
+  picks_sync.py    Imports real, practice and scout picks from the morning run: validates them, never deletes,
+                   links each to its ESPN game (gameKey), odds event and the other side's price
   check_inbox.py   Checks scouting reports in inbox/ against the agreed format
   health.py        Data freshness report -> data/site/health.json; fails the run if a feed is stale
 warehouse/       DuckDB + dbt: the raw files as tested tables (fct_games, fct_picks, fct_odds_snapshots,
@@ -56,15 +58,17 @@ docs/ROADMAP.md  Where this is going: the plan, the team, and what is next
    tip-off: the ratings model on every game where it and the posted line differ by 3+ points, and the
    market blend (sports/cbb/blend_params.json) where its cover chance is 53.4%+. Then the scoreboard.
 3. 7:22 AM: the daily picks run grades yesterday, updates the lessons and makes the 5 real picks
-   (top 3 and a #1), plus practice picks and early-line practice picks.
+   (top 3 and a #1), plus practice picks and early-line practice picks, then commits every pick to
+   data/picks/ through engine/picks_sync.py (no more manual uploads).
 4. 5:37 PM: a second snapshot captures lines near tip-off, used as closing lines.
 
 Three track records come out of this: real picks, practice picks and model-only picks (champion and
 challenger). All are on the Pick History page, with a market scoreboard that rates each one by log loss
 and closing-line value against the no-vig line.
 
-Picks and grades are written to the Jarvis database and the record sheet. This repo holds
-the code, the model and a copy of the data.
+Picks and grades are written to the Jarvis database and the record sheet, and the morning run commits
+a copy here (data/picks/). Jarvis stays the source of truth; the repo copy is public, so the owner's
+own fields (stakes, placed bets) are left out.
 
 ## Website (free, GitHub Pages)
 
