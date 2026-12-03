@@ -9,13 +9,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
-/* Layout: one big field of dots (every game), a guided tour that filters it step by step,
-   then free filters, a season check, and tonight's picks placed among their neighbors. */
+/* Layout: pick the bet (sport, market, side), filter the games any way you like, and watch
+   the dots, the hit rate, the money and the season-by-season check update together. */
 :root {
   --bg: #eef2f5; --surface: #ffffff; --ink: #15212c; --muted: #586877; --line: #d3dbe2;
-  --accent: #d4581a; --accent-soft: #fbe7da; --dot-off: #9aa8b5;
+  --accent: #d4581a; --accent-soft: #fbe7da; --dot-off: #9aa8b5; --cool: #2f6fb0;
   --win: #1d8048; --win-soft: #def2e6; --loss: #bf3a31; --loss-soft: #f8e1df;
-  --pending: #8a6a12; --pending-soft: #f6eccd; --cool: #2f6fb0;
+  --pending: #8a6a12; --pending-soft: #f6eccd;
   --font-display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
   --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
   --font-data: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
@@ -23,58 +23,76 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0e151c; --surface: #16202a; --ink: #e5ecf2; --muted: #93a3b2; --line: #283543;
-    --accent: #ff8b4f; --accent-soft: #3b2417; --dot-off: #4d5d6c;
+    --accent: #ff8b4f; --accent-soft: #3b2417; --dot-off: #4d5d6c; --cool: #6aa7e8;
     --win: #45c27b; --win-soft: #15301f; --loss: #f0736b; --loss-soft: #3a1c1a;
-    --pending: #e0bb52; --pending-soft: #33290f; --cool: #6aa7e8;
+    --pending: #e0bb52; --pending-soft: #33290f;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #0e151c; --surface: #16202a; --ink: #e5ecf2; --muted: #93a3b2; --line: #283543;
-  --accent: #ff8b4f; --accent-soft: #3b2417; --dot-off: #4d5d6c;
+  --accent: #ff8b4f; --accent-soft: #3b2417; --dot-off: #4d5d6c; --cool: #6aa7e8;
   --win: #45c27b; --win-soft: #15301f; --loss: #f0736b; --loss-soft: #3a1c1a;
-  --pending: #e0bb52; --pending-soft: #33290f; --cool: #6aa7e8;
+  --pending: #e0bb52; --pending-soft: #33290f;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
 :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--font-body); -webkit-font-smoothing: antialiased; }
 [hidden] { display: none !important; }
-.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 56px; display: grid; gap: 36px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 26px 56px; display: grid; gap: 28px; }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.05; margin: 0; text-wrap: balance; letter-spacing: .01em; }
 h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); text-transform: uppercase; }
 h2 { font-size: clamp(1.6rem, 3.4vw, 2.1rem); text-transform: uppercase; }
-h3 { font-size: 1.3rem; }
-p { margin: 0; max-width: 68ch; }
+h3 { font-size: 1.25rem; }
+p { margin: 0; max-width: 70ch; }
 a { color: var(--accent); }
-button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .eyebrow { font: 500 .74rem/1 var(--font-data); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); }
 .muted { color: var(--muted); }
-section { display: grid; gap: 16px; min-width: 0; }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: grid; gap: 14px; min-width: 0; }
 .back { font: 500 .85rem var(--font-data); text-decoration: none; }
 
+/* Bet builder */
+.builder { display: grid; gap: 14px; }
+.brow { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; align-items: center; }
+@media (max-width: 600px) { .brow { grid-template-columns: 1fr; gap: 6px; } }
+.blabel { font: 500 .72rem/1.2 var(--font-data); text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font: 500 .85rem/1 var(--font-body); padding: 9px 11px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); color: var(--ink); cursor: pointer; display: inline-flex; gap: 6px; align-items: baseline; }
+.chip small { font: .7rem var(--font-data); color: var(--muted); }
+.chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+.chip[disabled] { opacity: .45; cursor: not-allowed; }
+.seg .chip[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.seg .chip[aria-pressed="true"] small { color: var(--surface); }
+
 /* Tour */
 .tour { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; }
-.tour button { scroll-snap-align: start; flex: 0 0 auto; display: grid; gap: 3px; text-align: left; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; cursor: pointer; min-width: 150px; }
-.tour button .k { font: 600 .7rem/1 var(--font-data); color: var(--accent); letter-spacing: .08em; }
-.tour button .l { font: 600 1.05rem/1.1 var(--font-display); text-transform: uppercase; }
+.tour button { scroll-snap-align: start; flex: 0 0 auto; display: grid; gap: 3px; text-align: left; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; cursor: pointer; min-width: 165px; }
+.tour button .k { font: 600 .68rem/1 var(--font-data); color: var(--accent); letter-spacing: .08em; text-transform: uppercase; }
+.tour button .l { font: 600 1.02rem/1.15 var(--font-display); text-transform: uppercase; }
 .tour button[aria-pressed="true"] { border: 2px solid var(--accent); padding: 9px 11px; background: var(--accent-soft); }
-.caption { font-size: .98rem; min-height: 3.2em; }
+.caption { font-size: .98rem; }
+.status { font: .82rem var(--font-data); color: var(--muted); min-height: 1.2em; }
 
-/* Main view */
-.main { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 16px; align-items: start; }
-@media (max-width: 860px) { .main { grid-template-columns: 1fr; } }
+/* Main */
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 16px; align-items: start; }
+@media (max-width: 880px) { .main { grid-template-columns: 1fr; } }
 .chartbox { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px; min-width: 0; }
-canvas#field { display: block; width: 100%; height: 470px; touch-action: none; }
+canvas#field { display: block; width: 100%; height: 480px; touch-action: none; }
 @media (max-width: 560px) { canvas#field { height: 380px; } }
-.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--surface); font: .78rem/1.4 var(--font-data); padding: 8px 10px; border-radius: 6px; max-width: 260px; z-index: 2; }
-.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font: .78rem/1.3 var(--font-data); color: var(--muted); padding: 6px 6px 2px; }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--surface); font: .78rem/1.4 var(--font-data); padding: 8px 10px; border-radius: 6px; max-width: 280px; z-index: 2; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font: .76rem/1.3 var(--font-data); color: var(--muted); padding: 6px 6px 2px; }
 .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: -1px; margin-right: 5px; }
+.empty { position: absolute; inset: 10px; display: grid; place-items: center; text-align: center; padding: 20px; color: var(--muted); font-size: .95rem; }
 .summary { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); }
-.big { font: 600 3.2rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.big { font: 600 3.1rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
 .big.edge { color: var(--win); }
-.sub { font: .82rem/1.4 var(--font-data); color: var(--muted); }
+.sub { font: .8rem/1.45 var(--font-data); color: var(--muted); }
+.kv { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; font: .82rem/1.35 var(--font-data); }
+.kv span:nth-child(even) { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink); }
+.kv span:nth-child(odd) { color: var(--muted); }
+.pos { color: var(--win) !important; } .neg { color: var(--loss) !important; }
 .verdict { font: 600 .78rem/1 var(--font-data); text-transform: uppercase; letter-spacing: .08em; padding: 7px 9px; border-radius: 4px; justify-self: start; }
 .verdict.yes { background: var(--win-soft); color: var(--win); }
 .verdict.maybe { background: var(--pending-soft); color: var(--pending); }
@@ -84,408 +102,660 @@ canvas#field { display: block; width: 100%; height: 470px; touch-action: none; }
 .cibar .band { fill: var(--accent-soft); stroke: var(--accent); }
 .cibar .mid { fill: var(--accent); }
 .cibar .be { stroke: var(--loss); stroke-width: 2; stroke-dasharray: 3 2; }
-.cibar .fifty { stroke: var(--muted); stroke-width: 1; }
 .cibar text { font: 10.5px var(--font-data); fill: var(--muted); }
 .cibar text.ber { fill: var(--loss); }
 
 /* Filters */
-.filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px 22px; }
+details.filters > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+details.filters > summary::-webkit-details-marker { display: none; }
+details.filters > summary h3::after { content: " ▾"; font-size: .9rem; color: var(--muted); }
+details.filters:not([open]) > summary h3::after { content: " ▸"; }
+.fgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px 24px; margin-top: 14px; }
 fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; min-width: 0; }
 legend { font: 500 .72rem/1 var(--font-data); text-transform: uppercase; letter-spacing: .1em; color: var(--muted); padding: 0; margin-bottom: 8px; }
 .toggles { display: flex; flex-wrap: wrap; gap: 6px; }
 .toggles label { position: relative; cursor: pointer; }
 .toggles input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.toggles span { display: inline-block; font: 500 .82rem/1 var(--font-data); padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--muted); }
+.toggles span { display: inline-block; font: 500 .8rem/1 var(--font-data); padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--muted); }
 .toggles input:checked + span { background: var(--accent-soft); border-color: var(--accent); color: var(--ink); }
 .toggles input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
-.tries { font: .82rem/1.45 var(--font-data); color: var(--muted); }
+.range { display: flex; gap: 8px; align-items: center; }
+.range input, .range select, .field select, .field input { font: 500 .9rem var(--font-data); padding: 8px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink); width: 100%; min-width: 0; }
+.range span { color: var(--muted); font: .8rem var(--font-data); }
+.field { display: grid; gap: 6px; }
+.hint { font: .74rem/1.4 var(--font-data); color: var(--muted); }
+button.reset { justify-self: start; font: 500 .85rem var(--font-data); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; color: var(--ink); cursor: pointer; }
+.tries { font: .8rem/1.45 var(--font-data); color: var(--muted); }
 .tries b { color: var(--ink); }
 
-/* Seasons and picks */
-.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-.season-row { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; align-items: center; }
-.season-row .lbl { font: 500 .82rem var(--font-data); }
-.picks { display: flex; flex-wrap: wrap; gap: 8px; }
-.picks button { font: 600 1rem/1.1 var(--font-display); text-transform: uppercase; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 9px 12px; cursor: pointer; }
-.picks button[aria-pressed="true"] { border: 2px solid var(--cool); padding: 8px 11px; }
-.picks button small { display: block; font: .72rem var(--font-data); color: var(--muted); text-transform: none; margin-top: 3px; }
+/* Season check */
+.season-svg { display: block; width: 100%; height: auto; }
+.season-svg .bar { fill: var(--accent); }
+.season-svg .bar.low { fill: var(--dot-off); }
+.season-svg .ci { stroke: var(--ink); stroke-width: 1.2; }
+.season-svg .be { stroke: var(--loss); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.season-svg .grid { stroke: var(--line); }
+.season-svg text { font: 10.5px var(--font-data); fill: var(--muted); }
+.season-svg text.ber { fill: var(--loss); }
+.halves { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.half { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 4px; background: var(--bg); }
+.half .v { font: 600 1.7rem/1 var(--font-display); font-variant-numeric: tabular-nums; }
 .explain { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
 .explain .panel p { font-size: .92rem; }
 .load-error { background: var(--loss-soft); color: var(--loss); padding: 14px 16px; border-radius: 8px; }
-footer { color: var(--muted); font-size: .82rem; border-top: 1px solid var(--line); padding-top: 16px; display: grid; gap: 4px; }
+footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line); padding-top: 16px; display: grid; gap: 6px; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header style="display:grid;gap:10px">
     <a class="back" href="index.html">← Betting Model</a>
-    <span class="eyebrow">College basketball · 2022-23 and 2023-24 seasons</span>
+    <span class="eyebrow">Every game with a closing line · six sports</span>
     <h1>Pattern Lab</h1>
-    <p>Every dot is one real game, <b id="nGames">8,131</b> in all. Across, how many points the underdog was getting. Up and down, how much the underdog beat or missed that spread by. Dots above the line are games where betting the underdog won. A pattern is a group of games where noticeably more than half the dots sit above the line.</p>
+    <p>Every dot is one real game. Choose a bet (sport, market and side), then filter the games any way you like. The dots, the hit rate, the money it would have made, and the season-by-season check all update as you go. A pattern is a group where the bet won clearly more often than its price needed, and kept doing it season after season.</p>
   </header>
 
   <div id="loadError" class="load-error" hidden></div>
 
-  <section>
-    <div class="tour" id="tour" role="group" aria-label="Guided tour"></div>
+  <section class="panel builder" aria-label="Choose the bet">
+    <div class="brow"><span class="blabel">Sport</span><div class="chips" id="sportChips"></div></div>
+    <div class="brow"><span class="blabel">Bet</span><div class="chips seg" id="betChips"></div></div>
+    <div class="brow"><span class="blabel">Side</span><div class="chips seg" id="sideChips"></div></div>
+    <span class="status" id="status"></span>
+  </section>
+
+  <section style="display:grid;gap:10px">
+    <div class="tour" id="tour" role="group" aria-label="Example patterns"></div>
     <p class="caption" id="caption"></p>
   </section>
 
   <div class="main">
     <div class="chartbox">
-      <canvas id="field" aria-label="Scatter of every game: underdog points across, result against the spread up and down"></canvas>
+      <canvas id="field" aria-label="Scatter of every game in the selection"></canvas>
+      <div class="empty" id="empty" hidden></div>
       <div class="tip" id="tip" hidden></div>
-      <div class="legend">
-        <span><i class="sw" style="background:var(--accent)"></i>In the group, underdog covered</span>
-        <span><i class="sw" style="background:var(--ink)"></i>In the group, underdog missed</span>
-        <span><i class="sw" style="background:var(--dot-off)"></i>Filtered out</span>
-        <span id="ourLegend"><i class="sw" style="background:transparent;border:2px solid var(--cool)"></i>Our own picks</span>
-      </div>
+      <div class="legend" id="legend"></div>
     </div>
     <aside class="panel summary" aria-live="polite">
-      <span class="eyebrow">This group</span>
+      <span class="eyebrow" id="sumLabel">This group</span>
       <div><span class="big" id="rate">–</span></div>
       <span class="sub" id="counts"></span>
-      <svg class="cibar" id="ci" viewBox="0 0 260 64" role="img" aria-label="Cover rate with its 95% range against break-even"></svg>
+      <svg class="cibar" id="ci" viewBox="0 0 270 64" role="img" aria-label="Win rate with its 95% range against break-even"></svg>
+      <div class="kv" id="kv"></div>
       <span class="verdict" id="verdict"></span>
       <span class="sub" id="verdictWhy"></span>
     </aside>
   </div>
 
+  <details class="panel filters" open>
+    <summary><h3>Filters</h3><span class="hint">Empty boxes and no chips selected mean "any".</span></summary>
+    <div class="fgrid">
+      <fieldset><legend>Seasons</legend>
+        <div class="range"><select id="fFrom" aria-label="First season"></select><span>to</span><select id="fTo" aria-label="Last season"></select></div>
+      </fieldset>
+      <fieldset><legend>Month</legend><div class="toggles" id="fMonth"></div></fieldset>
+      <fieldset><legend>Day of week</legend><div class="toggles" id="fDow"></div></fieldset>
+      <fieldset><legend>Your side plays</legend><div class="toggles" id="fVenue"></div></fieldset>
+      <fieldset><legend>Game type</legend><div class="toggles" id="fType"></div></fieldset>
+      <fieldset id="fsLeague"><legend>League (soccer)</legend><div class="toggles" id="fLeague"></div></fieldset>
+      <fieldset id="fsLine"><legend id="lineLegend">Your side's spread</legend>
+        <div class="range"><input id="fLineMin" type="number" step="0.5" placeholder="min"><span>to</span><input id="fLineMax" type="number" step="0.5" placeholder="max"></div>
+        <span class="hint" id="lineHint">Points your side gets: +7 is a 7-point underdog, -7 a 7-point favorite.</span>
+      </fieldset>
+      <fieldset><legend>Game total (posted)</legend>
+        <div class="range"><input id="fTotMin" type="number" step="0.5" placeholder="min"><span>to</span><input id="fTotMax" type="number" step="0.5" placeholder="max"></div>
+      </fieldset>
+      <fieldset><legend>Your side's priced win chance (%)</legend>
+        <div class="range"><input id="fPMin" type="number" step="1" placeholder="min"><span>to</span><input id="fPMax" type="number" step="1" placeholder="max"></div>
+        <span class="hint">From the moneylines, with the bookmaker's cut removed. 60 = a -150 favorite.</span>
+      </fieldset>
+      <fieldset><legend>Rest</legend>
+        <div class="field"><select id="fRest" aria-label="Rest">
+          <option value="any">Any</option>
+          <option value="sideb2b">Your side played yesterday</option>
+          <option value="oppb2b">Opponent played yesterday</option>
+          <option value="sidemore">Your side has more rest</option>
+          <option value="oppmore">Opponent has more rest</option>
+          <option value="equal">Equal rest</option>
+        </select></div>
+      </fieldset>
+      <fieldset><legend>Team</legend>
+        <div class="field"><input id="fTeam" type="text" placeholder="e.g. Duke, BOS, Arsenal" list="teamList" autocomplete="off"><datalist id="teamList"></datalist>
+          <select id="fTeamRole" aria-label="Team role"><option value="side">is your side</option><option value="opp">is the opponent</option><option value="either">is either team</option></select></div>
+      </fieldset>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px">
+      <button class="reset" id="resetBtn" type="button">Clear filters</button>
+      <span class="tries" id="tries"></span>
+    </div>
+  </details>
+
   <section class="panel">
     <div style="display:grid;gap:4px">
-      <h3>Build your own group</h3>
-      <p class="muted" style="font-size:.9rem">Pick any combination. The dots, the rate and the season check update as you go.</p>
+      <h3>Does it hold up season after season?</h3>
+      <p class="muted" style="font-size:.9rem">The same group, one bar per season. A real pattern clears the red break-even line in most seasons and in both halves of the data, not just in one hot stretch.</p>
     </div>
-    <div class="filters">
-      <fieldset><legend>Where the underdog plays</legend><div class="toggles" id="fVenue"></div></fieldset>
-      <fieldset><legend>Month</legend><div class="toggles" id="fMonth"></div></fieldset>
-      <fieldset><legend>Underdog getting</legend><div class="toggles" id="fBand"></div></fieldset>
-      <fieldset><legend>Season</legend><div class="toggles" id="fSeason"></div></fieldset>
-    </div>
-    <p class="tries" id="tries"></p>
+    <div style="overflow-x:auto"><svg class="season-svg" id="seasonSvg" viewBox="0 0 800 200" role="img" aria-label="Win rate by season"></svg></div>
+    <div class="halves" id="halves"></div>
   </section>
 
-  <div class="two">
-    <section class="panel">
-      <div style="display:grid;gap:4px">
-        <h3>Does it hold up every season?</h3>
-        <p class="muted" style="font-size:.9rem">A real pattern should show up in each season on its own. One that only appears in one season is usually luck.</p>
-      </div>
-      <div id="seasons" style="display:grid;gap:10px"></div>
-      <span class="sub" id="seasonVerdict"></span>
-    </section>
-    <section class="panel">
-      <div style="display:grid;gap:4px">
-        <h3>Tonight's picks among their neighbors</h3>
-        <p class="muted" style="font-size:.9rem">Tap a pick to see the historical games most like it: same venue, same time of year, same size of spread.</p>
-      </div>
-      <div class="picks" id="picks"></div>
-      <p id="pickText" style="font-size:.92rem"></p>
-    </section>
-  </div>
-
-  <section>
-    <h2>What "finding a pattern" means here</h2>
+  <section style="display:grid;gap:16px">
+    <h2>How to read this</h2>
     <div class="explain">
-      <div class="panel"><span class="eyebrow">Group, then count</span><p>The model doesn't hunt for correlations between random numbers. It sorts past games into situations a bettor could act on before tip-off (home or road underdog, month, size of spread) and counts how often the bet won in each one.</p></div>
-      <div class="panel"><span class="eyebrow">Bigger than luck?</span><p>Flip a coin 100 times and you'll often get 55 heads. So a group only counts if its whole 95% range clears 52.4%, the rate you need to profit at -110. Small groups have wide ranges and rarely qualify.</p></div>
-      <div class="panel"><span class="eyebrow">Test on games it hasn't seen</span><p>Slice the data enough ways and something will look great by chance. That's why every pattern is re-checked season by season, and why our own picks from Nov 28 on count as the true test.</p></div>
-      <div class="panel"><span class="eyebrow">Why this one might be real</span><p>One explanation, not proven: early in the season, lines lean on preseason reputation, and teams playing at home in front of their own fans get undersold. By January the market has caught up, and the edge disappears in the data.</p></div>
+      <div class="panel"><span class="eyebrow">The chart</span><p>Spreads: across is the line your side got, up is how much it beat or missed the spread. Totals: across is the posted total, up is how far the final score went over or under it. Moneylines: across is the win chance the price implied; wins sit at the top, losses at the bottom, and the orange line shows how often teams at each price actually won against the dashed "fairly priced" diagonal.</p></div>
+      <div class="panel"><span class="eyebrow">Break-even and money</span><p>At -110 you need 52.4% to profit. Moneylines need whatever the prices imply, so this page compares the win rate to the average price and also shows the units you'd have won or lost betting 1 unit on every game in the group.</p></div>
+      <div class="panel"><span class="eyebrow">Bigger than luck?</span><p>A group only counts as an edge if its whole 95% range clears break-even. Small groups have wide ranges and rarely qualify. And the more groups you try, the more will look good by pure chance: about 1 in 20 at this standard.</p></div>
+      <div class="panel"><span class="eyebrow">Then test it on other seasons</span><p>That's why the season check matters most. The college home-underdog pattern looked like 57% in the two seasons first tested, but across nine seasons it's about 52.5%, with two losing years. That's the kind of thing this page is for.</p></div>
     </div>
   </section>
 
-  <footer>
-    <span>Data: closing spreads from Covers (zachmayer/point_spreads) matched to final scores (sportsdataverse hoopR). Games that couldn't be matched by team name were dropped. Covers lines may not be exact closes.</span>
+  <footer id="sources">
+    <span>Data: NBA and NHL from ethanbell528-cmd/fda-project-1; NFL from nflverse; college football from CollegeFootballData (matthewrichey3317/cfb-data); soccer from football-data.co.uk (Pinnacle closing odds); college basketball spreads from Covers (zachmayer/point_spreads) matched to ESPN scores. Lines may not be exact closes. Where a source has no prices for spreads or totals, -110 is assumed.</span>
     <span>Estimates, not guarantees.</span>
   </footer>
 </div>
 
 <script>
+/*CORE-START*/
+const SPORTS = [
+  { id: "cbb", label: "College hoops", markets: ["spread", "total"] },
+  { id: "nba", label: "NBA", markets: ["spread", "total", "ml"] },
+  { id: "nhl", label: "NHL", markets: ["total", "ml"] },
+  { id: "nfl", label: "NFL", markets: ["spread", "total", "ml"] },
+  { id: "cfb", label: "College football", markets: ["spread", "total", "ml"] },
+  { id: "soccer", label: "Soccer", markets: ["spread", "total", "ml"] },
+];
+const SIDES = {
+  spread: [["dog", "Underdog"], ["fav", "Favorite"], ["home", "Home"], ["away", "Away"], ["rested", "More-rested team"]],
+  total: [["over", "Over"], ["under", "Under"]],
+  ml: [["dog", "Underdog"], ["fav", "Favorite"], ["home", "Home"], ["away", "Away"], ["draw", "Draw (soccer)"], ["rested", "More-rested team"]],
+};
+function impl(o) { return o < 0 ? -o / (-o + 100) : 100 / (o + 100); }
+function payout(o) { return o > 0 ? o / 100 : 100 / -o; }
+function prep(raw) {
+  const c = raw.cols, n = c.day.length, t0 = Date.parse(raw.t0 + "T00:00:00Z");
+  const F = (k) => Float64Array.from(c[k], (v) => (v == null ? NaN : v));
+  const S = { id: raw.sport, label: raw.label, teams: raw.teams, leagues: raw.leagues, seasons: raw.seasons, about: raw.about, n,
+    day: Int32Array.from(c.day), se: Int16Array.from(c.se), lg: Int16Array.from(c.lg), h: Int32Array.from(c.h), a: Int32Array.from(c.a),
+    hs: F("hs"), as: F("as"), neu: Uint8Array.from(c.neu), po: Uint8Array.from(c.po), spr: F("spr"), sph: F("sph"), spa: F("spa"),
+    tot: F("tot"), op: F("op"), up: F("up"), mlh: F("mlh"), mla: F("mla"), mld: F("mld"), rh: F("rh"), ra: F("ra"),
+    mon: new Uint8Array(n), dow: new Uint8Array(n), yr: new Int16Array(n), t0 };
+  const syr = raw.seasons.map((s) => parseInt(s.slice(0, 4), 10));
+  for (let i = 0; i < n; i++) { const d = new Date(t0 + c.day[i] * 864e5); S.mon[i] = d.getUTCMonth() + 1; S.dow[i] = d.getUTCDay(); S.yr[i] = syr[c.se[i]]; }
+  return S;
+}
+// Evaluate one game for the chosen bet and side. Returns null when the market or side is missing.
+function evalGame(S, i, bet, side) {
+  const hs = S.hs[i], as = S.as[i];
+  if (!(hs === hs) || !(as === as)) return null;
+  let home;
+  if (bet === "spread") {
+    const sp = S.spr[i]; if (!(sp === sp)) return null;
+    if (side === "home") home = true; else if (side === "away") home = false;
+    else if (side === "fav") { if (sp === 0) return null; home = sp < 0; }
+    else if (side === "dog") { if (sp === 0) return null; home = sp > 0; }
+    else if (side === "rested") { const rh = S.rh[i], ra = S.ra[i]; if (!(rh === rh) || !(ra === ra) || rh === ra) return null; home = rh > ra; }
+    else return null;
+    const line = home ? sp : -sp, y = home ? hs - as + sp : as - hs - sp;
+    const pr = home ? S.sph[i] : S.spa[i], price = pr === pr ? pr : -110;
+    return { home, x: line, y, res: y > 0 ? 1 : y < 0 ? 0 : 2, price, line, p: pvig(S, i, home) };
+  }
+  if (bet === "total") {
+    const t = S.tot[i]; if (!(t === t)) return null;
+    if (side !== "over" && side !== "under") return null;
+    const d = hs + as - t, y = side === "over" ? d : -d;
+    const pr = side === "over" ? S.op[i] : S.up[i], price = pr === pr ? pr : -110;
+    return { home: true, x: t, y, res: y > 0 ? 1 : y < 0 ? 0 : 2, price, line: null, p: NaN, total: true };
+  }
+  if (bet === "ml") {
+    const mh = S.mlh[i], ma = S.mla[i]; if (!(mh === mh) || !(ma === ma)) return null;
+    const md = S.mld[i], three = md === md;
+    const ph = impl(mh), pa = impl(ma), pd = three ? impl(md) : 0, sum = ph + pa + pd;
+    if (side === "draw") { if (!three) return null; return { home: true, draw: true, x: pd / sum, y: hs === as ? 1 : 0, res: hs === as ? 1 : 0, price: md, p: pd / sum }; }
+    if (side === "home") home = true; else if (side === "away") home = false;
+    else if (side === "fav") { if (ph === pa) return null; home = ph > pa; }
+    else if (side === "dog") { if (ph === pa) return null; home = ph < pa; }
+    else if (side === "rested") { const rh = S.rh[i], ra = S.ra[i]; if (!(rh === rh) || !(ra === ra) || rh === ra) return null; home = rh > ra; }
+    else return null;
+    const won = home ? hs > as : as > hs, tie = hs === as && !three;
+    const p = (home ? ph : pa) / sum;
+    return { home, x: p, y: won ? 1 : 0, res: tie ? 2 : won ? 1 : 0, price: home ? mh : ma, p };
+  }
+  return null;
+}
+function pvig(S, i, home) {
+  const mh = S.mlh[i], ma = S.mla[i]; if (!(mh === mh) || !(ma === ma)) return NaN;
+  const md = S.mld[i], ph = impl(mh), pa = impl(ma), pd = md === md ? impl(md) : 0;
+  return (home ? ph : pa) / (ph + pa + pd);
+}
+function passes(S, i, e, f) {
+  if (S.yr[i] < f.from || S.yr[i] > f.to) return false;
+  if (f.months.length && !f.months.includes(S.mon[i])) return false;
+  if (f.dows.length && !f.dows.includes(S.dow[i])) return false;
+  if (f.types.length && !f.types.includes(S.po[i] ? "po" : "reg")) return false;
+  if (f.leagues.length && S.id === "soccer" && !f.leagues.includes(S.leagues[S.lg[i]])) return false;
+  if (f.venues.length && !e.total && !e.draw) {
+    const v = S.neu[i] ? "neutral" : e.home ? "home" : "away";
+    if (!f.venues.includes(v)) return false;
+  }
+  if (e.line != null) { if (f.lineMin != null && e.line < f.lineMin) return false; if (f.lineMax != null && e.line > f.lineMax) return false; }
+  else if (f.lineMin != null || f.lineMax != null) { if (!e.total && !e.draw && S.spr[i] === S.spr[i]) { const l = e.home ? S.spr[i] : -S.spr[i]; if ((f.lineMin != null && l < f.lineMin) || (f.lineMax != null && l > f.lineMax)) return false; } else if (!e.total) return false; }
+  if (f.totMin != null || f.totMax != null) { const t = S.tot[i]; if (!(t === t)) return false; if (f.totMin != null && t < f.totMin) return false; if (f.totMax != null && t > f.totMax) return false; }
+  if (f.pMin != null || f.pMax != null) { const p = e.p; if (!(p === p)) return false; if (f.pMin != null && p * 100 < f.pMin) return false; if (f.pMax != null && p * 100 > f.pMax) return false; }
+  if (f.rest !== "any") {
+    const rs = e.home ? S.rh[i] : S.ra[i], ro = e.home ? S.ra[i] : S.rh[i];
+    if (!(rs === rs) || !(ro === ro)) return false;
+    if (f.rest === "sideb2b" && rs !== 1) return false;
+    if (f.rest === "oppb2b" && ro !== 1) return false;
+    if (f.rest === "sidemore" && !(rs > ro)) return false;
+    if (f.rest === "oppmore" && !(ro > rs)) return false;
+    if (f.rest === "equal" && rs !== ro) return false;
+  }
+  if (f.team) {
+    const side = S.teams[e.home ? S.h[i] : S.a[i]].toLowerCase(), opp = S.teams[e.home ? S.a[i] : S.h[i]].toLowerCase();
+    const q = f.team.toLowerCase(), hit = (t) => t === q || t.includes(q);
+    if (f.teamRole === "side" && !hit(side)) return false;
+    if (f.teamRole === "opp" && !hit(opp)) return false;
+    if (f.teamRole === "either" && !hit(side) && !hit(opp)) return false;
+  }
+  return true;
+}
+function wilson(w, n) {
+  if (!n) return [0, 0];
+  const z = 1.96, p = w / n, d = 1 + z * z / n, c = p + z * z / (2 * n), r = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n));
+  return [(c - r) / d, (c + r) / d];
+}
+function summarize(list) {
+  let w = 0, l = 0, pu = 0, units = 0, be = 0, pp = 0, pn = 0;
+  for (const e of list) {
+    if (e.res === 2) { pu++; continue; }
+    const ip = impl(e.price); be += ip;
+    if (e.p === e.p) { pp += e.p; pn++; }
+    if (e.res === 1) { w++; units += payout(e.price); } else { l++; units -= 1; }
+  }
+  const n = w + l;
+  return { w, l, pu, n, rate: n ? w / n : 0, ci: wilson(w, n), be: n ? be / n : 0.5238, units, roi: n ? units / n : 0, fair: pn ? pp / pn : NaN };
+}
+/*CORE-END*/
+
 (function () {
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const BE = 0.5238;
-  const VEN = [["0", "Home"], ["1", "Road"], ["2", "Neutral site"]];
-  const MON = [["11", "Nov"], ["12", "Dec"], ["1", "Jan"], ["2", "Feb"], ["3", "Mar-Apr"]];
-  const BAND = [["a", "0-3"], ["b", "3.5-7"], ["c", "7.5-12"], ["d", "12+"]];
-  const SEA = [["0", "2022-23"], ["1", "2023-24"]];
+  const pct = (x, d = 1) => (x * 100).toFixed(d) + "%";
+  const fmtU = (u) => (u >= 0 ? "+" : "") + u.toFixed(1) + "u";
+  const fmtLine = (v) => (v > 0 ? "+" : v < 0 ? "" : "") + (v === 0 ? "PK" : v);
+  const fmtOdds = (o) => (o > 0 ? "+" : "") + Math.round(o);
+  const MONTHS = [[8, "Aug"], [9, "Sep"], [10, "Oct"], [11, "Nov"], [12, "Dec"], [1, "Jan"], [2, "Feb"], [3, "Mar"], [4, "Apr"], [5, "May"], [6, "Jun"], [7, "Jul"]];
+  const DOWS = [[1, "Mon"], [2, "Tue"], [3, "Wed"], [4, "Thu"], [5, "Fri"], [6, "Sat"], [0, "Sun"]];
+  const SIZES = { cbb: "2.7 MB", nba: "1.8 MB", nhl: "1.3 MB", nfl: "0.4 MB", cfb: "0.4 MB", soccer: "0.6 MB" };
+
+  const DATA = {};           // sport id -> prepped data
+  let state = { sports: ["cbb"], bet: "spread", side: "dog" };
+  let filt = blankFilters();
+  let points = [], base = [], geom = null, grid = null, hoverIdx = -1, tries = new Set(), activeTour = -1;
+  const canvas = $("field"), ctx = canvas.getContext("2d");
+
+  function blankFilters() { return { from: 1900, to: 3000, months: [], dows: [], types: [], venues: [], leagues: [], lineMin: null, lineMax: null, totMin: null, totMax: null, pMin: null, pMax: null, rest: "any", team: "", teamRole: "side" }; }
+
   const TOUR = [
-    { k: "Step 1", l: "Every game", f: { v: ["0", "1", "2"], m: ["11", "12", "1", "2", "3"], b: ["a", "b", "c", "d"], s: ["0", "1"] },
-      c: "All 8,131 games. Betting the underdog wins about half the time, which is what you'd expect: the spread is set to split the action. No bias here." },
-    { k: "Step 2", l: "Home underdogs", f: { v: ["0"], m: ["11", "12", "1", "2", "3"], b: ["a", "b", "c", "d"], s: ["0", "1"] },
-      c: "Keep only underdogs playing at home. A little better than half, but the range still crosses break-even. Not enough to bet on." },
-    { k: "Step 3", l: "In Nov and Dec", f: { v: ["0"], m: ["11", "12"], b: ["a", "b", "c", "d"], s: ["0", "1"] },
-      c: "Now only November and December. The orange dots pile up above the line: about 57% of these underdogs covered, and the whole range clears 52.4%. This is the pattern the model bets." },
-    { k: "Step 4", l: "Check each season", f: { v: ["0"], m: ["11", "12"], b: ["a", "b", "c", "d"], s: ["0", "1"] }, focusSeasons: true,
-      c: "Same group, split by season (see the season check below). It's above break-even in both, 2022-23 and 2023-24. A pattern that survives in each season on its own is much less likely to be luck." },
-    { k: "Step 5", l: "A pattern that failed", f: { v: ["2"], m: ["11", "12"], b: ["a", "b", "c", "d"], s: ["0", "1"] }, focusSeasons: true,
-      c: "Neutral-site underdogs in Nov-Dec looked good at first (about 53%). But it was 55% in one season and 51% in the next, so the model dropped it. This is what a fake pattern looks like." },
-    { k: "Step 6", l: "After New Year", f: { v: ["0"], m: ["1", "2", "3"], b: ["a", "b", "c", "d"], s: ["0", "1"] },
-      c: "The same home underdogs from January on: back to about 50%. The edge belongs to the early season, so the model will stop leaning on it in January." },
+    { k: "Start here", l: "Any underdog", s: { sports: ["cbb"], bet: "spread", side: "dog" }, f: {},
+      c: "All college basketball underdogs against the spread, nine seasons. About 50%: the market sets the line so either side is a coin flip. Nothing to bet." },
+    { k: "Our main pattern", l: "Home dogs, Nov-Dec", s: { sports: ["cbb"], bet: "spread", side: "dog" }, f: { venues: ["home"], months: [11, 12] },
+      c: "College home underdogs in November and December, the pattern behind most recent picks. Across all nine seasons it's about 52.5%, right at break-even. Look at the season check below: losing in 2016-17 and 2018-19, and mostly above break-even only since 2019-20. The two seasons we first tested were the best two." },
+    { k: "Recent seasons only", l: "Same, 2019 on", s: { sports: ["cbb"], bet: "spread", side: "dog" }, f: { venues: ["home"], months: [11, 12], from: 2019 },
+      c: "The same group from 2019-20 on: about 55%, but the 95% range still dips just under break-even, so it's promising, not proven. Either the market changed in recent years, or this is the hot stretch of a coin flip. More seasons, and our own picks, will tell." },
+    { k: "Rest in the NHL", l: "Rested vs tired", s: { sports: ["nhl"], bet: "ml", side: "rested" }, f: { rest: "oppb2b" },
+      c: "NHL teams with more rest, playing an opponent on the second night of a back-to-back. They win about 57% of the time, slightly more than the 55% their prices implied, but the bookmaker's cut eats that: betting all of them lost a little money." },
+    { k: "NFL", l: "Big underdogs", s: { sports: ["nfl"], bet: "spread", side: "dog" }, f: { lineMin: 7.5, lineMax: 12 },
+      c: "NFL underdogs getting 7.5 to 12 points. About 52%, the same in both halves of the data, which is right at break-even once you use the real prices. Consistent, but not profitable." },
+    { k: "Soccer", l: "Home favorites", s: { sports: ["soccer"], bet: "ml", side: "fav" }, f: { venues: ["home"], pMin: 50, pMax: 60 },
+      c: "Soccer home favorites priced to win 50-60% of the time. They win almost exactly as often as priced, and the bookmaker's cut turns that into a small loss. A well-priced market looks like this." },
+    { k: "Totals", l: "NBA overs", s: { sports: ["nba"], bet: "total", side: "over" }, f: {},
+      c: "Every NBA over since 2007: about 50%. Try narrowing it yourself (rest, month, high or low totals) and watch how often something looks good in one stretch of seasons and fades in another." },
   ];
 
-  let G = null, OUR = [], TODAY = [], state = null, tries = new Set(), focusPick = null, hoverIdx = -1;
-  const canvas = $("field"), ctx = canvas.getContext("2d");
-  let geom = null, pts = null, grid = null;
-
-  function colors() {
-    const cs = getComputedStyle(document.documentElement);
-    const g = (n) => cs.getPropertyValue(n).trim();
-    return { accent: g("--accent"), ink: g("--ink"), off: g("--dot-off"), line: g("--line"), muted: g("--muted"), loss: g("--loss"), cool: g("--cool"), surface: g("--surface") };
-  }
-  function band(p) { return p <= 3 ? "a" : p <= 7 ? "b" : p <= 12 ? "c" : "d"; }
-  function monthOf(day) { const d = new Date(G.t0dt.getTime() + day * 864e5); return d.getUTCMonth() + 1; }
-  function mkey(m) { return m === 4 ? "3" : String(m); }
-  function wilson(w, n) {
-    if (!n) return [0, 0];
-    const z = 1.96, p = w / n, d = 1 + z * z / n, c = p + z * z / (2 * n), r = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n));
-    return [(c - r) / d, (c + r) / d];
-  }
-  const pct = (x, d = 1) => (x * 100).toFixed(d) + "%";
-
-  function inGroup(i, f) {
-    return f.v.includes(String(G.v[i])) && f.m.includes(G.mk[i]) && f.b.includes(G.bd[i]) && f.s.includes(String(G.s[i]));
-  }
-  function statsFor(f, extra) {
-    let w = 0, n = 0, push = 0;
-    for (let i = 0; i < G.N; i++) {
-      if (!inGroup(i, f) || (extra && !extra(i))) continue;
-      if (G.cov2[i] === 0) { push++; continue; }
-      n++; if (G.cov2[i] > 0) w++;
+  // ---------- data loading ----------
+  async function ensure(ids) {
+    const need = ids.filter((id) => !DATA[id]);
+    for (const id of need) {
+      $("status").textContent = `Loading ${SPORTS.find((s) => s.id === id).label} games (${SIZES[id]})…`;
+      try {
+        const res = await fetch(`data/history/${id}.json`);
+        if (!res.ok) throw new Error(res.status);
+        DATA[id] = prep(await res.json());
+      } catch (e) {
+        $("loadError").hidden = false;
+        $("loadError").textContent = `Couldn't load data/history/${id}.json. Open this page from GitHub Pages or the published link; opening the file directly blocks it.`;
+        throw e;
+      }
     }
-    return { w, n, push, rate: n ? w / n : 0, ci: wilson(w, n) };
+    $("status").textContent = "";
   }
 
-  // ---------- drawing ----------
+  // ---------- builder UI ----------
+  function renderBuilder() {
+    $("sportChips").innerHTML = SPORTS.map((s) => {
+      const on = state.sports.includes(s.id), has = s.markets.includes(state.bet);
+      const n = DATA[s.id] ? DATA[s.id].n.toLocaleString() : "";
+      return `<button class="chip" type="button" data-sport="${s.id}" aria-pressed="${on}" ${has ? "" : "disabled title=\"No " + state.bet + " data for this sport\""}>${s.label}${n ? `<small>${n}</small>` : ""}</button>`;
+    }).join("");
+    $("betChips").innerHTML = [["spread", "Spread"], ["total", "Total"], ["ml", "Moneyline"]].map(([k, l]) =>
+      `<button class="chip" type="button" data-bet="${k}" aria-pressed="${state.bet === k}">${l}</button>`).join("");
+    const sides = SIDES[state.bet].filter(([k]) => k !== "draw" || state.sports.includes("soccer"));
+    $("sideChips").innerHTML = sides.map(([k, l]) => `<button class="chip" type="button" data-side="${k}" aria-pressed="${state.side === k}">${l}</button>`).join("");
+    $("sportChips").querySelectorAll("button").forEach((b) => b.onclick = async () => {
+      const id = b.dataset.sport, set = new Set(state.sports);
+      if (set.has(id)) { if (set.size > 1) set.delete(id); } else set.add(id);
+      state.sports = SPORTS.map((s) => s.id).filter((x) => set.has(x));
+      activeTour = -1; await refresh();
+    });
+    $("betChips").querySelectorAll("button").forEach((b) => b.onclick = async () => {
+      state.bet = b.dataset.bet;
+      state.sports = state.sports.filter((id) => SPORTS.find((s) => s.id === id).markets.includes(state.bet));
+      if (!state.sports.length) state.sports = [SPORTS.find((s) => s.markets.includes(state.bet)).id];
+      if (!SIDES[state.bet].some(([k]) => k === state.side)) state.side = SIDES[state.bet][0][0];
+      activeTour = -1; await refresh();
+    });
+    $("sideChips").querySelectorAll("button").forEach((b) => b.onclick = async () => { state.side = b.dataset.side; activeTour = -1; await refresh(); });
+  }
+
+  function buildFilterUI() {
+    const tog = (id, opts, key) => {
+      $(id).innerHTML = opts.map(([v, l]) => `<label><input type="checkbox" id="${id}-${v}" value="${v}"><span>${l}</span></label>`).join("");
+      $(id).querySelectorAll("input").forEach((inp) => inp.addEventListener("change", () => {
+        const vals = [...$(id).querySelectorAll("input:checked")].map((x) => isNaN(+x.value) ? x.value : +x.value);
+        filt[key] = vals; activeTour = -1; update();
+      }));
+    };
+    tog("fMonth", MONTHS, "months");
+    tog("fDow", DOWS, "dows");
+    tog("fVenue", [["home", "Home"], ["away", "Away"], ["neutral", "Neutral site"]], "venues");
+    tog("fType", [["reg", "Regular season"], ["po", "Playoffs / postseason"]], "types");
+    tog("fLeague", [["Premier League", "Premier League"], ["La Liga", "La Liga"], ["Serie A", "Serie A"], ["Bundesliga", "Bundesliga"], ["Ligue 1", "Ligue 1"]], "leagues");
+    const numIn = (id, key) => $(id).addEventListener("input", () => { const v = $(id).value.trim(); filt[key] = v === "" ? null : +v; activeTour = -1; update(); });
+    numIn("fLineMin", "lineMin"); numIn("fLineMax", "lineMax"); numIn("fTotMin", "totMin"); numIn("fTotMax", "totMax"); numIn("fPMin", "pMin"); numIn("fPMax", "pMax");
+    $("fRest").addEventListener("change", () => { filt.rest = $("fRest").value; activeTour = -1; update(); });
+    let tt; $("fTeam").addEventListener("input", () => { clearTimeout(tt); tt = setTimeout(() => { filt.team = $("fTeam").value.trim(); activeTour = -1; update(); }, 200); });
+    $("fTeamRole").addEventListener("change", () => { filt.teamRole = $("fTeamRole").value; activeTour = -1; update(); });
+    $("fFrom").addEventListener("change", () => { filt.from = +$("fFrom").value; activeTour = -1; update(); });
+    $("fTo").addEventListener("change", () => { filt.to = +$("fTo").value; activeTour = -1; update(); });
+    $("resetBtn").onclick = () => { filt = blankFilters(); activeTour = -1; syncFilterUI(); update(); };
+  }
+  function syncFilterUI() {
+    const years = new Set();
+    state.sports.forEach((id) => { const S = DATA[id]; if (S) S.seasons.forEach((s) => years.add(parseInt(s.slice(0, 4), 10))); });
+    const ys = [...years].sort((a, b) => a - b);
+    const lab = (y) => { const multi = state.sports.length > 1 || ["cbb", "nba", "nhl", "soccer"].includes(state.sports[0]); return multi ? `${y}-${String((y + 1) % 100).padStart(2, "0")}` : String(y); };
+    $("fFrom").innerHTML = ys.map((y) => `<option value="${y}">${lab(y)}</option>`).join("");
+    $("fTo").innerHTML = ys.map((y) => `<option value="${y}">${lab(y)}</option>`).join("");
+    const from = Math.max(filt.from, ys[0]), to = Math.min(filt.to, ys[ys.length - 1]);
+    $("fFrom").value = String(ys.includes(from) ? from : ys[0]); $("fTo").value = String(ys.includes(to) ? to : ys[ys.length - 1]);
+    [["fMonth", "months"], ["fDow", "dows"], ["fVenue", "venues"], ["fType", "types"], ["fLeague", "leagues"]].forEach(([id, key]) =>
+      $(id).querySelectorAll("input").forEach((inp) => { inp.checked = filt[key].map(String).includes(inp.value); }));
+    $("fsLeague").hidden = !state.sports.includes("soccer");
+    $("fLineMin").value = filt.lineMin ?? ""; $("fLineMax").value = filt.lineMax ?? "";
+    $("fTotMin").value = filt.totMin ?? ""; $("fTotMax").value = filt.totMax ?? "";
+    $("fPMin").value = filt.pMin ?? ""; $("fPMax").value = filt.pMax ?? "";
+    $("fRest").value = filt.rest; $("fTeam").value = filt.team; $("fTeamRole").value = filt.teamRole;
+    $("fsLine").hidden = state.bet === "total";
+    $("lineLegend").textContent = state.bet === "ml" ? "Your side's spread (where posted)" : "Your side's spread";
+    const teams = new Set(); state.sports.forEach((id) => DATA[id] && DATA[id].teams.forEach((t) => teams.add(t)));
+    $("teamList").innerHTML = [...teams].sort().slice(0, 3000).map((t) => `<option value="${esc(t)}">`).join("");
+  }
+
+  // ---------- compute ----------
+  function compute() {
+    points = []; base = [];
+    for (const id of state.sports) {
+      const S = DATA[id]; if (!S) continue;
+      for (let i = 0; i < S.n; i++) {
+        const e = evalGame(S, i, state.bet, state.side);
+        if (!e) continue;
+        e.S = S; e.i = i;
+        base.push(e);
+        if (passes(S, i, e, filt)) { e.g = 1; points.push(e); } else e.g = 0;
+      }
+    }
+  }
+
+  // ---------- chart ----------
+  function colors() {
+    const cs = getComputedStyle(document.documentElement), g = (n) => cs.getPropertyValue(n).trim();
+    return { accent: g("--accent"), ink: g("--ink"), off: g("--dot-off"), line: g("--line"), muted: g("--muted"), loss: g("--loss"), cool: g("--cool") };
+  }
+  function quant(arr, q) { if (!arr.length) return 0; const s = Float64Array.from(arr).sort(); return s[Math.min(s.length - 1, Math.max(0, Math.floor(q * (s.length - 1))))]; }
+  function niceStep(span, target) { const raw = span / target, p = Math.pow(10, Math.floor(Math.log10(raw))), m = raw / p; return (m < 1.5 ? 1 : m < 3 ? 2 : m < 7 ? 5 : 10) * p; }
   function layout() {
     const r = canvas.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
     canvas.width = Math.round(r.width * dpr); canvas.height = Math.round(r.height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const W = r.width, H = r.height, L = 44, R = 12, T = 14, B = 34;
-    geom = { W, H, L, R, T, B, x0: 0, x1: 32, y0: -36, y1: 36 };
-    geom.x = (v) => L + ((Math.min(v, geom.x1) - geom.x0) / (geom.x1 - geom.x0)) * (W - L - R);
-    geom.y = (v) => T + ((geom.y1 - Math.max(geom.y0, Math.min(geom.y1, v))) / (geom.y1 - geom.y0)) * (H - T - B);
-    pts = new Float32Array(G.N * 2);
+    const W = r.width, H = r.height, L = 46, R = 14, T = 16, B = 36;
+    const isMl = state.bet === "ml";
+    let x0, x1, y0, y1;
+    if (isMl) { x0 = 0; x1 = 1; y0 = -0.05; y1 = 1.05; }
+    else {
+      const xs = base.map((e) => e.x), ys = base.map((e) => Math.abs(e.y));
+      x0 = quant(xs, 0.005); x1 = quant(xs, 0.995); if (x1 - x0 < 2) { x0 -= 1; x1 += 1; }
+      const pad = (x1 - x0) * 0.04; x0 -= pad; x1 += pad;
+      const ym = Math.max(3, quant(ys, 0.985)); y0 = -ym; y1 = ym;
+    }
+    geom = { W, H, L, R, T, B, x0, x1, y0, y1 };
+    geom.x = (v) => L + ((Math.min(Math.max(v, x0), x1) - x0) / (x1 - x0)) * (W - L - R);
+    geom.y = (v) => T + ((y1 - Math.max(y0, Math.min(y1, v))) / (y1 - y0)) * (H - T - B);
+    // pixel positions with deterministic jitter
+    const jitterX = state.bet === "spread" ? 0.35 : state.bet === "total" ? 0.35 : 0;
+    for (let k = 0; k < base.length; k++) {
+      const e = base[k], j1 = ((e.i * 9301 + 49297) % 233280) / 233280 - 0.5, j2 = ((e.i * 4253 + 7919) % 104729) / 104729 - 0.5;
+      if (isMl) { e.px = geom.x(e.x); e.py = geom.y(e.res === 1 ? 0.84 + j2 * 0.26 : e.res === 0 ? 0.16 + j2 * 0.26 : 0.5); }
+      else { e.px = geom.x(e.x + j1 * jitterX * 2); e.py = geom.y(e.y); }
+    }
     grid = new Map();
-    for (let i = 0; i < G.N; i++) {
-      const jx = ((i * 9301 + 49297) % 233280) / 233280 - 0.5;
-      const px = geom.x(G.pts2[i] / 2 + jx * 0.42), py = geom.y(G.cov2[i] / 2);
-      pts[i * 2] = px; pts[i * 2 + 1] = py;
-      const key = ((px / 8) | 0) + "," + ((py / 8) | 0);
-      if (!grid.has(key)) grid.set(key, []);
-      grid.get(key).push(i);
+    for (let k = 0; k < points.length; k++) {
+      const e = points[k], key = ((e.px / 8) | 0) + "," + ((e.py / 8) | 0);
+      if (!grid.has(key)) grid.set(key, []); grid.get(key).push(k);
     }
   }
   function draw() {
-    const c = colors(), { W, H, L, R, T, B } = geom;
+    const c = colors(), { W, H, L, R, T, B } = geom, isMl = state.bet === "ml";
     ctx.clearRect(0, 0, W, H);
-    ctx.font = "11px 'IBM Plex Mono', monospace"; ctx.fillStyle = c.muted; ctx.strokeStyle = c.line; ctx.lineWidth = 1;
-    for (let v = -30; v <= 30; v += 10) {
-      const y = geom.y(v); ctx.beginPath(); ctx.moveTo(L, y); ctx.lineTo(W - R, y); ctx.stroke();
-      ctx.textAlign = "right"; ctx.fillText((v > 0 ? "+" : "") + v, L - 6, y + 4);
+    ctx.font = "11px 'IBM Plex Mono', monospace"; ctx.lineWidth = 1;
+    // grid and axes
+    if (isMl) {
+      for (let v = 0; v <= 1.0001; v += 0.1) { const x = geom.x(v); ctx.strokeStyle = c.line; ctx.beginPath(); ctx.moveTo(x, T); ctx.lineTo(x, H - B); ctx.stroke(); ctx.fillStyle = c.muted; ctx.textAlign = "center"; ctx.fillText(Math.round(v * 100) + "%", x, H - B + 16); }
+      [[0, "0%"], [0.5, "50%"], [1, "100%"]].forEach(([v, t]) => { ctx.fillStyle = c.muted; ctx.textAlign = "right"; ctx.fillText(t, L - 6, geom.y(v) + 4); });
+      ctx.textAlign = "left"; ctx.fillText("Priced win chance →", L + 4, H - 4);
+    } else {
+      const ys = niceStep(geom.y1 - geom.y0, 6), xs = niceStep(geom.x1 - geom.x0, 8);
+      for (let v = Math.ceil(geom.y0 / ys) * ys; v <= geom.y1; v += ys) { const y = geom.y(v); ctx.strokeStyle = c.line; ctx.beginPath(); ctx.moveTo(L, y); ctx.lineTo(W - R, y); ctx.stroke(); ctx.fillStyle = c.muted; ctx.textAlign = "right"; ctx.fillText((v > 0 ? "+" : "") + +v.toFixed(2), L - 6, y + 4); }
+      for (let v = Math.ceil(geom.x0 / xs) * xs; v <= geom.x1; v += xs) { ctx.fillStyle = c.muted; ctx.textAlign = "center"; ctx.fillText((state.bet === "spread" && v > 0 ? "+" : "") + +v.toFixed(2), geom.x(v), H - B + 16); }
+      ctx.textAlign = "left"; ctx.fillText(state.bet === "spread" ? "Spread your side got →" : "Posted total →", L + 4, H - 4);
     }
-    for (let v = 0; v <= 30; v += 5) { ctx.textAlign = "center"; ctx.fillText("+" + v, geom.x(v), H - B + 16); }
-    ctx.textAlign = "left"; ctx.fillText("Underdog getting (points) →", L + 4, H - 4);
-    ctx.save(); ctx.translate(11, T + 4); ctx.rotate(Math.PI / 2); ctx.fillText("", 0, 0); ctx.restore();
-    // zero line
-    const y0 = geom.y(0);
-    // dots: filtered out first, then group
-    const f = state;
-    const inG = new Uint8Array(G.N);
-    for (let i = 0; i < G.N; i++) inG[i] = inGroup(i, f) ? 1 : 0;
-    ctx.globalAlpha = 0.22; ctx.fillStyle = c.off;
-    for (let i = 0; i < G.N; i++) if (!inG[i]) { ctx.beginPath(); ctx.arc(pts[i * 2], pts[i * 2 + 1], 1.6, 0, 6.283); ctx.fill(); }
-    const focus = focusPick ? (i) => Math.abs(G.pts2[i] / 2 - focusPick.line) <= 1.5 : null;
-    for (let pass = 0; pass < 2; pass++) {
-      for (let i = 0; i < G.N; i++) {
-        if (!inG[i]) continue;
-        const up = G.cov2[i] > 0;
-        if ((pass === 0) !== !up) continue;
-        const near = focus ? focus(i) : true;
-        ctx.globalAlpha = near ? (up ? 0.8 : 0.55) : 0.18;
-        ctx.fillStyle = up ? c.accent : c.ink;
-        ctx.beginPath(); ctx.arc(pts[i * 2], pts[i * 2 + 1], near && focus ? 3 : 2.4, 0, 6.283); ctx.fill();
+    // dots: base (filtered out), then group
+    const many = base.length > 25000, r = many ? 1.3 : 2.2;
+    ctx.globalAlpha = many ? 0.12 : 0.2; ctx.fillStyle = c.off;
+    for (const e of base) if (!e.g) { if (many) ctx.fillRect(e.px - 1, e.py - 1, 2, 2); else { ctx.beginPath(); ctx.arc(e.px, e.py, 1.5, 0, 6.283); ctx.fill(); } }
+    const gr = points.length > 20000 ? 1.4 : points.length > 4000 ? 2 : 2.6;
+    for (const pass of [0, 1]) {
+      for (const e of points) {
+        const win = e.res === 1; if ((pass === 1) !== win) continue;
+        ctx.globalAlpha = win ? 0.75 : 0.5; ctx.fillStyle = win ? c.accent : e.res === 2 ? c.muted : c.ink;
+        if (gr < 1.6) ctx.fillRect(e.px - 1, e.py - 1, 2.2, 2.2); else { ctx.beginPath(); ctx.arc(e.px, e.py, gr, 0, 6.283); ctx.fill(); }
       }
     }
     ctx.globalAlpha = 1;
-    ctx.strokeStyle = c.ink; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(L, y0); ctx.lineTo(W - R, y0); ctx.stroke();
-    ctx.fillStyle = c.ink; ctx.font = "600 11px 'IBM Plex Mono', monospace"; ctx.textAlign = "right";
-    ctx.fillText("THE SPREAD", W - R - 4, y0 - 6);
-    ctx.fillStyle = c.accent; ctx.textAlign = "left"; ctx.fillText("▲ underdog covered", L + 6, T + 12);
-    ctx.fillStyle = c.muted; ctx.fillText("▼ favorite covered", L + 6, H - B - 8);
-    // focus band
-    if (focusPick) {
-      ctx.fillStyle = c.cool; ctx.globalAlpha = 0.1;
-      ctx.fillRect(geom.x(focusPick.line - 1.5), T, geom.x(focusPick.line + 1.5) - geom.x(focusPick.line - 1.5), H - T - B);
-      ctx.globalAlpha = 1; ctx.strokeStyle = c.cool; ctx.lineWidth = 2; ctx.setLineDash([4, 3]);
-      ctx.beginPath(); ctx.moveTo(geom.x(focusPick.line), T); ctx.lineTo(geom.x(focusPick.line), H - B); ctx.stroke(); ctx.setLineDash([]);
-      ctx.fillStyle = c.cool; ctx.textAlign = "center"; ctx.fillText(focusPick.name, Math.min(Math.max(geom.x(focusPick.line), L + 60), W - R - 60), T + 28);
+    if (isMl) {
+      // fair-price diagonal and actual win rate by price bucket
+      ctx.strokeStyle = c.ink; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(geom.x(0), geom.y(0)); ctx.lineTo(geom.x(1), geom.y(1)); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = c.ink; ctx.textAlign = "left"; ctx.font = "600 11px 'IBM Plex Mono', monospace";
+      ctx.fillText("FAIRLY PRICED", geom.x(0.03), geom.y(0.03) - 6);
+      const bins = [];
+      for (let b = 0; b < 20; b++) bins.push({ w: 0, n: 0, p: 0 });
+      for (const e of points) { if (e.res === 2) continue; const b = Math.min(19, Math.floor(e.x * 20)); bins[b].n++; bins[b].p += e.x; if (e.res === 1) bins[b].w++; }
+      const pts = bins.map((b) => b.n >= 15 ? { x: b.p / b.n, y: b.w / b.n, n: b.n } : null).filter(Boolean);
+      ctx.strokeStyle = c.accent; ctx.lineWidth = 2.5; ctx.beginPath();
+      pts.forEach((p, k) => { const X = geom.x(p.x), Y = geom.y(p.y); k ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y); }); ctx.stroke();
+      pts.forEach((p) => { ctx.fillStyle = c.accent; ctx.beginPath(); ctx.arc(geom.x(p.x), geom.y(p.y), Math.min(7, 2.5 + Math.sqrt(p.n) / 8), 0, 6.283); ctx.fill(); });
+      ctx.fillStyle = c.accent; ctx.fillText("ACTUAL WIN RATE", L + 6, T + 12);
+      ctx.fillStyle = c.muted; ctx.font = "11px 'IBM Plex Mono', monospace"; ctx.fillText("wins ▲", W - R - 52, geom.y(0.97)); ctx.fillText("losses ▼", W - R - 62, geom.y(0.03));
+    } else {
+      const y0 = geom.y(0); ctx.strokeStyle = c.ink; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(L, y0); ctx.lineTo(W - R, y0); ctx.stroke();
+      ctx.fillStyle = c.ink; ctx.font = "600 11px 'IBM Plex Mono', monospace"; ctx.textAlign = "right";
+      ctx.fillText(state.bet === "spread" ? "THE SPREAD" : "THE TOTAL", W - R - 4, y0 - 6);
+      ctx.textAlign = "left"; ctx.fillStyle = c.accent; ctx.fillText("▲ your bet won", L + 6, T + 12);
+      ctx.fillStyle = c.muted; ctx.fillText("▼ your bet lost", L + 6, H - B - 8);
     }
-    // our picks
-    if ($("ourLegend")) {
-      ctx.strokeStyle = c.cool;
-      OUR.forEach((p) => {
-        const x = geom.x(p.line), y = geom.y(p.margin);
-        ctx.lineWidth = p.real ? 2.5 : 1.2; ctx.globalAlpha = p.real ? 1 : 0.7;
-        ctx.beginPath(); ctx.arc(x, y, p.real ? 5.5 : 3.5, 0, 6.283); ctx.stroke();
-      });
-      ctx.globalAlpha = 1;
-    }
-    if (hoverIdx >= 0) {
-      ctx.strokeStyle = c.ink; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(pts[hoverIdx * 2], pts[hoverIdx * 2 + 1], 5, 0, 6.283); ctx.stroke();
-    }
+    if (hoverIdx >= 0 && points[hoverIdx]) { const e = points[hoverIdx]; ctx.strokeStyle = c.ink; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(e.px, e.py, 5.5, 0, 6.283); ctx.stroke(); }
+    $("legend").innerHTML = `<span><i class="sw" style="background:var(--accent)"></i>In the group, bet won</span><span><i class="sw" style="background:var(--ink)"></i>In the group, bet lost</span><span><i class="sw" style="background:var(--dot-off)"></i>Filtered out</span>${isMl ? '<span><i class="sw" style="background:var(--accent);border-radius:2px;height:3px;width:14px"></i>Actual win rate by price</span>' : ""}`;
   }
 
-  // ---------- summary panels ----------
-  function ciBar(el, r, label) {
-    const W = 260, x0 = 0.38, x1 = 0.70, X = (v) => 8 + ((Math.max(x0, Math.min(x1, v)) - x0) / (x1 - x0)) * (W - 16);
+  // ---------- summary ----------
+  function ciBar(el, r) {
+    const W = 270, lo = Math.min(0.38, r.be - 0.08, r.ci[0] - 0.02), hi = Math.max(0.68, r.be + 0.08, r.ci[1] + 0.02);
+    const X = (v) => 8 + ((Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo)) * (W - 16);
     el.innerHTML = `<rect class="track" x="8" y="18" width="${W - 16}" height="16" rx="3"/>
       <rect class="band" x="${X(r.ci[0])}" y="18" width="${Math.max(2, X(r.ci[1]) - X(r.ci[0]))}" height="16" rx="3"/>
       <rect class="mid" x="${X(r.rate) - 1.5}" y="14" width="3" height="24"/>
-      <line class="fifty" x1="${X(0.5)}" x2="${X(0.5)}" y1="12" y2="40"/><text x="${X(0.5)}" y="52" text-anchor="middle">50%</text>
-      <line class="be" x1="${X(BE)}" x2="${X(BE)}" y1="10" y2="42"/><text class="ber" x="${X(BE) + 3}" y="9">52.4%</text>
-      ${label ? `<text x="8" y="62">${label}</text>` : ""}`;
+      <line class="be" x1="${X(r.be)}" x2="${X(r.be)}" y1="10" y2="42"/><text class="ber" x="${Math.min(W - 6, X(r.be) + 3)}" y="9" text-anchor="${X(r.be) > W - 100 ? "end" : "start"}">break-even ${pct(r.be)}</text>
+      <text x="8" y="58">95% range ${pct(r.ci[0])} to ${pct(r.ci[1])}</text>`;
   }
   function verdictOf(r) {
-    if (r.n < 30) return ["no", "Too few games", "Under 30 games is too small to say anything."];
-    if (r.ci[0] > BE) return ["yes", "Real edge", "The whole 95% range is above 52.4%."];
-    if (r.rate > BE) return ["maybe", "Not proven", "Above break-even, but the range dips below it, so luck could explain it."];
-    return ["no", "No edge", "At or below what you need to profit at -110."];
+    if (r.n < 50) return ["no", "Too few games", "Under 50 games: far too small to tell luck from a pattern."];
+    if (r.ci[0] > r.be) return ["yes", "Looks real", "The whole 95% range clears break-even. Now check it holds season after season."];
+    if (r.rate > r.be) return ["maybe", "Not proven", "Above break-even, but the range dips below it, so luck could explain it."];
+    return ["no", "No edge", "At or below what the price needs."];
   }
-  function update() {
-    const r = statsFor(state);
+  function updateSummary() {
+    const r = summarize(points);
     $("rate").textContent = r.n ? pct(r.rate) : "–";
-    $("rate").className = "big" + (r.n >= 30 && r.ci[0] > BE ? " edge" : "");
-    $("counts").textContent = `${r.w.toLocaleString()} covered of ${r.n.toLocaleString()} games${r.push ? ` (${r.push} pushes left out)` : ""}`;
-    ciBar($("ci"), r, `95% range: ${pct(r.ci[0])} to ${pct(r.ci[1])}`);
+    $("rate").className = "big" + (r.n >= 50 && r.ci[0] > r.be ? " edge" : "");
+    const sideName = (SIDES[state.bet].find(([k]) => k === state.side) || [, ""])[1];
+    $("sumLabel").textContent = `${sideName} · ${state.bet === "ml" ? "moneyline" : state.bet}`;
+    $("counts").textContent = r.n ? `${r.w.toLocaleString()}-${r.l.toLocaleString()}${r.pu ? "-" + r.pu.toLocaleString() : ""} (won-lost${r.pu ? "-push" : ""}) of ${(base.length).toLocaleString()} games with this bet` : "No games match these filters.";
+    ciBar($("ci"), r);
+    const rows = [["Games in group", r.n.toLocaleString()], ["Needed to profit", pct(r.be)]];
+    if (state.bet === "ml" && r.fair === r.fair) rows.push(["Priced fairly at", pct(r.fair)]);
+    rows.push(["Units, 1 per game", `<span class="${r.units >= 0 ? "pos" : "neg"}">${fmtU(r.units)}</span>`], ["Return per bet", `<span class="${r.roi >= 0 ? "pos" : "neg"}">${(r.roi * 100).toFixed(1)}%</span>`]);
+    $("kv").innerHTML = rows.map(([k, v]) => `<span>${k}</span><span>${v}</span>`).join("");
     const [cls, txt, why] = verdictOf(r);
     $("verdict").className = "verdict " + cls; $("verdict").textContent = txt; $("verdictWhy").textContent = why;
-    // seasons
-    const rows = SEA.map(([k, lab]) => ({ lab, r: statsFor({ ...state, s: [k] }) }));
-    $("seasons").innerHTML = rows.map((x, i) => `<div class="season-row"><span class="lbl">${x.lab}</span><div><svg class="cibar" id="sci${i}" viewBox="0 0 260 64"></svg></div></div>`).join("");
-    rows.forEach((x, i) => ciBar($("sci" + i), x.r, `${pct(x.r.rate)} of ${x.r.n} games`));
-    const both = rows.every((x) => x.r.n >= 30 && x.r.rate > BE), none = rows.every((x) => x.r.rate <= BE);
-    $("seasonVerdict").textContent = rows.some((x) => x.r.n < 30) ? "At least one season has too few games to judge." :
-      both ? "Above break-even in both seasons: consistent." : none ? "Below break-even in both seasons." : "Above break-even in one season only: inconsistent, likely luck.";
-    // tries
-    tries.add(JSON.stringify(state));
+    tries.add(JSON.stringify([state, filt]));
     const t = tries.size;
-    $("tries").innerHTML = `Groups you've looked at: <b>${t}</b>. ${t >= 5 ? `At a 95% standard, about 1 in 20 groups with no real edge will still look like one by luck, so after ${t} tries, roughly ${(t / 20).toFixed(1)} "edges" could be flukes. That's why the season check matters.` : "Try a few. The more groups you check, the more likely one looks good by luck."}`;
-    draw();
-  }
-  function syncToggles() {
-    [["fVenue", "v"], ["fMonth", "m"], ["fBand", "b"], ["fSeason", "s"]].forEach(([id, key]) => {
-      $(id).querySelectorAll("input").forEach((inp) => { inp.checked = state[key].includes(inp.value); });
-    });
-  }
-  function buildToggles() {
-    const mk = (id, key, opts) => {
-      $(id).innerHTML = opts.map(([v, lab]) => `<label><input type="checkbox" id="${id}-${v}" value="${v}"><span>${lab}</span></label>`).join("");
-      $(id).querySelectorAll("input").forEach((inp) => inp.addEventListener("change", () => {
-        const set = new Set(state[key]); inp.checked ? set.add(inp.value) : set.delete(inp.value);
-        if (!set.size) { inp.checked = true; return; }
-        state = { ...state, [key]: [...set] }; setTour(-1); focusPick = null; markPicks(); update();
-      }));
-    };
-    mk("fVenue", "v", VEN); mk("fMonth", "m", MON); mk("fBand", "b", BAND); mk("fSeason", "s", SEA);
-  }
-  function setTour(i) {
-    $("tour").querySelectorAll("button").forEach((b, j) => b.setAttribute("aria-pressed", String(j === i)));
-    if (i >= 0) { $("caption").textContent = TOUR[i].c; }
-    else { $("caption").textContent = "Your own group. Watch the rate, its range, and whether it holds in both seasons."; }
-  }
-  function buildTour() {
-    $("tour").innerHTML = TOUR.map((t, i) => `<button type="button" aria-pressed="false" data-i="${i}"><span class="k">${t.k}</span><span class="l">${t.l}</span></button>`).join("");
-    $("tour").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
-      const i = +b.dataset.i; state = JSON.parse(JSON.stringify(TOUR[i].f)); focusPick = null; markPicks();
-      setTour(i); syncToggles(); update();
-      if (TOUR[i].focusSeasons) $("seasons").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
-    }));
+    $("tries").innerHTML = `Groups tried: <b>${t}</b>. ${t >= 5 ? `By chance alone, about ${Math.max(1, Math.round(t / 20))} of every ${t} groups could look like an edge, which is why the season check matters.` : "The more groups you try, the more will look good by luck."}`;
+    return r;
   }
 
-  // ---------- picks ----------
-  function markPicks() { $("picks").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(focusPick && b.dataset.id === focusPick.id))); if (!focusPick) $("pickText").textContent = ""; }
-  function buildPicks() {
-    if (!TODAY.length) { $("picks").innerHTML = '<p class="muted">No college basketball underdog picks on the latest day.</p>'; return; }
-    $("picks").innerHTML = TODAY.map((p) => `<button type="button" data-id="${esc(p.id)}" aria-pressed="false">${esc(p.pick)}<small>${esc(p.date)} · ${p.venueLabel}</small></button>`).join("");
-    $("picks").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
-      const p = TODAY.find((x) => x.id === b.dataset.id);
-      focusPick = { id: p.id, line: p.line, name: p.pick };
-      state = { v: [p.v], m: [p.mk], b: [band(p.line)], s: ["0", "1"] };
-      setTour(-1); syncToggles(); markPicks(); update();
-      const near = statsFor(state, (i) => Math.abs(G.pts2[i] / 2 - p.line) <= 1.5);
-      const grp = statsFor(state);
-      $("pickText").innerHTML = `<b>${esc(p.pick)}</b> joins <b>${grp.n}</b> past games with a ${p.venueLabel.toLowerCase()} underdog in ${MON.find((m) => m[0] === p.mk)[1]} getting ${BAND.find((x) => x[0] === band(p.line))[1]} points: <b>${pct(grp.rate)}</b> covered. Within 1.5 points of its exact spread (the blue band): <b>${near.n}</b> games, <b>${near.n ? pct(near.rate) : "–"}</b>. ${grp.n < 100 ? "That's a small group, so treat the number loosely." : ""}`;
-    }));
+  // ---------- season check ----------
+  function updateSeasons(r) {
+    const multi = state.sports.length > 1;
+    const groups = new Map();
+    for (const e of points) {
+      if (e.res === 2) continue;
+      const key = multi ? String(e.S.yr[e.i]) : e.S.seasons[e.S.se[e.i]];
+      if (!groups.has(key)) groups.set(key, { list: [], yr: e.S.yr[e.i] });
+      groups.get(key).list.push(e);
+    }
+    const rows = [...groups.entries()].sort((a, b) => a[1].yr - b[1].yr).map(([k, v]) => ({ k, s: summarize(v.list) }));
+    const svg = $("seasonSvg");
+    if (!rows.length) { svg.innerHTML = ""; $("halves").innerHTML = ""; return; }
+    const W = Math.max(800, rows.length * 46), H = 200, L = 40, R = 10, T = 14, B = 36;
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.minWidth = rows.length > 16 ? W + "px" : "";
+    const lo = 0.3, hi = 0.75, Y = (v) => T + ((hi - Math.max(lo, Math.min(hi, v))) / (hi - lo)) * (H - T - B);
+    const bw = Math.min(30, (W - L - R) / rows.length - 8);
+    let s = "";
+    [0.4, 0.5, 0.6, 0.7].forEach((v) => s += `<line class="grid" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${v * 100}%</text>`);
+    let above = 0, counted = 0;
+    rows.forEach((row, k) => {
+      const cx = L + (k + 0.5) * ((W - L - R) / rows.length), v = row.s;
+      if (v.n >= 10) { counted++; if (v.rate > v.be) above++; }
+      const low = v.rate <= v.be;
+      s += `<rect class="bar${low ? " low" : ""}" x="${cx - bw / 2}" y="${Y(v.rate)}" width="${bw}" height="${Math.max(0, Y(lo) - Y(v.rate))}" rx="2" opacity="${v.n < 30 ? 0.45 : 1}"/>`;
+      s += `<line class="ci" x1="${cx}" x2="${cx}" y1="${Y(v.ci[1])}" y2="${Y(v.ci[0])}"/>`;
+      s += `<text x="${cx}" y="${H - B + 14}" text-anchor="middle">${esc(row.k.length > 7 ? row.k.slice(2) : row.k)}</text><text x="${cx}" y="${H - B + 27}" text-anchor="middle">${v.n}</text>`;
+    });
+    s += `<line class="be" x1="${L}" x2="${W - R}" y1="${Y(r.be)}" y2="${Y(r.be)}"/><text class="ber" x="${W - R - 4}" y="${Y(r.be) - 5}" text-anchor="end">break-even ${pct(r.be)}</text>`;
+    s += `<text x="${L}" y="${H - 4}">season · games</text>`;
+    svg.innerHTML = s;
+    // two halves
+    const mid = Math.ceil(rows.length / 2);
+    const half = (part) => summarize(part.flatMap((row) => groups.get(row.k).list));
+    const A = half(rows.slice(0, mid)), Bh = half(rows.slice(mid));
+    const label = (part) => part.length ? (part[0].k === part[part.length - 1].k ? part[0].k : `${part[0].k} to ${part[part.length - 1].k}`) : "";
+    const box = (title, p, v) => `<div class="half"><span class="eyebrow">${title}: ${esc(label(p))}</span><span class="v ${v.n && v.rate > v.be ? "pos" : "neg"}">${v.n ? pct(v.rate) : "–"}</span><span class="sub">${v.n.toLocaleString()} games · ${fmtU(v.units)}</span></div>`;
+    const consist = rows.length < 2 ? "Only one season in this group." :
+      A.n >= 50 && Bh.n >= 50 && A.rate > A.be && Bh.rate > Bh.be ? `Above break-even in both halves, and in ${above} of ${counted} seasons. Consistent so far.` :
+      A.rate > A.be !== Bh.rate > Bh.be ? `Above break-even in only one half (${above} of ${counted} seasons). Inconsistent: treat it as luck until it holds in both.` :
+      `Below break-even in both halves (${above} of ${counted} seasons above it).`;
+    $("halves").innerHTML = (rows.length >= 2 ? box("Earlier seasons", rows.slice(0, mid), A) + box("Later seasons", rows.slice(mid), Bh) : "") + `<div class="half" style="align-content:center"><span class="sub" style="color:var(--ink)">${consist}</span></div>`;
   }
 
   // ---------- hover ----------
+  function tipFor(e) {
+    const S = e.S, i = e.i, d = new Date(S.t0 + S.day[i] * 864e5).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+    const H = S.teams[S.h[i]], A = S.teams[S.a[i]], hs = S.hs[i], as = S.as[i];
+    const side = e.home ? H : A, opp = e.home ? A : H, where = S.neu[i] ? "vs" : e.home ? "vs" : "at";
+    const lg = S.id === "soccer" ? ` · ${S.leagues[S.lg[i]]}` : "";
+    const head = `${d} · ${S.label}${lg}`;
+    const score = `Final: ${A} ${as}, ${H} ${hs}`;
+    if (state.bet === "spread") return `${head}<br><b>${esc(side)} ${fmtLine(e.line)}</b> ${where} ${esc(opp)}<br>${esc(score)}<br>${e.res === 1 ? "Covered by " + e.y : e.res === 0 ? "Missed by " + -e.y : "Push"}`;
+    if (state.bet === "total") return `${head}<br>${esc(A)} at ${esc(H)} · total ${S.tot[i]}<br>${esc(score)} (${hs + as})<br><b>${state.side === "over" ? "Over" : "Under"} ${e.res === 1 ? "won" : e.res === 0 ? "lost" : "pushed"}</b>`;
+    if (e.draw) return `${head}<br><b>Draw ${fmtOdds(e.price)}</b> · ${esc(A)} at ${esc(H)}<br>Priced ${pct(e.p)} · ${esc(score)}`;
+    return `${head}<br><b>${esc(side)} ${fmtOdds(e.price)}</b> ${where} ${esc(opp)}<br>Priced to win ${pct(e.p)} · ${e.res === 1 ? "won" : e.res === 0 ? "lost" : "tie"}<br>${esc(score)}`;
+  }
   function nearest(mx, my) {
-    let best = -1, bd = 64;
-    const gx = (mx / 8) | 0, gy = (my / 8) | 0;
-    for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) {
-      (grid.get((gx + dx) + "," + (gy + dy)) || []).forEach((i) => {
-        if (!inGroup(i, state)) return;
-        const d = (pts[i * 2] - mx) ** 2 + (pts[i * 2 + 1] - my) ** 2; if (d < bd) { bd = d; best = i; }
-      });
-    }
+    let best = -1, bd = 64; const gx = (mx / 8) | 0, gy = (my / 8) | 0;
+    for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) (grid.get((gx + dx) + "," + (gy + dy)) || []).forEach((k) => { const e = points[k], d = (e.px - mx) ** 2 + (e.py - my) ** 2; if (d < bd) { bd = d; best = k; } });
     return best;
   }
-  function onMove(e) {
-    const r = canvas.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
-    const i = nearest(mx, my);
-    if (i === hoverIdx) return;
-    hoverIdx = i; draw();
-    const tip = $("tip");
-    if (i < 0) { tip.hidden = true; return; }
-    const d = new Date(G.t0dt.getTime() + G.day[i] * 864e5);
-    const pts_ = G.pts2[i] / 2, cov = G.cov2[i] / 2, dogMargin = cov - pts_;
-    const where = G.v[i] === 0 ? "at home vs" : G.v[i] === 1 ? "at" : "vs (neutral)";
-    const res = dogMargin > 0 ? `won by ${dogMargin}` : dogMargin < 0 ? `lost by ${-dogMargin}` : "tied";
-    tip.innerHTML = `${d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })}<br><b>${esc(G.teams[G.dog[i]])} +${pts_}</b> ${where} ${esc(G.teams[G.fav[i]])}<br>Underdog ${res} · ${cov > 0 ? "covered by " + cov : cov < 0 ? "missed by " + (-cov) : "push"}`;
-    tip.hidden = false;
+  function onMove(ev) {
+    if (!geom || !grid) return;
+    const r = canvas.getBoundingClientRect(), mx = ev.clientX - r.left, my = ev.clientY - r.top, k = nearest(mx, my);
+    if (k === hoverIdx) return;
+    hoverIdx = k; draw();
+    const tip = $("tip"); if (k < 0) { tip.hidden = true; return; }
+    tip.innerHTML = tipFor(points[k]); tip.hidden = false;
     const box = canvas.parentElement.getBoundingClientRect();
-    let left = e.clientX - box.left + 14, top = e.clientY - box.top + 14;
-    if (left + 260 > box.width) left = e.clientX - box.left - 270;
-    tip.style.left = Math.max(4, left) + "px"; tip.style.top = top + "px";
+    let left = ev.clientX - box.left + 14; if (left + 280 > box.width) left = ev.clientX - box.left - 290;
+    tip.style.left = Math.max(4, left) + "px"; tip.style.top = (ev.clientY - box.top + 14) + "px";
   }
 
-  async function main() {
-    let games, real, practice;
-    try {
-      games = await (await fetch("data/history/cbb_games.json")).json();
-      [real, practice] = await Promise.all([
-        fetch("data/picks/real_picks.json").then((r) => r.ok ? r.json() : []).catch(() => []),
-        fetch("data/picks/practice_picks.json").then((r) => r.ok ? r.json() : []).catch(() => []),
-      ]);
-    } catch (e) {
-      $("loadError").hidden = false;
-      $("loadError").textContent = "Couldn't load the game data. Open this page from GitHub Pages or the published link; opening the file directly blocks it.";
-      return;
-    }
-    G = games; G.N = G.day.length; G.t0dt = new Date(G.t0 + "T00:00:00Z");
-    G.mk = G.day.map((d) => mkey(monthOf(d))); G.bd = G.pts2.map((p) => band(p / 2));
-    $("nGames").textContent = G.N.toLocaleString();
-    // our graded cbb underdog spread picks
-    const isDog = (p) => p.sport === "cbb" && p.betType === "spread" && (p.situation || {}).role === "underdog" && typeof p.line === "number" && p.line > 0;
-    OUR = real.filter((p) => isDog(p) && typeof p.margin === "number" && ["win", "loss", "push"].includes(p.result)).map((p) => ({ line: p.line, margin: p.margin, real: true }))
-      .concat(practice.filter((p) => isDog(p) && typeof p.margin === "number" && ["win", "loss", "push"].includes(p.result)).map((p) => ({ line: p.line, margin: p.margin, real: false })));
-    const latest = real.map((p) => p.date).sort().pop();
-    TODAY = real.filter((p) => p.date === latest && isDog(p)).map((p) => {
-      const ven = (p.situation || {}).venue; const v = ven === "home" ? "0" : ven === "away" ? "1" : "2";
-      return { id: p.id, pick: p.pick, line: p.line, date: p.date, v, mk: mkey(+p.date.slice(5, 7)), venueLabel: ven === "home" ? "Home" : ven === "away" ? "Road" : "Neutral site" };
+  // ---------- tour ----------
+  function renderTour() {
+    $("tour").innerHTML = TOUR.map((t, i) => `<button type="button" data-i="${i}" aria-pressed="${i === activeTour}"><span class="k">${t.k}</span><span class="l">${t.l}</span></button>`).join("");
+    $("tour").querySelectorAll("button").forEach((b) => b.onclick = async () => {
+      const t = TOUR[+b.dataset.i]; activeTour = +b.dataset.i;
+      state = JSON.parse(JSON.stringify(t.s)); filt = Object.assign(blankFilters(), JSON.parse(JSON.stringify(t.f)));
+      await refresh();
     });
-    buildTour(); buildToggles(); buildPicks();
-    state = JSON.parse(JSON.stringify(TOUR[2].f)); setTour(2); syncToggles();
-    layout(); update();
-    canvas.addEventListener("pointermove", onMove);
-    canvas.addEventListener("pointerleave", () => { hoverIdx = -1; $("tip").hidden = true; draw(); });
-    let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => { layout(); draw(); }, 120); });
-    matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
-    new MutationObserver(draw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    $("caption").textContent = activeTour >= 0 ? TOUR[activeTour].c : "Your own group. Watch the hit rate against break-even, the money, and whether it holds season after season.";
   }
-  main();
+
+  // ---------- main loop ----------
+  async function refresh() {
+    renderBuilder(); renderTour();
+    try { await ensure(state.sports); } catch (e) { return; }
+    renderBuilder(); syncFilterUI(); update();
+  }
+  function update() {
+    renderTour();
+    compute();
+    const empty = $("empty");
+    if (!base.length) { empty.hidden = false; empty.textContent = "No games with this bet for the chosen sports. Try another bet type or sport."; }
+    else if (!points.length) { empty.hidden = false; empty.textContent = "No games match these filters. Loosen one of them."; }
+    else empty.hidden = true;
+    hoverIdx = -1; $("tip").hidden = true;
+    layout(); draw();
+    const r = updateSummary(); updateSeasons(r);
+  }
+
+  buildFilterUI();
+  activeTour = 1; state = JSON.parse(JSON.stringify(TOUR[1].s)); filt = Object.assign(blankFilters(), JSON.parse(JSON.stringify(TOUR[1].f)));
+  refresh();
+  canvas.addEventListener("pointermove", onMove);
+  canvas.addEventListener("pointerleave", () => { hoverIdx = -1; $("tip").hidden = true; if (geom) draw(); });
+  let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (geom) { layout(); draw(); } }, 120); });
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => geom && draw());
+  new MutationObserver(() => geom && draw()).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
 })();
 </script>
 </body>

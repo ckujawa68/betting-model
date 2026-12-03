@@ -19,13 +19,14 @@ sports/          One prediction model per sport
 data/
   picks/           Every real and practice pick with results (JSON and CSV)
   props/           Logged player props by game
-  history/         8,131 college basketball games (2022-24): spread and result, used by the Pattern Lab
+  history/         One file per sport (cbb, nba, nhl, nfl, cfb, soccer): closing lines, scores and rest days, used by the Pattern Lab.
+                   Rebuild with scripts/build_all_history.py
 odds/            Line snapshots saved automatically by GitHub Actions
   collect_odds.py  Fetches lines from The Odds API
   lines/           One CSV per day: every game, book, market and price at each snapshot
 docs/HISTORY.md  How the model got here
 index.html       The website (picks, record, how the model works)
-patterns.html    Pattern Lab: every historical college game as a dot, filter to see patterns
+patterns.html    Pattern Lab: about 100,000 historical games across six sports; pick any bet and filter it any way
 ```
 
 ## How a day works
