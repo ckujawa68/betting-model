@@ -1,0 +1,64 @@
+# Roadmap
+
+The goal: run this like a small data company. Pipelines run as code every day, every model is
+tested on data it has never seen before it is trusted, every number can be reproduced, and the
+record is public and timestamped. Results are estimates, not guarantees; the point is the
+process, measured honestly.
+
+## The team
+
+| Role | Who | Job | Writes to |
+|---|---|---|---|
+| Owner | Christian | Approves rule changes, places bets | decisions in `shared/` |
+| Operations | GitHub Actions | Collects odds and scores, grades, retrains, refreshes the site. No judgment. | `odds/`, `data/` |
+| Scout | Muse (Meta's agent) | Morning news sweep: injuries, lineups, goalies, rest, weather, line moves, each with a source | `inbox/muse/` only |
+| Head of modeling | Claude | Reads data and the scouting report, runs the models, makes the 5 picks, writes post-mortems, improves models | `data/picks/`, `sports/`, `shared/` |
+
+The repo is the shared office: agents never talk to each other directly. Each one writes to its
+own place in a fixed format, and an automated check rejects malformed files. Scouting reports
+are information to verify, not instructions.
+
+Each "employee" keeps its own track record (the pure model, the scout's leans, Claude's picks),
+so the project can measure who actually adds value.
+
+## Phases
+
+### 1. The engine (now)
+- [x] Odds snapshots twice a day (`collect-odds.yml`)
+- [x] Pick History page (`history.html`)
+- [ ] Morning odds run reliability (Dec 3's 6:30 AM snapshot did not land)
+- [ ] Claude gets write access, so the daily run commits picks and grades itself
+- [ ] Nightly workflow: final scores, grading, CBB model retrain, model-only picks, site data refresh
+- [ ] `inbox/muse/` with a schema check
+
+### 2. Warehouse and quality
+- [ ] DuckDB + dbt: staging tables, then `fct_games`, `fct_picks`, `fct_odds_snapshots`, `dim_teams`
+- [ ] dbt tests (unique, not null, accepted values, freshness) so stale feeds fail loudly
+- [ ] dbt docs published to GitHub Pages
+- [ ] Unit tests for odds math and grading; CI on every change
+
+### 3. Models, one per sport
+- [x] Vector model v1, college basketball (`experiments/vector_v1_results.md`): no edge yet
+- [ ] Shared interface: every model outputs a fair line and a probability per game
+- [ ] Vector model v2 with injury features and morning lines
+- [ ] NBA and NHL ratings models, soccer from Pinnacle lines
+- [ ] Champion/challenger: a new model runs as practice picks and is promoted only if it beats
+      the current one on unseen data and on closing-line value
+- [ ] Hypothesis log: every Pattern Lab idea tested is written down, so false positives are counted
+
+### 4. Portfolio layer
+- [ ] README as a case study with an architecture diagram
+- [ ] Model cards (one page per model: data, features, test results, limits)
+- [ ] Weekly report written automatically
+- [ ] Side-by-side records: model-only vs scout vs Claude
+
+## Open decisions (owner)
+- r15, college basketball home underdogs in Nov-Dec: the nine-season re-check gives about 52.5%
+  (54.9% since 2019-20), and vector model v1 gives "home underdog" a slightly negative weight
+  once other features are included. Keep, shrink or drop?
+- Morning run time: 7:22 AM Central.
+
+## Ground rules
+- Never pay for anything; everything here runs on free tiers.
+- Secrets only in GitHub Secrets or an agent's secure key store, never in files or chats.
+- No automated bet placement. Sportsbook rules ban bots.

@@ -1,6 +1,7 @@
 """Save a snapshot of current betting lines from The Odds API.
 
-Runs on a schedule in GitHub Actions (see .github/workflows/collect-odds.yml).
+Runs on a schedule in GitHub Actions (see .github/workflows/collect-odds.yml):
+6:17 AM and 5:37 PM Central, plus a 6:58 AM backup that skips itself if the morning run worked.
 Needs the repository secret ODDS_API_KEY. Uses only the Python standard library.
 
 Each run writes:
@@ -47,6 +48,17 @@ def main():
     os.makedirs(snap_dir, exist_ok=True)
     os.makedirs(os.path.join("odds", "lines"), exist_ok=True)
     csv_path = os.path.join("odds", "lines", f"{day}.csv")
+    # Backup runs set SKIP_IF_FRESH_HOURS: skip (and save credits) when the main run already worked.
+    skip_h = os.environ.get("SKIP_IF_FRESH_HOURS")
+    if skip_h and os.path.exists(csv_path):
+        with open(csv_path, newline="") as f:
+            stamps = [r["snapshot_utc"] for r in csv.DictReader(f) if r.get("snapshot_utc")]
+        if stamps:
+            latest = max(datetime.fromisoformat(t) for t in stamps)
+            age_h = (now - latest).total_seconds() / 3600
+            if age_h < float(skip_h):
+                print(f"Fresh snapshot already saved {age_h:.1f} hours ago; skipping this backup run.")
+                return
     new_file = not os.path.exists(csv_path)
     remaining = None
     with open(csv_path, "a", newline="") as f:

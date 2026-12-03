@@ -27,14 +27,18 @@ odds/            Line snapshots saved automatically by GitHub Actions
 docs/HISTORY.md  How the model got here
 index.html       The website (picks, record, how the model works)
 patterns.html    Pattern Lab: about 100,000 historical games across six sports; pick any bet and filter it any way
+history.html     Pick History: every real and practice pick, right or wrong, with filters and post-mortems
+experiments/     Model experiments with code and written-up results
+docs/ROADMAP.md  Where this is going: the plan, the team, and what is next
 ```
 
 ## How a day works
 
-1. 6:30 AM CT: GitHub Actions saves a snapshot of current lines (odds/lines).
+1. 6:17 AM CT: GitHub Actions saves a snapshot of current lines (odds/lines), with a 6:58 AM backup
+   that only runs if the first one did not.
 2. 7:22 AM CT: the daily picks run grades yesterday, updates the lessons, and makes 5 picks
    (top 3 and a #1), plus about 60 practice picks across all sports.
-3. 5:30 PM CT: a second snapshot captures lines near tip-off, used as closing lines.
+3. 5:37 PM CT: a second snapshot captures lines near tip-off, used as closing lines.
 
 Picks and grades are written to the Jarvis database and the record sheet. This repo holds
 the code, the model and a copy of the data.
