@@ -1,0 +1,68 @@
+name: Nightly engine
+
+on:
+  schedule:
+    # 9:47 UTC = 3:47 AM Central: after last night's games, before the 6:17 AM odds snapshot.
+    - cron: "47 9 * * *"
+  workflow_dispatch: {}   # run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
+jobs:
+  nightly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Final scores (ESPN, all leagues)
+        continue-on-error: true
+        run: python engine/results.py
+
+      - name: Download college basketball box scores (hoopR)
+        id: hoopr
+        continue-on-error: true
+        run: |
+          S=$(python -c "import datetime as d; t=d.date.today(); print(t.year + 1 if t.month >= 7 else t.year)")
+          git clone -q --depth 1 --filter=blob:none --no-checkout https://github.com/sportsdataverse/hoopR-mbb-data "$RUNNER_TEMP/mbbdata"
+          cd "$RUNNER_TEMP/mbbdata"
+          git checkout HEAD -- \
+            mbb/team_box/parquet/team_box_$S.parquet mbb/schedules/parquet/mbb_schedule_$S.parquet \
+            mbb/team_box/parquet/team_box_$((S-1)).parquet mbb/schedules/parquet/mbb_schedule_$((S-1)).parquet
+
+      - name: College basketball model (refit and fair lines)
+        if: steps.hoopr.outcome == 'success'
+        continue-on-error: true
+        run: python engine/cbb_model.py "$RUNNER_TEMP/mbbdata/mbb"
+
+      - name: Grade model-only picks
+        run: python engine/grade.py
+
+      - name: Check scouting inbox
+        run: python engine/check_inbox.py
+
+      - name: Health report
+        run: python engine/health.py
+
+      - name: Commit
+        run: |
+          git config user.name "engine-bot"
+          git config user.email "engine-bot@users.noreply.github.com"
+          git add data sports inbox
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Nightly engine $(date -u +%Y-%m-%d)"
+          git pull --rebase -q || true
+          git push
+
+      - name: Fail loudly if a feed is stale
+        run: python engine/health.py --check

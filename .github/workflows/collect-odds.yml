@@ -14,6 +14,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
 jobs:
   collect:
     runs-on: ubuntu-latest
@@ -27,11 +31,15 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           SKIP_IF_FRESH_HOURS: ${{ github.event.schedule == '58 12 * * *' && '3' || '' }}
         run: python odds/collect_odds.py
+      - name: Model-only picks (morning and manual runs)
+        if: github.event.schedule != '37 23 * * *'
+        continue-on-error: true
+        run: python engine/model_picks.py
       - name: Commit snapshot
         run: |
           git config user.name "odds-bot"
           git config user.email "odds-bot@users.noreply.github.com"
-          git add odds
+          git add odds data
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "Odds snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -q || true
