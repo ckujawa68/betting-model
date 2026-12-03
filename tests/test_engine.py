@@ -261,3 +261,95 @@ def test_repo_pick_files_are_valid():
     real = PS.read_json(PS.path("data", "picks", "real_picks.json"), [])
     prac = PS.read_json(PS.path("data", "picks", "practice_picks.json"), [])
     assert PS.check_all(real, prac) == []
+
+
+# ---------- hourly ESPN line check (engine/espn_lines.py) and game lines (engine/game_lines.py) ----------
+import espn_lines as EL  # noqa: E402
+import game_lines as GL  # noqa: E402
+
+
+def _sb(gid="401909450", start="2026-12-05T00:00Z", home_line="+2.5", hp="-115", ap="-105", ou="o226.5"):
+    """A scoreboard event shaped like ESPN's (Dec 2026): strings for lines and prices, 'close' = current."""
+    return {"events": [{"id": gid, "date": start, "competitions": [{
+        "competitors": [{"homeAway": "home", "team": {"displayName": "Atlanta Hawks"}},
+                        {"homeAway": "away", "team": {"displayName": "Philadelphia 76ers"}}],
+        "odds": [{"provider": {"name": "DraftKings"}, "spread": 2.5, "overUnder": 226.5,
+                  "pointSpread": {"home": {"open": {"line": "+3.5", "odds": "-106"}, "close": {"line": home_line, "odds": hp}},
+                                  "away": {"open": {"line": "-3.5", "odds": "-114"}, "close": {"line": "-2.5", "odds": ap}}},
+                  "total": {"over": {"close": {"line": ou, "odds": "-115"}}, "under": {"close": {"line": "u226.5", "odds": "-105"}}},
+                  "moneyline": {"home": {"close": {"odds": "+105"}}, "away": {"close": {"odds": "-125"}}}}]}]}]}
+
+
+def test_espn_parse():
+    assert EL.num("+2.5") == 2.5 and EL.num("o226.5") == 226.5 and EL.num("u7") == 7 and EL.num("EVEN") == 100
+    assert EL.num("OFF") is None and EL.price("-50") is None and EL.price("+105") == 105
+    g = EL.parse_odds("nba", _sb())[0]
+    assert (g["home_spread"], g["home_spread_price"], g["away_spread_price"]) == (2.5, -115, -105)
+    assert (g["total"], g["over_price"], g["under_price"], g["home_ml"], g["away_ml"]) == (226.5, -115, -105, 105, -125)
+    assert g["provider"] == "DraftKings" and g["home"] == "Atlanta Hawks"
+    assert EL.parse_odds("nba", {"events": [{"id": "1", "competitions": [{"competitors": [], "odds": []}]}]}) == []
+
+
+def test_espn_update_confirms_moves_and_freezes():
+    t = parse_ts("2026-12-04T15:00Z")
+    g = EL.parse_odds("nba", _sb())[0]
+    rows, ch, new = EL.update([], [g], t, {})
+    assert (ch, new, len(rows)) == (1, 1, 1)
+    rows, ch, _ = EL.update(rows, [g], t + dt.timedelta(hours=1), {})
+    assert ch == 0 and rows[0]["last_seen_utc"] == "2026-12-04T16:00+00:00"        # confirmed again
+    rows, ch, _ = EL.update(rows, [g], t + dt.timedelta(hours=2), {"nba": True})
+    assert rows[0]["last_seen_utc"] == "2026-12-04T16:00+00:00"                     # feed stuck: not confirmed
+    moved = EL.parse_odds("nba", _sb(home_line="+1.5"))[0]
+    rows, ch, new = EL.update(rows, [moved], t + dt.timedelta(hours=3), {})
+    assert (ch, new, len(rows)) == (1, 0, 2) and rows[1]["home_spread"] == "1.5"
+    rows, ch, _ = EL.update(rows, [moved], parse_ts("2026-12-05T00:30Z"), {})       # after tip-off: ignored
+    assert ch == 0 and rows[1]["last_seen_utc"] == "2026-12-04T18:00+00:00"
+
+
+def _games(n, now, line=-3.5):
+    return [{"league": "nba", "espn_id": str(k), "start_utc": (now + dt.timedelta(hours=5)).isoformat(),
+             "home": f"Home{k} Hawks", "away": f"Away{k} Bulls", "home_spread": line} for k in range(n)]
+
+
+def test_espn_stuck_detection_and_fallback():
+    now = parse_ts("2026-12-04T22:00Z")                      # 4 PM Central: active hours
+    seen = _games(6, now)
+    old = [{"league": "nba", "espn_id": str(k), "first_seen_utc": (now - dt.timedelta(hours=5)).isoformat(),
+            "last_seen_utc": (now - dt.timedelta(hours=1)).isoformat()} for k in range(6)]
+    paid = {"nba": [{"home": f"Home{k} Hawks", "away": f"Away{k} Bulls", "start": parse_ts(seen[k]["start_utc"]),
+                     "home_spread": -5.5} for k in range(6)]}
+    h = EL.feed_health(old, seen, now, paid)["nba"]
+    assert h["stuck"] and h["paidDisagree"] == 6 and h["changedLast4h"] == 0
+    agree = {"nba": [{**p, "home_spread": -3.5} for p in paid["nba"]]}
+    assert not EL.feed_health(old, seen, now, agree)["nba"]["stuck"]             # quiet, but the paid feed agrees
+    silent = [{**r, "first_seen_utc": (now - dt.timedelta(hours=9)).isoformat()} for r in old]
+    assert EL.feed_health(silent, seen, now, agree)["nba"]["stuck"]              # nothing moved for 9 hours
+    night = parse_ts("2026-12-05T09:00Z")                    # 3 AM Central: lines legitimately sit still
+    assert not EL.feed_health(silent, _games(6, night), night, paid)["nba"]["stuck"]
+    soon = [{**g, "start_utc": (now + dt.timedelta(minutes=90)).isoformat()} for g in seen]
+    assert EL.fallback_sports({"nba": h}, soon, now, credits=300, used_today=0) == ["basketball_nba"]
+    assert EL.fallback_sports({"nba": h}, seen, now, credits=300, used_today=0) == []          # no game within 2 h
+    assert EL.fallback_sports({"nba": h}, soon, now, credits=100, used_today=0) == []          # keep a credit reserve
+    assert EL.fallback_sports({"nba": h}, soon, now, credits=300, used_today=3) == []          # daily cap
+
+
+def test_game_lines_open_and_close():
+    s = parse_ts("2026-12-05T01:00Z")
+    o = lambda src, first, at, hs: {"source": src, "first": parse_ts(first), "at": parse_ts(at), "home_spread": hs,  # noqa: E731
+                                    "home_spread_price": -110, "away_spread_price": -110, "total": 150.5, "over_price": -110,
+                                    "under_price": -110, "home_ml": None, "away_ml": None, "draw_ml": None, "rank": 0}
+    g = {"game_key": "cbb|1", "league": "cbb", "espn_id": "1", "start": s, "home": "H", "away": "A", "obs": [
+        o("paid:draftkings", "2026-12-04T12:17Z", "2026-12-04T12:17Z", -4.5),
+        o("paid:draftkings", "2026-12-04T23:37Z", "2026-12-04T23:37Z", -5.5),
+        o("espn", "2026-12-04T02:23Z", "2026-12-04T11:23Z", -3.5),
+        o("espn", "2026-12-04T22:23Z", "2026-12-05T00:23Z", -6.0),
+        o("espn", "2026-12-05T01:23Z", "2026-12-05T01:23Z", -9.0)]}          # after tip-off: never a close
+    r = GL.build_row(g)
+    assert r["open_home_spread"] == -3.5 and r["first_seen_source"] == "espn"
+    assert r["close_home_spread"] == -6.0 and r["spread_close_source"] == "espn" and r["minutes_before_start"] == 37
+    g["obs"][3]["at"] = parse_ts("2026-12-04T22:23Z")                    # ESPN stuck after 22:23: paid 23:37 is later
+    r = GL.build_row(g)
+    assert r["close_home_spread"] == -5.5 and r["spread_close_source"] == "paid:draftkings"
+    lines = {"cbb|1": {k: ("" if v is None else str(v)) for k, v in r.items()}}
+    assert GL.close_for(lines, "cbb|1", "home") == -5.5 and GL.close_for(lines, "cbb|1", "away") == 5.5
+    assert GL.close_for(lines, "cbb|2", "home") is None

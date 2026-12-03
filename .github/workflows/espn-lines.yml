@@ -1,0 +1,47 @@
+name: Hourly lines (ESPN)
+
+on:
+  schedule:
+    # Every hour at :23 (odd minute on purpose: GitHub drops more runs at :00 and :30).
+    - cron: "23 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
+jobs:
+  lines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: ESPN lines (free, every hour)
+        run: python engine/espn_lines.py
+
+      - name: Paid snapshot where ESPN is stuck near tip-off (within a credit budget)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          FB=$(cat odds/espn/fallback.txt 2>/dev/null || true)
+          if [ -n "$FB" ]; then echo "ESPN stuck for: $FB"; ONLY_SPORTS="$FB" python odds/collect_odds.py; else echo "no fallback needed"; fi
+
+      - name: Opening and closing line per game
+        run: python engine/game_lines.py
+
+      - name: Commit
+        run: |
+          git config user.name "lines-bot"
+          git config user.email "lines-bot@users.noreply.github.com"
+          for p in odds/espn odds/lines odds/snapshots odds/credits.json data/game_lines; do [ -e "$p" ] && git add "$p"; done
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Hourly lines $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q || true
+          git push

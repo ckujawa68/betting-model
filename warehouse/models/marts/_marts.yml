@@ -22,6 +22,8 @@ models:
         data_tests: [not_null]
       - name: away_team
         data_tests: [not_null]
+      - name: close_source
+        description: Where the closing spread came from (history, espn, paid:draftkings, paid:fanduel, paid, espn-final).
       - name: spread_cover
         data_tests:
           - accepted_values: {arguments: {values: [home, away, push]}}

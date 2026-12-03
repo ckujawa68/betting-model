@@ -2,6 +2,8 @@ name: Tests
 
 on:
   push:
+    # The hourly lines commit touches only these; no need to rerun every test each hour.
+    paths-ignore: ["odds/espn/**", "data/game_lines/**", "odds/credits.json", "odds/lines/**", "odds/snapshots/**"]
   pull_request:
 
 jobs:

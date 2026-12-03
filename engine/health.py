@@ -52,6 +52,18 @@ def main(check):
     if rr.get("errors"):
         add("Score feed errors", False, "; ".join(rr["errors"][:5]), critical=False)
 
+    es = read_json(path("odds", "espn", "status.json"), None)
+    if es:
+        ran = parse_ts(es["ranAt"])
+        eage = (now - ran).total_seconds() / 3600
+        stuck = [lg for lg, v in (es.get("leagues") or {}).items() if v.get("stuck")]
+        # Not critical yet: the paid snapshots still cover closes if the hourly check stops.
+        add("Hourly ESPN lines", eage <= 3, f"last run {ran.isoformat(timespec='minutes')} ({eage:.1f} h ago), "
+            f"{es.get('games')} games with lines, {es.get('errorCount', 0)} fetch errors", critical=False)
+        if stuck:
+            add("ESPN feed stuck", False, f"stuck now: {', '.join(stuck)}; paid fallback today: "
+                f"{(es.get('fallback') or {}).get('count', 0)}", critical=False)
+
     st = read_json(path("sports", "cbb", "status.json"), {})
     st = st if isinstance(st, dict) else {}
     asof = st.get("asof")

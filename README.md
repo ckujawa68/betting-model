@@ -33,6 +33,8 @@ engine/          The nightly engine (runs in GitHub Actions, see below)
   picks_sync.py    Imports real, practice and scout picks from the morning run: validates them, never deletes,
                    links each to its ESPN game (gameKey), odds event and the other side's price
   check_inbox.py   Checks scouting reports in inbox/ against the agreed format
+  espn_lines.py    Hourly free ESPN line check (DraftKings numbers) -> odds/espn/; flags a stuck feed
+  game_lines.py    Opening and closing line per game from every feed -> data/game_lines/ (graders use it)
   health.py        Data freshness report -> data/site/health.json; fails the run if a feed is stale
 warehouse/       DuckDB + dbt: the raw files as tested tables (fct_games, fct_picks, fct_odds_snapshots,
                  dim_teams). See warehouse/README.md
@@ -60,7 +62,11 @@ docs/ROADMAP.md  Where this is going: the plan, the team, and what is next
 3. 7:22 AM: the daily picks run grades yesterday, updates the lessons and makes the 5 real picks
    (top 3 and a #1), plus practice picks and early-line practice picks, then commits every pick to
    data/picks/ through engine/picks_sync.py (no more manual uploads).
-4. 5:37 PM: a second snapshot captures lines near tip-off, used as closing lines.
+4. 5:37 PM: a second paid snapshot.
+5. Every hour at :23: the free ESPN check saves any new or moved line and confirms the rest, so each
+   game's closing line is its last number within an hour of tip-off (data/game_lines/). If ESPN's feed is
+   frozen and a game starts within 2 hours, one paid snapshot is bought for that sport (at most 3 a day,
+   never below 120 credits).
 
 Three track records come out of this: real picks, practice picks and model-only picks (champion and
 challenger). All are on the Pick History page, with a market scoreboard that rates each one by log loss

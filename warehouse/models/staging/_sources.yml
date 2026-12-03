@@ -22,6 +22,20 @@ sources:
         freshness:
           warn_after: {count: 36, period: hour}
           error_after: {count: 72, period: hour}
+      - name: espn_lines
+        description: >
+          Hourly ESPN check (engine/espn_lines.py): one row per game per distinct line, first seen and last
+          confirmed. _schema.csv is a header-only file so the source exists before the first run.
+        meta:
+          external_location: "read_csv('odds/espn/*.csv', header=true, union_by_name=true, all_varchar=true, filename=true)"
+        loaded_at_field: "cast(nullif(last_seen_utc, '') as timestamptz)"
+        freshness:
+          warn_after: {count: 3, period: hour}
+          error_after: {count: 12, period: hour}
+      - name: game_lines
+        description: Opening and closing line per game from every feed (engine/game_lines.py).
+        meta:
+          external_location: "read_csv('data/game_lines/*.csv', header=true, union_by_name=true, all_varchar=true)"
       - name: real_picks
         description: The 5 real picks a day, copied from the Jarvis database (one JSON object per pick).
         meta:

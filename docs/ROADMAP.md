@@ -33,7 +33,9 @@ so the project can measure who actually adds value.
 - [x] Nightly workflow: final scores, grading, CBB model retrain, model-only picks (Dec 3)
 - [x] `inbox/muse/` with a schema check (Dec 3)
 - [ ] Early-line board: practice picks on future games, compared with same-day picks by CLV (started Dec 4)
-- [ ] Hourly free ESPN check so new opening lines are caught within an hour
+- [x] Hourly free ESPN check so new opening lines are caught within an hour (`espn-lines.yml`, Dec 3):
+      closing lines now come from the last trusted number before tip-off (`data/game_lines/`); a stuck
+      ESPN feed is detected and, near tip-off, one paid snapshot is bought within a credit budget
 
 ### 2. Warehouse and quality
 - [x] DuckDB + dbt (`warehouse/`): staging tables, then `fct_games`, `fct_picks`, `fct_odds_snapshots`, `dim_teams` (Dec 3)

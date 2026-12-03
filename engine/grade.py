@@ -14,6 +14,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (path, read_json, write_json, now_utc, parse_ts, grade_spread, units, spread_clv,  # noqa: E402
                     load_snapshot_rows, snapshot_events, pick_book_line)
+from game_lines import load_game_lines, close_for  # noqa: E402
 
 VOID_STATUSES = {"STATUS_POSTPONED", "STATUS_CANCELED", "STATUS_CANCELLED", "STATUS_FORFEIT", "STATUS_SUSPENDED"}
 
@@ -88,6 +89,7 @@ def main():
     files = sorted(glob.glob(path("data", "model_picks", "????-??.json")))
     res = load_results("cbb")
     ev = snapshot_events(load_snapshot_rows("basketball_ncaab"), "spreads")
+    glines = load_game_lines()
     graded = 0
     allp = []
     for f in files:
@@ -97,13 +99,19 @@ def main():
             if p["result"] == "pending" and parse_ts(p["start"]) < now - dt.timedelta(hours=3):
                 r = res.get(str(p["espnId"]))
                 if r:
-                    close = None
+                    # Close: data/game_lines first (hourly ESPN check + paid snapshots, the last number before
+                    # tip-off), else the last paid snapshot before the start.
+                    close = close_for(glines, f"cbb|{p['espnId']}", p["side"])
+                    src = "game_lines" if close is not None else None
                     e = ev.get(p["oddsEventId"])
-                    if e:
+                    if close is None and e:
                         books = (p["book"], "draftkings", "fanduel")
                         snap = pick_book_line(e["snaps"], books, before=parse_ts(p["start"]))
                         if snap and p.get("oddsTeam") in snap[2]:
                             close = snap[2][p["oddsTeam"]][0]
+                            src = f"snapshot {snap[0].isoformat(timespec='minutes')} {snap[1]}"
+                    if src:
+                        p = {**p, "closeSource": src}
                     newp = grade_pick(p, r, close)
                     if newp["result"] != "pending":
                         graded += 1

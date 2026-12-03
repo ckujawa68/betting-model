@@ -29,6 +29,7 @@ from common import path, read_json, write_json, now_utc, parse_ts, implied, unit
 from common import load_snapshot_rows, snapshot_events, pick_book_line  # noqa: E402
 from blend import SIGMA, cover_prob, log_loss, brier, no_vig  # noqa: E402
 from grade import load_results  # noqa: E402
+from game_lines import load_game_lines, close_for  # noqa: E402
 
 MARGIN = 0.045          # typical two-way overround at US books (-110/-110 is 4.8%)
 POINT_TYPES = {"spread", "total", "handicap"}
@@ -116,7 +117,7 @@ def model_pick_items(picks):
     return out
 
 
-def board_items(boards, results, events, model):
+def board_items(boards, results, events, model, glines=None):
     """Score one model on every board game: it 'bets' its side of every game it has a view on.
     boards: list of board rows (first appearance per game is used). model: 'raw' or 'blend'."""
     first = {}
@@ -143,8 +144,12 @@ def board_items(boards, results, events, model):
         odds, opp = (hpr, apr) if home else (apr, hpr)
         q, src = market_prob(odds if odds is not None else -110, opp)
         clv = None
+        side = "home" if home else "away"
+        close = close_for(glines or {}, f"cbb|{gid}", side)
+        if close is not None:
+            clv = spread_clv(hp if home else -hp, close)
         e = events.get(r.get("oddsEventId"))
-        if e:
+        if e and clv is None:
             start = parse_ts(r["start"]) if r.get("start") else e["start"]
             snap = pick_book_line(e["snaps"], (r.get("book"), "draftkings", "fanduel"), before=start)
             names = [e["home"], e["away"]]
@@ -167,7 +172,7 @@ def track(tid, label, kind, items, note):
     return {"id": tid, "label": label, "kind": kind, **score(items), "calibration": calibration(items), "note": note}
 
 
-def build(real, practice, model_picks, boards, results, events, backtest, now):
+def build(real, practice, model_picks, boards, results, events, backtest, now, glines=None):
     scout = [p for p in practice if p.get("src") == "scout"]
     prac = [p for p in practice if p.get("src") != "scout"]
     champ = [p for p in model_picks if p.get("model", "cbb-ratings-v1") == "cbb-ratings-v1"]
@@ -175,9 +180,9 @@ def build(real, practice, model_picks, boards, results, events, backtest, now):
     tracks = [
         track("real", "Real picks", "picks", pick_items(real), "The 5 a day. Probability = estCover."),
         track("practice", "Practice picks", "picks", pick_items(prac), "Shadow bets, never placed. Probability = estCover."),
-        track("model-board-raw", "CBB ratings model, every game", "board", board_items(boards, results, events, "raw"),
+        track("model-board-raw", "CBB ratings model, every game", "board", board_items(boards, results, events, "raw", glines),
               "Champion cbb-ratings-v1 on every game on the morning board, its side of each. Probability = Phi(edge / sigma)."),
-        track("model-board-blend", "CBB market blend, every game", "board", board_items(boards, results, events, "blend"),
+        track("model-board-blend", "CBB market blend, every game", "board", board_items(boards, results, events, "blend", glines),
               "Challenger cbb-blend-v1 on the same games: w x model + (1 - w) x posted line."),
         track("model-picks-raw", "CBB ratings model, its bets", "picks", model_pick_items(champ), "Model-only picks at |edge| >= 3."),
         track("model-picks-blend", "CBB market blend, its bets", "picks", model_pick_items(chall), "Challenger picks at cover 53.4%+."),
@@ -221,7 +226,7 @@ def main():
     results = load_results("cbb")
     events = snapshot_events(load_snapshot_rows("basketball_ncaab"), "spreads")
     backtest = read_json(path("experiments", "blend_v1_results.json"), None)
-    sb = build(real, practice, mp, boards, results, events, backtest, now)
+    sb = build(real, practice, mp, boards, results, events, backtest, now, load_game_lines())
     write_json(path("data", "site", "scoreboard.json"), sb)
     for t in sb["tracks"]:
         print(f"{t['label']:32s} graded {t['graded']:4d} scored {t['scored']:4d} logLoss {t['logLoss']} market {t['marketLogLoss']} "

@@ -77,3 +77,34 @@ models:
           - expression_is_true:
               arguments: {expression: "not line_suspect"}
               config: {where: "line_suspect", severity: warn, warn_if: ">10"}
+
+  - name: stg_espn_lines
+    columns:
+      - name: espn_id
+        data_tests: [not_null]
+      - name: last_seen_utc
+        description: A line is never confirmed after its own first sighting goes backwards, nor after tip-off.
+        data_tests:
+          - expression_is_true: {arguments: {expression: "last_seen_utc >= first_seen_utc and last_seen_utc <= start_utc"}}
+      - name: home_spread_price
+        data_tests:
+          - expression_is_true:
+              arguments: {expression: "home_spread_price <= -100 or home_spread_price >= 100"}
+              config: {where: "home_spread_price is not null"}
+    data_tests:
+      - dbt_utils_free_unique_combination:
+          arguments: {columns: [game_key, first_seen_utc]}
+
+  - name: stg_game_lines
+    columns:
+      - name: game_key
+        data_tests: [not_null, unique]
+      - name: close_minutes_before_start
+        description: A close is always taken before the start.
+        data_tests:
+          - expression_is_true:
+              arguments: {expression: "close_minutes_before_start >= 0"}
+              config: {where: "close_minutes_before_start is not null"}
+      - name: spread_close_source
+        data_tests:
+          - accepted_values: {arguments: {values: [espn, "paid:draftkings", "paid:fanduel"]}}

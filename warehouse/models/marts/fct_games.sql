@@ -11,6 +11,7 @@ with history as (
         home_score, away_score,
         cast(null as double) as open_home_spread, close_home_spread,
         cast(null as double) as open_total, close_total, close_home_ml, close_away_ml, close_draw_ml,
+        'history' as close_source, cast(null as integer) as close_minutes_before_start, cast(null as timestamptz) as first_seen_utc,
         home_rest_days, away_rest_days
     from {{ ref('stg_history_games') }}
     qualify row_number() over (partition by sport, game_date, home_team, away_team order by close_home_spread nulls last) = 1
@@ -25,12 +26,23 @@ with history as (
         cast(timezone('America/Chicago', r.start_utc) as date)        as game_date,
         r.start_utc, r.espn_id, r.home_team, r.away_team, r.neutral, cast(null as boolean) as playoff,
         r.completed, r.status, r.home_score, r.away_score,
-        l.open_home_spread, coalesce(l.close_home_spread, r.espn_home_spread) as close_home_spread,
-        l.open_total, coalesce(l.close_total, r.espn_total) as close_total,
-        l.close_home_ml, l.close_away_ml, cast(null as integer) as close_draw_ml,
+        -- game_lines (hourly ESPN + paid snapshots) first, then our snapshots alone, then ESPN's final odds field
+        coalesce(gl.open_home_spread, l.open_home_spread)                         as open_home_spread,
+        coalesce(gl.close_home_spread, l.close_home_spread, r.espn_home_spread)   as close_home_spread,
+        coalesce(gl.open_total, l.open_total)                                     as open_total,
+        coalesce(gl.close_total, l.close_total, r.espn_total)                     as close_total,
+        coalesce(gl.close_home_ml, l.close_home_ml)                               as close_home_ml,
+        coalesce(gl.close_away_ml, l.close_away_ml)                               as close_away_ml,
+        gl.close_draw_ml,
+        case when gl.close_home_spread is not null then gl.spread_close_source
+             when l.close_home_spread is not null then 'paid'
+             when r.espn_home_spread is not null then 'espn-final' end            as close_source,
+        gl.close_minutes_before_start,
+        gl.first_seen_utc,
         cast(null as integer) as home_rest_days, cast(null as integer) as away_rest_days
     from {{ ref('stg_results') }} r
     left join {{ ref('int_live_lines') }} l on l.game_key = r.league || '|' || r.espn_id
+    left join {{ ref('stg_game_lines') }} gl on gl.game_key = r.league || '|' || r.espn_id
 ), unioned as (
     select * from history union all select * from live
 )

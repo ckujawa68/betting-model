@@ -23,6 +23,9 @@ SPORTS = {
     # "americanfootball_ncaaf": "spreads,totals",
 }
 BOOKMAKERS = os.environ.get("ODDS_BOOKMAKERS", "draftkings,fanduel")
+# ONLY_SPORTS=basketball_nba,... limits a run to those sports (the hourly ESPN check uses it to buy one
+# fresh snapshot when ESPN's feed is stuck near tip-off).
+ONLY = [s for s in os.environ.get("ONLY_SPORTS", "").split(",") if s]
 BASE = "https://api.the-odds-api.com/v4/sports/{sport}/odds"
 
 
@@ -50,7 +53,7 @@ def main():
     csv_path = os.path.join("odds", "lines", f"{day}.csv")
     # Backup runs set SKIP_IF_FRESH_HOURS: skip (and save credits) when the main run already worked.
     skip_h = os.environ.get("SKIP_IF_FRESH_HOURS")
-    if skip_h and os.path.exists(csv_path):
+    if skip_h and not ONLY and os.path.exists(csv_path):
         with open(csv_path, newline="") as f:
             stamps = [r["snapshot_utc"] for r in csv.DictReader(f) if r.get("snapshot_utc")]
         if stamps:
@@ -67,6 +70,8 @@ def main():
             w.writerow(["snapshot_utc", "sport", "event_id", "commence_utc", "home", "away",
                         "book", "market", "outcome", "point", "price", "book_last_update"])
         for sport, markets in SPORTS.items():
+            if ONLY and sport not in ONLY:
+                continue
             try:
                 events, remaining = fetch(sport, markets, key)
             except Exception as e:  # keep going if one sport fails
@@ -86,6 +91,11 @@ def main():
                             rows += 1
             print(f"{sport}: {len(events)} events, {rows} rows")
     print(f"credits remaining: {remaining}")
+    if remaining is not None:   # read by the hourly ESPN check before it spends credits on a fallback
+        with open(os.path.join("odds", "credits.json"), "w") as out:
+            json.dump({"remaining": int(float(remaining)), "at": now.isoformat(timespec="minutes"),
+                       "sports": ONLY or list(SPORTS)}, out)
+            out.write("\n")
 
 
 if __name__ == "__main__":
