@@ -2,11 +2,14 @@ name: Collect odds
 
 on:
   schedule:
-    # Times are UTC. 12:30 UTC = 6:30 AM Central (before the 7:22 AM picks run);
-    # 23:30 UTC = 5:30 PM Central (close to tip-off for most evening games).
-    - cron: "30 12 * * *"
-    - cron: "30 23 * * *"
-  workflow_dispatch: {}
+    # Times are UTC, on odd minutes on purpose: GitHub drops more scheduled runs at :00 and :30.
+    # 12:17 UTC = 6:17 AM Central, the morning snapshot (picks run at 7:22 AM).
+    # 12:58 UTC = 6:58 AM Central, backup: skips itself when a snapshot under 3 hours old exists.
+    # 23:37 UTC = 5:37 PM Central, near tip-off for most evening games (closing lines).
+    - cron: "17 12 * * *"
+    - cron: "58 12 * * *"
+    - cron: "37 23 * * *"
+  workflow_dispatch: {}   # lets you run it by hand from the Actions tab
 
 permissions:
   contents: write
@@ -22,11 +25,14 @@ jobs:
       - name: Fetch lines
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          SKIP_IF_FRESH_HOURS: ${{ github.event.schedule == '58 12 * * *' && '3' || '' }}
         run: python odds/collect_odds.py
       - name: Commit snapshot
         run: |
           git config user.name "odds-bot"
           git config user.email "odds-bot@users.noreply.github.com"
           git add odds
-          git diff --cached --quiet || git commit -m "Odds snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Odds snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q || true
           git push
