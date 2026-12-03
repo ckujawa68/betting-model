@@ -20,6 +20,7 @@ DEFAULTS = {
 def fit(games, asof, prior=None, half_life=60.0, lam=6.0, prior_keep=0.6, hca0=2.5, lam_hca=50.0, teams=None):
     """games: iterable of (date, home, away, home_margin, neutral) with date < asof used.
     prior: {team: rating} from last season. Returns {'r': {team: rating}, 'hca': float, 'n': games used}."""
+    import numpy as np
     g = [x for x in games if x[0] < asof]
     tset = set(teams or []) | {x[1] for x in g} | {x[2] for x in g} | set(prior or {})
     idx = {t: i for i, t in enumerate(sorted(tset))}
