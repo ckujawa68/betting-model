@@ -1,32 +1,32 @@
 name: Collect odds
 
 on:
-  schedule:
-    # Times are UTC. 12:30 UTC = 6:30 AM Central (before the 7:22 AM picks run);
-    # 23:30 UTC = 5:30 PM Central (close to tip-off for most evening games).
-    - cron: "30 12 * * *"
-    - cron: "30 23 * * *"
-  workflow_dispatch: {}
+  schedule:
+    # Times are UTC. 12:30 UTC = 6:30 AM Central (before the 7:22 AM picks run);
+    # 23:30 UTC = 5:30 PM Central (close to tip-off for most evening games).
+    - cron: "30 12 * * *"
+    - cron: "30 23 * * *"
+  workflow_dispatch: {}
 
 permissions:
-  contents: write
+  contents: write
 
 jobs:
-  collect:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Fetch lines
-        env:
-          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-        run: python odds/collect_odds.py
-      - name: Commit snapshot
-        run: |
-          git config user.name "odds-bot"
-          git config user.email "odds-bot@users.noreply.github.com"
-          git add odds
-          git diff --cached --quiet || git commit -m "Odds snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch lines
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python odds/collect_odds.py
+      - name: Commit snapshot
+        run: |
+          git config user.name "odds-bot"
+          git config user.email "odds-bot@users.noreply.github.com"
+          git add odds
+          git diff --cached --quiet || git commit -m "Odds snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
