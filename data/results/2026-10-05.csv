@@ -1,10 +1,10 @@
-league,espn_id,start_utc,state,status,completed,neutral,home,away,home_score,away_score,espn_spread,espn_total
-nba,401898388,2026-10-05T23:00Z,post,STATUS_FINAL,True,False,Atlanta Hawks,Memphis Grizzlies,123,132,,
-nba,401908947,2026-10-05T23:00Z,post,STATUS_FINAL,True,False,Detroit Pistons,Phoenix Suns,109,107,,
-nba,401914101,2026-10-05T23:00Z,post,STATUS_FINAL,True,False,Philadelphia 76ers,New York Knicks,120,97,,
-nba,401914102,2026-10-06T00:00Z,post,STATUS_FINAL,True,False,Milwaukee Bucks,Minnesota Timberwolves,97,116,,
-nba,401898716,2026-10-06T02:00Z,post,STATUS_FINAL,True,False,Sacramento Kings,Los Angeles Lakers,103,127,,
-nhl,401892445,2026-10-05T23:00Z,post,STATUS_FINAL,True,False,Tampa Bay Lightning,Philadelphia Flyers,4,1,,
-nhl,401892446,2026-10-05T23:30Z,post,STATUS_FINAL,True,False,Boston Bruins,Ottawa Senators,1,4,,
-nhl,401892447,2026-10-05T23:30Z,post,STATUS_FINAL,True,False,Pittsburgh Penguins,Winnipeg Jets,2,3,,
-nhl,401892448,2026-10-06T00:00Z,post,STATUS_FINAL,True,False,Dallas Stars,San Jose Sharks,5,0,,
+league,espn_id,start_utc,state,status,completed,neutral,home,away,home_score,away_score,espn_spread,espn_total,season_type
+nba,401898388,2026-10-05T23:00Z,post,STATUS_FINAL,True,False,Atlanta Hawks,Memphis Grizzlies,123,132,,,1
+nba,401908947,2026-10-05T23:00Z,post,STATUS_FINAL,True,False,Detroit Pistons,Phoenix Suns,109,107,,,1
+nba,401914101,2026-10-05T23:00Z,post,STATUS_FINAL,True,False,Philadelphia 76ers,New York Knicks,120,97,,,1
+nba,401914102,2026-10-06T00:00Z,post,STATUS_FINAL,True,False,Milwaukee Bucks,Minnesota Timberwolves,97,116,,,1
+nba,401898716,2026-10-06T02:00Z,post,STATUS_FINAL,True,False,Sacramento Kings,Los Angeles Lakers,103,127,,,1
+nhl,401892445,2026-10-05T23:00Z,post,STATUS_FINAL,True,False,Tampa Bay Lightning,Philadelphia Flyers,4,1,,,2
+nhl,401892446,2026-10-05T23:30Z,post,STATUS_FINAL,True,False,Boston Bruins,Ottawa Senators,1,4,,,2
+nhl,401892447,2026-10-05T23:30Z,post,STATUS_FINAL,True,False,Pittsburgh Penguins,Winnipeg Jets,2,3,,,2
+nhl,401892448,2026-10-06T00:00Z,post,STATUS_FINAL,True,False,Dallas Stars,San Jose Sharks,5,0,,,2

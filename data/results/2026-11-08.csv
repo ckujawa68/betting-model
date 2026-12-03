@@ -1,14 +1,14 @@
-league,espn_id,start_utc,state,status,completed,neutral,home,away,home_score,away_score,espn_spread,espn_total
-nba,401909945,2026-11-08T20:30Z,post,STATUS_FINAL,True,False,Chicago Bulls,Philadelphia 76ers,121,127,,
-nba,401909946,2026-11-08T23:00Z,post,STATUS_FINAL,True,False,Detroit Pistons,Los Angeles Lakers,116,121,,
-nba,401909947,2026-11-09T00:00Z,post,STATUS_FINAL,True,False,Minnesota Timberwolves,Utah Jazz,115,100,,
-nba,401909948,2026-11-09T00:30Z,post,STATUS_FINAL,True,False,Dallas Mavericks,Brooklyn Nets,130,93,,
-nba,401909949,2026-11-09T01:00Z,post,STATUS_FINAL,True,False,Milwaukee Bucks,Boston Celtics,97,117,,
-nba,401909950,2026-11-09T02:00Z,post,STATUS_FINAL,True,False,LA Clippers,New Orleans Pelicans,139,123,,
-nba,401909951,2026-11-09T02:00Z,post,STATUS_FINAL,True,False,Sacramento Kings,Miami Heat,108,114,,
-nhl,401892674,2026-11-08T18:00Z,post,STATUS_FINAL,True,False,Boston Bruins,Florida Panthers,4,1,,
-nhl,401892675,2026-11-08T20:30Z,post,STATUS_FINAL,True,False,Buffalo Sabres,Vegas Golden Knights,1,4,,
-nhl,401892677,2026-11-08T23:00Z,post,STATUS_FINAL,True,False,Winnipeg Jets,Tampa Bay Lightning,4,3,,
-nhl,401892676,2026-11-09T00:00Z,post,STATUS_FINAL,True,False,Toronto Maple Leafs,New Jersey Devils,0,4,,
-nhl,401892678,2026-11-09T00:00Z,post,STATUS_FINAL,True,False,Calgary Flames,Philadelphia Flyers,4,3,,
-nhl,401892679,2026-11-09T01:00Z,post,STATUS_FINAL,True,False,Anaheim Ducks,Pittsburgh Penguins,5,2,,
+league,espn_id,start_utc,state,status,completed,neutral,home,away,home_score,away_score,espn_spread,espn_total,season_type
+nba,401909945,2026-11-08T20:30Z,post,STATUS_FINAL,True,False,Chicago Bulls,Philadelphia 76ers,121,127,,,2
+nba,401909946,2026-11-08T23:00Z,post,STATUS_FINAL,True,False,Detroit Pistons,Los Angeles Lakers,116,121,,,2
+nba,401909947,2026-11-09T00:00Z,post,STATUS_FINAL,True,False,Minnesota Timberwolves,Utah Jazz,115,100,,,2
+nba,401909948,2026-11-09T00:30Z,post,STATUS_FINAL,True,False,Dallas Mavericks,Brooklyn Nets,130,93,,,2
+nba,401909949,2026-11-09T01:00Z,post,STATUS_FINAL,True,False,Milwaukee Bucks,Boston Celtics,97,117,,,2
+nba,401909950,2026-11-09T02:00Z,post,STATUS_FINAL,True,False,LA Clippers,New Orleans Pelicans,139,123,,,2
+nba,401909951,2026-11-09T02:00Z,post,STATUS_FINAL,True,False,Sacramento Kings,Miami Heat,108,114,,,2
+nhl,401892674,2026-11-08T18:00Z,post,STATUS_FINAL,True,False,Boston Bruins,Florida Panthers,4,1,,,2
+nhl,401892675,2026-11-08T20:30Z,post,STATUS_FINAL,True,False,Buffalo Sabres,Vegas Golden Knights,1,4,,,2
+nhl,401892677,2026-11-08T23:00Z,post,STATUS_FINAL,True,False,Winnipeg Jets,Tampa Bay Lightning,4,3,,,2
+nhl,401892676,2026-11-09T00:00Z,post,STATUS_FINAL,True,False,Toronto Maple Leafs,New Jersey Devils,0,4,,,2
+nhl,401892678,2026-11-09T00:00Z,post,STATUS_FINAL,True,False,Calgary Flames,Philadelphia Flyers,4,3,,,2
+nhl,401892679,2026-11-09T01:00Z,post,STATUS_FINAL,True,False,Anaheim Ducks,Pittsburgh Penguins,5,2,,,2
