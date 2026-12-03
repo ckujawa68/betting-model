@@ -113,8 +113,60 @@ def model_pick_items(picks):
             continue
         q, src = market_prob(p.get("odds"), p.get("oppOdds"))
         out.append({"result": p["result"], "odds": p.get("odds"), "p": p.get("prob"), "q": q, "qSource": src,
-                    "clv": p.get("clv"), "betType": "spread", "sport": "cbb", "date": p.get("date")})
+                    "clv": p.get("clv"), "betType": p.get("betType", "spread"), "sport": p.get("sport", "cbb"), "date": p.get("date")})
     return out
+
+
+def pro_board_items(boards, results, glines, sport, model):
+    """Score one NBA or NHL model on every game of its morning board: its side of each game (the side its
+    probability favours against the market), its probability against the no-vig price, CLV from game_lines."""
+    first = {}
+    for r in sorted(boards, key=lambda r: r.get("snapshotUtc", "")):
+        if r.get("sport") == sport:
+            first.setdefault(str(r["espnId"]), r)
+    out = []
+    for gid, r in first.items():
+        res = results.get(gid)
+        if not res or res.get("completed") not in (True, "True") or res.get("home_score") in ("", None):
+            continue
+        hm = int(float(res["home_score"])) - int(float(res["away_score"]))
+        hpr, apr = r.get("homePrice"), r.get("awayPrice")
+        if hpr is None or apr is None:
+            continue
+        if sport == "nba":
+            edge = r.get("rawEdge") if model == "raw" else r.get("blendEdge")
+            if edge in (None, 0):
+                continue
+            home = edge > 0
+            cover = hm + r["postedHomeSpread"]
+            result = "push" if cover == 0 else ("win" if (cover > 0) == home else "loss")
+            p = SIGMA_PHI(abs(edge), r.get("sigma") or SIGMA["nba"])
+            close = close_for(glines or {}, f"nba|{gid}", "home" if home else "away")
+            line = r["postedHomeSpread"] if home else -r["postedHomeSpread"]
+            clv = spread_clv(line, close) if close is not None else None
+            bt = "spread"
+        else:
+            ph = r.get("pHomeModel") if model == "raw" else r.get("pHomeBlend")
+            if ph is None:
+                continue
+            q_home = r.get("qHome")
+            home = ph >= q_home
+            result = "win" if (hm > 0) == home else "loss"
+            p = ph if home else 1 - ph
+            row = (glines or {}).get(f"nhl|{gid}") or {}
+            v = row.get("close_home_ml" if home else "close_away_ml")
+            from grade import ml_clv
+            clv = ml_clv(hpr if home else apr, int(float(v))) if v not in (None, "") else None
+            bt = "moneyline"
+        odds, opp = (hpr, apr) if home else (apr, hpr)
+        q, src = market_prob(odds, opp)
+        out.append({"result": result, "odds": odds, "p": float(p), "q": q, "qSource": src, "clv": clv,
+                    "betType": bt, "sport": sport, "date": r["date"]})
+    return out
+
+
+def SIGMA_PHI(edge, sigma):
+    return cover_prob(edge, sigma)
 
 
 def board_items(boards, results, events, model, glines=None):
@@ -172,11 +224,17 @@ def track(tid, label, kind, items, note):
     return {"id": tid, "label": label, "kind": kind, **score(items), "calibration": calibration(items), "note": note}
 
 
-def build(real, practice, model_picks, boards, results, events, backtest, now, glines=None):
+NOTES_PRO = {"nba-ratings-v1": "Spread bets at |edge| >= 3 points.", "nba-blend-v1": "Spread bets at 53.4%+ cover probability.",
+             "nhl-ratings-v1": "Moneyline bets 3+ points over break-even.", "nhl-blend-v1": "Moneyline bets 1+ point over break-even."}
+
+
+def build(real, practice, model_picks, boards, results, events, backtest, now, glines=None, pro_boards=None, pro_results=None,
+          pro_backtest=None):
     scout = [p for p in practice if p.get("src") == "scout"]
     prac = [p for p in practice if p.get("src") != "scout"]
     champ = [p for p in model_picks if p.get("model", "cbb-ratings-v1") == "cbb-ratings-v1"]
     chall = [p for p in model_picks if p.get("model") == "cbb-blend-v1"]
+    by_model = lambda m: [p for p in model_picks if p.get("model") == m]  # noqa: E731
     tracks = [
         track("real", "Real picks", "picks", pick_items(real), "The 5 a day. Probability = estCover."),
         track("practice", "Practice picks", "picks", pick_items(prac), "Shadow bets, never placed. Probability = estCover."),
@@ -187,6 +245,16 @@ def build(real, practice, model_picks, boards, results, events, backtest, now, g
         track("model-picks-raw", "CBB ratings model, its bets", "picks", model_pick_items(champ), "Model-only picks at |edge| >= 3."),
         track("model-picks-blend", "CBB market blend, its bets", "picks", model_pick_items(chall), "Challenger picks at cover 53.4%+."),
     ]
+    pro_res = pro_results or {}
+    for sport, lab in (("nba", "NBA"), ("nhl", "NHL")):
+        for kind, name, note in (("raw", "ratings model", "Champion " + sport + "-ratings-v1"),
+                                 ("blend", "market blend", "Challenger " + sport + "-blend-v1")):
+            tracks.append(track(f"{sport}-board-{kind}", f"{lab} {name}, every game", "board",
+                                pro_board_items(pro_boards or [], pro_res.get(sport, {}), glines, sport, kind),
+                                f"{note} on every game on the morning board, its side of each."))
+        for kind, mid in (("raw", f"{sport}-ratings-v1"), ("blend", f"{sport}-blend-v1")):
+            tracks.append(track(f"{sport}-picks-{kind}", f"{lab} {'ratings model' if kind == 'raw' else 'market blend'}, its bets",
+                                "picks", model_pick_items(by_model(mid)), NOTES_PRO[mid]))
     if scout:
         tracks.append(track("scout", "Scout leans (Muse)", "picks", pick_items(scout), "No probability given; CLV and record only."))
     by_sport = {}
@@ -209,6 +277,11 @@ def build(real, practice, model_picks, boards, results, events, backtest, now, g
                            "logLoss": pooled.get("logLoss"), "calibration": pooled.get("calibration"),
                            "rawModelBets": pooled.get("rawModelBets"), "blendBets": pooled.get("blendBets"),
                            "live": backtest.get("live")}
+    if pro_backtest:
+        out["proBacktest"] = {sp: {"testSeasons": pro_backtest[sp]["pooled"]["testSeasons"], "games": pro_backtest[sp]["pooled"]["games"],
+                                   "logLoss": pro_backtest[sp]["pooled"]["logLoss"], "rawModelBets": pro_backtest[sp]["pooled"]["rawModelBets"],
+                                   "blendBets": pro_backtest[sp]["pooled"]["blendBets"]}
+                              for sp in ("nba", "nhl") if sp in pro_backtest}
     return out
 
 
@@ -226,7 +299,12 @@ def main():
     results = load_results("cbb")
     events = snapshot_events(load_snapshot_rows("basketball_ncaab"), "spreads")
     backtest = read_json(path("experiments", "blend_v1_results.json"), None)
-    sb = build(real, practice, mp, boards, results, events, backtest, now, load_game_lines())
+    pro_boards = []
+    for f in sorted(glob.glob(path("data", "model_board", "pro", "*.json"))):
+        pro_boards += (read_json(f, {}) or {}).get("games", [])
+    pro_results = {lg: load_results(lg) for lg in ("nba", "nhl")}
+    sb = build(real, practice, mp, boards, results, events, backtest, now, load_game_lines(), pro_boards, pro_results,
+               read_json(path("experiments", "pro_v1_results.json"), None))
     write_json(path("data", "site", "scoreboard.json"), sb)
     for t in sb["tracks"]:
         print(f"{t['label']:32s} graded {t['graded']:4d} scored {t['scored']:4d} logLoss {t['logLoss']} market {t['marketLogLoss']} "

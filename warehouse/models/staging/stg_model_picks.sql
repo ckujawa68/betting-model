@@ -11,6 +11,7 @@ select
     json->>'game'                                 as game,
     json->>'pick'                                 as pick,
     json->>'side'                                 as side,
+    coalesce(json->>'betType', 'spread')          as bet_type,
     try_cast(json->>'line' as double)             as line,
     try_cast(json->>'odds' as double)::integer    as odds,
     try_cast(json->>'oppOdds' as double)::integer as opp_odds,

@@ -14,7 +14,8 @@ shared/          The decision layer used by every sport
   changelog.json   Every rule change and why
 sports/          One prediction model per sport
   cbb/             College basketball ratings model (live, second opinion)
-  nba/ nhl/ soccer/  Planned models (see each README)
+  nba/ nhl/        NBA and NHL ratings models (live practice tracks; shared code in sports/pro/)
+  soccer/          Planned
   props/           Player props tracker stats (learning only)
 data/
   picks/           Every real and practice pick with results (JSON and CSV)
@@ -26,6 +27,8 @@ engine/          The nightly engine (runs in GitHub Actions, see below)
   cbb_model.py     Refits the college basketball ratings model -> sports/cbb/fair_lines/
   model_picks.py   Model-only picks right after the morning odds snapshot -> data/model_picks/
                    (champion cbb-ratings-v1 and the market-blended challenger cbb-blend-v1)
+  pro_models.py    Nightly NBA and NHL ratings refit and fair lines -> sports/nba/, sports/nhl/
+  pro_picks.py     Model-only NBA spread and NHL moneyline picks (champion and challenger) -> data/model_picks/
   blend.py         Market blend, cover probabilities, log loss, no-vig math
   grade.py         Grades model-only picks with closing-line value -> data/model_picks/summary.json
   scoreboard.py    Scores every track (real, practice, both CBB models) by log loss and CLV against

@@ -11,14 +11,14 @@ with human as (
     from {{ ref('stg_picks') }}
 ), model as (
     select
-        pick_id, 'model' as track, model, sport, 'cbb' as league, game_date, pick_date, start_utc, game, pick,
-        'spread' as bet_type, side, line, odds, opp_odds, est_prob, cast(null as double) as prior_rate, open_line,
+        pick_id, 'model' as track, model, sport, sport as league, game_date, pick_date, start_utc, game, pick,
+        bet_type, side, line, odds, opp_odds, est_prob, cast(null as double) as prior_rate, open_line,
         line as pick_line, line_pick_utc, close_line, clv, horizon, hours_to_start,
         false as top3, false as number1, result, final_score, margin, cast(null as varchar) as loss_reason,
         cast(null as varchar[]) as factors,
-        case when line < 0 then 'favorite' when line > 0 then 'underdog' else 'pickem' end as situation_role,
+        case when coalesce(line, -odds) < 0 then 'favorite' when coalesce(line, -odds) > 0 then 'underdog' else 'pickem' end as situation_role,
         cast(null as varchar) as situation_band, side as situation_venue, cast(null as varchar) as situation_timing,
-        edge as model_edge, 'cbb|' || espn_id as game_key, odds_event_id, why
+        edge as model_edge, sport || '|' || espn_id as game_key, odds_event_id, why
     from {{ ref('stg_model_picks') }}
 )
 select

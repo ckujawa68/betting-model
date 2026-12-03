@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:18+00:00",
+ "updated": "2026-12-03T19:49+00:00",
  "about": "Market scoreboard: every model and pick track scored against the market's no-vig line.\n\nFor each graded bet we know three things:\n  p  the track's own probability that its side wins (estCover for real and practice picks,\n     Phi(edge / sigma) for the college basketball models),\n  q  the market's no-vig probability for the same side at the price taken,\n  y  whether it won (pushes and voids are left out of the probability scores).\nScores per track:\n  logLoss vs marketLogLoss on the same bets; skill = marketLogLoss - logLoss (positive = the track's\n  probabilities beat the market's; negative = the market was the better forecaster),\n  brier, and closing-line value: points (spreads and totals), share that beat the close, and CLV as\n  probability (points x the cover-probability slope at the line, phi(0) / sigma for the sport).\n\nThe college basketball models are also scored on EVERY game on the morning board (data/model_board),\nnot only the games they bet, which is the fairest test of a fair line: the champion (cbb-ratings-v1)\nand the market-blended challenger (cbb-blend-v1) on the same games.\n\nMarket price: both sides from the odds snapshot when the pick has them (model picks and the board);\notherwise the price taken with a standard two-way margin removed (MARGIN), marked \"assumed\".",
  "reading": "skill > 0 means the track's probabilities beat the market's no-vig line on the same bets. A track that only says 50% scores the same as the market. Small samples swing a lot: about 400 scored bets are needed before a skill of +0.005 means much.",
  "tracks": [
@@ -242,6 +242,214 @@
    },
    "calibration": [],
    "note": "Challenger picks at cover 53.4%+."
+  },
+  {
+   "id": "nba-board-raw",
+   "label": "NBA ratings model, every game",
+   "kind": "board",
+   "graded": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "hit": null,
+   "units": 0,
+   "pending": 0,
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": {
+    "n": 0,
+    "avgPts": null,
+    "beatClose": null,
+    "avgProb": null,
+    "centsN": 0,
+    "avgCents": null
+   },
+   "calibration": [],
+   "note": "Champion nba-ratings-v1 on every game on the morning board, its side of each."
+  },
+  {
+   "id": "nba-board-blend",
+   "label": "NBA market blend, every game",
+   "kind": "board",
+   "graded": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "hit": null,
+   "units": 0,
+   "pending": 0,
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": {
+    "n": 0,
+    "avgPts": null,
+    "beatClose": null,
+    "avgProb": null,
+    "centsN": 0,
+    "avgCents": null
+   },
+   "calibration": [],
+   "note": "Challenger nba-blend-v1 on every game on the morning board, its side of each."
+  },
+  {
+   "id": "nba-picks-raw",
+   "label": "NBA ratings model, its bets",
+   "kind": "picks",
+   "graded": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "hit": null,
+   "units": 0,
+   "pending": 0,
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": {
+    "n": 0,
+    "avgPts": null,
+    "beatClose": null,
+    "avgProb": null,
+    "centsN": 0,
+    "avgCents": null
+   },
+   "calibration": [],
+   "note": "Spread bets at |edge| >= 3 points."
+  },
+  {
+   "id": "nba-picks-blend",
+   "label": "NBA market blend, its bets",
+   "kind": "picks",
+   "graded": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "hit": null,
+   "units": 0,
+   "pending": 0,
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": {
+    "n": 0,
+    "avgPts": null,
+    "beatClose": null,
+    "avgProb": null,
+    "centsN": 0,
+    "avgCents": null
+   },
+   "calibration": [],
+   "note": "Spread bets at 53.4%+ cover probability."
+  },
+  {
+   "id": "nhl-board-raw",
+   "label": "NHL ratings model, every game",
+   "kind": "board",
+   "graded": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "hit": null,
+   "units": 0,
+   "pending": 0,
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": {
+    "n": 0,
+    "avgPts": null,
+    "beatClose": null,
+    "avgProb": null,
+    "centsN": 0,
+    "avgCents": null
+   },
+   "calibration": [],
+   "note": "Champion nhl-ratings-v1 on every game on the morning board, its side of each."
+  },
+  {
+   "id": "nhl-board-blend",
+   "label": "NHL market blend, every game",
+   "kind": "board",
+   "graded": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "hit": null,
+   "units": 0,
+   "pending": 0,
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": {
+    "n": 0,
+    "avgPts": null,
+    "beatClose": null,
+    "avgProb": null,
+    "centsN": 0,
+    "avgCents": null
+   },
+   "calibration": [],
+   "note": "Challenger nhl-blend-v1 on every game on the morning board, its side of each."
+  },
+  {
+   "id": "nhl-picks-raw",
+   "label": "NHL ratings model, its bets",
+   "kind": "picks",
+   "graded": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "hit": null,
+   "units": 0,
+   "pending": 0,
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": {
+    "n": 0,
+    "avgPts": null,
+    "beatClose": null,
+    "avgProb": null,
+    "centsN": 0,
+    "avgCents": null
+   },
+   "calibration": [],
+   "note": "Moneyline bets 3+ points over break-even."
+  },
+  {
+   "id": "nhl-picks-blend",
+   "label": "NHL market blend, its bets",
+   "kind": "picks",
+   "graded": 0,
+   "w": 0,
+   "l": 0,
+   "p": 0,
+   "hit": null,
+   "units": 0,
+   "pending": 0,
+   "scored": 0,
+   "logLoss": null,
+   "marketLogLoss": null,
+   "skill": null,
+   "clv": {
+    "n": 0,
+    "avgPts": null,
+    "beatClose": null,
+    "avgProb": null,
+    "centsN": 0,
+    "avgCents": null
+   },
+   "calibration": [],
+   "note": "Moneyline bets 1+ point over break-even."
   }
  ],
  "bySport": {
@@ -745,6 +953,175 @@
     2024
    ],
    "games": 31242
+  }
+ },
+ "proBacktest": {
+  "nba": {
+   "testSeasons": [
+    "2011-12",
+    "2012-13",
+    "2013-14",
+    "2014-15",
+    "2015-16",
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+   ],
+   "games": 19182,
+   "logLoss": {
+    "market": 0.6931,
+    "model": 0.7182,
+    "blend": 0.6935
+   },
+   "rawModelBets": {
+    "3": {
+     "bets": 6419,
+     "w": 3173,
+     "l": 3246,
+     "pct": 0.494,
+     "units": -361.5,
+     "roi": -0.056
+    },
+    "5": {
+     "bets": 2429,
+     "w": 1188,
+     "l": 1241,
+     "pct": 0.489,
+     "units": -161.0,
+     "roi": -0.066
+    },
+    "7": {
+     "bets": 847,
+     "w": 410,
+     "l": 437,
+     "pct": 0.484,
+     "units": -64.3,
+     "roi": -0.076
+    }
+   },
+   "blendBets": {
+    "0.53": {
+     "bets": 571,
+     "w": 275,
+     "l": 296,
+     "pct": 0.482,
+     "units": -46.0,
+     "roi": -0.081
+    },
+    "0.534": {
+     "bets": 359,
+     "w": 175,
+     "l": 184,
+     "pct": 0.487,
+     "units": -24.9,
+     "roi": -0.069
+    },
+    "0.54": {
+     "bets": 193,
+     "w": 88,
+     "l": 105,
+     "pct": 0.456,
+     "units": -25.0,
+     "roi": -0.13
+    },
+    "0.55": {
+     "bets": 63,
+     "w": 28,
+     "l": 35,
+     "pct": 0.444,
+     "units": -9.5,
+     "roi": -0.152
+    }
+   }
+  },
+  "nhl": {
+   "testSeasons": [
+    "2011-12",
+    "2012-13",
+    "2013-14",
+    "2014-15",
+    "2015-16",
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23"
+   ],
+   "games": 14015,
+   "logLoss": {
+    "market": 0.6689,
+    "model": 0.6735,
+    "blend": 0.669
+   },
+   "rawModelBets": {
+    "0.03": {
+     "bets": 5084,
+     "w": 2240,
+     "l": 2844,
+     "pct": 0.441,
+     "units": -143.3,
+     "roi": -0.028
+    },
+    "0.05": {
+     "bets": 2732,
+     "w": 1173,
+     "l": 1559,
+     "pct": 0.429,
+     "units": -58.1,
+     "roi": -0.021
+    },
+    "0.08": {
+     "bets": 861,
+     "w": 365,
+     "l": 496,
+     "pct": 0.424,
+     "units": 22.8,
+     "roi": 0.027
+    }
+   },
+   "blendBets": {
+    "0.0": {
+     "bets": 2131,
+     "w": 948,
+     "l": 1183,
+     "pct": 0.445,
+     "units": -3.0,
+     "roi": -0.001
+    },
+    "0.01": {
+     "bets": 705,
+     "w": 296,
+     "l": 409,
+     "pct": 0.42,
+     "units": -39.6,
+     "roi": -0.056
+    },
+    "0.02": {
+     "bets": 200,
+     "w": 89,
+     "l": 111,
+     "pct": 0.445,
+     "units": 7.9,
+     "roi": 0.04
+    },
+    "0.03": {
+     "bets": 45,
+     "w": 23,
+     "l": 22,
+     "pct": 0.511,
+     "units": 4.8,
+     "roi": 0.107
+    }
+   }
   }
  }
 }

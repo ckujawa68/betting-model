@@ -71,6 +71,13 @@ def main(check):
     add("College basketball model", bool(st.get("ok")) and fresh,
         f"asof {asof}, games used {st.get('gamesUsed')}, fair lines {st.get('fairLines')}" if st else "no status yet")
 
+    for sp in ("nba", "nhl"):
+        ps = read_json(path("sports", sp, "status.json"), None)
+        if ps:
+            pf = bool(ps.get("asof")) and (today_ct() - dt.date.fromisoformat(ps["asof"])).days <= MODEL_MAX_AGE_D
+            add(f"{sp.upper()} model", bool(ps.get("ok")) and pf, f"asof {ps.get('asof')}, season {ps.get('season')}, games used "
+                f"{ps.get('gamesUsed')}, prior {ps.get('prior')}, fair lines {ps.get('fairLines')}", critical=False)
+
     summ = read_json(path("data", "model_picks", "summary.json"), {})
     a = summ.get("all", {})
     add("Model-only picks", True, f"record {a.get('w', 0)}-{a.get('l', 0)}-{a.get('p', 0)}, units {a.get('units', 0)}, "

@@ -45,6 +45,10 @@ jobs:
         continue-on-error: true
         run: python engine/cbb_model.py "$RUNNER_TEMP/mbbdata/mbb"
 
+      - name: NBA and NHL ratings (refit and fair lines)
+        continue-on-error: true
+        run: python engine/pro_models.py
+
       - name: Opening and closing line per game (hourly ESPN check + paid snapshots)
         continue-on-error: true
         run: python engine/game_lines.py

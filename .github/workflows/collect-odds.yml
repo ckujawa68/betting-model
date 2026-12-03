@@ -36,6 +36,7 @@ jobs:
         continue-on-error: true
         run: |
           python engine/model_picks.py
+          python engine/pro_picks.py
           python engine/grade.py
           python engine/scoreboard.py
       - name: Commit snapshot

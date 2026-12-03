@@ -54,9 +54,12 @@ so the project can measure who actually adds value.
       ratings model is about 8% in Nov-Dec and 2.5% after; the raw model's big edges are overconfident (Dec 3)
 - [x] Market scoreboard: every track scored by log loss and CLV against the no-vig line,
       `data/site/scoreboard.json`, shown on the Pick History page (Dec 3)
-- [ ] Shared interface: every model outputs a fair line and a probability per game (CBB models do, Dec 3)
+- [ ] Shared interface: every model outputs a fair line and a probability per game (CBB, NBA, NHL do, Dec 3)
 - [ ] Vector model v2 with injury features and morning lines
-- [ ] NBA and NHL ratings models, soccer from Pinnacle lines
+- [x] NBA and NHL ratings models with market blends (`experiments/pro_v1_results.md`, Dec 3): run live as
+      champion/challenger practice tracks; in a walk-forward test neither beats the closing line
+- [ ] Soccer from Pinnacle lines
+- [ ] NBA/NHL v2: rest, back-to-backs, injuries from the scouting inbox, NHL starting goalies
 - [x] Champion/challenger: `cbb-blend-v1` runs beside `cbb-ratings-v1` with its own picks and record (Dec 3)
 - [ ] Promotion check: challenger replaces champion after 200+ graded live bets with better log loss
       against the market and better average CLV

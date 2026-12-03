@@ -353,3 +353,47 @@ def test_game_lines_open_and_close():
     lines = {"cbb|1": {k: ("" if v is None else str(v)) for k, v in r.items()}}
     assert GL.close_for(lines, "cbb|1", "home") == -5.5 and GL.close_for(lines, "cbb|1", "away") == 5.5
     assert GL.close_for(lines, "cbb|2", "home") is None
+
+
+# ---------- NBA and NHL models (sports/pro, engine/pro_picks.py) ----------
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "sports", "pro"))
+import ratings as PR  # noqa: E402
+from teams import team_id  # noqa: E402
+import pro_picks as PP  # noqa: E402
+from grade import ml_clv, cents  # noqa: E402
+
+
+def test_pro_ratings_recover_strengths():
+    d = dt.date(2026, 11, 1)
+    g = [(d, "A", "B", 10, False), (d, "B", "C", 10, False), (d, "C", "A", -20, False)] * 5
+    m = PR.fit(g, dt.date(2026, 12, 1), lam=0.1, lam_hca=0.1, hca0=0)
+    assert round(m["r"]["A"]) == 10 and round(m["r"]["C"]) == -10 and abs(m["hca"]) < 0.5
+    assert PR.margin(m, "A", "C") > 19 and PR.margin(m, "A", "Z") is None
+    assert round(PR.blend_prob(0.7, 0.5, 0.0), 6) == 0.5 and round(PR.blend_prob(0.7, 0.5, 1.0), 6) == 0.7
+
+
+def test_team_ids():
+    assert team_id("nba", "LA Clippers") == "LAC" and team_id("nhl", "Montréal Canadiens") == "MTL"
+    assert team_id("nhl", "ARI") == "UTA" and team_id("nhl", "Arizona Coyotes") == "UTA"
+    assert team_id("nba", "Team Giannis") is None
+
+
+def test_nba_and_nhl_views():
+    v = PP.nba_views(-6.5, -110, -110, -10.5, 12.9, 0.07)       # model 4 points stronger on the home side
+    assert v["nba-ratings-v1"]["side"] == "home" and v["nba-ratings-v1"]["bet"] and v["nba-ratings-v1"]["edge"] == 4.0
+    assert not v["nba-blend-v1"]["bet"]                            # 0.07 x 4 = 0.28 points: far from 53.4%
+    v = PP.nhl_views(0.60, +120, -142, 0.2)                        # model likes the home underdog
+    raw, bl = v["nhl-ratings-v1"], v["nhl-blend-v1"]
+    assert raw["side"] == "home" and raw["bet"] and round(raw["edge"], 3) == round(0.60 - implied(120), 3)
+    assert bl["pHome"] < raw["pHome"] and bl["pHome"] > v["market"]["qHome"]   # pulled toward the market
+
+
+def test_moneyline_grading_and_clv():
+    assert cents(-120) == -20 and cents(130) == 30 and cents(-100) == 0 and cents(100) == 0
+    assert ml_clv(-120, -130) == 10 and ml_clv(150, 130) == 20 and ml_clv(170, 190) == -20 and ml_clv(110, -110) == 20
+    r = {"status": "STATUS_FINAL", "completed": "True", "home": "Detroit Red Wings", "away": "Colorado Avalanche",
+         "home_score": "2", "away_score": "4"}
+    p = {"id": "x", "side": "away", "betType": "moneyline", "line": None, "odds": -142, "result": "pending", "units": None}
+    g = grade_pick(p, r, -150)
+    assert g["result"] == "win" and g["units"] == round(100 / 142, 3) and g["clv"] == 8.0
+    assert grade_pick({**p, "side": "home", "odds": 120}, r, None)["result"] == "loss"

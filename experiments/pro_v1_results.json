@@ -1,0 +1,688 @@
+{
+ "method": "NBA and NHL ratings models plus market blends: walk-forward test (pro v1).\n\nData: data/history/nba.json (closing spreads 2007-08 to 2025-26) and nhl.json (closing moneylines 2007-08\nto 2021-22). Every game is predicted from a fit on games before its date only (sports/pro/ratings.py), with\nlast season's final ratings, shrunk, as the starting point.\n\n1. Settings (recency half-life, ridge strength, how much of last season to keep) are chosen on the\n   TUNE seasons by how well they predict results (not the market), then frozen.\n2. For every later season, the spread of outcomes (sigma) and the market-blend weight are fitted on the\n   seasons before it only (Oct-Dec and Jan on separately), and the season is scored once:\n   NBA  fair spread vs the closing spread: margin squared error, cover log loss, bets at -110.\n   NHL  home-win probability vs the closing moneyline's no-vig probability: log loss, bets at the real price.\n3. The live settings (sports/pro/params.json) are fitted on every season.",
+ "nba": {
+  "seasons": {
+   "2011-12": {
+    "games": 1074,
+    "weightEarly": 0.157,
+    "weightLate": 0.206,
+    "sigma": 11.84,
+    "mse": {
+     "market": 135.5,
+     "model": 144.6,
+     "blend": 135.9
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7106,
+     "blend": 0.6935
+    }
+   },
+   "2012-13": {
+    "games": 1314,
+    "weightEarly": 0.158,
+    "weightLate": 0.132,
+    "sigma": 11.88,
+    "mse": {
+     "market": 139.5,
+     "model": 143.9,
+     "blend": 139.3
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.707,
+     "blend": 0.6932
+    }
+   },
+   "2013-14": {
+    "games": 1319,
+    "weightEarly": 0.178,
+    "weightLate": 0.134,
+    "sigma": 11.9,
+    "mse": {
+     "market": 137.9,
+     "model": 143.3,
+     "blend": 137.7
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7077,
+     "blend": 0.693
+    }
+   },
+   "2014-15": {
+    "games": 1311,
+    "weightEarly": 0.172,
+    "weightLate": 0.143,
+    "sigma": 11.91,
+    "mse": {
+     "market": 139.9,
+     "model": 149.5,
+     "blend": 139.9
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7151,
+     "blend": 0.6933
+    }
+   },
+   "2015-16": {
+    "games": 1316,
+    "weightEarly": 0.155,
+    "weightLate": 0.126,
+    "sigma": 11.96,
+    "mse": {
+     "market": 138.3,
+     "model": 143.9,
+     "blend": 137.9
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.711,
+     "blend": 0.693
+    }
+   },
+   "2016-17": {
+    "games": 1309,
+    "weightEarly": 0.194,
+    "weightLate": 0.121,
+    "sigma": 11.96,
+    "mse": {
+     "market": 157.6,
+     "model": 165.8,
+     "blend": 157.8
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7129,
+     "blend": 0.6939
+    }
+   },
+   "2017-18": {
+    "games": 1312,
+    "weightEarly": 0.148,
+    "weightLate": 0.125,
+    "sigma": 12.07,
+    "mse": {
+     "market": 151.5,
+     "model": 163.6,
+     "blend": 151.8
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.723,
+     "blend": 0.6943
+    }
+   },
+   "2018-19": {
+    "games": 1312,
+    "weightEarly": 0.141,
+    "weightLate": 0.092,
+    "sigma": 12.15,
+    "mse": {
+     "market": 163.6,
+     "model": 173.9,
+     "blend": 163.9
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7152,
+     "blend": 0.6936
+    }
+   },
+   "2019-20": {
+    "games": 1139,
+    "weightEarly": 0.113,
+    "weightLate": 0.086,
+    "sigma": 12.25,
+    "mse": {
+     "market": 162.2,
+     "model": 168.4,
+     "blend": 161.6
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7163,
+     "blend": 0.6929
+    }
+   },
+   "2020-21": {
+    "games": 1171,
+    "weightEarly": 0.127,
+    "weightLate": 0.106,
+    "sigma": 12.3,
+    "mse": {
+     "market": 184.7,
+     "model": 202.3,
+     "blend": 185.3
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7312,
+     "blend": 0.6945
+    }
+   },
+   "2021-22": {
+    "games": 1323,
+    "weightEarly": 0.101,
+    "weightLate": 0.082,
+    "sigma": 12.45,
+    "mse": {
+     "market": 187.9,
+     "model": 204.4,
+     "blend": 188.4
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7262,
+     "blend": 0.6941
+    }
+   },
+   "2022-23": {
+    "games": 1320,
+    "weightEarly": 0.058,
+    "weightLate": 0.067,
+    "sigma": 12.6,
+    "mse": {
+     "market": 157.6,
+     "model": 169.0,
+     "blend": 157.4
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7184,
+     "blend": 0.6929
+    }
+   },
+   "2023-24": {
+    "games": 1319,
+    "weightEarly": 0.076,
+    "weightLate": 0.07,
+    "sigma": 12.62,
+    "mse": {
+     "market": 188.3,
+     "model": 204.6,
+     "blend": 188.6
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7271,
+     "blend": 0.6939
+    }
+   },
+   "2024-25": {
+    "games": 1321,
+    "weightEarly": 0.056,
+    "weightLate": 0.055,
+    "sigma": 12.74,
+    "mse": {
+     "market": 188.6,
+     "model": 204.7,
+     "blend": 188.8
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7231,
+     "blend": 0.6933
+    }
+   },
+   "2025-26": {
+    "games": 1322,
+    "weightEarly": 0.055,
+    "weightLate": 0.04,
+    "sigma": 12.84,
+    "mse": {
+     "market": 196.8,
+     "model": 216.6,
+     "blend": 196.9
+    },
+    "logLoss": {
+     "market": 0.6931,
+     "model": 0.7283,
+     "blend": 0.6933
+    }
+   }
+  },
+  "bets": {},
+  "pooled": {
+   "games": 19182,
+   "testSeasons": [
+    "2011-12",
+    "2012-13",
+    "2013-14",
+    "2014-15",
+    "2015-16",
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+   ],
+   "logLoss": {
+    "market": 0.6931,
+    "model": 0.7182,
+    "blend": 0.6935
+   },
+   "rawModelBets": {
+    "3": {
+     "bets": 6419,
+     "w": 3173,
+     "l": 3246,
+     "pct": 0.494,
+     "units": -361.5,
+     "roi": -0.056
+    },
+    "5": {
+     "bets": 2429,
+     "w": 1188,
+     "l": 1241,
+     "pct": 0.489,
+     "units": -161.0,
+     "roi": -0.066
+    },
+    "7": {
+     "bets": 847,
+     "w": 410,
+     "l": 437,
+     "pct": 0.484,
+     "units": -64.3,
+     "roi": -0.076
+    }
+   },
+   "blendBets": {
+    "0.53": {
+     "bets": 571,
+     "w": 275,
+     "l": 296,
+     "pct": 0.482,
+     "units": -46.0,
+     "roi": -0.081
+    },
+    "0.534": {
+     "bets": 359,
+     "w": 175,
+     "l": 184,
+     "pct": 0.487,
+     "units": -24.9,
+     "roi": -0.069
+    },
+    "0.54": {
+     "bets": 193,
+     "w": 88,
+     "l": 105,
+     "pct": 0.456,
+     "units": -25.0,
+     "roi": -0.13
+    },
+    "0.55": {
+     "bets": 63,
+     "w": 28,
+     "l": 35,
+     "pct": 0.444,
+     "units": -9.5,
+     "roi": -0.152
+    }
+   },
+   "calibration": [
+    {
+     "modelSays": "50%-53%",
+     "games": 4492,
+     "model": 0.515,
+     "blend": 0.502,
+     "won": 0.498
+    },
+    {
+     "modelSays": "53%-56%",
+     "games": 3997,
+     "model": 0.544,
+     "blend": 0.505,
+     "won": 0.512
+    },
+    {
+     "modelSays": "56%-60%",
+     "games": 4253,
+     "model": 0.579,
+     "blend": 0.509,
+     "won": 0.495
+    },
+    {
+     "modelSays": "60%-70%",
+     "games": 5028,
+     "model": 0.639,
+     "blend": 0.515,
+     "won": 0.495
+    },
+    {
+     "modelSays": "70%-100%",
+     "games": 1103,
+     "model": 0.75,
+     "blend": 0.527,
+     "won": 0.493
+    }
+   ]
+  },
+  "settings": {
+   "half_life": 120,
+   "lam": 12,
+   "prior_keep": 0.8,
+   "hca0": 2.5,
+   "lam_hca": 50.0
+  },
+  "tuneSeasons": [
+   "2008-09",
+   "2009-10",
+   "2010-11"
+  ],
+  "tuneScore": 138.6012
+ },
+ "nhl": {
+  "seasons": {
+   "2011-12": {
+    "games": 1315,
+    "weightEarly": 0.38,
+    "weightLate": 0.18,
+    "sigma": 2.2,
+    "logLoss": {
+     "market": 0.6777,
+     "model": 0.6807,
+     "blend": 0.6778
+    }
+   },
+   "2012-13": {
+    "games": 806,
+    "weightEarly": 0.37,
+    "weightLate": 0.14,
+    "sigma": 2.3,
+    "logLoss": {
+     "market": 0.6663,
+     "model": 0.6709,
+     "blend": 0.6664
+    }
+   },
+   "2013-14": {
+    "games": 1322,
+    "weightEarly": 0.37,
+    "weightLate": 0.11,
+    "sigma": 2.3,
+    "logLoss": {
+     "market": 0.6741,
+     "model": 0.6756,
+     "blend": 0.6735
+    }
+   },
+   "2014-15": {
+    "games": 1319,
+    "weightEarly": 0.41,
+    "weightLate": 0.1,
+    "sigma": 2.3,
+    "logLoss": {
+     "market": 0.6652,
+     "model": 0.6722,
+     "blend": 0.6663
+    }
+   },
+   "2015-16": {
+    "games": 1321,
+    "weightEarly": 0.28,
+    "weightLate": 0.09,
+    "sigma": 2.3,
+    "logLoss": {
+     "market": 0.6781,
+     "model": 0.6829,
+     "blend": 0.6784
+    }
+   },
+   "2016-17": {
+    "games": 1316,
+    "weightEarly": 0.23,
+    "weightLate": 0.1,
+    "sigma": 2.3,
+    "logLoss": {
+     "market": 0.6694,
+     "model": 0.6713,
+     "blend": 0.6689
+    }
+   },
+   "2017-18": {
+    "games": 1354,
+    "weightEarly": 0.25,
+    "weightLate": 0.12,
+    "sigma": 2.3,
+    "logLoss": {
+     "market": 0.6694,
+     "model": 0.6731,
+     "blend": 0.6688
+    }
+   },
+   "2018-19": {
+    "games": 1358,
+    "weightEarly": 0.29,
+    "weightLate": 0.1,
+    "sigma": 2.3,
+    "logLoss": {
+     "market": 0.6759,
+     "model": 0.6812,
+     "blend": 0.676
+    }
+   },
+   "2019-20": {
+    "games": 1212,
+    "weightEarly": 0.27,
+    "weightLate": 0.09,
+    "sigma": 2.3,
+    "logLoss": {
+     "market": 0.6804,
+     "model": 0.6808,
+     "blend": 0.6796
+    }
+   },
+   "2020-21": {
+    "games": 951,
+    "weightEarly": 0.31,
+    "weightLate": 0.09,
+    "sigma": 2.3,
+    "logLoss": {
+     "market": 0.656,
+     "model": 0.6625,
+     "blend": 0.6561
+    }
+   },
+   "2021-22": {
+    "games": 1399,
+    "weightEarly": 0.31,
+    "weightLate": 0.07,
+    "sigma": 2.3,
+    "logLoss": {
+     "market": 0.6433,
+     "model": 0.6528,
+     "blend": 0.644
+    }
+   },
+   "2022-23": {
+    "games": 342,
+    "weightEarly": 0.27,
+    "weightLate": 0.03,
+    "sigma": 2.2,
+    "logLoss": {
+     "market": 0.6686,
+     "model": 0.6809,
+     "blend": 0.6703
+    }
+   }
+  },
+  "pooled": {
+   "games": 14015,
+   "testSeasons": [
+    "2011-12",
+    "2012-13",
+    "2013-14",
+    "2014-15",
+    "2015-16",
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23"
+   ],
+   "logLoss": {
+    "market": 0.6689,
+    "model": 0.6735,
+    "blend": 0.669
+   },
+   "rawModelBets": {
+    "0.03": {
+     "bets": 5084,
+     "w": 2240,
+     "l": 2844,
+     "pct": 0.441,
+     "units": -143.3,
+     "roi": -0.028
+    },
+    "0.05": {
+     "bets": 2732,
+     "w": 1173,
+     "l": 1559,
+     "pct": 0.429,
+     "units": -58.1,
+     "roi": -0.021
+    },
+    "0.08": {
+     "bets": 861,
+     "w": 365,
+     "l": 496,
+     "pct": 0.424,
+     "units": 22.8,
+     "roi": 0.027
+    }
+   },
+   "blendBets": {
+    "0.0": {
+     "bets": 2131,
+     "w": 948,
+     "l": 1183,
+     "pct": 0.445,
+     "units": -3.0,
+     "roi": -0.001
+    },
+    "0.01": {
+     "bets": 705,
+     "w": 296,
+     "l": 409,
+     "pct": 0.42,
+     "units": -39.6,
+     "roi": -0.056
+    },
+    "0.02": {
+     "bets": 200,
+     "w": 89,
+     "l": 111,
+     "pct": 0.445,
+     "units": 7.9,
+     "roi": 0.04
+    },
+    "0.03": {
+     "bets": 45,
+     "w": 23,
+     "l": 22,
+     "pct": 0.511,
+     "units": 4.8,
+     "roi": 0.107
+    }
+   },
+   "calibration": [
+    {
+     "modelSays": "50%-55%",
+     "games": 5170,
+     "model": 0.524,
+     "blend": 0.524,
+     "won": 0.53
+    },
+    {
+     "modelSays": "55%-60%",
+     "games": 4311,
+     "model": 0.574,
+     "blend": 0.572,
+     "won": 0.573
+    },
+    {
+     "modelSays": "60%-65%",
+     "games": 2703,
+     "model": 0.623,
+     "blend": 0.615,
+     "won": 0.613
+    },
+    {
+     "modelSays": "65%-70%",
+     "games": 1317,
+     "model": 0.672,
+     "blend": 0.663,
+     "won": 0.668
+    },
+    {
+     "modelSays": "70%-100%",
+     "games": 514,
+     "model": 0.724,
+     "blend": 0.711,
+     "won": 0.765
+    }
+   ],
+   "marketCalibration": [
+    {
+     "modelSays": "50%-55%",
+     "games": 4659,
+     "model": 0.524,
+     "blend": 0.524,
+     "won": 0.533
+    },
+    {
+     "modelSays": "55%-60%",
+     "games": 4333,
+     "model": 0.574,
+     "blend": 0.574,
+     "won": 0.577
+    },
+    {
+     "modelSays": "60%-65%",
+     "games": 2991,
+     "model": 0.623,
+     "blend": 0.623,
+     "won": 0.629
+    },
+    {
+     "modelSays": "65%-70%",
+     "games": 1397,
+     "model": 0.671,
+     "blend": 0.671,
+     "won": 0.679
+    },
+    {
+     "modelSays": "70%-100%",
+     "games": 635,
+     "model": 0.733,
+     "blend": 0.733,
+     "won": 0.751
+    }
+   ]
+  },
+  "settings": {
+   "half_life": 240,
+   "lam": 60,
+   "prior_keep": 1.0,
+   "hca0": 0.2,
+   "lam_hca": 500.0
+  },
+  "tuneSeasons": [
+   "2008-09",
+   "2009-10",
+   "2010-11"
+  ],
+  "tuneScore": 0.6773
+ }
+}

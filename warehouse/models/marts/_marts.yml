@@ -50,7 +50,8 @@ models:
           - accepted_values: {arguments: {values: [real, practice, scout, model]}}
       - name: model
         data_tests:
-          - accepted_values: {arguments: {values: [cbb-ratings-v1, cbb-blend-v1]}}
+          - accepted_values:
+              arguments: {values: [cbb-ratings-v1, cbb-blend-v1, nba-ratings-v1, nba-blend-v1, nhl-ratings-v1, nhl-blend-v1]}
           - expression_is_true:
               arguments: {expression: "model is not null"}
               config: {where: "track = 'model'"}
