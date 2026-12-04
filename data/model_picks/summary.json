@@ -1,6 +1,6 @@
 {
  "model": "cbb-ratings-v1",
- "updated": "2026-12-04T18:24+00:00",
+ "updated": "2026-12-04T20:46+00:00",
  "all": {
   "w": 6,
   "l": 7,
@@ -10,7 +10,7 @@
   "hit": 0.462,
   "avgClv": 0.15,
   "clvN": 13,
-  "pending": 3
+  "pending": 12
  },
  "byHorizon": {
   "same-day": {
@@ -22,7 +22,7 @@
    "hit": 0.462,
    "avgClv": 0.15,
    "clvN": 13,
-   "pending": 0
+   "pending": 4
   },
   "early-line": {
    "w": 0,
@@ -33,7 +33,7 @@
    "hit": null,
    "avgClv": null,
    "clvN": 0,
-   "pending": 3
+   "pending": 8
   }
  },
  "byEdge": {
@@ -46,7 +46,7 @@
    "hit": 0.6,
    "avgClv": 0.2,
    "clvN": 5,
-   "pending": 2
+   "pending": 8
   },
   "5-7": {
    "w": 1,
@@ -57,7 +57,7 @@
    "hit": 0.333,
    "avgClv": 0.0,
    "clvN": 3,
-   "pending": 0
+   "pending": 2
   },
   "7+": {
    "w": 2,
@@ -68,7 +68,7 @@
    "hit": 0.4,
    "avgClv": 0.2,
    "clvN": 5,
-   "pending": 1
+   "pending": 2
   }
  },
  "note": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
@@ -83,7 +83,7 @@
     "hit": 0.462,
     "avgClv": 0.15,
     "clvN": 13,
-    "pending": 3
+    "pending": 12
    },
    "byHorizon": {
     "same-day": {
@@ -95,7 +95,7 @@
      "hit": 0.462,
      "avgClv": 0.15,
      "clvN": 13,
-     "pending": 0
+     "pending": 4
     },
     "early-line": {
      "w": 0,
@@ -106,7 +106,7 @@
      "hit": null,
      "avgClv": null,
      "clvN": 0,
-     "pending": 3
+     "pending": 8
     }
    },
    "byEdge": {
@@ -119,7 +119,7 @@
      "hit": 0.6,
      "avgClv": 0.2,
      "clvN": 5,
-     "pending": 2
+     "pending": 8
     },
     "5-7": {
      "w": 1,
@@ -130,7 +130,7 @@
      "hit": 0.333,
      "avgClv": 0.0,
      "clvN": 3,
-     "pending": 0
+     "pending": 2
     },
     "7+": {
      "w": 2,
@@ -141,7 +141,7 @@
      "hit": 0.4,
      "avgClv": 0.2,
      "clvN": 5,
-     "pending": 1
+     "pending": 2
     }
    },
    "note": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
@@ -383,7 +383,7 @@
     "hit": null,
     "avgClv": null,
     "clvN": 0,
-    "pending": 0
+    "pending": 2
    },
    "byHorizon": {
     "same-day": {
@@ -395,7 +395,7 @@
      "hit": null,
      "avgClv": null,
      "clvN": 0,
-     "pending": 0
+     "pending": 2
     },
     "early-line": {
      "w": 0,
@@ -441,7 +441,7 @@
      "hit": null,
      "avgClv": null,
      "clvN": 0,
-     "pending": 0
+     "pending": 2
     }
    },
    "note": "NHL champion: margin ratings, moneyline bets when the model beats the break-even by 3+ points.",
