@@ -1,6 +1,6 @@
 # NHL market blend (`nhl-blend-v1`)
 
-*Challenger, NHL. Card rebuilt 2026-12-03.*
+*Challenger, NHL. Card rebuilt 2026-12-04.*
 
 ## What it does
 The NHL model's probability blended with the market's no-vig probability in log-odds.
@@ -20,7 +20,7 @@ Walk-forward, 14,015 games (2011-12 to 2022-23), against closing moneylines.
 - Blend 1+ point over break-even: 296-409 (42.0%, ROI -5.6%)
 
 ## Live record
-- No graded live games yet.
+- Its bets: 0-0, +0.00 units, 0 pending
 
 ## Limits
 Ties the closing line in the backtest; the small positive results at bigger edges are within luck.

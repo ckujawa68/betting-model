@@ -1,0 +1,59 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2026-12-04",
+ "builtAt": "2026-12-04T18:24+00:00",
+ "fair": [
+  {
+   "gameId": "401892855",
+   "startUtc": "2026-12-05T00:00Z",
+   "homeName": "New York Islanders",
+   "awayName": "San Jose Sharks",
+   "date": "2026-12-04",
+   "home": "NYI",
+   "away": "SJS",
+   "fairHomeMargin": 0.73,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6241,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892856",
+   "startUtc": "2026-12-05T01:00Z",
+   "homeName": "St. Louis Blues",
+   "awayName": "Chicago Blackhawks",
+   "date": "2026-12-04",
+   "home": "STL",
+   "away": "CHI",
+   "fairHomeMargin": 0.7,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.62,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892857",
+   "startUtc": "2026-12-05T02:00Z",
+   "homeName": "Vancouver Canucks",
+   "awayName": "Buffalo Sabres",
+   "date": "2026-12-04",
+   "home": "VAN",
+   "away": "BUF",
+   "fairHomeMargin": -0.97,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.3372,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892858",
+   "startUtc": "2026-12-05T03:00Z",
+   "homeName": "Anaheim Ducks",
+   "awayName": "Seattle Kraken",
+   "date": "2026-12-04",
+   "home": "ANA",
+   "away": "SEA",
+   "fairHomeMargin": 0.26,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.545,
+   "sigma": 2.3
+  }
+ ]
+}

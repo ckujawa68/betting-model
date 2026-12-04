@@ -1,36 +1,48 @@
 {
- "checkedAt": "2026-12-03T17:59+00:00",
+ "checkedAt": "2026-12-04T18:24+00:00",
  "ok": true,
  "checks": [
   {
    "name": "Odds snapshot",
    "ok": true,
    "critical": true,
-   "detail": "latest 2026-12-03T05:15+00:00 (12.7 h old); games per sport {'basketball_ncaab': 26, 'basketball_nba': 8, 'icehockey_nhl': 13}"
+   "detail": "latest 2026-12-04T11:40+00:00 (6.7 h old); games per sport {'basketball_ncaab': 23, 'basketball_nba': 4, 'icehockey_nhl': 4}"
   },
   {
    "name": "Final scores",
    "ok": true,
    "critical": true,
-   "detail": "latest results file 2026-12-02; errors last run: 3"
+   "detail": "latest results file 2026-12-03; errors last run: 0"
   },
   {
-   "name": "Score feed errors",
+   "name": "Hourly ESPN lines",
    "ok": false,
    "critical": false,
-   "detail": "2026-12-01 epl: 'NoneType' object has no attribute 'get'; 2026-12-02 epl: 'NoneType' object has no attribute 'get'; 2026-12-02 laliga: 'NoneType' object has no attribute 'get'"
+   "detail": "last run 2026-12-04T10:22+00:00 (8.0 h ago), 140 games with lines, 0 fetch errors"
   },
   {
    "name": "College basketball model",
    "ok": true,
    "critical": true,
-   "detail": "asof 2026-12-03, games used 1347, fair lines 152"
+   "detail": "asof 2026-12-04, games used 1433, fair lines 165"
+  },
+  {
+   "name": "NBA model",
+   "ok": true,
+   "critical": false,
+   "detail": "asof 2026-12-04, season 2026-27, games used 325, prior 2025-26 (history, 1322 games), fair lines 4"
+  },
+  {
+   "name": "NHL model",
+   "ok": true,
+   "critical": false,
+   "detail": "asof 2026-12-04, season 2026-27, games used 451, prior 2025-26 (results, 1394 games), fair lines 4"
   },
   {
    "name": "Model-only picks",
    "ok": true,
    "critical": false,
-   "detail": "record 0-0-0, units 0, avg CLV None, pending 0"
+   "detail": "record 6-7-0, units -1.61, avg CLV 0.15, pending 3"
   },
   {
    "name": "Scouting inbox",

@@ -1,6 +1,6 @@
 # NBA market blend (`nba-blend-v1`)
 
-*Challenger, NBA. Card rebuilt 2026-12-03.*
+*Challenger, NBA. Card rebuilt 2026-12-04.*
 
 ## What it does
 The NBA ratings model shrunk toward the posted spread.
@@ -20,7 +20,7 @@ Walk-forward, 19,182 games (2011-12 to 2025-26), against closing spreads.
 - Blend at 53.4%+ cover: 175-184 (48.7%, ROI -6.9%)
 
 ## Live record
-- No graded live games yet.
+- Its bets: 0-0, +0.00 units, 0 pending
 
 ## Limits
 In the backtest its bets lost (48.7% at 53.4%+); it runs to measure, not because it is expected to win.

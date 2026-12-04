@@ -1,27 +1,27 @@
 {
  "model": "cbb-ratings-v1",
- "updated": "2026-12-03T17:59+00:00",
+ "updated": "2026-12-04T18:24+00:00",
  "all": {
-  "w": 0,
-  "l": 0,
+  "w": 6,
+  "l": 7,
   "p": 0,
-  "n": 0,
-  "units": 0,
-  "hit": null,
-  "avgClv": null,
-  "clvN": 0,
-  "pending": 0
+  "n": 13,
+  "units": -1.61,
+  "hit": 0.462,
+  "avgClv": 0.15,
+  "clvN": 13,
+  "pending": 3
  },
  "byHorizon": {
   "same-day": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 7,
    "p": 0,
-   "n": 0,
-   "units": 0,
-   "hit": null,
-   "avgClv": null,
-   "clvN": 0,
+   "n": 13,
+   "units": -1.61,
+   "hit": 0.462,
+   "avgClv": 0.15,
+   "clvN": 13,
    "pending": 0
   },
   "early-line": {
@@ -33,43 +33,495 @@
    "hit": null,
    "avgClv": null,
    "clvN": 0,
-   "pending": 0
+   "pending": 3
   }
  },
  "byEdge": {
   "3-5": {
-   "w": 0,
-   "l": 0,
+   "w": 3,
+   "l": 2,
    "p": 0,
-   "n": 0,
-   "units": 0,
-   "hit": null,
-   "avgClv": null,
-   "clvN": 0,
-   "pending": 0
+   "n": 5,
+   "units": 0.77,
+   "hit": 0.6,
+   "avgClv": 0.2,
+   "clvN": 5,
+   "pending": 2
   },
   "5-7": {
-   "w": 0,
-   "l": 0,
+   "w": 1,
+   "l": 2,
    "p": 0,
-   "n": 0,
-   "units": 0,
-   "hit": null,
-   "avgClv": null,
-   "clvN": 0,
+   "n": 3,
+   "units": -1.12,
+   "hit": 0.333,
+   "avgClv": 0.0,
+   "clvN": 3,
    "pending": 0
   },
   "7+": {
-   "w": 0,
-   "l": 0,
+   "w": 2,
+   "l": 3,
    "p": 0,
-   "n": 0,
-   "units": 0,
-   "hit": null,
-   "avgClv": null,
-   "clvN": 0,
-   "pending": 0
+   "n": 5,
+   "units": -1.26,
+   "hit": 0.4,
+   "avgClv": 0.2,
+   "clvN": 5,
+   "pending": 1
   }
  },
- "note": "Model-only track: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment."
+ "note": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
+ "models": {
+  "cbb-ratings-v1": {
+   "all": {
+    "w": 6,
+    "l": 7,
+    "p": 0,
+    "n": 13,
+    "units": -1.61,
+    "hit": 0.462,
+    "avgClv": 0.15,
+    "clvN": 13,
+    "pending": 3
+   },
+   "byHorizon": {
+    "same-day": {
+     "w": 6,
+     "l": 7,
+     "p": 0,
+     "n": 13,
+     "units": -1.61,
+     "hit": 0.462,
+     "avgClv": 0.15,
+     "clvN": 13,
+     "pending": 0
+    },
+    "early-line": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 3
+    }
+   },
+   "byEdge": {
+    "3-5": {
+     "w": 3,
+     "l": 2,
+     "p": 0,
+     "n": 5,
+     "units": 0.77,
+     "hit": 0.6,
+     "avgClv": 0.2,
+     "clvN": 5,
+     "pending": 2
+    },
+    "5-7": {
+     "w": 1,
+     "l": 2,
+     "p": 0,
+     "n": 3,
+     "units": -1.12,
+     "hit": 0.333,
+     "avgClv": 0.0,
+     "clvN": 3,
+     "pending": 0
+    },
+    "7+": {
+     "w": 2,
+     "l": 3,
+     "p": 0,
+     "n": 5,
+     "units": -1.26,
+     "hit": 0.4,
+     "avgClv": 0.2,
+     "clvN": 5,
+     "pending": 1
+    }
+   },
+   "note": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
+   "sport": "cbb",
+   "role": "champion"
+  },
+  "cbb-blend-v1": {
+   "all": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "n": 0,
+    "units": 0,
+    "hit": null,
+    "avgClv": null,
+    "clvN": 0,
+    "pending": 0
+   },
+   "byHorizon": {
+    "same-day": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "early-line": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    }
+   },
+   "byEdge": {
+    "0-1": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "1-2": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "2+": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    }
+   },
+   "note": "Challenger: the model blended with the posted line (sports/cbb/blend_params.json); bets when its cover probability is 53.4%+. Promoted only if it beats the champion on unseen games and on closing-line value.",
+   "sport": "cbb",
+   "role": "challenger"
+  },
+  "nba-ratings-v1": {
+   "all": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "n": 0,
+    "units": 0,
+    "hit": null,
+    "avgClv": null,
+    "clvN": 0,
+    "pending": 0
+   },
+   "byHorizon": {
+    "same-day": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "early-line": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    }
+   },
+   "byEdge": {
+    "3-5": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "5-7": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "7+": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    }
+   },
+   "note": "NBA champion: margin ratings, spread bets at |edge| >= 3 points.",
+   "sport": "nba",
+   "role": "champion"
+  },
+  "nba-blend-v1": {
+   "all": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "n": 0,
+    "units": 0,
+    "hit": null,
+    "avgClv": null,
+    "clvN": 0,
+    "pending": 0
+   },
+   "byHorizon": {
+    "same-day": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "early-line": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    }
+   },
+   "byEdge": {
+    "0-1": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "1-2": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "2+": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    }
+   },
+   "note": "NBA challenger: ratings blended with the posted spread; bets at 53.4%+ cover probability.",
+   "sport": "nba",
+   "role": "challenger"
+  },
+  "nhl-ratings-v1": {
+   "all": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "n": 0,
+    "units": 0,
+    "hit": null,
+    "avgClv": null,
+    "clvN": 0,
+    "pending": 0
+   },
+   "byHorizon": {
+    "same-day": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "early-line": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    }
+   },
+   "byEdge": {
+    "<3%": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "3-5%": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "5%+": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    }
+   },
+   "note": "NHL champion: margin ratings, moneyline bets when the model beats the break-even by 3+ points.",
+   "sport": "nhl",
+   "role": "champion"
+  },
+  "nhl-blend-v1": {
+   "all": {
+    "w": 0,
+    "l": 0,
+    "p": 0,
+    "n": 0,
+    "units": 0,
+    "hit": null,
+    "avgClv": null,
+    "clvN": 0,
+    "pending": 0
+   },
+   "byHorizon": {
+    "same-day": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "early-line": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    }
+   },
+   "byEdge": {
+    "<3%": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "3-5%": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    },
+    "5%+": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "n": 0,
+     "units": 0,
+     "hit": null,
+     "avgClv": null,
+     "clvN": 0,
+     "pending": 0
+    }
+   },
+   "note": "NHL challenger: ratings blended with the no-vig moneyline; bets when it beats the break-even by 1+ point.",
+   "sport": "nhl",
+   "role": "challenger"
+  }
+ }
 }
