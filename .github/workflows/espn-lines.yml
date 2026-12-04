@@ -2,8 +2,13 @@ name: Hourly lines (ESPN)
 
 on:
   schedule:
-    # Every hour at :23 (odd minute on purpose: GitHub drops more runs at :00 and :30).
-    - cron: "23 * * * *"
+    # Twice an hour at :23 and :53 (odd minutes on purpose: GitHub drops more runs at :00 and :30).
+    # GitHub silently skipped every run from 10:22 to 19:19 UTC on 2026-12-04, so one run an hour
+    # is not enough to be sure of a line near tip-off.
+    - cron: "23,53 * * * *"
+    # Evening tip-off window (22:00-03:59 UTC = 4-10 PM Central): two more runs an hour, so each
+    # game's closing line is confirmed within about 15 minutes of its start.
+    - cron: "8,38 0-3,22-23 * * *"
   workflow_dispatch: {}
 
 permissions:

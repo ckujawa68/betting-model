@@ -15,6 +15,20 @@ from common import path, read_json, write_json, now_utc, parse_ts, today_ct  # n
 ODDS_MAX_AGE_H = 14      # snapshots at 6:17 AM and 5:37 PM Central: the longest normal gap is about 13 hours
 RESULTS_MAX_AGE_D = 2
 MODEL_MAX_AGE_D = 2
+ESPN_MAX_AGE_H = 3        # the hourly check runs at :23 and :53; three hours means several runs were skipped
+CLOSE_MAX_MINUTES = 60    # a "closing" line confirmed more than an hour before tip is not a true close
+
+
+def close_quality(day):
+    """Median minutes between the last confirmed line and tip-off for one day's games (data/game_lines)."""
+    f = path("data", "game_lines", f"{day.isoformat()}.csv")
+    if not os.path.exists(f):
+        return None, 0
+    with open(f, newline="") as fh:
+        mins = sorted(float(r["minutes_before_start"]) for r in csv.DictReader(fh) if r.get("minutes_before_start") not in (None, ""))
+    if not mins:
+        return None, 0
+    return mins[len(mins) // 2], len(mins)
 
 
 def latest_snapshot():
@@ -57,12 +71,20 @@ def main(check):
         ran = parse_ts(es["ranAt"])
         eage = (now - ran).total_seconds() / 3600
         stuck = [lg for lg, v in (es.get("leagues") or {}).items() if v.get("stuck")]
-        # Not critical yet: the paid snapshots still cover closes if the hourly check stops.
-        add("Hourly ESPN lines", eage <= 3, f"last run {ran.isoformat(timespec='minutes')} ({eage:.1f} h ago), "
-            f"{es.get('games')} games with lines, {es.get('errorCount', 0)} fetch errors", critical=False)
+        # Critical since 2026-12-04: a 9-hour gap that day left every "closing" line 3-9 hours before tip,
+        # which corrupts CLV, the model's main learning signal. GitHub emails the owner when this fails.
+        add("Hourly ESPN lines", eage <= ESPN_MAX_AGE_H, f"last run {ran.isoformat(timespec='minutes')} ({eage:.1f} h ago), "
+            f"{es.get('games')} games with lines, {es.get('errorCount', 0)} fetch errors")
         if stuck:
             add("ESPN feed stuck", False, f"stuck now: {', '.join(stuck)}; paid fallback today: "
                 f"{(es.get('fallback') or {}).get('count', 0)}", critical=False)
+
+    yday = today_ct() - dt.timedelta(days=1)
+    med, n = close_quality(yday)
+    if med is not None:
+        add("Closing-line quality", med <= CLOSE_MAX_MINUTES,
+            f"{yday}: median close confirmed {med:.0f} min before tip over {n} games (target {CLOSE_MAX_MINUTES} or less)",
+            critical=False)
 
     st = read_json(path("sports", "cbb", "status.json"), {})
     st = st if isinstance(st, dict) else {}
