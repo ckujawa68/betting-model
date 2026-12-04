@@ -51,6 +51,10 @@ jobs:
         continue-on-error: true
         run: python engine/results.py
 
+      - name: Player box scores for the props tracker (NBA, NHL)
+        continue-on-error: true
+        run: python engine/boxscores.py
+
       - name: Download college basketball box scores (hoopR)
         id: hoopr
         continue-on-error: true

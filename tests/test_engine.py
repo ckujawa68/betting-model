@@ -412,3 +412,20 @@ def test_weekly_report_bounds_and_records():
                 {"result": "loss", "odds": 150, "clv": 10, "betType": "moneyline"}, {"result": "pending"}])
     assert (r["w"], r["l"], r["pending"], r["clv"], r["clvN"]) == (1, 1, 1, 1.0, 1)        # cents never mixed into points
     assert WR.fmt(WR.rec([])) == "no graded picks"
+
+
+def test_boxscore_parse_nba_and_nhl():
+    import boxscores
+    nba = {"boxscore": {"players": [{"team": {"displayName": "Chicago Bulls"}, "statistics": [{
+        "labels": ["MIN", "PTS", "FG", "3PT", "REB", "AST", "STL", "BLK"],
+        "athletes": [{"athlete": {"id": "1", "displayName": "A One"}, "stats": ["34", "27", "10-18", "3-7", "6", "5", "1", "0"]},
+                     {"athlete": {"id": "2", "displayName": "B Two"}, "didNotPlay": True, "stats": []}]}]}]}}
+    rows = {r["athlete_id"]: r for r in boxscores.parse_summary("nba", "9", nba)}
+    assert rows["1"]["points"] == 27 and rows["1"]["threes"] == 3 and rows["1"]["rebounds"] == 6 and not rows["1"]["dnp"]
+    assert rows["2"]["dnp"]
+    nhl = {"boxscore": {"players": [{"team": {"displayName": "Buffalo Sabres"}, "statistics": [
+        {"labels": ["G", "A", "S", "TOI"], "athletes": [{"athlete": {"id": "7", "displayName": "C Three"}, "stats": ["1", "2", "4", "18:02"]}]},
+        {"labels": ["SA", "SV", "TOI"], "athletes": [{"athlete": {"id": "8", "displayName": "D Four"}, "stats": ["30", "28", "60:00"]}]}]}]}}
+    rows = {r["athlete_id"]: r for r in boxscores.parse_summary("nhl", "10", nhl)}
+    assert rows["7"]["points"] == 3 and rows["7"]["shots"] == 4
+    assert rows["8"]["saves"] == 28
