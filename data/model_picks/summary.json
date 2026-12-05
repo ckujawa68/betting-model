@@ -1,147 +1,147 @@
 {
  "model": "cbb-ratings-v1",
- "updated": "2026-12-04T21:19+00:00",
+ "updated": "2026-12-05T18:29+00:00",
  "all": {
-  "w": 6,
-  "l": 7,
+  "w": 8,
+  "l": 12,
   "p": 0,
-  "n": 13,
-  "units": -1.61,
-  "hit": 0.462,
-  "avgClv": 0.15,
-  "clvN": 13,
-  "pending": 12
+  "n": 20,
+  "units": -4.8,
+  "hit": 0.4,
+  "avgClv": -0.15,
+  "clvN": 20,
+  "pending": 5
  },
  "byHorizon": {
   "same-day": {
    "w": 6,
-   "l": 7,
+   "l": 11,
    "p": 0,
-   "n": 13,
-   "units": -1.61,
-   "hit": 0.462,
-   "avgClv": 0.15,
-   "clvN": 13,
-   "pending": 4
+   "n": 17,
+   "units": -5.61,
+   "hit": 0.353,
+   "avgClv": 0.18,
+   "clvN": 17,
+   "pending": 0
   },
   "early-line": {
-   "w": 0,
-   "l": 0,
+   "w": 2,
+   "l": 1,
    "p": 0,
-   "n": 0,
-   "units": 0,
-   "hit": null,
-   "avgClv": null,
-   "clvN": 0,
-   "pending": 8
+   "n": 3,
+   "units": 0.82,
+   "hit": 0.667,
+   "avgClv": -2.0,
+   "clvN": 3,
+   "pending": 5
   }
  },
  "byEdge": {
   "3-5": {
-   "w": 3,
-   "l": 2,
+   "w": 4,
+   "l": 6,
    "p": 0,
-   "n": 5,
-   "units": 0.77,
-   "hit": 0.6,
-   "avgClv": 0.2,
-   "clvN": 5,
-   "pending": 8
+   "n": 10,
+   "units": -2.32,
+   "hit": 0.4,
+   "avgClv": -0.2,
+   "clvN": 10,
+   "pending": 3
   },
   "5-7": {
    "w": 1,
-   "l": 2,
-   "p": 0,
-   "n": 3,
-   "units": -1.12,
-   "hit": 0.333,
-   "avgClv": 0.0,
-   "clvN": 3,
-   "pending": 2
-  },
-  "7+": {
-   "w": 2,
    "l": 3,
    "p": 0,
-   "n": 5,
-   "units": -1.26,
-   "hit": 0.4,
-   "avgClv": 0.2,
-   "clvN": 5,
-   "pending": 2
+   "n": 4,
+   "units": -2.12,
+   "hit": 0.25,
+   "avgClv": 0.0,
+   "clvN": 4,
+   "pending": 1
+  },
+  "7+": {
+   "w": 3,
+   "l": 3,
+   "p": 0,
+   "n": 6,
+   "units": -0.35,
+   "hit": 0.5,
+   "avgClv": -0.17,
+   "clvN": 6,
+   "pending": 1
   }
  },
  "note": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
  "models": {
   "cbb-ratings-v1": {
    "all": {
-    "w": 6,
-    "l": 7,
+    "w": 8,
+    "l": 12,
     "p": 0,
-    "n": 13,
-    "units": -1.61,
-    "hit": 0.462,
-    "avgClv": 0.15,
-    "clvN": 13,
-    "pending": 12
+    "n": 20,
+    "units": -4.8,
+    "hit": 0.4,
+    "avgClv": -0.15,
+    "clvN": 20,
+    "pending": 5
    },
    "byHorizon": {
     "same-day": {
      "w": 6,
-     "l": 7,
+     "l": 11,
      "p": 0,
-     "n": 13,
-     "units": -1.61,
-     "hit": 0.462,
-     "avgClv": 0.15,
-     "clvN": 13,
-     "pending": 4
+     "n": 17,
+     "units": -5.61,
+     "hit": 0.353,
+     "avgClv": 0.18,
+     "clvN": 17,
+     "pending": 0
     },
     "early-line": {
-     "w": 0,
-     "l": 0,
+     "w": 2,
+     "l": 1,
      "p": 0,
-     "n": 0,
-     "units": 0,
-     "hit": null,
-     "avgClv": null,
-     "clvN": 0,
-     "pending": 8
+     "n": 3,
+     "units": 0.82,
+     "hit": 0.667,
+     "avgClv": -2.0,
+     "clvN": 3,
+     "pending": 5
     }
    },
    "byEdge": {
     "3-5": {
-     "w": 3,
-     "l": 2,
+     "w": 4,
+     "l": 6,
      "p": 0,
-     "n": 5,
-     "units": 0.77,
-     "hit": 0.6,
-     "avgClv": 0.2,
-     "clvN": 5,
-     "pending": 8
+     "n": 10,
+     "units": -2.32,
+     "hit": 0.4,
+     "avgClv": -0.2,
+     "clvN": 10,
+     "pending": 3
     },
     "5-7": {
      "w": 1,
-     "l": 2,
-     "p": 0,
-     "n": 3,
-     "units": -1.12,
-     "hit": 0.333,
-     "avgClv": 0.0,
-     "clvN": 3,
-     "pending": 2
-    },
-    "7+": {
-     "w": 2,
      "l": 3,
      "p": 0,
-     "n": 5,
-     "units": -1.26,
-     "hit": 0.4,
-     "avgClv": 0.2,
-     "clvN": 5,
-     "pending": 2
+     "n": 4,
+     "units": -2.12,
+     "hit": 0.25,
+     "avgClv": 0.0,
+     "clvN": 4,
+     "pending": 1
+    },
+    "7+": {
+     "w": 3,
+     "l": 3,
+     "p": 0,
+     "n": 6,
+     "units": -0.35,
+     "hit": 0.5,
+     "avgClv": -0.17,
+     "clvN": 6,
+     "pending": 1
     }
    },
    "note": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
@@ -376,26 +376,26 @@
   "nhl-ratings-v1": {
    "all": {
     "w": 0,
-    "l": 0,
+    "l": 2,
     "p": 0,
-    "n": 0,
-    "units": 0,
-    "hit": null,
-    "avgClv": null,
-    "clvN": 0,
-    "pending": 2
+    "n": 2,
+    "units": -2.0,
+    "hit": 0.0,
+    "avgClv": -3.0,
+    "clvN": 2,
+    "pending": 0
    },
    "byHorizon": {
     "same-day": {
      "w": 0,
-     "l": 0,
+     "l": 2,
      "p": 0,
-     "n": 0,
-     "units": 0,
-     "hit": null,
-     "avgClv": null,
-     "clvN": 0,
-     "pending": 2
+     "n": 2,
+     "units": -2.0,
+     "hit": 0.0,
+     "avgClv": -3.0,
+     "clvN": 2,
+     "pending": 0
     },
     "early-line": {
      "w": 0,
@@ -434,14 +434,14 @@
     },
     "5%+": {
      "w": 0,
-     "l": 0,
+     "l": 2,
      "p": 0,
-     "n": 0,
-     "units": 0,
-     "hit": null,
-     "avgClv": null,
-     "clvN": 0,
-     "pending": 2
+     "n": 2,
+     "units": -2.0,
+     "hit": 0.0,
+     "avgClv": -3.0,
+     "clvN": 2,
+     "pending": 0
     }
    },
    "note": "NHL champion: margin ratings, moneyline bets when the model beats the break-even by 3+ points.",

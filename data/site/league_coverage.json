@@ -1,0 +1,447 @@
+{
+ "asof": "2026-12-05",
+ "builtAt": "2026-12-05T18:27+00:00",
+ "leagues": {
+  "nba": {
+   "sport": "nba",
+   "slug": "basketball/nba",
+   "extra": false,
+   "games7d": 27,
+   "withOdds7d": 9,
+   "finalsSaved": 394,
+   "error": null
+  },
+  "nhl": {
+   "sport": "nhl",
+   "slug": "hockey/nhl",
+   "extra": false,
+   "games7d": 50,
+   "withOdds7d": 16,
+   "finalsSaved": 1953,
+   "error": null
+  },
+  "nfl": {
+   "sport": "nfl",
+   "slug": "football/nfl",
+   "extra": false,
+   "games7d": 14,
+   "withOdds7d": 14,
+   "finalsSaved": 1,
+   "error": null
+  },
+  "cfb": {
+   "sport": "cfb",
+   "slug": "football/college-football",
+   "extra": false,
+   "games7d": 5,
+   "withOdds7d": 3,
+   "finalsSaved": 5,
+   "error": null
+  },
+  "cbb": {
+   "sport": "cbb",
+   "slug": "basketball/mens-college-basketball",
+   "extra": false,
+   "games7d": 328,
+   "withOdds7d": 96,
+   "finalsSaved": 186,
+   "error": null
+  },
+  "epl": {
+   "sport": "soccer",
+   "slug": "soccer/eng.1",
+   "extra": false,
+   "games7d": 10,
+   "withOdds7d": 6,
+   "finalsSaved": 9,
+   "error": null
+  },
+  "laliga": {
+   "sport": "soccer",
+   "slug": "soccer/esp.1",
+   "extra": false,
+   "games7d": 11,
+   "withOdds7d": 9,
+   "finalsSaved": 3,
+   "error": null
+  },
+  "seriea": {
+   "sport": "soccer",
+   "slug": "soccer/ita.1",
+   "extra": false,
+   "games7d": 10,
+   "withOdds7d": 9,
+   "finalsSaved": 1,
+   "error": null
+  },
+  "bundesliga": {
+   "sport": "soccer",
+   "slug": "soccer/ger.1",
+   "extra": false,
+   "games7d": 9,
+   "withOdds7d": 4,
+   "finalsSaved": 1,
+   "error": null
+  },
+  "ligue1": {
+   "sport": "soccer",
+   "slug": "soccer/fra.1",
+   "extra": false,
+   "games7d": 9,
+   "withOdds7d": 8,
+   "finalsSaved": 1,
+   "error": null
+  },
+  "ucl": {
+   "sport": "soccer",
+   "slug": "soccer/uefa.champions",
+   "extra": false,
+   "games7d": 18,
+   "withOdds7d": 18,
+   "finalsSaved": 0,
+   "error": null
+  },
+  "uel": {
+   "sport": "soccer",
+   "slug": "soccer/uefa.europa",
+   "extra": false,
+   "games7d": 18,
+   "withOdds7d": 18,
+   "finalsSaved": 0,
+   "error": null
+  },
+  "wcbb": {
+   "sport": "wcbb",
+   "slug": "basketball/womens-college-basketball",
+   "extra": true,
+   "games7d": 278,
+   "withOdds7d": 7,
+   "finalsSaved": 7827,
+   "error": null
+  },
+  "wnba": {
+   "sport": "wnba",
+   "slug": "basketball/wnba",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 510,
+   "error": null
+  },
+  "chky": {
+   "sport": "chky",
+   "slug": "hockey/mens-college-hockey",
+   "extra": true,
+   "games7d": 50,
+   "withOdds7d": 0,
+   "finalsSaved": 1614,
+   "error": null
+  },
+  "mlb": {
+   "sport": "mlb",
+   "slug": "baseball/mlb",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 3762,
+   "error": null
+  },
+  "cbase": {
+   "sport": "cbase",
+   "slug": "baseball/college-baseball",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 5399,
+   "error": null
+  },
+  "ufl": {
+   "sport": "ufl",
+   "slug": "football/ufl",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 43,
+   "error": null
+  },
+  "eng2": {
+   "sport": "soccer",
+   "slug": "soccer/eng.2",
+   "extra": true,
+   "games7d": 24,
+   "withOdds7d": 1,
+   "finalsSaved": 774,
+   "error": null
+  },
+  "eng3": {
+   "sport": "soccer",
+   "slug": "soccer/eng.3",
+   "extra": true,
+   "games7d": 2,
+   "withOdds7d": 1,
+   "finalsSaved": 760,
+   "error": null
+  },
+  "eng4": {
+   "sport": "soccer",
+   "slug": "soccer/eng.4",
+   "extra": true,
+   "games7d": 2,
+   "withOdds7d": 0,
+   "finalsSaved": 768,
+   "error": null
+  },
+  "engfa": {
+   "sport": "soccer",
+   "slug": "soccer/eng.fa",
+   "extra": true,
+   "games7d": 18,
+   "withOdds7d": 7,
+   "finalsSaved": 165,
+   "error": null
+  },
+  "englc": {
+   "sport": "soccer",
+   "slug": "soccer/eng.league_cup",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 176,
+   "error": null
+  },
+  "sco1": {
+   "sport": "soccer",
+   "slug": "soccer/sco.1",
+   "extra": true,
+   "games7d": 6,
+   "withOdds7d": 2,
+   "finalsSaved": 323,
+   "error": null
+  },
+  "ger2": {
+   "sport": "soccer",
+   "slug": "soccer/ger.2",
+   "extra": true,
+   "games7d": 9,
+   "withOdds7d": 4,
+   "finalsSaved": 425,
+   "error": null
+  },
+  "esp2": {
+   "sport": "soccer",
+   "slug": "soccer/esp.2",
+   "extra": true,
+   "games7d": 15,
+   "withOdds7d": 8,
+   "finalsSaved": 641,
+   "error": null
+  },
+  "ita2": {
+   "sport": "soccer",
+   "slug": "soccer/ita.2",
+   "extra": true,
+   "games7d": 19,
+   "withOdds7d": 5,
+   "finalsSaved": 531,
+   "error": null
+  },
+  "fra2": {
+   "sport": "soccer",
+   "slug": "soccer/fra.2",
+   "extra": true,
+   "games7d": 8,
+   "withOdds7d": 2,
+   "finalsSaved": 429,
+   "error": null
+  },
+  "ned1": {
+   "sport": "soccer",
+   "slug": "soccer/ned.1",
+   "extra": true,
+   "games7d": 8,
+   "withOdds7d": 7,
+   "finalsSaved": 436,
+   "error": null
+  },
+  "por1": {
+   "sport": "soccer",
+   "slug": "soccer/por.1",
+   "extra": true,
+   "games7d": 9,
+   "withOdds7d": 7,
+   "finalsSaved": 414,
+   "error": null
+  },
+  "bel1": {
+   "sport": "soccer",
+   "slug": "soccer/bel.1",
+   "extra": true,
+   "games7d": 1,
+   "withOdds7d": 0,
+   "finalsSaved": 422,
+   "error": null
+  },
+  "tur1": {
+   "sport": "soccer",
+   "slug": "soccer/tur.1",
+   "extra": true,
+   "games7d": 9,
+   "withOdds7d": 3,
+   "finalsSaved": 424,
+   "error": null
+  },
+  "gre1": {
+   "sport": "soccer",
+   "slug": "soccer/gre.1",
+   "extra": true,
+   "games7d": 6,
+   "withOdds7d": 6,
+   "finalsSaved": 319,
+   "error": null
+  },
+  "aut1": {
+   "sport": "soccer",
+   "slug": "soccer/aut.1",
+   "extra": true,
+   "games7d": 6,
+   "withOdds7d": 4,
+   "finalsSaved": 280,
+   "error": null
+  },
+  "sui1": {
+   "sport": "soccer",
+   "slug": "soccer/sui.1",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 36,
+   "error": null
+  },
+  "den1": {
+   "sport": "soccer",
+   "slug": "soccer/den.1",
+   "extra": true,
+   "games7d": 6,
+   "withOdds7d": 4,
+   "finalsSaved": 277,
+   "error": null
+  },
+  "nor1": {
+   "sport": "soccer",
+   "slug": "soccer/nor.1",
+   "extra": true,
+   "games7d": 7,
+   "withOdds7d": 6,
+   "finalsSaved": 338,
+   "error": null
+  },
+  "swe1": {
+   "sport": "soccer",
+   "slug": "soccer/swe.1",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 342,
+   "error": null
+  },
+  "uecl": {
+   "sport": "soccer",
+   "slug": "soccer/uefa.europa.conf",
+   "extra": true,
+   "games7d": 18,
+   "withOdds7d": 17,
+   "finalsSaved": 225,
+   "error": null
+  },
+  "mls": {
+   "sport": "soccer",
+   "slug": "soccer/usa.1",
+   "extra": true,
+   "games7d": 4,
+   "withOdds7d": 4,
+   "finalsSaved": 708,
+   "error": null
+  },
+  "nwsl": {
+   "sport": "soccer",
+   "slug": "soccer/usa.nwsl",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 345,
+   "error": null
+  },
+  "mex1": {
+   "sport": "soccer",
+   "slug": "soccer/mex.1",
+   "extra": true,
+   "games7d": 2,
+   "withOdds7d": 2,
+   "finalsSaved": 474,
+   "error": null
+  },
+  "bra1": {
+   "sport": "soccer",
+   "slug": "soccer/bra.1",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 602,
+   "error": null
+  },
+  "arg1": {
+   "sport": "soccer",
+   "slug": "soccer/arg.1",
+   "extra": true,
+   "games7d": 2,
+   "withOdds7d": 2,
+   "finalsSaved": 717,
+   "error": null
+  },
+  "libertadores": {
+   "sport": "soccer",
+   "slug": "soccer/conmebol.libertadores",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 184,
+   "error": null
+  },
+  "concacafcl": {
+   "sport": "soccer",
+   "slug": "soccer/concacaf.champions",
+   "extra": true,
+   "games7d": 0,
+   "withOdds7d": 0,
+   "finalsSaved": 51,
+   "error": null
+  },
+  "jpn1": {
+   "sport": "soccer",
+   "slug": "soccer/jpn.1",
+   "extra": true,
+   "games7d": 8,
+   "withOdds7d": 4,
+   "finalsSaved": 509,
+   "error": null
+  },
+  "aus1": {
+   "sport": "soccer",
+   "slug": "soccer/aus.1",
+   "extra": true,
+   "games7d": 6,
+   "withOdds7d": 2,
+   "finalsSaved": 193,
+   "error": null
+  },
+  "ksa1": {
+   "sport": "soccer",
+   "slug": "soccer/ksa.1",
+   "extra": true,
+   "games7d": 9,
+   "withOdds7d": 1,
+   "finalsSaved": 427,
+   "error": null
+  }
+ }
+}

@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-05T06:43+00:00",
+ "builtAt": "2026-12-05T18:29+00:00",
  "gates": {
   "min_disc": 300,
   "min_disc_teaser": 200,
@@ -14,21 +14,129 @@
   "open_clv_t": 2.5
  },
  "counts": {
-  "rejected": 28,
-  "forward-testing": 6
+  "rejected": 29,
+  "forward-testing": 5
  },
  "scan": {
-  "tried": 3439,
+  "tried": 3804,
   "passed": 0
  },
  "modelGap": {
-  "graded": 24,
+  "graded": 42,
   "needed": 200,
-  "closeMove": {
-   "n": 0,
-   "mean": null,
-   "t": null,
-   "towardShare": null
+  "tracks": {
+   "arg1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "aus1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "aut1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "cbb-ratings-v1": {
+    "graded": 42,
+    "needed": 200,
+    "market": "spread",
+    "closeMove": {
+     "n": 0,
+     "mean": null,
+     "t": null,
+     "towardShare": null
+    }
+   },
+   "den1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "eng2-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "engfa-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "esp2-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "fra2-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "ger2-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "gre1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "ita2-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "jpn1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "mex1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "mls-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "ned1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "nor1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "por1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "tur1-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "ml3"
+   },
+   "wcbb-ratings-v0": {
+    "graded": 0,
+    "needed": 200,
+    "market": "spread",
+    "closeMove": {
+     "n": 0,
+     "mean": null,
+     "t": null,
+     "towardShare": null
+    }
+   }
   }
  },
  "vaultSeasons": {
@@ -37,7 +145,13 @@
   "cbb": "2023-24",
   "cfb": "2025, 2026",
   "nhl": "2025-26",
-  "soccer": "2025-26"
+  "soccer": "2025-26",
+  "wcbb": "",
+  "wnba": "",
+  "chky": "",
+  "mlb": "",
+  "cbase": "",
+  "ufl": ""
  },
  "newToday": [
   {
@@ -70,7 +184,7 @@
     "breakeven": 0.5152,
     "roi": 0.0347,
     "z": 1.048,
-    "p": 0.14740212419584722
+    "p": 0.14740212419584728
    },
    "vault": {
     "n": 57,
@@ -79,7 +193,7 @@
     "breakeven": 0.5204,
     "roi": -0.0562,
     "z": -0.441,
-    "p": 0.6703203543099113
+    "p": 0.6703203543099112
    },
    "forwardOpen": {
     "n": 0,
@@ -135,7 +249,7 @@
     "breakeven": 0.5158,
     "roi": 0.0365,
     "z": 1.054,
-    "p": 0.1460347202853225
+    "p": 0.14603472028532358
    },
    "vault": {
     "n": 55,
@@ -144,7 +258,7 @@
     "breakeven": 0.5243,
     "roi": 0.0081,
     "z": 0.044,
-    "p": 0.48262126089960977
+    "p": 0.4826212608996094
    },
    "forwardOpen": {
     "n": 0,
@@ -200,7 +314,7 @@
     "breakeven": 0.5238,
     "roi": 0.0018,
     "z": 0.04,
-    "p": 0.48412860336063257
+    "p": 0.48412860336063324
    },
    "vault": {
     "n": 216,
@@ -209,7 +323,7 @@
     "breakeven": 0.5238,
     "roi": 0.0429,
     "z": 0.662,
-    "p": 0.2540740274740689
+    "p": 0.2540740274740691
    },
    "forwardOpen": {
     "n": 0,
@@ -265,7 +379,7 @@
     "breakeven": 0.5238,
     "roi": -0.0008,
     "z": -0.018,
-    "p": 0.5073540610637246
+    "p": 0.5073540610637242
    },
    "vault": {
     "n": 250,
@@ -274,7 +388,7 @@
     "breakeven": 0.5238,
     "roi": -0.076,
     "z": -1.26,
-    "p": 0.8962225609050773
+    "p": 0.896222560905077
    },
    "forwardOpen": {
     "n": 0,
@@ -395,7 +509,7 @@
     "breakeven": 0.7385,
     "roi": -0.0021,
     "z": -0.064,
-    "p": 0.5253620416281233
+    "p": 0.5253620416281246
    },
    "vault": {
     "n": 41,
@@ -404,7 +518,7 @@
     "breakeven": 0.7385,
     "roi": -0.1083,
     "z": -1.166,
-    "p": 0.8781741178329477
+    "p": 0.8781741178329476
    },
    "forwardOpen": null,
    "clv": null,
@@ -440,7 +554,7 @@
     "breakeven": 0.7385,
     "roi": 0.0419,
     "z": 1.729,
-    "p": 0.04192007159362467
+    "p": 0.041920071593624895
    },
    "vault": {
     "n": 111,
@@ -449,7 +563,7 @@
     "breakeven": 0.7385,
     "roi": 0.0369,
     "z": 0.653,
-    "p": 0.2570231005825445
+    "p": 0.2570231005825485
    },
    "forwardOpen": null,
    "clv": null,
@@ -485,7 +599,7 @@
     "breakeven": 0.5238,
     "roi": -0.0552,
     "z": -2.155,
-    "p": 0.9844118487857744
+    "p": 0.9844118487857743
    },
    "vault": {
     "n": 73,
@@ -494,7 +608,7 @@
     "breakeven": 0.5239,
     "roi": 0.0205,
     "z": 0.177,
-    "p": 0.4299307736660116
+    "p": 0.42993077366601185
    },
    "forwardOpen": {
     "n": 0,
@@ -550,7 +664,7 @@
     "breakeven": 0.5238,
     "roi": -0.0514,
     "z": -2.028,
-    "p": 0.9787057779002455
+    "p": 0.9787057779002456
    },
    "vault": {
     "n": 62,
@@ -559,7 +673,7 @@
     "breakeven": 0.5237,
     "roi": 0.0486,
     "z": 0.389,
-    "p": 0.34877841119587194
+    "p": 0.34877841119587183
    },
    "forwardOpen": {
     "n": 0,
@@ -615,7 +729,7 @@
     "breakeven": 0.5237,
     "roi": -0.0115,
     "z": -0.63,
-    "p": 0.7356021628149974
+    "p": 0.7356021628149987
    },
    "vault": {
     "n": 105,
@@ -624,7 +738,7 @@
     "breakeven": 0.524,
     "roi": 0.0542,
     "z": 0.582,
-    "p": 0.28014093941509277
+    "p": 0.28014093941509305
    },
    "forwardOpen": {
     "n": 0,
@@ -690,7 +804,7 @@
     "breakeven": 0.524,
     "roi": -0.0668,
     "z": -1.054,
-    "p": 0.8541342816134205
+    "p": 0.8541342816134211
    },
    "forwardOpen": {
     "n": 0,
@@ -755,7 +869,7 @@
     "breakeven": 0.5231,
     "roi": -0.0715,
     "z": -0.627,
-    "p": 0.734680571831493
+    "p": 0.7346805718314922
    },
    "forwardOpen": {
     "n": 0,
@@ -806,22 +920,22 @@
     "p": null
    },
    "discovery": {
-    "n": 372,
-    "wins": 126,
-    "rate": 0.3387,
-    "breakeven": 0.3521,
-    "roi": -0.0337,
-    "z": -0.544,
-    "p": 0.7068361362437592
+    "n": 370,
+    "wins": 124,
+    "rate": 0.3351,
+    "breakeven": 0.3524,
+    "roi": -0.0442,
+    "z": -0.696,
+    "p": 0.7569278884780726
    },
    "vault": {
     "n": 14,
     "wins": 1,
     "rate": 0.0714,
-    "breakeven": 0.3609,
+    "breakeven": 0.3623,
     "roi": -0.8179,
-    "z": -2.264,
-    "p": 0.9881997659550699
+    "z": -2.272,
+    "p": 0.9884679243629436
    },
    "forwardOpen": {
     "n": 0,
@@ -877,7 +991,7 @@
     "breakeven": 0.5238,
     "roi": 0.1455,
     "z": 0.482,
-    "p": 0.31475446465627593
+    "p": 0.314754464656276
    },
    "vault": {
     "n": 6,
@@ -943,7 +1057,7 @@
     "breakeven": 0.5142,
     "roi": -0.0336,
     "z": -1.038,
-    "p": 0.8504781250722182
+    "p": 0.8504781250722185
    },
    "vault": {
     "n": 69,
@@ -952,7 +1066,7 @@
     "breakeven": 0.5251,
     "roi": -0.0703,
     "z": -0.538,
-    "p": 0.7048252902317291
+    "p": 0.7048252902317279
    },
    "forwardOpen": {
     "n": 0,
@@ -1134,22 +1248,22 @@
     "p": null
    },
    "discovery": {
-    "n": 1727,
-    "wins": 779,
-    "rate": 0.4511,
-    "breakeven": 0.4768,
-    "roi": -0.065,
-    "z": -2.185,
-    "p": 0.9855511206203013
+    "n": 9772,
+    "wins": 5021,
+    "rate": 0.5049,
+    "breakeven": 0.5158,
+    "roi": -0.0201,
+    "z": -2.124,
+    "p": 0.9831737599164411
    },
    "vault": {
-    "n": 409,
-    "wins": 191,
-    "rate": 0.467,
-    "breakeven": 0.486,
-    "roi": -0.0359,
-    "z": -0.784,
-    "p": 0.7834890520422102
+    "n": 849,
+    "wins": 443,
+    "rate": 0.5239,
+    "breakeven": 0.5139,
+    "roi": 0.0187,
+    "z": 0.563,
+    "p": 0.2867075187133613
    },
    "forwardOpen": {
     "n": 0,
@@ -1166,13 +1280,13 @@
     "t": null
    },
    "historyOpen": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
+    "n": 10737,
+    "wins": 5546,
+    "rate": 0.5087,
+    "breakeven": 0.5238,
+    "roi": -0.0269,
+    "z": -3.084,
+    "p": 0.998977612745772
    }
   },
   {
@@ -1205,7 +1319,7 @@
     "breakeven": 0.5238,
     "roi": -0.0414,
     "z": -1.487,
-    "p": 0.9314405611516825
+    "p": 0.9314405611516824
    },
    "vault": {
     "n": 9,
@@ -1214,7 +1328,7 @@
     "breakeven": 0.5238,
     "roi": 0.0606,
     "z": 0.191,
-    "p": 0.42438325050842773
+    "p": 0.4243832505084278
    },
    "forwardOpen": {
     "n": 0,
@@ -1237,7 +1351,7 @@
     "breakeven": 0.5238,
     "roi": -0.0455,
     "z": -0.151,
-    "p": 0.5599157725466373
+    "p": 0.5599157725466374
    }
   },
   {
@@ -1270,7 +1384,7 @@
     "breakeven": 0.5236,
     "roi": 0.0077,
     "z": 0.372,
-    "p": 0.35488753372023285
+    "p": 0.35488753372023435
    },
    "vault": {
     "n": 280,
@@ -1279,7 +1393,7 @@
     "breakeven": 0.5243,
     "roi": 0.0287,
     "z": 0.502,
-    "p": 0.3079937049213235
+    "p": 0.3079937049213229
    },
    "forwardOpen": null,
    "clv": null,
@@ -1315,7 +1429,7 @@
     "breakeven": 0.5239,
     "roi": -0.0555,
     "z": -0.989,
-    "p": 0.8385742589514907
+    "p": 0.8385742589514912
    },
    "vault": {
     "n": 12,
@@ -1324,7 +1438,7 @@
     "breakeven": 0.5256,
     "roi": -0.2042,
     "z": -0.756,
-    "p": 0.7750406517753785
+    "p": 0.7750406517753786
    },
    "forwardOpen": null,
    "clv": null,
@@ -1361,7 +1475,7 @@
     "breakeven": 0.5237,
     "roi": -0.0243,
     "z": -0.935,
-    "p": 0.8249939035935554
+    "p": 0.8249939035935546
    },
    "vault": {
     "n": 176,
@@ -1370,7 +1484,7 @@
     "breakeven": 0.5242,
     "roi": 0.0625,
     "z": 0.865,
-    "p": 0.19344694101196622
+    "p": 0.19344694101196647
    },
    "forwardOpen": null,
    "clv": null,
@@ -1415,7 +1529,7 @@
     "breakeven": 0.5236,
     "roi": -0.0176,
     "z": -0.461,
-    "p": 0.6777264346087741
+    "p": 0.6777264346087739
    },
    "forwardOpen": {
     "n": 0,
@@ -1481,7 +1595,7 @@
     "breakeven": 0.5238,
     "roi": -0.0403,
     "z": -1.148,
-    "p": 0.8744509728859149
+    "p": 0.8744509728859152
    },
    "forwardOpen": {
     "n": 0,
@@ -1547,7 +1661,7 @@
     "breakeven": 0.5238,
     "roi": -0.0506,
     "z": -1.443,
-    "p": 0.9254200054781117
+    "p": 0.9254200054781119
    },
    "forwardOpen": {
     "n": 0,
@@ -1614,7 +1728,7 @@
     "breakeven": 0.5238,
     "roi": -0.0267,
     "z": -0.566,
-    "p": 0.7144530475635025
+    "p": 0.7144530475635024
    },
    "forwardOpen": {
     "n": 0,
@@ -1679,7 +1793,7 @@
     "breakeven": 0.5238,
     "roi": -0.0364,
     "z": -1.036,
-    "p": 0.8499168317880879
+    "p": 0.8499168317880881
    },
    "forwardOpen": {
     "n": 0,
@@ -1736,7 +1850,7 @@
     "breakeven": 0.5238,
     "roi": -0.0345,
     "z": -2.513,
-    "p": 0.9940115562386145
+    "p": 0.9940115562386144
    },
    "vault": {
     "n": 724,
@@ -1900,7 +2014,7 @@
     "breakeven": 0.5384,
     "roi": -0.0837,
     "z": -1.644,
-    "p": 0.9499485898893351
+    "p": 0.949948589889335
    },
    "forwardOpen": null,
    "clv": null,
@@ -2007,7 +2121,7 @@
    ],
    "source": "seed",
    "since": "2026-12-05",
-   "stage": "forward-testing",
+   "stage": "rejected",
    "q": null,
    "betAt": "close",
    "forward": {
@@ -2020,22 +2134,22 @@
     "p": null
    },
    "discovery": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
+    "n": 28428,
+    "wins": 12403,
+    "rate": 0.4363,
+    "breakeven": 0.4462,
+    "roi": -0.0256,
+    "z": -3.636,
+    "p": 0.999861454996703
    },
    "vault": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
+    "n": 3601,
+    "wins": 1604,
+    "rate": 0.4454,
+    "breakeven": 0.4589,
+    "roi": -0.0271,
+    "z": -1.746,
+    "p": 0.9596342237501734
    },
    "forwardOpen": null,
    "clv": null,
@@ -2074,7 +2188,7 @@
     "breakeven": 0.7385,
     "roi": 0.0419,
     "z": 1.729,
-    "p": 0.04192007159362467
+    "p": 0.041920071593624895
    },
    "vault": {
     "n": 111,
@@ -2083,7 +2197,7 @@
     "breakeven": 0.7385,
     "roi": 0.0369,
     "z": 0.653,
-    "p": 0.2570231005825445
+    "p": 0.2570231005825485
    },
    "forwardOpen": null,
    "clv": null,
@@ -2268,53 +2382,8 @@
    "forwardOpen": null,
    "clv": null,
    "historyOpen": null
-  },
-  {
-   "id": "L034",
-   "title": "Follow soccer moneyline steam",
-   "sport": "soccer",
-   "market": "ml",
-   "bet": "team",
-   "when": [
-    "steam_for"
-   ],
-   "source": "seed",
-   "since": "2026-12-05",
-   "stage": "forward-testing",
-   "q": null,
-   "betAt": "close",
-   "forward": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
-   },
-   "discovery": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
-   },
-   "vault": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
-   },
-   "forwardOpen": null,
-   "clv": null,
-   "historyOpen": null
   }
  ],
- "rejected": 28,
+ "rejected": 29,
  "openLeaders": []
 }

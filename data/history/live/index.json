@@ -1,29 +1,29 @@
 {
- "builtAt": "2026-12-05T08:28+00:00",
+ "builtAt": "2026-12-05T18:29+00:00",
  "sports": {
   "cbb": {
    "label": "College basketball",
-   "games": 24,
+   "games": 42,
    "first": "2026-12-03",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "leagues": 1,
-   "withOpen": 24
+   "withOpen": 42
   },
   "soccer": {
    "label": "Soccer",
-   "games": 1,
+   "games": 5,
    "first": "2026-12-03",
-   "last": "2026-12-03",
-   "leagues": 1,
-   "withOpen": 1
+   "last": "2026-12-04",
+   "leagues": 5,
+   "withOpen": 5
   },
   "nba": {
    "label": "NBA",
-   "games": 3,
+   "games": 5,
    "first": "2026-12-03",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "leagues": 1,
-   "withOpen": 3
+   "withOpen": 5
   },
   "nfl": {
    "label": "NFL",
@@ -35,11 +35,19 @@
   },
   "nhl": {
    "label": "NHL",
-   "games": 12,
+   "games": 16,
    "first": "2026-12-03",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "leagues": 1,
-   "withOpen": 12
+   "withOpen": 16
+  },
+  "cfb": {
+   "label": "College football",
+   "games": 5,
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "leagues": 1,
+   "withOpen": 5
   }
  }
 }

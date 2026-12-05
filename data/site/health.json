@@ -1,54 +1,66 @@
 {
- "checkedAt": "2026-12-04T18:24+00:00",
- "ok": true,
+ "checkedAt": "2026-12-05T18:29+00:00",
+ "ok": false,
  "checks": [
   {
    "name": "Odds snapshot",
    "ok": true,
    "critical": true,
-   "detail": "latest 2026-12-04T11:40+00:00 (6.7 h old); games per sport {'basketball_ncaab': 23, 'basketball_nba': 4, 'icehockey_nhl': 4}"
+   "detail": "latest 2026-12-05T04:42+00:00 (13.8 h old); games per sport {'basketball_ncaab': 114, 'basketball_nba': 7, 'icehockey_nhl': 14}"
   },
   {
    "name": "Final scores",
    "ok": true,
    "critical": true,
-   "detail": "latest results file 2026-12-03; errors last run: 0"
+   "detail": "latest results file 2026-12-04; errors last run: 0"
   },
   {
    "name": "Hourly ESPN lines",
    "ok": false,
+   "critical": true,
+   "detail": "last run 2026-12-05T14:44+00:00 (3.8 h ago), 355 games with lines, 0 fetch errors"
+  },
+  {
+   "name": "Closing-line quality",
+   "ok": false,
    "critical": false,
-   "detail": "last run 2026-12-04T10:22+00:00 (8.0 h ago), 140 games with lines, 0 fetch errors"
+   "detail": "2026-12-04: median close confirmed 194 min before tip over 33 games (target 60 or less)"
   },
   {
    "name": "College basketball model",
    "ok": true,
    "critical": true,
-   "detail": "asof 2026-12-04, games used 1433, fair lines 165"
+   "detail": "asof 2026-12-05, games used 1451, fair lines 161"
   },
   {
    "name": "NBA model",
    "ok": true,
    "critical": false,
-   "detail": "asof 2026-12-04, season 2026-27, games used 325, prior 2025-26 (history, 1322 games), fair lines 4"
+   "detail": "asof 2026-12-05, season 2026-27, games used 327, prior 2025-26 (history, 1322 games), fair lines 9"
   },
   {
    "name": "NHL model",
    "ok": true,
    "critical": false,
-   "detail": "asof 2026-12-04, season 2026-27, games used 451, prior 2025-26 (results, 1394 games), fair lines 4"
+   "detail": "asof 2026-12-05, season 2026-27, games used 455, prior 2025-26 (history, 1498 games), fair lines 10"
   },
   {
    "name": "Model-only picks",
    "ok": true,
    "critical": false,
-   "detail": "record 6-7-0, units -1.61, avg CLV 0.15, pending 3"
+   "detail": "record 8-12-0, units -4.8, avg CLV -0.15, pending 5"
   },
   {
    "name": "Scouting inbox",
    "ok": true,
    "critical": false,
-   "detail": "0 reports in the last 7 days, 0 with problems"
+   "detail": "2 reports in the last 7 days, 0 with problems"
+  },
+  {
+   "name": "Private soccer history",
+   "ok": true,
+   "critical": false,
+   "detail": "loaded from the private data repo"
   }
  ]
 }
