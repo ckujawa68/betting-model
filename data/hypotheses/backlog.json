@@ -1,0 +1,1242 @@
+[
+ {
+  "sport": "nfl",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "opp_hot_ats"
+  ],
+  "title": "Fade NFL teams covering by the most (H8)",
+  "story": "Market chases teams on cover streaks; top-10% season cover margin teams covered 46% in testing.",
+  "id": "L001",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed-H8",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 781,
+    "wins": 417,
+    "rate": 0.5339,
+    "breakeven": 0.5152,
+    "roi": 0.0347,
+    "z": 1.048,
+    "p": 0.14740212419584722
+   },
+   "early": {
+    "n": 382,
+    "wins": 210,
+    "rate": 0.5497,
+    "breakeven": 0.515,
+    "roi": 0.0649,
+    "z": 1.358,
+    "p": 0.08721915362697755
+   },
+   "late": {
+    "n": 399,
+    "wins": 207,
+    "rate": 0.5188,
+    "breakeven": 0.5154,
+    "roi": 0.0058,
+    "z": 0.137,
+    "p": 0.44551402809137614
+   },
+   "vault": {
+    "n": 57,
+    "wins": 28,
+    "rate": 0.4912,
+    "breakeven": 0.5204,
+    "roi": -0.0562,
+    "z": -0.441,
+    "p": 0.6703203543099113
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nfl",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "cold_ats"
+  ],
+  "title": "Back the coldest NFL teams ATS (H9)",
+  "story": "Bottom-10% cover-margin teams get oversold; 52.8% in both halves of history.",
+  "id": "L002",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed-H9",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 780,
+    "wins": 417,
+    "rate": 0.5346,
+    "breakeven": 0.5158,
+    "roi": 0.0365,
+    "z": 1.054,
+    "p": 0.1460347202853225
+   },
+   "early": {
+    "n": 423,
+    "wins": 218,
+    "rate": 0.5154,
+    "breakeven": 0.514,
+    "roi": 0.002,
+    "z": 0.055,
+    "p": 0.47788659547218043
+   },
+   "late": {
+    "n": 357,
+    "wins": 199,
+    "rate": 0.5574,
+    "breakeven": 0.5179,
+    "roi": 0.0774,
+    "z": 1.497,
+    "p": 0.06720635996741146
+   },
+   "vault": {
+    "n": 55,
+    "wins": 29,
+    "rate": 0.5273,
+    "breakeven": 0.5243,
+    "roi": 0.0081,
+    "z": 0.044,
+    "p": 0.48262126089960977
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "cfb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "cold_ats"
+  ],
+  "title": "Back the coldest CFB teams ATS (H9)",
+  "story": "Same overreaction as NFL; 52.5% in both halves of history.",
+  "id": "L003",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed-H9",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 465,
+    "wins": 244,
+    "rate": 0.5247,
+    "breakeven": 0.5238,
+    "roi": 0.0018,
+    "z": 0.04,
+    "p": 0.48412860336063257
+   },
+   "early": {
+    "n": 233,
+    "wins": 121,
+    "rate": 0.5193,
+    "breakeven": 0.5238,
+    "roi": -0.0086,
+    "z": -0.137,
+    "p": 0.5546503924664413
+   },
+   "late": {
+    "n": 232,
+    "wins": 123,
+    "rate": 0.5302,
+    "breakeven": 0.5238,
+    "roi": 0.0121,
+    "z": 0.194,
+    "p": 0.4230670167676057
+   },
+   "vault": {
+    "n": 216,
+    "wins": 118,
+    "rate": 0.5463,
+    "breakeven": 0.5238,
+    "roi": 0.0429,
+    "z": 0.662,
+    "p": 0.2540740274740689
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "cfb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "opp_hot_ats"
+  ],
+  "title": "Fade the hottest CFB teams ATS",
+  "story": "The Indiana-2024 idea flipped: does the market eventually overcorrect for teams that keep covering?",
+  "id": "L004",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 428,
+    "wins": 224,
+    "rate": 0.5234,
+    "breakeven": 0.5238,
+    "roi": -0.0008,
+    "z": -0.018,
+    "p": 0.5073540610637246
+   },
+   "early": {
+    "n": 188,
+    "wins": 100,
+    "rate": 0.5319,
+    "breakeven": 0.5238,
+    "roi": 0.0155,
+    "z": 0.223,
+    "p": 0.41195342425830817
+   },
+   "late": {
+    "n": 240,
+    "wins": 124,
+    "rate": 0.5167,
+    "breakeven": 0.5238,
+    "roi": -0.0136,
+    "z": -0.222,
+    "p": 0.5876736112815927
+   },
+   "vault": {
+    "n": 250,
+    "wins": 121,
+    "rate": 0.484,
+    "breakeven": 0.5238,
+    "roi": -0.076,
+    "z": -1.26,
+    "p": 0.8962225609050773
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog"
+  ],
+  "title": "CBB underdogs (H2)",
+  "story": "Our CBB favorites have been losing; public money leans to favorites in small-conference games.",
+  "id": "L005",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed-H2",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 31996,
+    "wins": 15981,
+    "rate": 0.4995,
+    "breakeven": 0.5238,
+    "roi": -0.0465,
+    "z": -8.718,
+    "p": 1.0
+   },
+   "early": {
+    "n": 14748,
+    "wins": 7287,
+    "rate": 0.4941,
+    "breakeven": 0.5238,
+    "roi": -0.0567,
+    "z": -7.224,
+    "p": 0.9999999999997474
+   },
+   "late": {
+    "n": 17248,
+    "wins": 8694,
+    "rate": 0.5041,
+    "breakeven": 0.5238,
+    "roi": -0.0377,
+    "z": -5.194,
+    "p": 0.9999998969645089
+   },
+   "vault": {
+    "n": 3338,
+    "wins": 1643,
+    "rate": 0.4922,
+    "breakeven": 0.5238,
+    "roi": -0.0603,
+    "z": -3.655,
+    "p": 0.999871606466849
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nfl",
+  "market": "teaser6",
+  "bet": "team",
+  "when": [
+   "wong_fav"
+  ],
+  "title": "Wong teaser: NFL favorites -7.5 to -8.5",
+  "story": "Teasing through 3 and 7, the most common NFL margins; classic Wong teaser leg.",
+  "id": "L006",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 327,
+    "wins": 241,
+    "rate": 0.737,
+    "breakeven": 0.7385,
+    "roi": -0.0021,
+    "z": -0.064,
+    "p": 0.5253620416281233
+   },
+   "early": {
+    "n": 96,
+    "wins": 69,
+    "rate": 0.7188,
+    "breakeven": 0.7385,
+    "roi": -0.0268,
+    "z": -0.441,
+    "p": 0.6705605399890289
+   },
+   "late": {
+    "n": 231,
+    "wins": 172,
+    "rate": 0.7446,
+    "breakeven": 0.7385,
+    "roi": 0.0082,
+    "z": 0.209,
+    "p": 0.4172621803966095
+   },
+   "vault": {
+    "n": 41,
+    "wins": 27,
+    "rate": 0.6585,
+    "breakeven": 0.7385,
+    "roi": -0.1083,
+    "z": -1.166,
+    "p": 0.8781741178329477
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nfl",
+  "market": "teaser6",
+  "bet": "team",
+  "when": [
+   "wong_dog"
+  ],
+  "title": "Wong teaser: NFL underdogs +1.5 to +2.5",
+  "story": "Teasing up through 3 and 7; classic Wong teaser leg.",
+  "id": "L007",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "forward-testing",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 603,
+    "wins": 464,
+    "rate": 0.7695,
+    "breakeven": 0.7385,
+    "roi": 0.0419,
+    "z": 1.729,
+    "p": 0.04192007159362467
+   },
+   "early": {
+    "n": 186,
+    "wins": 139,
+    "rate": 0.7473,
+    "breakeven": 0.7385,
+    "roi": 0.0119,
+    "z": 0.272,
+    "p": 0.39282312152158416
+   },
+   "late": {
+    "n": 417,
+    "wins": 325,
+    "rate": 0.7794,
+    "breakeven": 0.7385,
+    "roi": 0.0553,
+    "z": 1.897,
+    "p": 0.02889402440610323
+   },
+   "vault": {
+    "n": 111,
+    "wins": 85,
+    "rate": 0.7658,
+    "breakeven": 0.7385,
+    "roi": 0.0369,
+    "z": 0.653,
+    "p": 0.2570231005825445
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nba",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "opp_lucky"
+  ],
+  "title": "Fade lucky NBA records",
+  "story": "Teams winning more than their point margin says get rated on record by the public.",
+  "id": "L008",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 1388,
+    "wins": 687,
+    "rate": 0.495,
+    "breakeven": 0.5238,
+    "roi": -0.0552,
+    "z": -2.155,
+    "p": 0.9844118487857744
+   },
+   "early": {
+    "n": 724,
+    "wins": 346,
+    "rate": 0.4779,
+    "breakeven": 0.5238,
+    "roi": -0.0876,
+    "z": -2.473,
+    "p": 0.9933078010297892
+   },
+   "late": {
+    "n": 664,
+    "wins": 341,
+    "rate": 0.5136,
+    "breakeven": 0.5239,
+    "roi": -0.0198,
+    "z": -0.533,
+    "p": 0.70288708012554
+   },
+   "vault": {
+    "n": 73,
+    "wins": 39,
+    "rate": 0.5342,
+    "breakeven": 0.5239,
+    "roi": 0.0205,
+    "z": 0.177,
+    "p": 0.4299307736660116
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nba",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "unlucky"
+  ],
+  "title": "Back unlucky NBA records",
+  "story": "Teams losing close games look worse than their margin; record-driven bettors undervalue them.",
+  "id": "L009",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 1411,
+    "wins": 701,
+    "rate": 0.4968,
+    "breakeven": 0.5238,
+    "roi": -0.0514,
+    "z": -2.028,
+    "p": 0.9787057779002455
+   },
+   "early": {
+    "n": 780,
+    "wins": 379,
+    "rate": 0.4859,
+    "breakeven": 0.5238,
+    "roi": -0.0724,
+    "z": -2.12,
+    "p": 0.9829994668482365
+   },
+   "late": {
+    "n": 631,
+    "wins": 322,
+    "rate": 0.5103,
+    "breakeven": 0.5237,
+    "roi": -0.0255,
+    "z": -0.675,
+    "p": 0.7501877345921883
+   },
+   "vault": {
+    "n": 62,
+    "wins": 34,
+    "rate": 0.5484,
+    "breakeven": 0.5237,
+    "roi": 0.0486,
+    "z": 0.389,
+    "p": 0.34877841119587194
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nba",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "rest_adv2"
+  ],
+  "title": "NBA rest advantage of 2+ days",
+  "story": "Fatigue may be underpriced when one team is much more rested.",
+  "id": "L010",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 2664,
+    "wins": 1379,
+    "rate": 0.5176,
+    "breakeven": 0.5237,
+    "roi": -0.0115,
+    "z": -0.63,
+    "p": 0.7356021628149974
+   },
+   "early": {
+    "n": 1549,
+    "wins": 786,
+    "rate": 0.5074,
+    "breakeven": 0.5238,
+    "roi": -0.0313,
+    "z": -1.291,
+    "p": 0.9016888310136185
+   },
+   "late": {
+    "n": 1115,
+    "wins": 593,
+    "rate": 0.5318,
+    "breakeven": 0.5236,
+    "roi": 0.016,
+    "z": 0.548,
+    "p": 0.2917202194632513
+   },
+   "vault": {
+    "n": 105,
+    "wins": 58,
+    "rate": 0.5524,
+    "breakeven": 0.524,
+    "roi": 0.0542,
+    "z": 0.582,
+    "p": 0.28014093941509277
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nba",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "opp_b2b",
+   "home"
+  ],
+  "title": "NBA home teams vs a team on a back-to-back",
+  "story": "Road back-to-backs combine travel and fatigue.",
+  "id": "L011",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 5678,
+    "wins": 2825,
+    "rate": 0.4975,
+    "breakeven": 0.5237,
+    "roi": -0.05,
+    "z": -3.954,
+    "p": 0.9999615086391209
+   },
+   "early": {
+    "n": 3513,
+    "wins": 1730,
+    "rate": 0.4925,
+    "breakeven": 0.5238,
+    "roi": -0.0599,
+    "z": -3.721,
+    "p": 0.9999007167645085
+   },
+   "late": {
+    "n": 2165,
+    "wins": 1095,
+    "rate": 0.5058,
+    "breakeven": 0.5236,
+    "roi": -0.0341,
+    "z": -1.663,
+    "p": 0.9518427090228541
+   },
+   "vault": {
+    "n": 225,
+    "wins": 110,
+    "rate": 0.4889,
+    "breakeven": 0.524,
+    "roi": -0.0668,
+    "z": -1.054,
+    "p": 0.8541342816134205
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nba",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "both_b2b"
+  ],
+  "title": "NBA under when both teams are on a back-to-back",
+  "story": "Tired legs, worse shooting, slower pace.",
+  "id": "L012",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 1412,
+    "wins": 690,
+    "rate": 0.4887,
+    "breakeven": 0.5237,
+    "roi": -0.067,
+    "z": -2.638,
+    "p": 0.9958257266592822
+   },
+   "early": {
+    "n": 918,
+    "wins": 450,
+    "rate": 0.4902,
+    "breakeven": 0.5238,
+    "roi": -0.0642,
+    "z": -2.039,
+    "p": 0.9792843790523881
+   },
+   "late": {
+    "n": 494,
+    "wins": 240,
+    "rate": 0.4858,
+    "breakeven": 0.5236,
+    "roi": -0.0721,
+    "z": -1.68,
+    "p": 0.9534740018092454
+   },
+   "vault": {
+    "n": 70,
+    "wins": 34,
+    "rate": 0.4857,
+    "breakeven": 0.5231,
+    "roi": -0.0715,
+    "z": -0.627,
+    "p": 0.734680571831493
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nhl",
+  "market": "ml",
+  "bet": "team",
+  "when": [
+   "ml_dog_150",
+   "rest_adv2"
+  ],
+  "title": "Rested NHL underdogs +150 or longer",
+  "story": "Longshot bias plus fatigue: rested dogs may be underpriced.",
+  "id": "L013",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 372,
+    "wins": 125,
+    "rate": 0.336,
+    "breakeven": 0.3519,
+    "roi": -0.0406,
+    "z": -0.644,
+    "p": 0.7403604901358833
+   },
+   "early": {
+    "n": 140,
+    "wins": 51,
+    "rate": 0.3643,
+    "breakeven": 0.359,
+    "roi": 0.0241,
+    "z": 0.131,
+    "p": 0.4479033105047642
+   },
+   "late": {
+    "n": 232,
+    "wins": 74,
+    "rate": 0.319,
+    "breakeven": 0.3477,
+    "roi": -0.0797,
+    "z": -0.921,
+    "p": 0.8215733829813776
+   },
+   "vault": {
+    "n": 13,
+    "wins": 1,
+    "rate": 0.0769,
+    "breakeven": 0.3619,
+    "roi": -0.8038,
+    "z": -2.146,
+    "p": 0.9840781379232695
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "cfb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "revenge"
+  ],
+  "title": "CFB revenge: lost the last meeting by 10+",
+  "story": "Motivation spots the market may not price.",
+  "id": "L014",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 10,
+    "wins": 6,
+    "rate": 0.6,
+    "breakeven": 0.5238,
+    "roi": 0.1455,
+    "z": 0.482,
+    "p": 0.31475446465627593
+   },
+   "early": {
+    "n": 7,
+    "wins": 5,
+    "rate": 0.7143,
+    "breakeven": 0.5238,
+    "roi": 0.3636,
+    "z": 1.009,
+    "p": 0.15647533776145695
+   },
+   "late": {
+    "n": 3,
+    "wins": 1,
+    "rate": 0.3333,
+    "breakeven": 0.5238,
+    "roi": -0.3636,
+    "z": -0.661,
+    "p": 0.7455585923232404
+   },
+   "vault": {
+    "n": 6,
+    "wins": 2,
+    "rate": 0.3333,
+    "breakeven": 0.5238,
+    "roi": -0.3636,
+    "z": -0.934,
+    "p": 0.8248993054103522
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nfl",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "blowout_loss_prev",
+   "home"
+  ],
+  "title": "NFL home teams after a blowout loss",
+  "story": "Public overreacts to the last ugly game.",
+  "id": "L015",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 852,
+    "wins": 423,
+    "rate": 0.4965,
+    "breakeven": 0.5142,
+    "roi": -0.0336,
+    "z": -1.038,
+    "p": 0.8504781250722182
+   },
+   "early": {
+    "n": 426,
+    "wins": 213,
+    "rate": 0.5,
+    "breakeven": 0.5123,
+    "roi": -0.023,
+    "z": -0.507,
+    "p": 0.6938216669085266
+   },
+   "late": {
+    "n": 426,
+    "wins": 210,
+    "rate": 0.493,
+    "breakeven": 0.5162,
+    "roi": -0.0442,
+    "z": -0.962,
+    "p": 0.831955799954478
+   },
+   "vault": {
+    "n": 69,
+    "wins": 34,
+    "rate": 0.4928,
+    "breakeven": 0.5251,
+    "roi": -0.0703,
+    "z": -0.538,
+    "p": 0.7048252902317291
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nba",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "late",
+   "dog"
+  ],
+  "title": "Late-season NBA underdogs",
+  "story": "Lines lag tanking and motivation late in the season.",
+  "id": "L016",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 6732,
+    "wins": 3304,
+    "rate": 0.4908,
+    "breakeven": 0.5239,
+    "roi": -0.0631,
+    "z": -5.433,
+    "p": 0.9999999722559413
+   },
+   "early": {
+    "n": 3390,
+    "wins": 1666,
+    "rate": 0.4914,
+    "breakeven": 0.5238,
+    "roi": -0.0618,
+    "z": -3.773,
+    "p": 0.9999193503891733
+   },
+   "late": {
+    "n": 3342,
+    "wins": 1638,
+    "rate": 0.4901,
+    "breakeven": 0.5239,
+    "roi": -0.0643,
+    "z": -3.911,
+    "p": 0.9999539728387611
+   },
+   "vault": {
+    "n": 421,
+    "wins": 203,
+    "rate": 0.4822,
+    "breakeven": 0.5238,
+    "roi": -0.0795,
+    "z": -1.71,
+    "p": 0.9563722757070509
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "early",
+   "dog"
+  ],
+  "title": "Early-season CBB underdogs",
+  "story": "Preseason ratings are noisiest in the first weeks.",
+  "id": "L017",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 6578,
+    "wins": 3256,
+    "rate": 0.495,
+    "breakeven": 0.5238,
+    "roi": -0.055,
+    "z": -4.681,
+    "p": 0.9999985740560179
+   },
+   "early": {
+    "n": 3188,
+    "wins": 1531,
+    "rate": 0.4802,
+    "breakeven": 0.5238,
+    "roi": -0.0832,
+    "z": -4.926,
+    "p": 0.9999995800217681
+   },
+   "late": {
+    "n": 3390,
+    "wins": 1725,
+    "rate": 0.5088,
+    "breakeven": 0.5238,
+    "roi": -0.0286,
+    "z": -1.744,
+    "p": 0.9594228832653073
+   },
+   "vault": {
+    "n": 960,
+    "wins": 466,
+    "rate": 0.4854,
+    "breakeven": 0.5238,
+    "roi": -0.0733,
+    "z": -2.382,
+    "p": 0.9913863502789463
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "soccer",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "late"
+  ],
+  "title": "Late-season soccer unders",
+  "story": "Teams with nothing to play for and cautious relegation battles.",
+  "id": "L018",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 1727,
+    "wins": 779,
+    "rate": 0.4511,
+    "breakeven": 0.4768,
+    "roi": -0.065,
+    "z": -2.185,
+    "p": 0.9855511206203013
+   },
+   "early": {
+    "n": 910,
+    "wins": 400,
+    "rate": 0.4396,
+    "breakeven": 0.4852,
+    "roi": -0.1057,
+    "z": -2.807,
+    "p": 0.9974984302661982
+   },
+   "late": {
+    "n": 817,
+    "wins": 379,
+    "rate": 0.4639,
+    "breakeven": 0.4674,
+    "roi": -0.0197,
+    "z": -0.205,
+    "p": 0.5812246253055046
+   },
+   "vault": {
+    "n": 409,
+    "wins": 191,
+    "rate": 0.467,
+    "breakeven": 0.486,
+    "roi": -0.0359,
+    "z": -0.784,
+    "p": 0.7834890520422102
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "playoff"
+  ],
+  "title": "NHL playoff unders",
+  "story": "Tighter checking and better goaltending in the playoffs.",
+  "id": "L019",
+  "source": "seed",
+  "since": "2026-12-05",
+  "status": "",
+  "createdBy": "seed",
+  "stage": "rejected",
+  "q": null,
+  "stats": {
+   "discovery": {
+    "n": 1173,
+    "wins": 589,
+    "rate": 0.5021,
+    "breakeven": 0.5238,
+    "roi": -0.0414,
+    "z": -1.487,
+    "p": 0.9314405611516825
+   },
+   "early": {
+    "n": 668,
+    "wins": 324,
+    "rate": 0.485,
+    "breakeven": 0.5238,
+    "roi": -0.074,
+    "z": -2.007,
+    "p": 0.9776170370155931
+   },
+   "late": {
+    "n": 505,
+    "wins": 265,
+    "rate": 0.5248,
+    "breakeven": 0.5238,
+    "roi": 0.0018,
+    "z": 0.042,
+    "p": 0.4830785432426886
+   },
+   "vault": {
+    "n": 9,
+    "wins": 5,
+    "rate": 0.5556,
+    "breakeven": 0.5238,
+    "roi": 0.0606,
+    "z": 0.191,
+    "p": 0.42438325050842773
+   },
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  "checked": "2026-12-05"
+ }
+]

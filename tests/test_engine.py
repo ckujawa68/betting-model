@@ -429,3 +429,44 @@ def test_boxscore_parse_nba_and_nhl():
     rows = {r["athlete_id"]: r for r in boxscores.parse_summary("nhl", "10", nhl)}
     assert rows["7"]["points"] == 3 and rows["7"]["shots"] == 4
     assert rows["8"]["saves"] == 28
+
+
+# ---------- hypothesis lab (engine/hypolab.py) ----------
+def test_hypolab_scoring_bh_and_streaks():
+    import numpy as np
+    import pandas as pd
+    import hypolab as HL
+    assert HL.streak_before([0, 0, 1, float("nan"), 1, 0], 1.0) == [0, 0, 0, 1, 1, 2]
+    s = HL.score(pd.Series([1.0, 1.0, 0.0, np.nan]), pd.Series([0.5238] * 4))
+    assert s["n"] == 3 and s["wins"] == 2 and s["roi"] > 0 and s["z"] > 0
+    q = HL.bh([0.01, 0.04, 0.03, 0.5])
+    assert abs(q[0] - 0.04) < 1e-9 and q[3] == 0.5 and q[1] == q[2]
+    assert abs(HL.TEASER_P0 - 0.7385) < 1e-3
+
+
+def test_hypolab_angles_use_only_earlier_games():
+    import pandas as pd
+    import hypolab as HL
+    d = pd.date_range("2024-01-01", periods=6, freq="3D")
+    g = pd.DataFrame({"date": d, "season": "2023-24", "home": ["A", "B"] * 3, "away": ["B", "A"] * 3,
+                      "hs": [100, 90, 100, 90, 100, 90], "as": [90, 100, 90, 100, 90, 100], "neu": 0, "po": 0,
+                      "spr": -3.0, "sph": -110, "spa": -110, "tot": 200.0, "op": -110, "up": -110,
+                      "mlh": -150, "mla": 130, "mld": None, "source": "history", "espn_id": None, "start": None})
+    L = HL.team_rows(g, "nba")
+    a = L[L.team == "A"].sort_values("date")
+    assert a.win_streak.tolist() == [0, 1, 2, 3, 4, 5]     # A won every game; the count excludes the game itself
+    assert a.stc_cm.isna().iloc[0] and a.stc_cm.iloc[1] == 7.0 and a.stc_cm.iloc[2] == 10.0  # covers of 7, then 13
+    st = HL.stage_for({"market": "spread", "source": "story"},
+                      {k: HL.score(pd.Series([1.0] * 400), pd.Series([0.5238] * 400)) for k in ("discovery", "early", "late", "vault")}
+                      | {"forward": HL.score(pd.Series(dtype=float), pd.Series(dtype=float))}, None)
+    assert st == "forward-testing"
+
+
+def test_hypo_add_rejects_bad_specs(tmp_path, monkeypatch):
+    import hypolab as HL
+    import hypo_add as HA
+    monkeypatch.setattr(HL, "BACKLOG", str(tmp_path / "b.json"))
+    monkeypatch.setattr(HA, "angle_names", lambda s, m: ["dog", "rested"])
+    ok = {"sport": "nba", "market": "spread", "when": ["dog", "rested"], "title": "t", "story": "a long enough reason"}
+    added, probs = HA.add([ok, dict(ok), dict(ok, when=["nope"]), dict(ok, story=""), dict(ok, market="total", when=["dog"])])
+    assert added == ["L001"] and len(probs) == 4

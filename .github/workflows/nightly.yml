@@ -79,6 +79,10 @@ jobs:
         continue-on-error: true
         run: python engine/game_lines.py
 
+      - name: Hypothesis lab (score the backlog, scan for new angles, today's matches)
+        continue-on-error: true
+        run: python engine/hypolab.py
+
       - name: Grade model-only picks (champion and challenger)
         run: python engine/grade.py
 
