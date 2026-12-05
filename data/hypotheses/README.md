@@ -17,3 +17,21 @@ How an angle earns its way into the model:
 The scan adds at most 3 angles a night and 10 a week. Live team names come from ESPN and never mix with
 history's names, so streak and season-to-date angles in forward testing use live games only.
 Scoreboard: `data/site/hypotheses.json`. Today's and upcoming matching games: `data/site/hypotheses_today.json`.
+
+## Timing and weak markets (added 2026-12-05)
+The market is sharpest at the close, so the lab also asks whether an angle gets a better number EARLY.
+- Every angle that does not peek at the close is scored as if bet at the opening line (`forwardOpen`, `historyOpen`)
+  with its closing-line value (`clv`: points for spreads and totals, percentage points of win probability for
+  moneylines; true closes only). With 100+ forward picks, CLV t-stat >= 2.5 and no loss at the opener, it becomes
+  "ready" with `betAt: "open"` even if it loses at the close.
+- New angles: `steam_for` / `steam_against` (line moved 1+ point or 3+ win-probability points between open and
+  close; bet at the close), `tot_steam_up` / `tot_steam_down`, `pub_low` / `pub_high` / `sharp_money` (NBA bet and
+  money shares, MGM history 2021-22 to Feb 2026; no live feed), `low_major` / `high_major` (college basketball games
+  between two weaker / two stronger teams: previous season's market rating in history, our ratings model live),
+  `weekday` / `weekend`.
+- Angles whose data is missing from the discovery seasons (steam everywhere except the NHL vault season) are
+  forward-only: 200+ forward picks at a profit with z >= 1.5.
+- Both-teams angles (low_major, high_major, neutral, weekday) are symmetric: on spreads they need a side
+  (fav, dog, home...) or they cover exactly half the time.
+- The model-gap status adds `closeMove`: how far the true close moved toward our ratings models' side after
+  they ran (the models' own CLV).

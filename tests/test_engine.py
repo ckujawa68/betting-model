@@ -470,3 +470,27 @@ def test_hypo_add_rejects_bad_specs(tmp_path, monkeypatch):
     ok = {"sport": "nba", "market": "spread", "when": ["dog", "rested"], "title": "t", "story": "a long enough reason"}
     added, probs = HA.add([ok, dict(ok), dict(ok, when=["nope"]), dict(ok, story=""), dict(ok, market="total", when=["dog"])])
     assert added == ["L001"] and len(probs) == 4
+
+
+def test_hypolab_open_clv_steam_and_tier_names():
+    import numpy as np
+    import pandas as pd
+    import hypolab as HL
+    # took +4.5 at the open, closed +3.5: CLV +1; took -2.5, closed -3.5: CLV +1; the close must be a true close
+    F = pd.DataFrame({"margin": [-2.0, 5.0, 1.0], "oline": [4.5, -2.5, 3.0], "line": [3.5, -3.5, 2.0],
+                      "true_close": [True, True, False], "oml": np.nan, "cprob": np.nan, "oprob": np.nan,
+                      "pts": np.nan, "otot": np.nan, "tot": np.nan})
+    won, p0, clv = HL.open_columns(F, "spread", "team")
+    assert won.tolist() == [1.0, 1.0, 1.0] and clv.tolist()[:2] == [1.0, 1.0] and np.isnan(clv.iloc[2])
+    s = HL.clv_stats(pd.Series([1.0, 0.5, 1.5, np.nan]))
+    assert s["n"] == 3 and s["mean"] == 1.0 and s["t"] > 2
+    tiers = {"Iowa": 0.6, "Iowa State": 0.9}
+    assert HL.tier_for_live_name("Iowa State Cyclones", tiers, {}) == 0.9
+    assert HL.tier_for_live_name("Iowa Hawkeyes", tiers, {}) == 0.6
+    assert np.isnan(HL.tier_for_live_name("Iowan Nobody", tiers, {}))
+    st = {"forward": HL.score(pd.Series(dtype=float), pd.Series(dtype=float)),
+          "forwardOpen": HL.score(pd.Series([1.0, 0.0] * 60), pd.Series([0.5] * 120)),
+          "clv": HL.clv_stats(pd.Series([0.5, 1.0, 0.0, 1.5] * 30)),
+          **{k: HL.score(pd.Series([0.0] * 400), pd.Series([0.5238] * 400)) for k in ("discovery", "early", "late", "vault")}}
+    h = {"market": "spread", "source": "story"}
+    assert HL.stage_for(h, st, None) == "ready" and h["betAt"] == "open"   # loses at the close, but beats it early

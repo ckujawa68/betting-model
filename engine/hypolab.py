@@ -11,6 +11,19 @@ Stages: rejected (fails discovery or vault), forward-testing, ready (passed forw
 promote it), retired (failed forward), promoted / demote (set from the backlog's status and live record),
 needs-data (uses something the lab cannot compute yet), waiting (model-gap ideas still collecting games).
 
+Market-timing and weak-market angles (added 2026-12-05):
+  steam_for / steam_against   the line moved 1+ point (or 3+ points of win probability) toward / away from
+                              the team between the opener and the close; bet at the close
+  pub_low / pub_high / sharp_money   NBA share of bets on the team's spread (MGM history; no live feed yet)
+  low_major / high_major      college basketball games between two weaker / two stronger teams, by a market
+                              rating from the previous season's closing spreads (live: our ratings model)
+  weekday / weekend           Monday-Thursday vs Friday-Sunday
+  Every angle that does not peek at the close is also scored as if bet at the OPENING line, with its
+  closing-line value (CLV). An angle whose openers beat the close (forward CLV t >= 2.5 over 100+ picks, and not
+  losing at the opener) becomes "ready" with betAt "open": an early-line edge even if it loses at the close.
+  An angle whose data does not exist in history (steam outside the NHL vault season) is tested forward only,
+  with a higher bar (200+ forward picks, z >= 1.5).
+
 Generators (each night):
   scan       every single angle and pair of angles in the predicate list below, per sport and market,
              with a false-discovery correction across everything tried; at most 3 new a night, 10 a week
@@ -58,6 +71,10 @@ GATES = dict(min_disc=300, min_disc_teaser=200, q=0.10, story_p=0.10, min_vault=
 # scan finds use the false-discovery q (thousands of tries); a story or seed is one pre-registered test, so it
 # needs p <= story_p on discovery; both then need both halves and the vault (when it has enough games) to agree.
 MAX_NEW_NIGHT, MAX_NEW_WEEK = 3, 10
+GATES.update(forward_only_n=200, forward_only_z=1.5, open_n=100, open_clv_t=2.5)
+# angles that use the closing line or final betting splits: never scored as if bet at the opener
+LOOKAHEAD = {"steam_for", "steam_against", "tot_steam_up", "tot_steam_down", "pub_low", "pub_high", "sharp_money"}
+EXTRA_COLS = ["ospr", "otot", "omlh", "omla", "ohp", "chp", "close_min", "pub_h", "pub_a", "mon_h", "mon_a"]
 
 
 # ---------------------------------------------------------------- odds helpers
@@ -69,6 +86,11 @@ def implied(odds):
     if not np.isfinite(o) or abs(o) < 100:
         return np.nan
     return -o / (-o + 100) if o < 0 else 100 / (o + 100)
+
+
+def novig_home(mlh, mla):
+    h, a = implied(mlh), implied(mla)
+    return h / (h + a) if h == h and a == a and h + a > 0 else np.nan
 
 
 def phi(x):
@@ -89,8 +111,35 @@ def load_history(sport):
         g["lgname"] = [d["leagues"][i] for i in g["lg"]]
         g["season"] = g["season"] + "|" + g["lgname"]  # streaks and season-to-date numbers per league table
     g["source"], g["espn_id"], g["start"] = "history", None, None
-    return g[["date", "season", "home", "away", "hs", "as", "neu", "po", "spr", "sph", "spa", "tot", "op", "up",
-              "mlh", "mla", "mld", "source", "espn_id", "start"]]
+    for c in EXTRA_COLS:
+        g[c] = np.nan
+    g = g[["date", "season", "home", "away", "hs", "as", "neu", "po", "spr", "sph", "spa", "tot", "op", "up",
+           "mlh", "mla", "mld", "source", "espn_id", "start"] + EXTRA_COLS].copy()
+    if sport == "nhl":
+        attach_extra(g, path("data", "history", "extras", "nhl_open_close_2025_26.csv"),
+                     {"open_home_win_prob": "ohp", "close_home_win_prob": "chp", "open_total": "otot"}, "date")
+        g.loc[g.ohp.notna(), "close_min"] = 0  # consensus close at puck drop
+    if sport == "nba":
+        attach_extra(g, path("data", "history", "extras", "nba_mgm_splits.csv"),
+                     {"spread_home_wager_percentage": "pub_h", "spread_away_wager_percentage": "pub_a",
+                      "spread_home_stake_percentage": "mon_h", "spread_away_stake_percentage": "mon_a"}, "game_date")
+    return g
+
+
+def attach_extra(g, f, cols, datecol):
+    """Join a Kaggle extras file to history games by date (within a day) and home/away codes."""
+    if not os.path.exists(f):
+        return
+    x = pd.read_csv(f)
+    x["d"] = pd.to_datetime(x[datecol].astype(str).str[:10], errors="coerce")
+    idx = {(r.home, r.away, d): i for i, (r, d) in enumerate(zip(g[["home", "away"]].itertuples(), g.date))}
+    for _, r in x.iterrows():
+        for off in (0, -1, 1):
+            i = idx.get((r["home"], r["away"], r["d"] + pd.Timedelta(days=off)))
+            if i is not None:
+                for src, dst in cols.items():
+                    g.iat[i, g.columns.get_loc(dst)] = pd.to_numeric(r[src], errors="coerce")
+                break
 
 
 def live_season(sport, t):
@@ -141,9 +190,68 @@ def load_live():
             spr=num(ln.get("close_home_spread")), sph=num(ln.get("close_home_spread_price")), spa=num(ln.get("close_away_spread_price")),
             tot=num(ln.get("close_total")), op=num(ln.get("close_over_price")), up=num(ln.get("close_under_price")),
             mlh=num(ln.get("close_home_ml")), mla=num(ln.get("close_away_ml")), mld=num(ln.get("close_draw_ml")),
+            ospr=num(ln.get("open_home_spread")), otot=num(ln.get("open_total")),
+            omlh=num(ln.get("open_home_ml")), omla=num(ln.get("open_away_ml")), close_min=num(ln.get("minutes_before_start")),
+            ohp=np.nan, chp=np.nan, pub_h=np.nan, pub_a=np.nan, mon_h=np.nan, mon_a=np.nan,
             completed=done))
     df = pd.DataFrame(rows)
     return {s: df[df.sport == s].drop(columns=["sport"]).reset_index(drop=True) for s in SPORTS} if len(df) else {}
+
+
+# ---------------------------------------------------------------- college basketball tiers
+def market_ratings(g):
+    """Team ratings per season from closing spreads (least squares: home spread = away - home - hca)."""
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.linalg import lsqr
+    out = {}
+    for season, x in g[g.spr.notna()].groupby("season"):
+        teams = sorted(set(x.home) | set(x.away))
+        ix = {t: i for i, t in enumerate(teams)}
+        n, k = len(x), len(teams)
+        rows = np.repeat(np.arange(n), 3)
+        cols = np.column_stack([x.home.map(ix), x.away.map(ix), np.full(n, k)]).ravel()
+        vals = np.column_stack([np.full(n, -1.0), np.full(n, 1.0), -(1 - x.neu.fillna(0).to_numpy())]).ravel()
+        A = coo_matrix((vals, (rows, cols)), shape=(n, k + 1)).tocsr()
+        r = lsqr(A, x.spr.to_numpy(), damp=0.01)[0][:k]
+        out[season] = pd.Series(r, index=teams).rank(pct=True)
+    return out
+
+
+def live_cbb_tiers():
+    d = read_json(path("sports", "cbb", "ratings_latest.json"), {}) or {}
+    rs = d.get("ratings") or []
+    if not rs:
+        return {}
+    pct = pd.Series({r["team"]: r.get("net", 0) for r in rs}).rank(pct=True)
+    return pct.to_dict()
+
+
+def tier_for_live_name(name, tiers, cache={}):
+    """ESPN display names ("Iowa State Cyclones") to rating names ("Iowa State"): longest whole-word prefix."""
+    if name in cache:
+        return cache[name]
+    best = None
+    for t in tiers:
+        if (name == t or str(name).startswith(t + " ")) and (best is None or len(t) > len(best)):
+            best = t
+    cache[name] = tiers.get(best, np.nan) if best else np.nan
+    return cache[name]
+
+
+def add_tiers(L, g, sport):
+    L["tier"] = np.nan
+    if sport != "cbb":
+        return
+    hist = g[g.source == "history"]
+    ratings = market_ratings(hist)
+    seasons = sorted(ratings)
+    prev = {s: ratings[seasons[i - 1]] for i, s in enumerate(seasons) if i > 0}  # last season's rating: no peeking
+    hmask = L.source == "history"
+    L.loc[hmask, "tier"] = [prev.get(s, pd.Series(dtype=float)).get(t, np.nan) for s, t in zip(L.season[hmask], L.team[hmask])]
+    tiers = live_cbb_tiers()
+    if tiers:
+        lmask = L.source == "live"
+        L.loc[lmask, "tier"] = [tier_for_live_name(t, tiers) for t in L.team[lmask]]
 
 
 # ---------------------------------------------------------------- features
@@ -162,6 +270,15 @@ def team_rows(g, sport):
     """One row per team per game, with the team's angles known before the game (no peeking)."""
     g = g.sort_values("date").reset_index(drop=True)
     g["gid"] = np.arange(len(g))
+    for c in EXTRA_COLS:
+        if c not in g:
+            g[c] = np.nan
+    # win probabilities from moneylines where the source gave prices instead of probabilities
+    nv_c = [novig_home(a, b) for a, b in zip(g.mlh, g.mla)]
+    nv_o = [novig_home(a, b) for a, b in zip(g.omlh, g.omla)]
+    g["chp"] = g.chp.where(g.chp.notna() | g.ohp.isna(), np.nan)
+    g["ohp"] = g.ohp.fillna(pd.Series(nv_o))
+    g["chp"] = g.chp.fillna(pd.Series(nv_c).where(g.ohp.notna()))
     side = []
     for s, o, sgn in (("home", "away", 1), ("away", "home", -1)):
         t = pd.DataFrame({
@@ -169,7 +286,10 @@ def team_rows(g, sport):
             "neu": g.neu, "po": g.po, "source": g.source, "espn_id": g.espn_id, "start": g.start,
             "margin": (g.hs - g["as"]) * sgn, "line": g.spr * sgn,
             "price": g.sph if s == "home" else g.spa, "ml": g.mlh if s == "home" else g.mla,
-            "tot": g.tot, "op": g.op, "up": g.up, "pts": g.hs + g["as"]})
+            "tot": g.tot, "op": g.op, "up": g.up, "pts": g.hs + g["as"],
+            "oline": g.ospr * sgn, "oml": g.omlh if s == "home" else g.omla, "otot": g.otot, "close_min": g.close_min,
+            "oprob": g.ohp if s == "home" else 1 - g.ohp, "cprob": g.chp if s == "home" else 1 - g.chp,
+            "pub": g.pub_h if s == "home" else g.pub_a, "mon": g.mon_h if s == "home" else g.mon_a})
         side.append(t)
     L = pd.concat(side, ignore_index=True).sort_values(["season", "team", "date", "gid"]).reset_index(drop=True)
     L["cm"] = L.margin + L.line
@@ -208,6 +328,9 @@ def team_rows(g, sport):
         columns={c: "opp_" + c for c in ["team", "rest", "loss_streak", "win_streak", "stc_cm", "luck", "gp", "prev_over_by"]})
     L = L.merge(opp, left_on=["gid", "opp"], right_on=["gid", "opp_team"], how="left").drop(columns=["opp_team"])
     L["rest_diff"] = L.rest - L.opp_rest
+    add_tiers(L, g, sport)
+    L = L.merge(L[["gid", "team", "tier"]].rename(columns={"team": "opp", "tier": "opp_tier"}), on=["gid", "opp"], how="left")
+    L["true_close"] = L.close_min.isna() | (L.close_min <= 60)
     return L
 
 
@@ -243,6 +366,11 @@ def team_predicates(L, sport, th):
         "early": a(L.gp < p["early"]), "late": a(L.gp >= p["late"]), "playoff": a(L.po == 1),
         "revenge": a(L.prev_meet <= -10 if sport not in ("nhl", "soccer") else L.prev_meet <= -2),
         "ml_big_fav": a(L.ml <= -250), "ml_dog_150": a(L.ml >= 150),
+        "steam_for": a(((L.line - L.oline) <= -1) | ((L.cprob - L.oprob) >= 0.03)),
+        "steam_against": a(((L.line - L.oline) >= 1) | ((L.cprob - L.oprob) <= -0.03)),
+        "pub_low": a(L.pub <= 35), "pub_high": a(L.pub >= 65), "sharp_money": a((L.mon - L.pub) >= 15),
+        "low_major": a((L.tier < 0.5) & (L.opp_tier < 0.5)), "high_major": a((L.tier >= 0.75) & (L.opp_tier >= 0.75)),
+        "weekday": a(L.date.dt.dayofweek <= 3), "weekend": a(L.date.dt.dayofweek >= 4),
     }
 
 
@@ -255,6 +383,10 @@ def total_predicates(G, sport, th):
         "both_prev_over": a((G.prev_over_by > 0) & (G.opp_prev_over_by > 0)),
         "both_prev_under": a((G.prev_over_by < 0) & (G.opp_prev_over_by < 0)),
         "playoff": a(G.po == 1), "early": a(G.gp < p["early"]), "late": a(G.gp >= p["late"]), "neutral": a(G.neu == 1),
+        "tot_steam_up": a((G.tot - G.otot) >= (0.5 if sport in ("nhl", "soccer") else 1.0)),
+        "tot_steam_down": a((G.tot - G.otot) <= -(0.5 if sport in ("nhl", "soccer") else 1.0)),
+        "low_major": a((G.tier < 0.5) & (G.opp_tier < 0.5)), "high_major": a((G.tier >= 0.75) & (G.opp_tier >= 0.75)),
+        "weekday": a(G.date.dt.dayofweek <= 3), "weekend": a(G.date.dt.dayofweek >= 4),
     }
 
 
@@ -281,6 +413,39 @@ def bet_columns(L, G, market, bet):
         won = np.where(ob.isna() | (ob == 0), np.nan, (ob < 0).astype(float))
         p0 = G.up.map(implied).fillna(implied(-110))
     return pd.Series(won, index=G.index), p0
+
+
+def open_columns(F, market, bet):
+    """won and p0 as if bet at the OPENING line, and the closing-line value of that bet (+ = beat the close).
+    CLV: spreads and totals in points, moneylines in percentage points of win probability."""
+    nan = pd.Series(np.nan, index=F.index)
+    tc = F.true_close
+    if market == "spread":
+        c = F.margin + F.oline
+        won = pd.Series(np.where(c.isna() | (c == 0), np.nan, (c > 0).astype(float)), index=F.index)
+        return won, pd.Series(implied(-110), index=F.index), (F.oline - F.line).where(tc)
+    if market == "teaser6":
+        return nan, nan, nan
+    if market == "ml":
+        won = pd.Series(np.where(F.margin.isna() | F.oml.isna(), np.nan, (F.margin > 0).astype(float)), index=F.index)
+        return won, F.oml.map(implied), ((F.cprob - F.oprob) * 100).where(tc)
+    ob = F.pts - F.otot
+    if bet == "over":
+        won = np.where(ob.isna() | (ob == 0), np.nan, (ob > 0).astype(float))
+        clv = F.tot - F.otot
+    else:
+        won = np.where(ob.isna() | (ob == 0), np.nan, (ob < 0).astype(float))
+        clv = F.otot - F.tot
+    return pd.Series(won, index=F.index), pd.Series(implied(-110), index=F.index), clv.where(tc)
+
+
+def clv_stats(x):
+    x = x.dropna()
+    n = len(x)
+    if n == 0:
+        return dict(n=0, mean=None, t=None)
+    sd = float(x.std(ddof=1)) if n > 1 else 0.0
+    return dict(n=int(n), mean=round(float(x.mean()), 3), t=round(float(x.mean() / (sd / math.sqrt(n))), 2) if sd > 0 else None)
 
 
 def score(won, p0):
@@ -344,6 +509,7 @@ class SportData:
             F["win_late"] = F.win_disc & (b >= self.half) if self.half else False
             F["win_vault"] = (F.source == "history") & b.isin(self.vault_seasons)
             F["win_live"] = (F.source == "live")
+            F["base_season"] = b
 
     def frame_for(self, market):
         return (self.G, self.gp_) if market == "total" else (self.L, self.tp)
@@ -365,12 +531,25 @@ def evaluate(sd, spec, since=None):
         return None
     F, _ = sd.frame_for(market)
     won, p0 = bet_columns(F, F, market, bet)
-    out = {k: score(won[m & F[col]], p0[m & F[col]]) for k, col in
-           (("discovery", "win_disc"), ("early", "win_early"), ("late", "win_late"), ("vault", "win_vault"))}
+    out = {k: score(won[m & F[col]], p0[m & F[col]]) for k, col in (("discovery", "win_disc"), ("vault", "win_vault"))}
+    # halves over the seasons where this angle has data (public splits, for example, start in 2021-22)
+    seasons = sorted(F.base_season[m & F.win_disc].unique())
+    if len(seasons) >= 2:
+        mid = seasons[len(seasons) // 2]
+        e, l = m & F.win_disc & (F.base_season < mid), m & F.win_disc & (F.base_season >= mid)
+    else:
+        e, l = m & F.win_early, m & F.win_late
+    out["early"], out["late"] = score(won[e], p0[e]), score(won[l], p0[l])
     fwd = m & F.win_live
     if since:
         fwd &= F.date > pd.Timestamp(since)
     out["forward"] = score(won[fwd], p0[fwd])
+    if not LOOKAHEAD.intersection(spec["when"]) and market != "teaser6":
+        ow, op0, clv = open_columns(F, market, bet)
+        hist_open = m & F.win_disc | (m & F.win_vault)
+        out["historyOpen"] = score(ow[hist_open], op0[hist_open])
+        out["forwardOpen"] = score(ow[fwd], op0[fwd])
+        out["clv"] = clv_stats(clv[fwd])
     return out
 
 
@@ -388,18 +567,41 @@ def vault_pass(st):
     return v["n"] < GATES["min_vault"] or (v["roi"] or -1) > 0
 
 
+def open_pass(st):
+    """Early-line edge: bets at the opener beat the close and do not lose at the opener."""
+    fo, c = st.get("forwardOpen"), st.get("clv")
+    return bool(fo and c and c["n"] >= GATES["open_n"] and (c["t"] or 0) >= GATES["open_clv_t"]
+                and fo["n"] >= GATES["open_n"] and fo["roi"] is not None and fo["roi"] >= 0)
+
+
 def stage_for(h, st, q):
     if st is None:
         return "needs-data"
+    h["betAt"] = "close"
+    f = st["forward"]
+    status = h.get("status", "")
+    if status != "promoted" and open_pass(st):
+        h["betAt"] = "open"
+        return "ready"
     if h.get("source") == "model-gap":
-        f = st["forward"]
+        pass
+    elif st["discovery"]["n"] == 0 and h["market"] != "teaser6":
+        # the angle's data does not exist in the discovery seasons: forward test only, with a higher bar
+        if not vault_pass(st):
+            return "rejected"
+        h["forwardOnly"] = True
+        if status == "promoted":
+            return "demote" if f["n"] >= GATES["retire_forward"] and (f["roi"] or 0) < 0 else "promoted"
+        if f["n"] >= GATES["forward_only_n"] and (f["roi"] or -1) > 0 and (f["z"] or 0) >= GATES["forward_only_z"]:
+            return "ready"
+        if f["n"] >= GATES["forward_only_n"] + 100 and (f["roi"] or 0) < 0:
+            return "retired"
+        return "forward-testing"
     else:
         if not history_pass(st, h["market"], q, h.get("source")):
             return "rejected"
         if not vault_pass(st):
             return "rejected"
-        f = st["forward"]
-    status = h.get("status", "")
     if status == "promoted":
         return "demote" if f["n"] >= GATES["retire_forward"] and (f["roi"] or 0) < 0 else "promoted"
     if f["n"] >= GATES["retire_forward"] and (f["roi"] or 0) < 0:
@@ -493,7 +695,7 @@ def model_gap(today):
         cm = (margin + line) if home_side else -(margin + line)
         rows.append(dict(date=g.get("date"), edge=abs(edge), home_side=home_side, fav=(line < 0) == home_side, cm=cm))
     df = pd.DataFrame(rows)
-    status = dict(graded=len(df), needed=200)
+    status = dict(graded=len(df), needed=200, closeMove=model_close_move(games))
     if len(df) < 200:
         return [], status
     out = []
@@ -508,6 +710,30 @@ def model_gap(today):
                     out.append(dict(edge_min=lo, side=lab, stats=s))
     status["promising"] = out
     return [], status  # proposals need the model edge as a live angle; listed for the brief until then
+
+
+def model_close_move(games):
+    """Timing test of the ratings models: from the line when the model ran to the true close, how often and how
+    far did the market move toward the model's side? Positive = the model beats the close (CLV)."""
+    closes = {}
+    for f in glob.glob(path("data", "game_lines", "2*.csv")):
+        with open(f, newline="") as fh:
+            for r in csv.DictReader(fh):
+                try:
+                    if float(r.get("minutes_before_start") or 9999) <= 60 and r.get("close_home_spread"):
+                        closes[str(r["espn_id"])] = float(r["close_home_spread"])
+                except ValueError:
+                    pass
+    mv = []
+    for g in {str(x["espnId"]): x for x in games}.values():
+        c = closes.get(str(g["espnId"]))
+        if c is None or abs(float(g["edge"])) < 1:
+            continue
+        posted = float(g["postedHomeSpread"])
+        mv.append((posted - c) if float(g["edge"]) > 0 else (c - posted))
+    s = clv_stats(pd.Series(mv, dtype=float))
+    s["towardShare"] = round(float(np.mean([m > 0 for m in mv if m != 0])), 3) if any(m != 0 for m in mv) else None
+    return s
 
 
 # ---------------------------------------------------------------- matches for today and upcoming games
@@ -525,7 +751,7 @@ def today_matches(data, backlog, today):
         F, _ = sd.frame_for(h["market"])
         up = m & F.win_live & (F.date >= pd.Timestamp(today)) & F.margin.isna()
         for _, r in F[up].iterrows():
-            out.append(dict(id=h["id"], stage=h["stage"], sport=h["sport"], market=h["market"], bet=h.get("bet", "team"),
+            out.append(dict(id=h["id"], stage=h["stage"], betAt=h.get("betAt", "close"), sport=h["sport"], market=h["market"], bet=h.get("bet", "team"),
                             date=str(r.date.date()), espnId=r.espn_id, start=r.start,
                             team=r.team if h["market"] != "total" else None, opponent=r.opp if h["market"] != "total" else None,
                             line=None if pd.isna(r.line) else float(r.line), total=None if pd.isna(r.tot) else float(r.tot)))
@@ -566,9 +792,8 @@ def run(do_scan=True):
     counts = {}
     for h in backlog:
         counts[h["stage"]] = counts.get(h["stage"], 0) + 1
-    brief = lambda h: {k: h.get(k) for k in ("id", "title", "sport", "market", "bet", "when", "source", "since", "stage", "q")} | {  # noqa: E731
-        "forward": (h.get("stats") or {}).get("forward"), "discovery": (h.get("stats") or {}).get("discovery"),
-        "vault": (h.get("stats") or {}).get("vault")}
+    brief = lambda h: {k: h.get(k) for k in ("id", "title", "sport", "market", "bet", "when", "source", "since", "stage", "q", "betAt")} | {  # noqa: E731
+        k: (h.get("stats") or {}).get(k) for k in ("forward", "discovery", "vault", "forwardOpen", "clv", "historyOpen")}
     write_json(BOARD, {
         "builtAt": now_utc().isoformat(timespec="minutes"), "gates": GATES, "counts": counts,
         "scan": scan_info, "modelGap": gap_info, "vaultSeasons": {s: d.vault_season for s, d in data.items() if d.ok},
@@ -577,6 +802,8 @@ def run(do_scan=True):
         "forward": sorted([brief(h) for h in backlog if h["stage"] in ("forward-testing", "promoted", "demote")],
                           key=lambda x: -((x["forward"] or {}).get("n") or 0)),
         "rejected": len([h for h in backlog if h["stage"] == "rejected"]),
+        "openLeaders": sorted([brief(h) for h in backlog if ((h.get("stats") or {}).get("clv") or {}).get("n")],
+                              key=lambda x: -((x["clv"] or {}).get("t") or -99))[:8],
     })
     write_json(TODAY, {"date": today.isoformat(), "matches": matches})
     print(f"hypolab: {len(backlog)} hypotheses {counts}; scan tried {scan_info['tried']}, passed {scan_info['passed']}, "
