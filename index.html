@@ -78,6 +78,10 @@ section { display: grid; gap: 18px; min-width: 0; }
 
 /* Header */
 header.top { display: grid; gap: 18px; }
+.sitenav { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; font: 500 .85rem var(--font-data); }
+.sitenav a { text-decoration: none; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); }
+.sitenav a.lead { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.sitenav a:hover { border-color: var(--accent); }
 .title-row { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; }
 .title-row .sub { color: var(--muted); max-width: 52ch; }
 .record-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
@@ -157,6 +161,7 @@ button.link { background: none; border: 0; color: var(--accent); font: inherit; 
 .step { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 4px 18px; padding-top: 26px; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
 .step .stepnum { font: 700 3rem/0.9 var(--font-display); color: var(--accent); font-variant-numeric: tabular-nums; }
 .step-body { display: grid; gap: 14px; min-width: 0; }
+.panel > * { min-width: 0; }   /* lets wide charts scroll inside their box on phones instead of widening the page */
 .callout { border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; font-size: .92rem; }
 .formula { font: .95rem/1.6 var(--font-data); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; overflow-x: auto; white-space: nowrap; }
 .calc { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
@@ -208,12 +213,20 @@ footer { color: var(--muted); font-size: .85rem; display: grid; gap: 6px; border
 
 <div class="wrap">
   <header class="top">
+    <nav class="sitenav" aria-label="Site">
+      <a class="lead" href="patterns.html">Pattern Lab →</a>
+      <a href="patterns.html#workshop">Workshop</a>
+      <a href="patterns.html#lab">Hypothesis lab</a>
+      <a href="history.html">Pick History</a>
+      <a href="reports/weekly/">Weekly reports</a>
+      <a href="warehouse-docs/">Warehouse docs</a>
+    </nav>
     <div class="title-row">
       <div style="display:grid;gap:8px">
         <span class="eyebrow" id="asof">Loading picks…</span>
         <h1>Betting Model</h1>
       </div>
-      <p class="sub">Five picks a day, graded every morning. Every pick feeds back into the model, so it learns which spots actually win.</p>
+      <p class="sub">The top 3 plus every bet with an edge (at least 5 a day), graded every morning. Every pick feeds back into the model, so it learns which spots actually win.</p>
     </div>
     <div class="record-strip" id="records" aria-label="Record">
       <div class="rec"><span class="eyebrow">All picks</span><span class="big">–</span><span class="detail">loading</span></div>
@@ -265,7 +278,7 @@ footer { color: var(--muted); font-size: .85rem; display: grid; gap: 6px; border
       <span class="eyebrow">The model</span>
       <h2>How a pick gets made</h2>
       <p class="muted">The whole machine on one page. Each box is a step; click one to jump to its explanation below. Orange dashed lines are the learning loop: results flow back and slowly change the rules.</p>
-      <p><a href="patterns.html"><b>Open the Pattern Lab →</b></a> <span class="muted">About 100,000 real games from six sports as dots. Pick any bet, filter it any way you like, and see whether a pattern holds season after season.</span></p>
+      <p><a href="patterns.html"><b>Open the Pattern Lab →</b></a> <span class="muted">About 100,000 real games, plus every game our own feed saves across 12 sports and 40+ leagues. Pick any bet, filter it any way you like, and see whether a pattern holds season after season. The Workshop finds slices worth a closer look, hunts for teams the market keeps underrating, and keeps a notebook of ideas for the hypothesis lab.</span></p>
     </div>
 
     <figure class="diagram">
@@ -311,13 +324,13 @@ footer { color: var(--muted); font-size: .85rem; display: grid; gap: 6px; border
           <a href="#step-3" class="node"><rect class="box" x="540" y="30" width="190" height="100" rx="10"/><circle cx="564" cy="54" r="12"/><text class="n" x="564" y="58.5" text-anchor="middle">3</text><text class="t" x="584" y="60">History</text><text class="d" x="556" y="88">How often this spot</text><text class="d" x="556" y="106">covered in 45,000 games</text></a>
           <a href="#step-4" class="node"><rect class="box" x="800" y="30" width="190" height="100" rx="10"/><circle cx="824" cy="54" r="12"/><text class="n" x="824" y="58.5" text-anchor="middle">4</text><text class="t" x="844" y="60">Blend</text><text class="d" x="816" y="88">History plus our own</text><text class="d" x="816" y="106">record, weighted</text></a>
           <a href="#step-5" class="node"><rect class="box" x="800" y="250" width="190" height="100" rx="10"/><circle cx="824" cy="274" r="12"/><text class="n" x="824" y="278.5" text-anchor="middle">5</text><text class="t" x="844" y="280">Estimate</text><text class="d" x="816" y="308">Win chance vs price:</text><text class="d" x="816" y="326">need 52.4% at -110</text></a>
-          <a href="#step-6" class="node"><rect class="box" x="540" y="250" width="190" height="100" rx="10"/><circle cx="564" cy="274" r="12"/><text class="n" x="564" y="278.5" text-anchor="middle">6</text><text class="t" x="584" y="280">Choose</text><text class="d" x="556" y="308">5 biggest edges,</text><text class="d" x="556" y="326">then top 3 and #1</text></a>
+          <a href="#step-6" class="node"><rect class="box" x="540" y="250" width="190" height="100" rx="10"/><circle cx="564" cy="274" r="12"/><text class="n" x="564" y="278.5" text-anchor="middle">6</text><text class="t" x="584" y="280">Choose</text><text class="d" x="556" y="308">Every edge (5+ a day),</text><text class="d" x="556" y="326">then top 3 and #1</text></a>
           <a href="#step-7" class="node"><rect class="box" x="280" y="250" width="190" height="100" rx="10"/><circle cx="304" cy="274" r="12"/><text class="n" x="304" y="278.5" text-anchor="middle">7</text><text class="t" x="324" y="280">Grade</text><text class="d" x="296" y="308">Win or loss, closing</text><text class="d" x="296" y="326">line, why it lost</text></a>
           <a href="#step-8" class="node"><rect class="box" x="20" y="250" width="190" height="100" rx="10"/><circle cx="44" cy="274" r="12"/><text class="n" x="44" y="278.5" text-anchor="middle">8</text><text class="t" x="64" y="280">Learn</text><text class="d" x="36" y="308">Lessons watched until</text><text class="d" x="36" y="326">the sample is big enough</text></a>
           <a href="#step-5" class="node practice"><rect class="box" x="800" y="440" width="190" height="80" rx="10"/><text class="t" x="816" y="470">Practice picks</text><text class="d" x="816" y="496">About 60 a day, never bet</text></a>
         </svg>
       </div>
-      <figcaption>Each morning the model runs steps 1 to 6 to make five picks; the next morning it grades them (7) and updates what it has learned (8). Practice picks go through the same grading so the model learns from far more games than it bets.</figcaption>
+      <figcaption>Each morning the model runs steps 1 to 6 to make its picks (every bet with an edge, at least 5); the next morning it grades them (7) and updates what it has learned (8). Practice picks go through the same grading so the model learns from far more games than it bets.</figcaption>
     </figure>
     <nav class="jump" aria-label="Jump to a step">
       <a href="#step-1">1 Data in</a><a href="#step-2">2 Sport models</a><a href="#step-3">3 History</a><a href="#step-4">4 Blend</a><a href="#step-5">5 Estimate</a><a href="#step-6">6 Choose</a><a href="#step-7">7 Grade</a><a href="#step-8">8 Learn</a>
@@ -411,8 +424,8 @@ footer { color: var(--muted); font-size: .85rem; display: grid; gap: 6px; border
     <article class="step" id="step-6">
       <div class="stepnum">6</div>
       <div class="step-body">
-        <h3>Choose: five picks, top 3, and the #1</h3>
-        <p>The model ranks every candidate by edge and keeps the five best, from any sport. Ties go to picks where similar past spots held up, where an outside model agrees, and that don't depend on a player whose status is unknown. The best three become the top 3, and the single best of those is the #1 pick. Every other game with a line gets a practice pick, which is never bet but graded the same way.</p>
+        <h3>Choose: every edge, top 3, and the #1</h3>
+        <p>The model ranks every candidate by edge at the best available price and keeps every bet with an edge (up to 15), from any sport or league. If fewer than five have one, it fills to five with the best of the rest, clearly marked "best available, no edge". Ties go to picks where similar past spots held up, where an outside model agrees, and that don't depend on a player whose status is unknown. The best three become the top 3, and the single best of those is the #1 pick. Every other game with a line gets a practice pick, which is never bet but graded the same way.</p>
         <div class="panel">
           <span class="eyebrow" id="rankLabel">Latest day, ranked by edge</span>
           <div class="scroll-x"><table id="rankTable"></table></div>

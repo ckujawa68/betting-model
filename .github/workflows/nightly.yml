@@ -102,6 +102,10 @@ jobs:
         continue-on-error: true
         run: python engine/hypolab.py
 
+      - name: Pattern Lab files from our own feed (all leagues, opening and closing lines)
+        continue-on-error: true
+        run: python engine/live_history.py
+
       - name: Grade model-only picks (champion and challenger)
         run: python engine/grade.py
 

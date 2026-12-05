@@ -553,3 +553,30 @@ def test_hypolab_quarter_lines():
     assert won.tolist() == [1.0, 0.0] and w.tolist() == [0.5, 0.5]
     s = HL.score(pd.Series([1.0, 0.0]), pd.Series([0.5, 0.5]), pd.Series([0.5, 1.0]))
     assert s["roi"] == round((0.5 * 1.0 - 1.0) / 2, 4)    # half win at even money (+0.5), full loss (-1)
+
+
+def test_live_history_builds_pattern_lab_files(tmp_path, monkeypatch):
+    import json as _json
+    import live_history as LH
+    root = tmp_path
+    (root / "data" / "results").mkdir(parents=True)
+    (root / "data" / "game_lines").mkdir(parents=True)
+    (root / "data" / "results" / "2026-12-04.csv").write_text(
+        "league,espn_id,start_utc,state,status,completed,neutral,home,away,home_score,away_score,espn_spread,espn_total,season_type\n"
+        "mls,1,2026-03-01T20:00+00:00,post,final,True,False,Austin FC,LA Galaxy,2,1,,,2\n"
+        "nba,2,2026-12-04T01:00+00:00,post,final,True,False,Chicago Bulls,Boston Celtics,100,110,,,2\n"
+        "nba,3,2026-12-06T01:00+00:00,post,final,True,False,Chicago Bulls,New York Knicks,90,80,,,2\n")
+    (root / "data" / "game_lines" / "2026-12-04.csv").write_text(
+        "game_key,league,espn_id,open_home_spread,open_total,open_home_ml,open_away_ml,close_home_spread,close_home_spread_price,close_away_spread_price,close_total,close_over_price,close_under_price,close_home_ml,close_away_ml,close_draw_ml,minutes_before_start\n"
+        "mls|1,mls,1,,2.5,120,210,,,,2.75,-105,-115,115,230,240,30\n"
+        "nba|2,nba,2,3.5,220,140,-160,4.5,-110,-110,221.5,-110,-110,150,-170,,20\n"
+        "nba|3,nba,3,-1,210,-115,-105,-2,-110,-110,209,-110,-110,-125,105,,15\n")
+    monkeypatch.setattr(LH, "path", lambda *a: str(root.joinpath(*a)))
+    idx = LH.build()
+    assert idx["nba"]["games"] == 2 and idx["soccer"]["games"] == 1
+    nba = _json.loads((root / "data" / "history" / "live" / "nba.json").read_text())
+    assert nba["cols"]["ospr"] == [3.5, -1] and nba["cols"]["spr"] == [4.5, -2]
+    bulls = nba["teams"].index("Chicago Bulls")
+    assert nba["cols"]["h"] == [bulls, bulls] and nba["cols"]["rh"] == [None, 2]   # 2 days since the Bulls' last game
+    soc = _json.loads((root / "data" / "history" / "live" / "soccer.json").read_text())
+    assert soc["leagues"] == ["MLS"] and soc["seasons"] == ["2026"]
