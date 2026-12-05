@@ -103,7 +103,13 @@ models:
         data_tests:
           - relationships:
               arguments: {to: ref('fct_games'), field: game_key}
-              config: {where: "game_key is not null and track <> 'model'"}
+              # Graded picks only: the morning run links today's picks to their ESPN game before that game's
+              # final is in data/results, so an ungraded pick can point at a game the warehouse has not seen yet.
+              config: {where: "game_key is not null and track <> 'model' and is_graded"}
+          - relationships:
+              name: ungraded_pick_game_saved
+              arguments: {to: ref('fct_games'), field: game_key}
+              config: {where: "game_key is not null and track <> 'model' and not is_graded", severity: warn}
           - relationships:
               name: model_pick_game_saved
               arguments: {to: ref('fct_games'), field: game_key}
