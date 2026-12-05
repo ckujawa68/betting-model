@@ -110,6 +110,15 @@ def main(check):
     bad = [f for f in files if not f["ok"]]
     add("Scouting inbox", not bad, f"{len(files)} reports in the last 7 days, {len(bad)} with problems", critical=False)
 
+    # Licensed soccer history from the private data repo (checked out by the nightly run with the DATA_REPO_TOKEN
+    # secret). The token expires every few months; when it does, the lab silently loses 2018-26 soccer history.
+    priv = path("private", "history", "soccer_odds.json")
+    if os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("GITHUB_WORKFLOW", "") == "Nightly engine":
+        add("Private soccer history", os.path.exists(priv),
+            "loaded from the private data repo" if os.path.exists(priv) else
+            "missing: the DATA_REPO_TOKEN secret is missing or expired (regenerate the 'betting data read' token "
+            "on GitHub and paste it into the secret)", critical=False)
+
     report = {"checkedAt": now.isoformat(timespec="minutes"), "ok": all(c["ok"] for c in checks if c["critical"]), "checks": checks}
     write_json(path("data", "site", "health.json"), report)
     lines = ["## Data health", "", "| Check | Status | Detail |", "|---|---|---|"]
