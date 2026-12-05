@@ -480,7 +480,7 @@ def test_hypolab_open_clv_steam_and_tier_names():
     F = pd.DataFrame({"margin": [-2.0, 5.0, 1.0], "oline": [4.5, -2.5, 3.0], "line": [3.5, -3.5, 2.0],
                       "true_close": [True, True, False], "oml": np.nan, "cprob": np.nan, "oprob": np.nan,
                       "pts": np.nan, "otot": np.nan, "tot": np.nan})
-    won, p0, clv = HL.open_columns(F, "spread", "team")
+    won, p0, clv, _ = HL.open_columns(F, "spread", "team")
     assert won.tolist() == [1.0, 1.0, 1.0] and clv.tolist()[:2] == [1.0, 1.0] and np.isnan(clv.iloc[2])
     s = HL.clv_stats(pd.Series([1.0, 0.5, 1.5, np.nan]))
     assert s["n"] == 3 and s["mean"] == 1.0 and s["t"] > 2
@@ -540,3 +540,16 @@ def test_league_probe_counts_lines(tmp_path, monkeypatch):
         return {"events": [ev]}
     out = LP.run(days=2, fetcher=fake)
     assert out["mls"]["games7d"] == 1 and out["mls"]["withOdds7d"] == 1 and out["bad"]["error"]
+
+
+def test_hypolab_quarter_lines():
+    import numpy as np
+    import pandas as pd
+    import hypolab as HL
+    # under 2.25: 2 goals = half win, 3 = loss, 1 = win; over 2.75: 3 goals = half win; under 2.0 with 2 goals = push
+    won, w = HL.asian(np.array([0.25, -0.75, 1.25, 0.0]), np.array([2.25, 2.25, 2.25, 2.0]))
+    assert won[:3].tolist() == [1.0, 0.0, 1.0] and w[:3].tolist() == [0.5, 1.0, 1.0] and np.isnan(won[3])
+    won, w = HL.asian(np.array([0.25, -0.25]), np.array([2.75, 2.75]))
+    assert won.tolist() == [1.0, 0.0] and w.tolist() == [0.5, 0.5]
+    s = HL.score(pd.Series([1.0, 0.0]), pd.Series([0.5, 0.5]), pd.Series([0.5, 1.0]))
+    assert s["roi"] == round((0.5 * 1.0 - 1.0) / 2, 4)    # half win at even money (+0.5), full loss (-1)

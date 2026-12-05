@@ -109,8 +109,12 @@ def phi(x):
 
 
 # ---------------------------------------------------------------- loading games
+PRIVATE_HISTORY = {"soccer": ("private", "history", "soccer_odds.json")}  # licensed data, private repo only
+
+
 def load_history(sport):
-    d = read_json(path("data", "history", f"{sport}.json"))
+    priv = path(*PRIVATE_HISTORY[sport]) if sport in PRIVATE_HISTORY else None
+    d = read_json(priv) if priv and os.path.exists(priv) else read_json(path("data", "history", f"{sport}.json"))
     if not d:
         return pd.DataFrame()
     g = pd.DataFrame(d["cols"])
@@ -123,7 +127,7 @@ def load_history(sport):
         g["season"] = g["season"] + "|" + g["lgname"]  # streaks and season-to-date numbers per league table
     g["source"], g["espn_id"], g["start"] = "history", None, None
     for c in EXTRA_COLS:
-        g[c] = np.nan
+        g[c] = pd.to_numeric(pd.Series(d["cols"][c]), errors="coerce") if c in d["cols"] else np.nan
     g = g[["date", "season", "home", "away", "hs", "as", "neu", "po", "spr", "sph", "spa", "tot", "op", "up",
            "mlh", "mla", "mld", "source", "espn_id", "start"] + EXTRA_COLS].copy()
     if sport == "nhl":
@@ -404,52 +408,61 @@ def total_predicates(G, sport, th):
 
 
 # ---------------------------------------------------------------- bets and scoring
+def asian(diff, line):
+    """Grade a bet that wins when diff > 0 (diff = goals over the line, or cover margin), with quarter lines
+    (x.25 / x.75) split into two half-stakes at line -/+ 0.25. Returns (won, weight): won 1/0 (NaN for a full
+    push) and weight 1 for a full result or 0.5 when half the stake pushed (half win / half loss)."""
+    diff, line = np.asarray(diff, dtype=float), np.asarray(line, dtype=float)
+    q = np.isclose(np.mod(np.abs(line), 0.5), 0.25)
+    off = np.where(q, 0.25, 0.0)
+    a, b = np.sign(diff + off), np.sign(diff - off)        # the two halves (equal when not a quarter line)
+    s = a + b                                               # 2 win, 1 half win, 0 push, -1 half loss, -2 loss
+    won = np.where(np.isnan(diff), np.nan, np.where(s > 0, 1.0, np.where(s < 0, 0.0, np.nan)))
+    w = np.where(np.abs(s) == 1, 0.5, 1.0)
+    return won, w
+
+
+
 def bet_columns(L, G, market, bet):
-    """won (1/0, NaN = push or no result) and p0 (break-even probability) for each row."""
+    """won (1/0, NaN = push or no result), p0 (break-even probability) and the stake weight (0.5 when half of a
+    quarter-line bet pushed) for each row."""
     if market == "spread":
-        won = np.where(L.cm.isna() | (L.cm == 0), np.nan, (L.cm > 0).astype(float))
+        won, w = asian(L.cm, L.line)
         p0 = L.price.map(implied).fillna(implied(-110))
-        return pd.Series(won, index=L.index), p0
+        return pd.Series(won, index=L.index), p0, pd.Series(w, index=L.index)
+    one = pd.Series(1.0, index=L.index)
     if market == "teaser6":
         c = L.cm + 6
         won = np.where(c.isna() | (c == 0), np.nan, (c > 0).astype(float))
-        return pd.Series(won, index=L.index), pd.Series(TEASER_P0, index=L.index)
+        return pd.Series(won, index=L.index), pd.Series(TEASER_P0, index=L.index), one
     if market == "ml":
         won = np.where(L.margin.isna() | L.ml.isna(), np.nan, (L.margin > 0).astype(float))
-        return pd.Series(won, index=L.index), L.ml.map(implied)
-    # totals (game rows from the home side)
+        return pd.Series(won, index=L.index), L.ml.map(implied), one
+    # totals (game rows from the home side); quarter lines grade as two half-stakes (weights in G.attrs)
     ob = G.over_by
-    if bet == "over":
-        won = np.where(ob.isna() | (ob == 0), np.nan, (ob > 0).astype(float))
-        p0 = G.op.map(implied).fillna(implied(-110))
-    else:
-        won = np.where(ob.isna() | (ob == 0), np.nan, (ob < 0).astype(float))
-        p0 = G.up.map(implied).fillna(implied(-110))
-    return pd.Series(won, index=G.index), p0
+    won, w = asian(ob if bet == "over" else -ob, G.tot)
+    p0 = (G.op if bet == "over" else G.up).map(implied).fillna(implied(-110))
+    return pd.Series(won, index=G.index), p0, pd.Series(w, index=G.index)
 
 
 def open_columns(F, market, bet):
     """won and p0 as if bet at the OPENING line, and the closing-line value of that bet (+ = beat the close).
     CLV: spreads and totals in points, moneylines in percentage points of win probability."""
     nan = pd.Series(np.nan, index=F.index)
+    one = pd.Series(1.0, index=F.index)
     tc = F.true_close
     if market == "spread":
-        c = F.margin + F.oline
-        won = pd.Series(np.where(c.isna() | (c == 0), np.nan, (c > 0).astype(float)), index=F.index)
-        return won, pd.Series(implied(-110), index=F.index), (F.oline - F.line).where(tc)
+        won, w = asian(F.margin + F.oline, F.oline)
+        return pd.Series(won, index=F.index), pd.Series(implied(-110), index=F.index), (F.oline - F.line).where(tc), pd.Series(w, index=F.index)
     if market == "teaser6":
-        return nan, nan, nan
+        return nan, nan, nan, one
     if market == "ml":
         won = pd.Series(np.where(F.margin.isna() | F.oml.isna(), np.nan, (F.margin > 0).astype(float)), index=F.index)
-        return won, F.oml.map(implied), ((F.cprob - F.oprob) * 100).where(tc)
+        return won, F.oml.map(implied), ((F.cprob - F.oprob) * 100).where(tc), one
     ob = F.pts - F.otot
-    if bet == "over":
-        won = np.where(ob.isna() | (ob == 0), np.nan, (ob > 0).astype(float))
-        clv = F.tot - F.otot
-    else:
-        won = np.where(ob.isna() | (ob == 0), np.nan, (ob < 0).astype(float))
-        clv = F.otot - F.tot
-    return pd.Series(won, index=F.index), pd.Series(implied(-110), index=F.index), clv.where(tc)
+    won, w = asian(ob if bet == "over" else -ob, F.otot)
+    clv = (F.tot - F.otot) if bet == "over" else (F.otot - F.tot)
+    return pd.Series(won, index=F.index), pd.Series(implied(-110), index=F.index), clv.where(tc), pd.Series(w, index=F.index)
 
 
 def clv_stats(x):
@@ -461,16 +474,19 @@ def clv_stats(x):
     return dict(n=int(n), mean=round(float(x.mean()), 3), t=round(float(x.mean() / (sd / math.sqrt(n))), 2) if sd > 0 else None)
 
 
-def score(won, p0):
+def score(won, p0, wt=None):
+    """n bets, wins, win rate, break-even, ROI per unit staked, z and one-sided p. wt: stake weight per bet (0.5 when
+    half of a quarter-line bet pushed: that half returns its stake, the other half wins or loses)."""
     ok = won.notna() & p0.notna()
     w, p = won[ok].to_numpy(), p0[ok].to_numpy()
+    k = np.ones(len(w)) if wt is None else wt[ok].to_numpy()
     n = len(w)
     if n == 0:
         return dict(n=0, wins=0, rate=None, breakeven=None, roi=None, z=None, p=None)
-    profit = np.where(w == 1, (1 - p) / p, -1.0)
-    var = float((p * (1 - p)).sum())
-    z = float((w.sum() - p.sum()) / math.sqrt(var)) if var > 0 else 0.0
-    return dict(n=int(n), wins=int(w.sum()), rate=round(float(w.mean()), 4), breakeven=round(float(p.mean()), 4),
+    profit = k * np.where(w == 1, (1 - p) / p, -1.0)
+    var = float((k * k * p * (1 - p)).sum())
+    z = float((k * (w - p)).sum() / math.sqrt(var)) if var > 0 else 0.0
+    return dict(n=int(n), wins=int(w.sum()), rate=round(float((k * w).sum() / k.sum()), 4), breakeven=round(float(p.mean()), 4),
                 roi=round(float(profit.mean()), 4), z=round(z, 3), p=float(0.5 * math.erfc(z / math.sqrt(2))))
 
 
@@ -543,8 +559,11 @@ def evaluate(sd, spec, since=None):
     if m is None:
         return None
     F, _ = sd.frame_for(market)
-    won, p0 = bet_columns(F, F, market, bet)
-    out = {k: score(won[m & F[col]], p0[m & F[col]]) for k, col in (("discovery", "win_disc"), ("vault", "win_vault"))}
+    won, p0, wt = bet_columns(F, F, market, bet)
+
+    def S(x):
+        return score(won[x], p0[x], wt[x])
+    out = {k: S(m & F[col]) for k, col in (("discovery", "win_disc"), ("vault", "win_vault"))}
     # halves over the seasons where this angle has data (public splits, for example, start in 2021-22)
     seasons = sorted(F.base_season[m & F.win_disc].unique())
     if len(seasons) >= 2:
@@ -552,16 +571,16 @@ def evaluate(sd, spec, since=None):
         e, l = m & F.win_disc & (F.base_season < mid), m & F.win_disc & (F.base_season >= mid)
     else:
         e, l = m & F.win_early, m & F.win_late
-    out["early"], out["late"] = score(won[e], p0[e]), score(won[l], p0[l])
+    out["early"], out["late"] = S(e), S(l)
     fwd = m & F.win_live
     if since:
         fwd &= F.date > pd.Timestamp(since)
-    out["forward"] = score(won[fwd], p0[fwd])
+    out["forward"] = S(fwd)
     if not LOOKAHEAD.intersection(spec["when"]) and market != "teaser6":
-        ow, op0, clv = open_columns(F, market, bet)
+        ow, op0, clv, owt = open_columns(F, market, bet)
         hist_open = m & F.win_disc | (m & F.win_vault)
-        out["historyOpen"] = score(ow[hist_open], op0[hist_open])
-        out["forwardOpen"] = score(ow[fwd], op0[fwd])
+        out["historyOpen"] = score(ow[hist_open], op0[hist_open], owt[hist_open])
+        out["forwardOpen"] = score(ow[fwd], op0[fwd], owt[fwd])
         out["clv"] = clv_stats(clv[fwd])
     return out
 
@@ -645,17 +664,17 @@ def scan(data, backlog, today):
             combos = [(n,) for n in names] + list(combinations(names, 2))
             F, _ = sd.frame_for(market)
             for bet in bets:
-                won, p0 = bet_columns(F, F, market, bet) if market == "total" else bet_columns(F, None, market, bet)
+                won, p0, wt = bet_columns(F, F, market, bet)
                 for c in combos:
                     m = preds[c[0]] if len(c) == 1 else (preds[c[0]] & preds[c[1]])
                     dm = m & F.win_disc
                     if int(dm.sum()) < (GATES["min_disc_teaser"] if market == "teaser6" else GATES["min_disc"]):
                         continue
-                    d = score(won[dm], p0[dm])
+                    d = score(won[dm], p0[dm], wt[dm])
+                    em, lm, vm = m & F.win_early, m & F.win_late, m & F.win_vault
                     tested.append(dict(sport=sport, market=market, bet=bet, when=list(c), disc=d,
-                                       early=score(won[m & F.win_early], p0[m & F.win_early]),
-                                       late=score(won[m & F.win_late], p0[m & F.win_late]),
-                                       vault=score(won[m & F.win_vault], p0[m & F.win_vault])))
+                                       early=score(won[em], p0[em], wt[em]), late=score(won[lm], p0[lm], wt[lm]),
+                                       vault=score(won[vm], p0[vm], wt[vm])))
     q = bh([t["disc"]["p"] for t in tested])
     for t, qq in zip(tested, q):
         t["q"] = qq
