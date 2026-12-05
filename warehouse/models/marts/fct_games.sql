@@ -13,7 +13,12 @@ with history as (
         cast(null as double) as open_total, close_total, close_home_ml, close_away_ml, close_draw_ml,
         'history' as close_source, cast(null as integer) as close_minutes_before_start, cast(null as timestamptz) as first_seen_utc,
         home_rest_days, away_rest_days
-    from {{ ref('stg_history_games') }}
+    from {{ ref('stg_history_games') }} h
+    -- a day the live feed covers comes from the live feed only (history files can run past the live start, e.g. NHL 2025-26)
+    where not exists (
+        select 1 from {{ ref('stg_results') }} r
+        where r.sport = h.sport and cast(timezone('America/Chicago', r.start_utc) as date) = h.game_date
+    )
     qualify row_number() over (partition by sport, game_date, home_team, away_team order by close_home_spread nulls last) = 1
 ), live as (
     select
