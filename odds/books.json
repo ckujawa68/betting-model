@@ -1,0 +1,22 @@
+{
+  "about": "Sportsbooks the paid snapshot asks The Odds API for. Credits are charged per group of up to 10 books, so 10 books cost the same as 2. 'bet' books are licensed in Indiana (the owner bets from Bloomington; Indiana Gaming Commission list of 2026-11-09) and are the only books a pick may tell him to use. 'reference' books are price references for the market scanner only (Pinnacle is the sharp book; its prices come from its public website with a delay) and are never where a pick says to bet. Caesars and Fanatics are legal in Indiana but only on paid Odds API plans; bet365 and SBK are legal in Indiana but not in The Odds API's US feed.",
+  "state": "Indiana",
+  "bet": {
+    "draftkings": "DraftKings",
+    "fanduel": "FanDuel",
+    "betmgm": "BetMGM",
+    "betrivers": "BetRivers",
+    "espnbet": "theScore Bet (The Odds API key espnbet)",
+    "hardrockbet": "Hard Rock Bet",
+    "ballybet": "Bally Bet"
+  },
+  "reference": {
+    "pinnacle": "Pinnacle",
+    "betonlineag": "BetOnline",
+    "lowvig": "LowVig"
+  },
+  "paid_plan_only_bet": {
+    "williamhill_us": "Caesars",
+    "fanatics": "Fanatics"
+  }
+}

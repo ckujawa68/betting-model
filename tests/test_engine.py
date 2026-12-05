@@ -580,3 +580,64 @@ def test_live_history_builds_pattern_lab_files(tmp_path, monkeypatch):
     assert nba["cols"]["h"] == [bulls, bulls] and nba["cols"]["rh"] == [None, 2]   # 2 days since the Bulls' last game
     soc = _json.loads((root / "data" / "history" / "live" / "soccer.json").read_text())
     assert soc["leagues"] == ["MLS"] and soc["seasons"] == ["2026"]
+
+
+# ---------- multi-book snapshots and the market scanner (odds/collect_odds.py, engine/market_edges.py) ----------
+def _load_collector():
+    import importlib.util
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    spec = importlib.util.spec_from_file_location("collect_odds", os.path.join(root, "odds", "collect_odds.py"))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def test_books_list_is_one_credit_and_compact_rows():
+    co = _load_collector()
+    assert len(co.BOOK_KEYS) <= 10 and len(set(co.BOOK_KEYS)) == len(co.BOOK_KEYS)
+    assert "pinnacle" in co.BOOK_KEYS and "draftkings" in co.BOOK_KEYS
+    ev = [{"id": "e1", "commence_time": "2026-12-06T01:00:00Z", "home_team": "Chicago Bulls", "away_team": "Boston Celtics",
+           "bookmakers": [{"key": "pinnacle", "last_update": "2026-12-05T12:10:00Z", "markets": [
+               {"key": "spreads", "outcomes": [{"name": "Chicago Bulls", "price": -105, "point": 4.5}, {"name": "Boston Celtics", "price": -115, "point": -4.5}]},
+               {"key": "totals", "outcomes": [{"name": "Over", "price": -110, "point": 221.5}, {"name": "Under", "price": -110, "point": 221.5}]}]}]}]
+    rows = co.compact_rows(ev, "basketball_nba", "2026-12-05T12:17+00:00")
+    assert rows[0][6:12] == ["pinnacle", "spreads", 4.5, -105, -115, None]
+    assert rows[1][7:11] == ["totals", 221.5, -110, -110]
+
+
+def test_market_edges_scan_and_grade(tmp_path, monkeypatch):
+    import json as _json
+    import market_edges as ME
+    root = tmp_path
+    for d in ("odds/multibook", "odds/espn", "data/results", "data/game_lines", "data/site"):
+        (root / d).mkdir(parents=True)
+    (root / "odds" / "books.json").write_text(_json.dumps({"bet": {"draftkings": "DK", "betmgm": "MGM"}, "reference": {"pinnacle": "P", "lowvig": "L"}}))
+    head = "snapshot_utc,sport,event_id,commence_utc,home,away,book,market,point,price_home,price_away,price_draw,book_last_update\n"
+    s, c = "2026-12-05T12:17+00:00", "2026-12-06T01:00:00Z"
+    (root / "odds" / "multibook" / "2026-12-05.csv").write_text(head +
+        f"{s},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,pinnacle,h2h,,150,-170,,2026-12-05T12:10:00Z\n"
+        f"{s},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,draftkings,h2h,,165,-200,,2026-12-05T12:12:00Z\n"
+        f"{s},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,pinnacle,spreads,4.5,-110,-110,,2026-12-05T12:10:00Z\n"
+        f"{s},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,betmgm,spreads,4.5,100,-120,,2026-12-05T12:12:00Z\n"
+        f"{s},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,draftkings,spreads,5.0,-110,-110,,2026-12-05T12:12:00Z\n"
+        f"{s},basketball_nba,e2,{c},Utah Jazz,Denver Nuggets,pinnacle,h2h,,200,-240,,2026-12-05T09:00:00Z\n"
+        f"{s},basketball_nba,e2,{c},Utah Jazz,Denver Nuggets,draftkings,h2h,,260,-330,,2026-12-05T12:12:00Z\n")
+    (root / "odds" / "espn" / "2026-12-05.csv").write_text("first_seen_utc,last_seen_utc,league,espn_id,start_utc,home,away\n"
+        f"{s},{s},nba,401,{c},Chicago Bulls,Boston Celtics\n")
+    monkeypatch.setattr(ME, "path", lambda *a: str(root.joinpath(*a)))
+    top = ME.scan(now=ME.parse_ts("2026-12-05T12:20+00:00"))
+    got = {(t["market"], t["side"], t["book"]): t for t in top}
+    assert ("h2h", "home", "draftkings") in got and got[("h2h", "home", "draftkings")]["ev"] > 0.025   # +165 vs Pinnacle +150 (fair 38.9%): +2.95%
+    assert ("spreads", "home", "betmgm") in got                                    # +100 at the same +4.5 line
+    assert not any(k[2] == "draftkings" and k[0] == "spreads" for k in got)          # different line (5.0): not compared
+    assert not any(t["event_id"] == "e2" for t in top)                              # Pinnacle 3 hours stale: skipped
+    assert got[("h2h", "home", "draftkings")]["espn_id"] == "401"
+    (root / "data" / "results" / "2026-12-05.csv").write_text(
+        "league,espn_id,start_utc,state,status,completed,neutral,home,away,home_score,away_score,espn_spread,espn_total,season_type\n"
+        f"nba,401,{c},post,final,True,False,Chicago Bulls,Boston Celtics,108,104,,,2\n")
+    (root / "data" / "game_lines" / "2026-12-05.csv").write_text(
+        "game_key,league,espn_id,close_home_spread,close_total,close_home_ml,close_away_ml,close_draw_ml\nnba|401,nba,401,3.5,,140,-160,\n")
+    rec = ME.grade(now=ME.parse_ts("2026-12-06T10:00+00:00"))
+    assert rec["all"]["bets"] == 2 and rec["all"]["won"] == 2                       # Bulls won outright: both bets win
+    sp = [g for g in rec["recent"] if g["market"] == "spreads"][0]
+    assert sp["clv"] == 1.0                                                         # took +4.5, closed +3.5

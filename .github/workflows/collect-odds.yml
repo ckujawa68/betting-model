@@ -31,6 +31,10 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           SKIP_IF_FRESH_HOURS: ${{ github.event.schedule == '58 12 * * *' && '3' || '' }}
         run: python odds/collect_odds.py
+      - name: Market scanner (Indiana prices vs Pinnacle's fair price)
+        continue-on-error: true
+        run: python engine/market_edges.py
+
       - name: Model-only picks (morning and manual runs)
         if: github.event.schedule != '37 23 * * *'
         continue-on-error: true

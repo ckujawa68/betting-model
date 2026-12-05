@@ -142,7 +142,10 @@ def load_history(sport):
 
 
 def attach_extra(g, f, cols, datecol):
-    """Join a Kaggle extras file to history games by date (within a day) and home/away codes."""
+    """Join a Kaggle extras file to history games by date (within a day) and home/away codes. The files live in the
+    private data repo (private/history/extras/, licenses not stated); the public path is the old location."""
+    priv = path("private", "history", "extras", os.path.basename(f))
+    f = priv if os.path.exists(priv) else f
     if not os.path.exists(f):
         return
     x = pd.read_csv(f)

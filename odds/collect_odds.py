@@ -5,28 +5,74 @@ Runs on a schedule in GitHub Actions (see .github/workflows/collect-odds.yml):
 Needs the repository secret ODDS_API_KEY. Uses only the Python standard library.
 
 Each run writes:
-  odds/snapshots/<YYYY-MM-DD>/<sport>_<HHMM>Z.json   raw API response
-  odds/lines/<YYYY-MM-DD>.csv                        one flat row per game/book/market/outcome
-Credit cost per call = number of markets x number of regions (1 region here).
+  odds/snapshots/<YYYY-MM-DD>/<sport>_<HHMM>Z.json   raw API response (DraftKings and FanDuel only)
+  odds/lines/<YYYY-MM-DD>.csv                        one flat row per game/book/market/outcome (DraftKings, FanDuel)
+  odds/multibook/<YYYY-MM-DD>.csv                    one row per game/book/market for all 10 books in odds/books.json
+Credit cost per call = number of markets x number of regions; up to 10 books count as 1 region, so the
+extra books are free. Sports with no game in the next 36 hours are skipped (the events check is free).
 """
 import csv, json, os, sys, urllib.request, urllib.parse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 # sport key -> markets. Edit to add or drop sports; each market costs 1 credit per run.
 SPORTS = {
     "basketball_ncaab": "spreads,totals",
     "basketball_nba": "spreads,h2h",
     "icehockey_nhl": "h2h,totals",
-    # Uncomment when credits allow (each adds 2 credits per run):
-    # "soccer_epl": "h2h,totals",
-    # "americanfootball_nfl": "spreads,totals",
-    # "americanfootball_ncaaf": "spreads,totals",
 }
-BOOKMAKERS = os.environ.get("ODDS_BOOKMAKERS", "draftkings,fanduel")
+# Morning-only extras, bought only when the sport has games in the next 36 hours (checked with the free
+# events endpoint) and the month's credits allow (free plan: 500 a month).
+OPTIONAL_MORNING = {
+    "americanfootball_nfl": "spreads,totals",
+    "soccer_epl": "h2h",
+}
+OPTIONAL_MIN_CREDITS = 150
+# Up to 10 books cost the same as 2 (one "region"): the Indiana books we can bet plus Pinnacle and two other
+# reference books (odds/books.json). odds/lines/ keeps only DraftKings and FanDuel, as before (the warehouse,
+# the closing lines and the picks read it); every book goes to odds/multibook/<UTC date>.csv for the market scanner.
+_BOOKS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "books.json")))
+BOOK_KEYS = list(_BOOKS["bet"]) + list(_BOOKS["reference"])
+assert len(BOOK_KEYS) <= 10, "more than 10 books doubles the credit cost"
+BOOKMAKERS = os.environ.get("ODDS_BOOKMAKERS", ",".join(BOOK_KEYS))
+LINES_BOOKS = ("draftkings", "fanduel")
+MULTI_COLS = ["snapshot_utc", "sport", "event_id", "commence_utc", "home", "away", "book", "market",
+              "point", "price_home", "price_away", "price_draw", "book_last_update"]
 # ONLY_SPORTS=basketball_nba,... limits a run to those sports (the hourly ESPN check uses it to buy one
 # fresh snapshot when ESPN's feed is stuck near tip-off).
 ONLY = [s for s in os.environ.get("ONLY_SPORTS", "").split(",") if s]
 BASE = "https://api.the-odds-api.com/v4/sports/{sport}/odds"
+
+
+def has_games_soon(sport, key, now, hours=36):
+    """The events endpoint is free: skip buying odds for a sport with no game in the next `hours`."""
+    q = urllib.parse.urlencode({"apiKey": key, "commenceTimeFrom": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                "commenceTimeTo": (now + timedelta(hours=hours)).strftime("%Y-%m-%dT%H:%M:%SZ")})
+    req = urllib.request.Request(f"https://api.the-odds-api.com/v4/sports/{sport}/events?{q}",
+                                 headers={"User-Agent": "betting-model-odds-collector"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return len(json.load(r)) > 0
+    except Exception:
+        return True   # when unsure, buy the snapshot as before
+
+
+def compact_rows(events, sport, snap_iso):
+    """One row per event x book x market: point (home spread or the total), home/over price, away/under price,
+    draw price. Half the rows of the long format, for every book."""
+    out = []
+    for ev in events:
+        home, away = ev.get("home_team"), ev.get("away_team")
+        for bk in ev.get("bookmakers", []):
+            for mk in bk.get("markets", []):
+                oc = {o.get("name"): o for o in mk.get("outcomes", [])}
+                m = mk.get("key")
+                if m == "totals":
+                    a, b, pt = oc.get("Over", {}), oc.get("Under", {}), (oc.get("Over") or {}).get("point")
+                else:
+                    a, b, pt = oc.get(home, {}), oc.get(away, {}), (oc.get(home) or {}).get("point")
+                out.append([snap_iso, sport, ev.get("id"), ev.get("commence_time"), home, away, bk.get("key"), m,
+                            pt, a.get("price"), b.get("price"), (oc.get("Draw") or {}).get("price"), bk.get("last_update")])
+    return out
 
 
 def fetch(sport, markets, key):
@@ -64,23 +110,46 @@ def main():
                 return
     new_file = not os.path.exists(csv_path)
     remaining = None
+    try:
+        known = int((json.load(open(os.path.join("odds", "credits.json"))) or {}).get("remaining"))
+    except Exception:
+        known = None
+    todo = dict(SPORTS)
+    if not ONLY and now.hour < 18:            # the morning snapshot (12:17 UTC) can add the optional sports
+        for sp, mk in OPTIONAL_MORNING.items():
+            if known is None or known >= OPTIONAL_MIN_CREDITS:
+                todo[sp] = mk
+    os.makedirs(os.path.join("odds", "multibook"), exist_ok=True)
+    multi_path = os.path.join("odds", "multibook", f"{day}.csv")
+    multi_new = not os.path.exists(multi_path)
+    mf = open(multi_path, "a", newline="")
+    mw = csv.writer(mf)
+    if multi_new:
+        mw.writerow(MULTI_COLS)
     with open(csv_path, "a", newline="") as f:
         w = csv.writer(f)
         if new_file:
             w.writerow(["snapshot_utc", "sport", "event_id", "commence_utc", "home", "away",
                         "book", "market", "outcome", "point", "price", "book_last_update"])
-        for sport, markets in SPORTS.items():
+        for sport, markets in todo.items():
             if ONLY and sport not in ONLY:
+                continue
+            if not ONLY and not has_games_soon(sport, key, now):
+                print(f"{sport}: no games in the next 36 hours; skipped (no credits used)")
                 continue
             try:
                 events, remaining = fetch(sport, markets, key)
             except Exception as e:  # keep going if one sport fails
                 print(f"{sport}: failed ({e})")
                 continue
+            snap_iso = now.isoformat(timespec="minutes")
+            mrows = compact_rows(events, sport, snap_iso)
+            mw.writerows(mrows)
+            lines_only = [dict(ev, bookmakers=[b for b in ev.get("bookmakers", []) if b.get("key") in LINES_BOOKS]) for ev in events]
             with open(os.path.join(snap_dir, f"{sport}_{hhmm}Z.json"), "w") as out:
-                json.dump(events, out)
+                json.dump(lines_only, out)      # raw JSON stays DraftKings + FanDuel only (repo size)
             rows = 0
-            for ev in events:
+            for ev in lines_only:
                 for bk in ev.get("bookmakers", []):
                     for mk in bk.get("markets", []):
                         for oc in mk.get("outcomes", []):
@@ -89,7 +158,8 @@ def main():
                                         bk.get("key"), mk.get("key"), oc.get("name"), oc.get("point"),
                                         oc.get("price"), bk.get("last_update")])
                             rows += 1
-            print(f"{sport}: {len(events)} events, {rows} rows")
+            print(f"{sport}: {len(events)} events, {rows} DraftKings/FanDuel rows, {len(mrows)} rows across {len({r[6] for r in mrows})} books")
+    mf.close()
     print(f"credits remaining: {remaining}")
     if remaining is not None:   # read by the hourly ESPN check before it spends credits on a fallback
         with open(os.path.join("odds", "credits.json"), "w") as out:

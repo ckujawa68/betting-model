@@ -10,7 +10,7 @@ What it changes:
   data/history/nhl.json  adds 2023-24, 2024-25 and 2025-26 (moneylines from archive3, totals for 2025-26 from archive4)
   data/history/nba.json  fills moneylines for 2022-23 onward (MGM first, else archive3 average) and spread/total
                          prices where MGM's line equals the history line
-  data/history/extras/   nhl_open_close_2025_26.csv, nba_mgm_splits.csv, nfl_spreadspoke_weather.csv (kept apart:
+  private/history/extras/ (private data repo)   nhl_open_close_2025_26.csv, nba_mgm_splits.csv, nfl_spreadspoke_weather.csv (kept apart:
                          the history format has no columns for opening lines, bet splits or weather)
 College basketball in archive3 is moneyline-only and patchy after 2021-22, so it is not merged.
 """
@@ -21,7 +21,7 @@ import pandas as pd
 A3, A4, A5, A6 = sys.argv[1:5]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HIST = os.path.join(ROOT, "data", "history")
-EXTRA = os.path.join(HIST, "extras")
+EXTRA = os.path.join("private", "history", "extras")   # licenses not stated: private data repo only
 os.makedirs(EXTRA, exist_ok=True)
 
 NHL = {"Anaheim Ducks": "ANA", "Arizona Coyotes": "ARI", "Boston Bruins": "BOS", "Buffalo Sabres": "BUF",
