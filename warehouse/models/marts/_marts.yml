@@ -15,7 +15,7 @@ models:
       - name: sport
         data_tests:
           - not_null
-          - accepted_values: {arguments: {values: [cbb, nba, nhl, nfl, cfb, soccer]}}
+          - accepted_values: {arguments: {values: [cbase, cbb, cfb, chky, mlb, nba, nfl, nhl, soccer, ufl, wcbb, wnba]}}
       - name: game_date
         data_tests: [not_null]
       - name: home_team
@@ -58,7 +58,7 @@ models:
       - name: sport
         data_tests:
           - not_null
-          - accepted_values: {arguments: {values: [cbb, nba, nhl, nfl, cfb, soccer]}}
+          - accepted_values: {arguments: {values: [cbase, cbb, cfb, chky, mlb, nba, nfl, nhl, soccer, ufl, wcbb, wnba]}}
       - name: bet_type
         data_tests:
           - not_null

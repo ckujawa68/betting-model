@@ -17,8 +17,10 @@ with typed as (
         regexp_extract(filename, '[^/]+$')          as source_file
     from {{ source('raw', 'results') }}
 )
+-- league -> sport from the seed (engine/results.py SPORT_OF; a test keeps them in step)
 select
-    *,
-    case when league in ('epl', 'laliga', 'seriea', 'bundesliga', 'ligue1', 'ucl', 'uel') then 'soccer' else league end as sport
+    typed.*,
+    coalesce(ls.sport, typed.league) as sport
 from typed
-qualify row_number() over (partition by league, espn_id order by completed desc, source_file desc) = 1
+left join {{ ref('league_sports') }} ls on ls.league = typed.league
+qualify row_number() over (partition by typed.league, typed.espn_id order by typed.completed desc, typed.source_file desc) = 1

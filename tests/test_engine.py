@@ -494,3 +494,49 @@ def test_hypolab_open_clv_steam_and_tier_names():
           **{k: HL.score(pd.Series([0.0] * 400), pd.Series([0.5238] * 400)) for k in ("discovery", "early", "late", "vault")}}
     h = {"market": "spread", "source": "story"}
     assert HL.stage_for(h, st, None) == "ready" and h["betAt"] == "open"   # loses at the close, but beats it early
+
+
+# ---------- extra leagues (engine/results.py, league_probe.py, league_models.py) ----------
+def test_extra_leagues_seed_matches_and_sports_known():
+    import csv as _csv
+    import results
+    import picks_sync
+    import hypolab as HL
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    with open(os.path.join(root, "warehouse", "seeds", "league_sports.csv"), newline="") as fh:
+        seed = {r["league"]: r["sport"] for r in _csv.DictReader(fh)}
+    assert seed == results.SPORT_OF                      # warehouse mapping stays in step with the collector
+    assert set(results.SPORT_OF.values()) <= set(HL.SPORTS) and set(HL.SPORTS) <= picks_sync.SPORTS
+    assert not set(results.LEAGUES) & set(results.EXTRA_LEAGUES)
+
+
+def test_league_models_pricing():
+    import league_models as LM
+    m = {"r": {"A": 2.0, "B": -2.0}, "hca": 1.0, "n": 30}
+    bk = LM.KIND["basketball"]
+    g = LM.price_game(bk, m, {"espn_id": "1", "start_utc": "2026-12-06T01:00+00:00", "home": "A", "away": "B", "home_spread": "-3"})
+    assert g["fairHomeSpread"] == -5.0 and g["edge"] == 2.0          # posted -3 vs fair -5: model likes the home side by 2
+    sc = LM.price_game(LM.KIND["soccer"], m, {"espn_id": "2", "start_utc": "x", "home": "A", "away": "B",
+                                              "home_ml": "-150", "away_ml": "400", "draw_ml": "280"})
+    assert sc["market"] == "ml3" and 0 < sc["noVigHomeProb"] < 1 and sc["homeProb"] > 0.5
+    assert LM.price_game(LM.KIND["hockey"], m, {"espn_id": "3", "start_utc": "x", "home": "A", "away": "C", "home_ml": "-120", "away_ml": "100"}) is None
+    assert LM.season_of(dt.date(2026, 12, 5), "wcbb") == "2026-27" and LM.season_of(dt.date(2026, 5, 1), "mlb") == "2026"
+
+
+def test_league_probe_counts_lines(tmp_path, monkeypatch):
+    import league_probe as LP
+    import results
+    monkeypatch.setattr(LP, "ALL_LEAGUES", {"mls": results.EXTRA_LEAGUES["mls"], "bad": ("soccer", "nope", "")})
+    monkeypatch.setattr(LP, "SPORT_OF", {"mls": "soccer", "bad": "soccer"})
+    monkeypatch.setattr(LP, "path", lambda *a: str(tmp_path.joinpath(*a)))
+    monkeypatch.setattr(LP.time, "sleep", lambda s: None)
+    ev = {"id": "9", "date": "2026-12-06T20:00Z", "competitions": [{"competitors": [
+        {"homeAway": "home", "team": {"displayName": "H"}}, {"homeAway": "away", "team": {"displayName": "A"}}],
+        "odds": [{"provider": {"name": "DraftKings"}, "spread": -0.5, "overUnder": 2.5}]}]}
+
+    def fake(url):
+        if "nope" in url:
+            raise ValueError("HTTP 400")
+        return {"events": [ev]}
+    out = LP.run(days=2, fetcher=fake)
+    assert out["mls"]["games7d"] == 1 and out["mls"]["withOdds7d"] == 1 and out["bad"]["error"]

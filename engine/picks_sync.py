@@ -30,7 +30,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import path, read_json, write_json, parse_ts, match_game, load_snapshot_rows  # noqa: E402
 from common import CT  # noqa: E402
 
-SPORTS = {"cbb", "nba", "nhl", "soccer", "cfb", "nfl"}
+SPORTS = {"cbb", "nba", "nhl", "soccer", "cfb", "nfl", "wcbb", "wnba", "chky", "mlb", "cbase", "ufl"}  # extra leagues: practice picks only
 BET_TYPES = {"spread", "total", "moneyline", "puckline", "handicap"}
 RESULTS = {"pending", "win", "loss", "push", "nobet", "void"}
 LOSS_REASONS = {"", "factor-failed", "opponent-hot-shooting", "our-cold-shooting", "late-news", "line-moved-against",

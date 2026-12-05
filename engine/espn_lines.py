@@ -28,7 +28,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import path, read_json, write_json, now_utc, parse_ts, CT, match_game  # noqa: E402
-from results import LEAGUES, URL, fetch, _d  # noqa: E402
+from results import LEAGUES, EXTRA_LEAGUES, URL, fetch, _d  # noqa: E402
 
 COLS = ["first_seen_utc", "last_seen_utc", "league", "espn_id", "start_utc", "home", "away", "provider",
         "home_spread", "home_spread_price", "away_spread_price", "total", "over_price", "under_price",
@@ -217,7 +217,7 @@ def feed_health(rows, seen, now, paid):
                 agree += abs(espn_home - paid_home) < 0.01
                 disagree += abs(espn_home - paid_home) >= 0.01
         quiet_h = (now - latest_change).total_seconds() / 3600 if latest_change else None
-        stuck = bool(active and len(soon) >= STUCK_MIN_GAMES and (
+        stuck = bool(lg in LEAGUES and active and len(soon) >= STUCK_MIN_GAMES and (  # extra leagues: lines sit still for hours
             (recent == 0 and disagree >= max(2, agree)) or (quiet_h is not None and quiet_h >= STUCK_SILENT_H)))
         out[lg] = {"gamesNext24h": len(soon), "changedLast4h": recent, "hoursSinceAnyChange": round(quiet_h, 1) if quiet_h else None,
                    "paidAgree": agree, "paidDisagree": disagree, "stuck": stuck}
@@ -238,11 +238,25 @@ def fallback_sports(health, seen, now, credits, used_today, budget_reserve=120, 
 
 
 # ---------- main ----------
+def extra_plan(now):
+    """Extra leagues this run checks, and how far ahead. Every run: today and tomorrow (so closes stay true,
+    within 60 minutes of the start); every 2 hours: the full week. Leagues the nightly probe found with no
+    posted lines in the next week are skipped (all are checked when the probe file is missing)."""
+    cov = (read_json(path("data", "site", "league_coverage.json"), {}) or {}).get("leagues") or {}
+    active = {lg: v for lg, v in EXTRA_LEAGUES.items() if not cov or (cov.get(lg) or {}).get("withOdds7d", 1) > 0}
+    full = now.astimezone(CT).hour % 2 == 0 and now.minute < 30
+    return active, (DAYS_AHEAD if full else 1)
+
+
 def fetch_all(now, fixture=None):
     seen, errors = [], []
     t = now.astimezone(CT).date()
+    extra, extra_ahead = extra_plan(now)
     for d in [t + dt.timedelta(days=i) for i in range(-DAYS_BACK, DAYS_AHEAD + 1)]:
-        for lg, (a, b, x) in LEAGUES.items():
+        todo = dict(LEAGUES)
+        if 0 <= (d - t).days <= extra_ahead:
+            todo.update(extra)
+        for lg, (a, b, x) in todo.items():
             try:
                 if fixture:
                     f = os.path.join(fixture, f"{lg}_{d:%Y%m%d}.json")

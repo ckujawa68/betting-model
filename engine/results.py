@@ -1,4 +1,5 @@
-"""Save final scores from ESPN's public scoreboard for every league the model bets.
+"""Save final scores from ESPN's public scoreboard for every league the model bets, plus the extra
+learning-only leagues (EXTRA_LEAGUES).
 
 Writes data/results/<YYYY-MM-DD>.csv (one file per scoreboard date) and rewrites it on each run, so
 late finishes and postponements get corrected. Usage:
@@ -32,6 +33,30 @@ LEAGUES = {
     "ucl": ("soccer", "uefa.champions", ""),
     "uel": ("soccer", "uefa.europa", ""),
 }
+# Extra leagues (added 2026-12-05): collected for learning only (lines, scores, the generic ratings models in
+# engine/league_models.py and the hypothesis lab). Real picks stay on the leagues above. Leagues whose ESPN
+# feed shows no posted lines are skipped by the half-hourly line check (data/site/league_coverage.json).
+EXTRA_LEAGUES = {
+    "wcbb": ("basketball", "womens-college-basketball", "&groups=50&limit=500"),
+    "wnba": ("basketball", "wnba", ""),
+    "chky": ("hockey", "mens-college-hockey", ""),
+    "mlb": ("baseball", "mlb", ""),
+    "cbase": ("baseball", "college-baseball", ""),
+    "ufl": ("football", "ufl", ""),
+    "eng2": ("soccer", "eng.2", ""), "eng3": ("soccer", "eng.3", ""), "eng4": ("soccer", "eng.4", ""),
+    "engfa": ("soccer", "eng.fa", ""), "englc": ("soccer", "eng.league_cup", ""), "sco1": ("soccer", "sco.1", ""),
+    "ger2": ("soccer", "ger.2", ""), "esp2": ("soccer", "esp.2", ""), "ita2": ("soccer", "ita.2", ""), "fra2": ("soccer", "fra.2", ""),
+    "ned1": ("soccer", "ned.1", ""), "por1": ("soccer", "por.1", ""), "bel1": ("soccer", "bel.1", ""), "tur1": ("soccer", "tur.1", ""),
+    "gre1": ("soccer", "gre.1", ""), "aut1": ("soccer", "aut.1", ""), "sui1": ("soccer", "sui.1", ""), "den1": ("soccer", "den.1", ""),
+    "nor1": ("soccer", "nor.1", ""), "swe1": ("soccer", "swe.1", ""), "uecl": ("soccer", "uefa.europa.conf", ""),
+    "mls": ("soccer", "usa.1", ""), "nwsl": ("soccer", "usa.nwsl", ""), "mex1": ("soccer", "mex.1", ""),
+    "bra1": ("soccer", "bra.1", ""), "arg1": ("soccer", "arg.1", ""), "libertadores": ("soccer", "conmebol.libertadores", ""),
+    "concacafcl": ("soccer", "concacaf.champions", ""), "jpn1": ("soccer", "jpn.1", ""), "aus1": ("soccer", "aus.1", ""),
+    "ksa1": ("soccer", "ksa.1", ""),
+}
+ALL_LEAGUES = {**LEAGUES, **EXTRA_LEAGUES}
+# league -> sport code (warehouse seed warehouse/seeds/league_sports.csv must match; a test checks it)
+SPORT_OF = {lg: ("soccer" if a == "soccer" else lg) for lg, (a, b, x) in ALL_LEAGUES.items()}
 URL = "https://site.api.espn.com/apis/site/v2/sports/{a}/{b}/scoreboard?dates={d}{x}"
 COLS = ["league", "espn_id", "start_utc", "state", "status", "completed", "neutral",
         "home", "away", "home_score", "away_score", "espn_spread", "espn_total", "season_type"]
@@ -95,7 +120,7 @@ def run(dates):
         if ONLY and os.path.exists(p):      # keep the leagues this run does not fetch
             with open(p, newline="") as fh:
                 rows = [r for r in csv.DictReader(fh) if r["league"] not in ONLY]
-        for lg, (a, b, x) in LEAGUES.items():
+        for lg, (a, b, x) in ALL_LEAGUES.items():
             if ONLY and lg not in ONLY:
                 continue
             try:
@@ -113,7 +138,7 @@ def run(dates):
             w.writerows(sorted(rows, key=lambda r: (r["league"], r["start_utc"] or "", r["espn_id"] or "")))
         done = sum(1 for r in rows if r["completed"] in (True, "True"))
         report["dates"].append({"date": str(d), "games": len(rows), "final": done, "leaguesOk": ok})
-        print(f"{d}: {len(rows)} games ({done} final) from {ok}/{len(ONLY or LEAGUES)} leagues")
+        print(f"{d}: {len(rows)} games ({done} final) from {ok}/{len(ONLY or ALL_LEAGUES)} leagues")
         time.sleep(0.3)
     if not ONLY:   # a backfill must not overwrite the nightly run's report
         write_json(path("data", "results", "last_run.json"), report)

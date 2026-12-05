@@ -14,7 +14,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import path, write_json, now_utc, today_ct  # noqa: E402
 
-SPORTS = {"cbb", "nba", "nhl", "nfl", "cfb", "soccer", "college basketball", "college football"}
+SPORTS = {"cbb", "nba", "nhl", "nfl", "cfb", "soccer", "college basketball", "college football",
+          "wcbb", "wnba", "chky", "mlb", "cbase", "ufl"}
 TYPES = {"injury", "lineup", "rest", "travel", "goalie", "weather", "coach", "line_move", "other"}
 CONF = {"high", "medium", "low"}
 URL = re.compile(r"^https?://[^\s]+$")

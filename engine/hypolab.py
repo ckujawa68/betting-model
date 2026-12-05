@@ -53,9 +53,12 @@ BACKLOG = path("data", "hypotheses", "backlog.json")
 BOARD = path("data", "site", "hypotheses.json")
 TODAY = path("data", "site", "hypotheses_today.json")
 
-SPORTS = ["nba", "nfl", "cbb", "cfb", "nhl", "soccer"]
-LIVE_SPORT = {"nba": "nba", "nfl": "nfl", "cbb": "cbb", "cfb": "cfb", "nhl": "nhl",
-              "epl": "soccer", "laliga": "soccer", "seriea": "soccer", "bundesliga": "soccer", "ligue1": "soccer"}
+from results import SPORT_OF  # noqa: E402
+
+# the extra leagues (added 2026-12-05) have no history yet: every angle there is forward-only
+SPORTS = ["nba", "nfl", "cbb", "cfb", "nhl", "soccer", "wcbb", "wnba", "chky", "mlb", "cbase", "ufl"]
+LIVE_SPORT = {lg: sp for lg, sp in SPORT_OF.items() if sp in SPORTS}
+CAL_SOCCER = {"mls", "nwsl", "nor1", "swe1", "bra1", "arg1", "jpn1", "libertadores"}  # spring-to-autumn seasons
 P = {  # per sport: blowout margin, margin sd, min games for season-to-date angles, early/late season cut
     "nba": dict(blow=15, sd=12.5, k=10, early=10, late=60),
     "cbb": dict(blow=15, sd=11.0, k=8, early=5, late=25),
@@ -63,9 +66,17 @@ P = {  # per sport: blowout margin, margin sd, min games for season-to-date angl
     "cfb": dict(blow=17, sd=16.0, k=4, early=3, late=9),
     "nhl": dict(blow=3, sd=2.4, k=10, early=10, late=65),
     "soccer": dict(blow=2, sd=1.7, k=6, early=5, late=28),
+    "wcbb": dict(blow=15, sd=11.5, k=8, early=5, late=25),
+    "wnba": dict(blow=15, sd=11.5, k=6, early=5, late=30),
+    "chky": dict(blow=3, sd=2.4, k=6, early=5, late=25),
+    "mlb": dict(blow=5, sd=4.4, k=15, early=15, late=130),
+    "cbase": dict(blow=6, sd=5.0, k=10, early=10, late=40),
+    "ufl": dict(blow=14, sd=13.5, k=3, early=2, late=8),
 }
 MARKETS = {"nba": ["spread", "total"], "nfl": ["spread", "teaser6", "total"], "cbb": ["spread", "total"],
-           "cfb": ["spread", "total"], "nhl": ["ml", "total"], "soccer": ["ml", "total"]}
+           "cfb": ["spread", "total"], "nhl": ["ml", "total"], "soccer": ["ml", "total"],
+           "wcbb": ["spread", "total"], "wnba": ["spread", "total"], "chky": ["ml", "total"], "mlb": ["ml", "total"],
+           "cbase": ["ml", "total"], "ufl": ["spread", "total"]}
 TEASER_P0 = math.sqrt(120 / 220)  # break-even per leg of a 2-team 6-point teaser at -120 (0.739)
 GATES = dict(min_disc=300, min_disc_teaser=200, q=0.10, story_p=0.10, min_vault=40, min_forward=100, retire_forward=150)
 # scan finds use the false-discovery q (thousands of tries); a story or seed is one pre-registered test, so it
@@ -143,8 +154,10 @@ def attach_extra(g, f, cols, datecol):
 
 
 def live_season(sport, t):
-    if sport in ("nfl", "cfb"):
+    if sport in ("nfl", "cfb", "ufl"):
         return str((t - pd.DateOffset(months=3)).year)
+    if sport in ("wnba", "mlb", "cbase"):
+        return str(t.year)
     y = (t - pd.DateOffset(months=6)).year
     return f"{y}-{str(y + 1)[-2:]}"
 
@@ -183,7 +196,7 @@ def load_live():
                 return np.nan
         rows.append(dict(
             sport=sport, date=t.normalize(), start=start, espn_id=eid, source="live",
-            season=live_season(sport, t) + (f"|{lg}" if sport == "soccer" else ""),
+            season=(str(t.year) if lg in CAL_SOCCER else live_season(sport, t)) + (f"|{lg}" if sport == "soccer" else ""),
             home=(r or ln).get("home"), away=(r or ln).get("away"),
             hs=num(r.get("home_score")) if done else np.nan, **{"as": num(r.get("away_score")) if done else np.nan},
             neu=1 if r and str(r.get("neutral")) == "True" else 0, po=1 if r and str(r.get("season_type")) == "3" else 0,
@@ -668,48 +681,70 @@ def scan(data, backlog, today):
 
 
 def model_gap(today):
-    """Where the ratings models beat the market: graded model_board games by edge band, side and venue."""
-    games = []
+    """Where our ratings models beat the market, per model track: graded model-board games by edge band, side and
+    venue. Spread tracks (college basketball, NBA, the extra basketball and football leagues) grade the cover at the
+    posted spread; win-probability tracks (NHL and the extra hockey, baseball and soccer leagues) grade the side's
+    win at its posted price. Each track also reports how far the true close moved toward the model (closeMove)."""
+    tracks = {}
     for f in sorted(glob.glob(path("data", "model_board", "*.json"))) + sorted(glob.glob(path("data", "model_board", "*", "*.json"))):
         b = read_json(f, {}) or {}
-        for g in b.get("games", []) if isinstance(b, dict) else []:
-            if g.get("edge") is not None and g.get("postedHomeSpread") is not None and g.get("espnId"):
-                games.append(g)
+        if not isinstance(b, dict):
+            continue
+        for g in b.get("games", []):
+            if g.get("edge") is None or not g.get("espnId"):
+                continue
+            mkt = g.get("market") or ("spread" if g.get("postedHomeSpread") is not None else None)
+            if mkt is None:
+                continue
+            track = f"{g['league']}-ratings-v0" if g.get("league") else b.get("model", "model")
+            tracks.setdefault(track, {})[str(g["espnId"])] = dict(g, market=mkt)
     res = {}
     for f in glob.glob(path("data", "results", "2*.csv")):
         with open(f, newline="") as fh:
             for r in csv.DictReader(fh):
                 if str(r.get("completed")) == "True":
                     res[str(r["espn_id"])] = r
-    rows = []
-    for g in {str(x["espnId"]): x for x in games}.values():
-        r = res.get(str(g["espnId"]))
-        if not r:
-            continue
-        try:
-            margin = float(r["home_score"]) - float(r["away_score"])
-        except (TypeError, ValueError):
-            continue
-        edge, line = float(g["edge"]), float(g["postedHomeSpread"])
-        home_side = edge > 0
-        cm = (margin + line) if home_side else -(margin + line)
-        rows.append(dict(date=g.get("date"), edge=abs(edge), home_side=home_side, fav=(line < 0) == home_side, cm=cm))
-    df = pd.DataFrame(rows)
-    status = dict(graded=len(df), needed=200, closeMove=model_close_move(games))
-    if len(df) < 200:
-        return [], status
-    out = []
-    for lo in (3, 5, 7):
-        for lab, m in (("all", df.edge >= lo), ("home", (df.edge >= lo) & df.home_side), ("away", (df.edge >= lo) & ~df.home_side),
-                       ("fav", (df.edge >= lo) & df.fav), ("dog", (df.edge >= lo) & ~df.fav)):
-            x = df[m & (df.cm != 0)]
-            if len(x) >= 120:
-                won = (x.cm > 0).astype(float)
-                s = score(won, pd.Series(implied(-110), index=x.index))
-                if (s["z"] or 0) > 1.0:
-                    out.append(dict(edge_min=lo, side=lab, stats=s))
-    status["promising"] = out
-    return [], status  # proposals need the model edge as a live angle; listed for the brief until then
+    out, total = {}, 0
+    for track, games in sorted(tracks.items()):
+        rows = []
+        for eid, g in games.items():
+            r = res.get(eid)
+            if not r:
+                continue
+            try:
+                margin = float(r["home_score"]) - float(r["away_score"])
+            except (TypeError, ValueError):
+                continue
+            edge = float(g["edge"])
+            home_side = edge > 0
+            if g["market"] == "spread":
+                line = float(g["postedHomeSpread"])
+                cm = (margin + line) if home_side else -(margin + line)
+                won, p0, fav = (np.nan if cm == 0 else float(cm > 0)), implied(-110), (line < 0) == home_side
+            else:
+                odds = g.get("postedHomeMl") if home_side else g.get("postedAwayMl")
+                won = float(margin > 0) if home_side else float(margin < 0)
+                p0, fav = implied(odds), (g.get("noVigHomeProb") or 0.5) > 0.5 if home_side else (g.get("noVigHomeProb") or 0.5) < 0.5
+            rows.append(dict(edge=abs(edge), home_side=home_side, fav=fav, won=won, p0=p0))
+        df = pd.DataFrame(rows)
+        total += len(df)
+        st = {"graded": len(df), "needed": 200, "market": next(iter(games.values()))["market"]}
+        if st["market"] == "spread":
+            st["closeMove"] = model_close_move(list(games.values()))
+        if len(df) >= 200:
+            bands = (3, 5, 7) if st["market"] == "spread" else (3, 5, 8)
+            st["all"] = score(df.won, df.p0)
+            st["promising"] = []
+            for lo in bands:
+                for lab, m in (("all", df.edge >= lo), ("home", (df.edge >= lo) & df.home_side), ("away", (df.edge >= lo) & ~df.home_side),
+                               ("fav", (df.edge >= lo) & df.fav), ("dog", (df.edge >= lo) & ~df.fav)):
+                    x = df[m]
+                    if len(x) >= 120:
+                        sc = score(x.won, x.p0)
+                        if (sc["z"] or 0) > 1.0:
+                            st["promising"].append(dict(edge_min=lo, side=lab, stats=sc))
+        out[track] = st
+    return [], {"graded": total, "needed": 200, "tracks": out}
 
 
 def model_close_move(games):

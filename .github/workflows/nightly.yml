@@ -51,6 +51,10 @@ jobs:
         continue-on-error: true
         run: python engine/results.py
 
+      - name: League coverage (which leagues have lines this week)
+        continue-on-error: true
+        run: python engine/league_probe.py
+
       - name: Player box scores for the props tracker (NBA, NHL)
         continue-on-error: true
         run: python engine/boxscores.py
@@ -74,6 +78,10 @@ jobs:
       - name: NBA and NHL ratings (refit and fair lines)
         continue-on-error: true
         run: python engine/pro_models.py
+
+      - name: Extra-league ratings models (learning only)
+        continue-on-error: true
+        run: python engine/league_models.py
 
       - name: Opening and closing line per game (hourly ESPN check + paid snapshots)
         continue-on-error: true
