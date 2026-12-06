@@ -106,6 +106,12 @@ jobs:
         continue-on-error: true
         run: python engine/market_edges.py --grade
 
+      - name: Lean + model test (H13) and pre-game check record
+        continue-on-error: true
+        run: |
+          python engine/odds_board.py --grade
+          python engine/pregame.py --grade
+
       - name: Pattern Lab files from our own feed (all leagues, opening and closing lines)
         continue-on-error: true
         run: python engine/live_history.py

@@ -1,7 +1,9 @@
 """Save a snapshot of current betting lines from The Odds API.
 
 Runs on a schedule in GitHub Actions (see .github/workflows/collect-odds.yml):
-6:17 AM and 5:37 PM Central, plus a 6:58 AM backup that skips itself if the morning run worked.
+6:17 AM and 5:37 PM Central, plus a 6:58 AM backup that skips itself if the morning run worked. The half-hourly
+lines workflow also runs it once a day for the pre-game check (ONLY_SPORTS, engine/pregame.py), and the 5:37 PM
+run then skips those sports (SKIP_PREGAME_HOURS).
 Needs the repository secret ODDS_API_KEY. Uses only the Python standard library.
 
 Each run writes:
@@ -13,6 +15,7 @@ extra books are free. Sports with no game in the next 36 hours are skipped (the 
 """
 import csv, json, os, sys, urllib.request, urllib.parse
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 # sport key -> markets. Edit to add or drop sports; each market costs 1 credit per run.
 SPORTS = {
@@ -108,6 +111,13 @@ def main():
             if age_h < float(skip_h):
                 print(f"Fresh snapshot already saved {age_h:.1f} hours ago; skipping this backup run.")
                 return
+    # The evening run sets SKIP_PREGAME_HOURS: a sport the pre-game check re-priced that recently is skipped.
+    skip_pg = float(os.environ["SKIP_PREGAME_HOURS"]) if os.environ.get("SKIP_PREGAME_HOURS") else None
+    try:
+        pg = json.load(open(os.path.join("odds", "pregame_state.json")))
+        pregame_done = pg.get("pulled", {}) if pg.get("date") == datetime.now(ZoneInfo("America/Chicago")).strftime("%Y-%m-%d") else {}
+    except Exception:
+        pregame_done = {}
     new_file = not os.path.exists(csv_path)
     remaining = None
     try:
@@ -134,6 +144,11 @@ def main():
         for sport, markets in todo.items():
             if ONLY and sport not in ONLY:
                 continue
+            if skip_pg is not None and sport in pregame_done:
+                age = (now - datetime.fromisoformat(pregame_done[sport])).total_seconds() / 3600
+                if age < skip_pg:
+                    print(f"{sport}: re-priced by the pre-game check {age:.1f} hours ago; skipped (no credits used)")
+                    continue
             if not ONLY and not has_games_soon(sport, key, now):
                 print(f"{sport}: no games in the next 36 hours; skipped (no credits used)")
                 continue

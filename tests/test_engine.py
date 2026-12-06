@@ -632,7 +632,7 @@ def test_market_edges_scan_and_grade(tmp_path, monkeypatch):
     got = {(t["market"], t["side"], t["book"]): t for t in top}
     assert ("h2h", "home", "draftkings") in got and got[("h2h", "home", "draftkings")]["ev"] > 0.025   # +165 vs Pinnacle +150 (fair 38.9%): +2.95%
     assert ("spreads", "home", "betmgm") in got                                    # +100 at the same +4.5 line
-    assert not any(k[2] == "draftkings" and k[0] == "spreads" for k in got)          # different line (5.0): not compared
+    assert not any(k[2] == "draftkings" and k[0] == "spreads" for k in got)          # +5.0 at -110 vs fair +4.5: converted, still below fair
     assert not any(t["event_id"] == "e2" for t in top)                              # Pinnacle 3 hours stale: skipped
     assert got[("h2h", "home", "draftkings")]["espn_id"] == "401"
     site = _json.loads((root / "data" / "site" / "market_edges.json").read_text())
@@ -650,3 +650,112 @@ def test_market_edges_scan_and_grade(tmp_path, monkeypatch):
     assert rec["otherApps"]["bets"] == 1 and rec["otherApps"]["lost"] == 1           # Hard Rock's Celtics price lost
     sp = [g for g in rec["recent"] if g["market"] == "spreads"][0]
     assert sp["clv"] == 1.0                                                         # took +4.5, closed +3.5
+
+
+def test_lines_math():
+    from lines_math import shift, side_shift, fair_line
+    assert abs(shift("cbb", "spreads", 4.5, 5.5) - 0.034) < 1e-9              # crosses a 5-point loss
+    assert abs(shift("nfl", "spreads", -3.5, -2.5) - 0.09) < 1e-9             # the key number 3
+    assert shift("nfl", "spreads", -2.5, -3.5) < 0
+    assert abs(side_shift("cbb", "totals", "over", 145.5, 144.5) - 0.022) < 1e-9
+    assert side_shift("cbb", "totals", "under", 145.5, 144.5) < 0
+    assert abs(shift("nba", "spreads", 4.5, 5.0) - 0.0165) < 1e-9             # landing on 5 is a push: half
+    assert fair_line("nba", "spreads", "home", -4.5, 0.55) < -4.5             # a 55% favorite is fair at a bigger number
+    assert abs(fair_line("nba", "spreads", "home", -4.5, 0.5) + 4.5) < 1e-9
+
+
+def _board_fixture(root):
+    import json as _json
+    for d in ("odds/multibook", "odds/espn", "data/results", "data/game_lines", "data/site", "data/picks", "sports/nba"):
+        (root / d).mkdir(parents=True, exist_ok=True)
+    (root / "odds" / "books.json").write_text(_json.dumps({"primary": {"draftkings": "DK", "fanduel": "FD", "betmgm": "MGM", "kalshi": "K"},
+                                                          "other": {"hardrockbet": "HR"}, "reference": {"pinnacle": "P"},
+                                                          "fees": {"kalshi": {"rate": 0.07}}}))
+    head = "snapshot_utc,sport,event_id,commence_utc,home,away,book,market,point,price_home,price_away,price_draw,book_last_update\n"
+    m, pg, c = "2026-12-05T12:17+00:00", "2026-12-05T23:40+00:00", "2026-12-06T01:00:00Z"
+    rows = [(m, "pinnacle", "spreads", -5.5, -110, -110), (m, "draftkings", "spreads", -4.5, -110, -110),
+            (m, "fanduel", "spreads", -4.5, -112, -108), (m, "betmgm", "spreads", -5.0, -105, -115),
+            (pg, "pinnacle", "spreads", -6.5, -110, -110), (pg, "draftkings", "spreads", -6.5, -110, -110),
+            (pg, "betmgm", "spreads", -5.5, -108, -112), (m, "pinnacle", "h2h", "", -250, 210), (m, "draftkings", "h2h", "", -230, 190)]
+    body = "".join(f"{t},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,{b},{mk},{pt},{h},{a},,{t[:16]}Z\n" for t, b, mk, pt, h, a in rows)
+    (root / "odds" / "multibook" / "2026-12-05.csv").write_text(head + body)
+    (root / "odds" / "espn" / "2026-12-05.csv").write_text(
+        "first_seen_utc,last_seen_utc,league,espn_id,start_utc,home,away,provider,home_spread,home_spread_price,away_spread_price,total,over_price,under_price,home_ml,away_ml,draw_ml\n"
+        f"{m},2026-12-05T20:00+00:00,nba,401,{c},Chicago Bulls,Boston Celtics,DraftKings,-5.5,-110,-110,,,,,,\n")
+    (root / "sports" / "nba" / "fair_lines_latest.json").write_text(_json.dumps([{"gameId": "401", "startUtc": c, "homeName": "Chicago Bulls",
+                                                                                 "awayName": "Boston Celtics", "fairHomeSpread": -7.0}]))
+    (root / "data" / "results" / "2026-12-05.csv").write_text(
+        "league,espn_id,start_utc,state,status,completed,neutral,home,away,home_score,away_score,espn_spread,espn_total,season_type\n"
+        f"nba,401,{c},post,final,True,False,Chicago Bulls,Boston Celtics,110,102,,,2\n")
+    (root / "data" / "game_lines" / "2026-12-05.csv").write_text(
+        "game_key,league,espn_id,close_home_spread,close_total,close_home_ml,close_away_ml,close_draw_ml\nnba|401,nba,401,-6.5,,,,\n")
+    return c
+
+
+def test_off_number_and_odds_board_lean_model(tmp_path, monkeypatch):
+    import json as _json
+    import market_edges as ME
+    import odds_board as OB
+    root = tmp_path
+    _board_fixture(root)
+    fake = lambda *a: str(root.joinpath(*a))  # noqa: E731
+    monkeypatch.setattr(ME, "path", fake)
+    monkeypatch.setattr(OB, "path", fake)
+    # morning only: drop the pre-game rows
+    f = root / "odds" / "multibook" / "2026-12-05.csv"
+    f.write_text("".join(line for line in f.read_text().splitlines(True) if "23:40" not in line))
+    top = ME.scan(now=ME.parse_ts("2026-12-05T12:20+00:00"))
+    got = {(t["side"], t["book"]): t for t in top if t["market"] == "spreads"}
+    assert ("home", "draftkings") in got and got[("home", "draftkings")]["ref_point"] == -5.5   # -4.5 compared with Pinnacle's -5.5
+    assert 0.015 < got[("home", "draftkings")]["ev"] < 0.02                                   # one point better (lands on 5: 3.3%) at -110
+    board = OB.build(now=ME.parse_ts("2026-12-05T12:20+00:00"))
+    sp = board[0]["markets"]["spreads"]
+    assert sp["lean"]["side"] == "home" and abs(sp["lean"]["size"] - 1.0) < 0.05
+    assert sp["best"]["home"]["book"] in ("draftkings", "fanduel")
+    ml = board[0]["markets"]["h2h"]["lean"]
+    assert ml["units"] == "prob" and ml["side"] == "home" and ml["size"] > 0.01               # Pinnacle -250 vs DraftKings -230
+    log = list(__import__("csv").DictReader(open(root / "data" / "lean_model" / "2026-12-05.csv")))
+    assert {r["market"]: r["agree"] for r in log} == {"spreads": "agree", "h2h": "no-model"}
+    log = [r for r in log if r["market"] == "spreads"]
+    assert len(log) == 1 and log[0]["agree"] == "agree" and log[0]["side"] == "home" and float(log[0]["model_edge"]) == 2.5
+    OB.build(now=ME.parse_ts("2026-12-05T12:25+00:00"))                                     # idempotent per game and day
+    assert len(list(__import__("csv").DictReader(open(root / "data" / "lean_model" / "2026-12-05.csv")))) == 2
+    rec = OB.grade(now=ME.parse_ts("2026-12-06T10:00+00:00"))
+    a = rec["byAgreement"]["agree"]
+    assert a["bets"] == 1 and a["won"] == 1
+    assert [g["clv"] for g in rec["recent"] if g["market"] == "spreads"] == [2.0]             # took -4.5, closed -6.5
+    assert _json.loads((root / "data" / "site" / "odds_board.json").read_text())["games"][0]["home"] == "Chicago Bulls"
+
+
+def test_pregame_plan_report_grade(tmp_path, monkeypatch):
+    import json as _json
+    import market_edges as ME
+    import pregame as PG
+    root = tmp_path
+    c = _board_fixture(root)
+    fake = lambda *a: str(root.joinpath(*a))  # noqa: E731
+    monkeypatch.setattr(ME, "path", fake)
+    monkeypatch.setattr(PG, "path", fake)
+    monkeypatch.setattr(PG, "STATE", fake("odds", "pregame_state.json"))
+    picks = [{"id": "2026-12-05-bulls", "date": "2026-12-05", "sport": "nba", "betType": "spread", "side": "Chicago Bulls",
+              "pick": "Bulls -4.5", "line": -4.5, "odds": -110, "oppOdds": -110, "espnId": "401", "estCover": 0.56,
+              "pinnacleFairProb": 0.533, "edge": 0.036, "edgeTier": "edge", "game": "Celtics at Bulls", "start": "2026-12-05T19:00[America/Chicago]",
+              "bestBook": "draftkings", "bestLine": -4.5, "bestOdds": -110},
+             {"id": "2026-12-05-celtics", "date": "2026-12-05", "sport": "nba", "betType": "spread", "side": "Boston Celtics",
+              "pick": "Celtics +4.5", "line": 4.5, "odds": -110, "oppOdds": -110, "espnId": "401", "estCover": 0.47,
+              "pinnacleFairProb": 0.467, "edge": -0.054, "edgeTier": "fill", "game": "Celtics at Bulls", "start": "2026-12-05T19:00[America/Chicago]"}]
+    (root / "data" / "picks" / "real_picks.json").write_text(_json.dumps(picks))
+    todo, st = PG.plan(now=ME.parse_ts("2026-12-05T23:50+00:00"))                 # 70 minutes before the first pick
+    assert todo == ["basketball_nba"]
+    assert PG.plan(now=ME.parse_ts("2026-12-05T23:55+00:00"))[0] == []            # once a day
+    assert PG.plan(now=ME.parse_ts("2026-12-05T21:00+00:00"))[0] == []            # too early (state already marked anyway)
+    res = PG.report(now=ME.parse_ts("2026-12-05T23:45+00:00"))
+    by = {p["id"]: p for p in res["picks"]}
+    b = by["2026-12-05-bulls"]
+    assert b["side"] == "home" and b["pinnacleMove"] > 0.03                       # Pinnacle went -5.5 -> -6.5: toward the Bulls
+    assert b["now"]["book"] == "betmgm" and b["now"]["line"] == -5.5              # best current number on the four apps
+    assert b["verdict"] == "BET NOW"
+    assert by["2026-12-05-celtics"]["verdict"] == "SKIP"                          # fill pick, market moved further away
+    assert (root / "data" / "pregame" / "2026-12-05.csv").exists()
+    rec = PG.grade(now=ME.parse_ts("2026-12-06T10:00+00:00"))
+    assert rec["picks"] == 2 and rec["betAllAtMorning"]["n"] == 2 and rec["followVerdicts"]["n"] == 1

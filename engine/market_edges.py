@@ -13,8 +13,9 @@ positive expected-value bet if Pinnacle is right. Exchange prices (Kalshi) get t
                                           above fair, for grading)
   python engine/market_edges.py --grade   grade every logged bet against final scores: data/site/market_edges_record.json
 
-Rules: spreads and totals are compared only at the same line as Pinnacle's (a different line is a different
-bet); a Pinnacle price last updated more than 60 minutes before the book's is treated as stale and skipped
+Rules: spreads and totals are compared at Pinnacle's line, or on a different number up to 1.5 points away after
+moving Pinnacle's fair probability to that number with how often games land on each number in between
+(engine/lines_math.py; such rows carry ref_point); a Pinnacle price last updated more than 60 minutes before the book's is treated as stale and skipped
 (Pinnacle's prices come from its public website with a delay). When Pinnacle has no price, the average no-vig
 price of the other reference books stands in (refBook "consensus"). The record grades one bet per game, market
 and side: the best price in the first snapshot that showed it, separately for the four main apps and the others.
@@ -30,12 +31,14 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import path, read_json, write_json, now_utc, parse_ts, match_game  # noqa: E402
+from lines_math import side_shift  # noqa: E402
 
 LEAGUE = {"basketball_ncaab": "cbb", "basketball_nba": "nba", "icehockey_nhl": "nhl", "americanfootball_nfl": "nfl",
           "americanfootball_ncaaf": "cfb", "soccer_epl": "epl"}
 STALE_MIN = 60
 LOG_COLS = ["snapshot_utc", "sport", "league", "event_id", "espn_id", "commence_utc", "home", "away", "market", "side",
-            "point", "book", "role", "price", "ref_book", "ref_price", "fair_prob", "ev", "ref_age_min", "book_age_min"]
+            "point", "book", "role", "price", "ref_book", "ref_price", "fair_prob", "ev", "ref_age_min", "book_age_min", "ref_point"]
+MAX_CONVERT = 1.5                                         # compare different numbers only across 1.5 points or less
 BIG_EV, BIG_MARGIN = 0.03, 0.02
 
 
@@ -101,8 +104,10 @@ def sides_for(market, three_way):
     return s + [("draw", "price_draw")] if three_way else s
 
 
-def compare(group, bet_books, ref_books, snap, fees=None, roles=None):
-    """group: rows of one snapshot x event x market. Returns candidate dicts (one per bet book and side)."""
+def compare(group, bet_books, ref_books, snap, fees=None, roles=None, league=None):
+    """group: rows of one snapshot x event x market. Returns candidate dicts (one per bet book and side).
+    A book on a different number than Pinnacle (up to 1.5 points away) is compared after converting Pinnacle's fair
+    probability to that number (engine/lines_math.py); such rows carry ref_point = Pinnacle's number."""
     fees, roles = fees or {}, roles or {}
     by_book = {r["book"]: r for r in group}
     market = group[0]["market"]
@@ -134,8 +139,18 @@ def compare(group, bet_books, ref_books, snap, fees=None, roles=None):
         r = by_book.get(b)
         if r is None:
             continue
-        if market in ("spreads", "totals") and (num(r.get("point")) is None or ref_point is None or abs(num(r["point"]) - ref_point) > 1e-9):
-            continue
+        fair_b = fair
+        if market in ("spreads", "totals"):
+            bp = num(r.get("point"))
+            if bp is None or ref_point is None or abs(bp - ref_point) > MAX_CONVERT + 1e-9:
+                continue
+            if abs(bp - ref_point) > 1e-9:               # different number: move the fair price to the book's number
+                if not league:
+                    continue
+                first = "home" if market == "spreads" else "over"
+                g = side_shift(league, market, first, ref_point, bp)
+                f0 = min(max(fair[0] + g, 0.01), 0.99)
+                fair_b = [f0, 1 - f0]
         book_age = (snap_t - parse_ts(r["book_last_update"])).total_seconds() / 60 if r.get("book_last_update") else None
         if ref_age is not None and book_age is not None and ref_age - book_age > STALE_MIN:
             continue                                     # Pinnacle's price is much older than the book's: stale reference
@@ -143,14 +158,15 @@ def compare(group, bet_books, ref_books, snap, fees=None, roles=None):
             price = num(r.get(col))
             if price is None:
                 continue
-            ev = eff_dec(price, fees.get(b)) * fair[k] - 1
+            ev = eff_dec(price, fees.get(b)) * fair_b[k] - 1
             pt = num(r.get("point"))
             side_point = None if market == "h2h" else (pt if side in ("home", "over", "under") else -pt)
             ref_r = by_book.get("pinnacle") if ref_name == "pinnacle" else None
             out.append({"side": side, "point": side_point, "book": b, "role": roles.get(b, "primary"), "price": int(price),
                         "fee": bool(fees.get(b)), "ref_book": ref_name,
                         "ref_price": int(num(ref_r.get(col))) if ref_r is not None and num(ref_r.get(col)) is not None else None,
-                        "fair_prob": round(fair[k], 4), "ev": round(ev, 4),
+                        "fair_prob": round(fair_b[k], 4), "ev": round(ev, 4),
+                        "ref_point": None if market == "h2h" or ref_point is None or abs(num(r.get("point")) - ref_point) < 1e-9 else ref_point,
                         "ref_age_min": None if ref_age is None else round(ref_age), "book_age_min": None if book_age is None else round(book_age)})
     return out
 
@@ -176,7 +192,7 @@ def scan(now=None):
     espn = {}
     for (sport, eid, market), g in groups.items():
         league = LEAGUE.get(sport, sport)
-        res = compare(g, bet_books, ref_books, g[0]["snapshot_utc"], fees, roles)
+        res = compare(g, bet_books, ref_books, g[0]["snapshot_utc"], fees, roles, league)
         compared += len(res)
         if not res:
             continue
@@ -204,8 +220,12 @@ def scan(now=None):
         if not new:
             continue
         fresh = not os.path.exists(f)
+        cols = LOG_COLS
+        if not fresh:                                    # keep the file's own columns (older files lack ref_point)
+            with open(f, newline="") as fh:
+                cols = next(csv.reader(fh), LOG_COLS) or LOG_COLS
         with open(f, "a", newline="") as fh:
-            w = csv.DictWriter(fh, fieldnames=LOG_COLS, extrasaction="ignore")
+            w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")
             if fresh:
                 w.writeheader()
             w.writerows(new)
@@ -225,7 +245,7 @@ def scan(now=None):
     write_json(path("data", "site", "market_edges.json"), {
         "builtAt": now.isoformat(timespec="minutes"), "snapshots": latest, "primaryBooks": primary, "otherBooks": other,
         "referenceBooks": ref_books, "fees": fees,
-        "rule": "fair = Pinnacle no-vig at the same moment (same line for spreads and totals); ev = decimal price (after exchange fees) x fair - 1",
+        "rule": "fair = Pinnacle no-vig at the same moment (spreads and totals moved to the book's number when it differs by up to 1.5 points); ev = decimal price (after exchange fees) x fair - 1",
         "compared": compared, "positive": len(cands), "positiveByBook": by_book,
         "atLeast1pct": sum(1 for c in top if c["ev"] >= 0.01), "candidates": [c for c in top if c["ev"] >= 0.005][:80],
         "otherBigEdges": big[:10]})

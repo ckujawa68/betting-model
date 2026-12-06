@@ -38,6 +38,22 @@ jobs:
           FB=$(cat odds/espn/fallback.txt 2>/dev/null || true)
           if [ -n "$FB" ]; then echo "ESPN stuck for: $FB"; ONLY_SPORTS="$FB" python odds/collect_odds.py; else echo "no fallback needed"; fi
 
+      - name: Pre-game re-price (once a day, 40-80 minutes before the first pick's game; replaces the 5:37 PM snapshot for those sports)
+        continue-on-error: true
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          SP=$(python engine/pregame.py --plan | tail -1)
+          if [ -n "$SP" ]; then
+            echo "pre-game snapshot for: $SP"
+            ONLY_SPORTS="$SP" python odds/collect_odds.py
+            python engine/market_edges.py || true
+            python engine/odds_board.py || true
+            python engine/pregame.py --report
+          else
+            echo "no pre-game snapshot due"
+          fi
+
       - name: Opening and closing line per game
         run: python engine/game_lines.py
 
@@ -45,7 +61,7 @@ jobs:
         run: |
           git config user.name "lines-bot"
           git config user.email "lines-bot@users.noreply.github.com"
-          for p in odds/espn odds/lines odds/snapshots odds/credits.json data/game_lines; do [ -e "$p" ] && git add "$p"; done
+          for p in odds/espn odds/lines odds/snapshots odds/multibook odds/credits.json odds/pregame_state.json data/game_lines data/site data/market_edges data/pregame data/lean_model; do [ -e "$p" ] && git add "$p"; done
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -q -m "Hourly lines $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -q || true
