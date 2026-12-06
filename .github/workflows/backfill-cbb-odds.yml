@@ -1,0 +1,42 @@
+name: Backfill college basketball lines (ESPN)
+
+on:
+  schedule:
+    # Every 3 hours on odd minutes until the backfill is complete; after that each run exits in seconds.
+    - cron: "41 */3 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-writes
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check whether the backfill is finished
+        id: check
+        run: |
+          python -c "import json,sys; s=json.load(open('data/history/backfill/cbb_state.json')) if __import__('os').path.exists('data/history/backfill/cbb_state.json') else {}; print('done' if s.get('complete') else 'todo')" > state.txt
+          echo "state=$(cat state.txt)" >> "$GITHUB_OUTPUT"
+      - name: Fetch the next batch (about 1,500 requests, gently)
+        if: steps.check.outputs.state != 'done'
+        run: python engine/backfill_cbb_odds.py --budget 1500
+      - name: Commit
+        if: steps.check.outputs.state != 'done'
+        run: |
+          git config user.name "backfill-bot"
+          git config user.email "backfill-bot@users.noreply.github.com"
+          git add data/history/backfill
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Backfill college basketball lines $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q || true
+          git push

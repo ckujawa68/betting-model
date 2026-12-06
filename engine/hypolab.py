@@ -112,11 +112,24 @@ def phi(x):
 PRIVATE_HISTORY = {"soccer": ("private", "history", "soccer_odds.json")}  # licensed data, private repo only
 
 
+BACKFILL = {"cbb": ("data", "history", "backfill", "cbb.json")}  # recent seasons from ESPN's odds feed (engine/backfill_cbb_odds.py)
+
+
 def load_history(sport):
     priv = path(*PRIVATE_HISTORY[sport]) if sport in PRIVATE_HISTORY else None
     d = read_json(priv) if priv and os.path.exists(priv) else read_json(path("data", "history", f"{sport}.json"))
     if not d:
         return pd.DataFrame()
+    g = history_frame(d, sport)
+    bf = read_json(path(*BACKFILL[sport])) if sport in BACKFILL else None
+    if bf and bf.get("n"):
+        b = history_frame(bf, sport)
+        b = b[~b.season.isin(set(g.season))]          # only seasons the main history lacks
+        g = pd.concat([g, b], ignore_index=True).sort_values("date", kind="stable").reset_index(drop=True)
+    return g
+
+
+def history_frame(d, sport):
     g = pd.DataFrame(d["cols"])
     g["date"] = pd.Timestamp(d["t0"]) + pd.to_timedelta(g["day"], unit="D")
     g["season"] = [d["seasons"][i] for i in g["se"]]
@@ -530,6 +543,9 @@ class SportData:
         hs = sorted(self.L.loc[self.L.source == "history", "season"].unique(), key=lambda s: s.split("|")[0])
         base = sorted({s.split("|")[0] for s in hs})
         nv = 2 if sport in ("nfl", "cfb") else 1  # football seasons are short: lock the last two
+        hb = self.L.loc[self.L.source == "history", "season"].str.split("|").str[0].value_counts()
+        if len(base) > nv + 2 and hb.get(base[-1], 0) < 0.4 * hb.median():
+            nv += 1                                # newest season only partly played (backfill to early December): lock one more
         self.vault_seasons = base[-nv:] if len(base) > nv else base[-1:]
         self.vault_season = ", ".join(self.vault_seasons)
         disc = [s for s in base if s not in self.vault_seasons]

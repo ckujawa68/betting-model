@@ -759,3 +759,60 @@ def test_pregame_plan_report_grade(tmp_path, monkeypatch):
     assert (root / "data" / "pregame" / "2026-12-05.csv").exists()
     rec = PG.grade(now=ME.parse_ts("2026-12-06T10:00+00:00"))
     assert rec["picks"] == 2 and rec["betAllAtMorning"]["n"] == 2 and rec["followVerdicts"]["n"] == 1
+
+
+def _espn_odds_doc():
+    return {"count": 2, "items": [
+        {"provider": {"id": "59", "name": "ESPN Bet - Live Odds"}, "spread": 6.5, "overUnder": 172.5},
+        {"provider": {"id": "58", "name": "ESPN BET"}, "details": "ALA -1.5", "spread": -1.5, "overUnder": 174.5,
+         "overOdds": -110, "underOdds": -110,
+         "homeTeamOdds": {"favorite": True, "moneyLine": -140, "spreadOdds": -120,
+                          "open": {"pointSpread": {"alternateDisplayValue": "-1.5", "american": "-1.5"}, "spread": {"value": 1.91, "american": "-110"},
+                                   "moneyLine": {"value": 1.87, "american": "-115"}},
+                          "close": {"pointSpread": {"american": "-1.5"}, "spread": {"american": "-120"}, "moneyLine": {"american": "-140"}}},
+         "awayTeamOdds": {"favorite": False, "moneyLine": 120, "spreadOdds": 100,
+                          "open": {"pointSpread": {"american": "+1.5"}, "moneyLine": {"american": "-105"}},
+                          "close": {"pointSpread": {"american": "+1.5"}, "spread": {"american": "EVEN"}, "moneyLine": {"american": "+120"}}},
+         "open": {"over": {"american": "-105"}, "under": {"american": "-115"}, "total": {"alternateDisplayValue": "172.5", "american": "172.5"}},
+         "close": {"over": {"american": "-110"}, "under": {"american": "-110"}, "total": {"american": "o174.5"}}}]}
+
+
+def test_backfill_parse_and_run(tmp_path, monkeypatch):
+    import json as _json
+    import backfill_cbb_odds as BF
+    o = BF.parse_odds(_espn_odds_doc())
+    assert o["provider"] == "ESPN BET"                                            # live in-game item skipped
+    assert o["open_home_spread"] == -1.5 and o["open_total"] == 172.5 and o["open_home_ml"] == -115 and o["open_away_ml"] == -105
+    assert o["close_home_spread"] == -1.5 and o["close_total"] == 174.5 and o["close_home_ml"] == -140 and o["close_away_ml"] == 120
+    assert o["close_home_spread_price"] == -120 and o["close_away_spread_price"] == 100 and o["close_over_price"] == -110
+    # fallbacks when the open/close objects are missing
+    bare = {"items": [{"provider": {"name": "DraftKings"}, "spread": 3.5, "overUnder": 141, "overOdds": -108, "underOdds": -112,
+                       "homeTeamOdds": {"moneyLine": 140, "spreadOdds": -110}, "awayTeamOdds": {"moneyLine": -165, "spreadOdds": -110}}]}
+    b = BF.parse_odds(bare)
+    assert b["close_home_spread"] == 3.5 and b["close_total"] == 141 and b["close_home_ml"] == 140 and b["open_home_spread"] is None
+    assert BF.parse_odds({"items": []}) is None
+    sb = {"events": [{"id": "401708390", "date": "2025-02-15T17:00Z", "season": {"type": 2},
+                      "competitions": [{"neutralSite": False, "status": {"type": {"completed": True}}, "competitors": [
+                          {"homeAway": "home", "score": "85", "team": {"displayName": "Alabama Crimson Tide"}},
+                          {"homeAway": "away", "score": "94", "team": {"displayName": "Auburn Tigers"}}]}]},
+                     {"id": "999", "date": "2025-02-15T23:00Z", "competitions": [{"status": {"type": {"completed": False}}, "competitors": []}]}]}
+    root = tmp_path
+    monkeypatch.setattr(BF, "path", lambda *a: str(root.joinpath(*a)))
+    monkeypatch.setattr(BF, "season_dates", lambda: [BF.dt.date(2025, 2, 15), BF.dt.date(2025, 2, 16)])
+    calls = []
+
+    def fake(url):
+        calls.append(url)
+        if "scoreboard" in url:
+            return sb if "20250215" in url else {"events": []}
+        return _espn_odds_doc()
+    st = BF.run(budget=2, fetch=fake, pause=0)                                    # budget: two scoreboards, no odds yet
+    assert st["games"] == 1 and st["pending"] == 1 and st["datesLeft"] == 0 and not st["complete"]
+    st = BF.run(budget=5, fetch=fake, pause=0)
+    assert st["withLines"] == 1 and st["pending"] == 0 and st["complete"]
+    assert len(calls) == 3                                                        # nothing fetched twice
+    h = _json.loads((root / "data" / "history" / "backfill" / "cbb.json").read_text())
+    assert h["n"] == 1 and h["seasons"] == ["2024-25"] and h["cols"]["spr"] == [-1.5] and h["cols"]["ospr"] == [-1.5]
+    assert h["teams"] == ["Alabama Crimson Tide", "Auburn Tigers"] and h["cols"]["hs"] == [85.0]
+    cov = _json.loads((root / "data" / "history" / "backfill" / "cbb_coverage.json").read_text())
+    assert cov["byMonth"]["2025-02"] == {"games": 1, "withLines": 1, "withOpen": 1}
