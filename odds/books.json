@@ -1,10 +1,13 @@
 {
-  "about": "Sportsbooks the paid snapshot asks The Odds API for. Credits are charged per group of up to 10 books, so 10 books cost the same as 2. 'bet' books are licensed in Indiana (the owner bets from Bloomington; Indiana Gaming Commission list of 2026-11-09) and are the only books a pick may tell him to use. 'reference' books are price references for the market scanner only (Pinnacle is the sharp book; its prices come from its public website with a delay) and are never where a pick says to bet. Caesars and Fanatics are legal in Indiana but only on paid Odds API plans; bet365 and SBK are legal in Indiana but not in The Odds API's US feed.",
+  "about": "Sportsbooks the paid snapshot asks The Odds API for. Credits are charged per group of up to 10 books, so 10 books cost the same as 2. 'primary' are the four apps the owner bets with (Bloomington, Indiana; changed 2026-12-06): real picks name only these. 'other' are other Indiana-licensed apps (Indiana Gaming Commission list of 2026-11-09), shown only in a short 'big edges elsewhere' list so the owner can decide whether to download one. 'reference' books are price references for the market scanner (Pinnacle is the sharp book; its prices come from its public website with a delay) and are never where a pick says to bet. 'fees' lists exchanges whose prices need a trading fee added before comparing (Kalshi taker fee: 0.07 x P x (1 - P) per $1 contract, Kalshi fee schedule effective 2026-07-07).",
   "state": "Indiana",
-  "bet": {
+  "primary": {
     "draftkings": "DraftKings",
     "fanduel": "FanDuel",
     "betmgm": "BetMGM",
+    "kalshi": "Kalshi"
+  },
+  "other": {
     "betrivers": "BetRivers",
     "espnbet": "theScore Bet (The Odds API key espnbet)",
     "hardrockbet": "Hard Rock Bet",
@@ -12,10 +15,15 @@
   },
   "reference": {
     "pinnacle": "Pinnacle",
-    "betonlineag": "BetOnline",
-    "lowvig": "LowVig"
+    "betonlineag": "BetOnline"
   },
-  "paid_plan_only_bet": {
+  "fees": {
+    "kalshi": {
+      "type": "exchange_taker",
+      "rate": 0.07
+    }
+  },
+  "not_in_feed_on_free_plan": {
     "williamhill_us": "Caesars",
     "fanatics": "Fanatics"
   }

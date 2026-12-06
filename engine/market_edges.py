@@ -1,10 +1,12 @@
-"""Market scanner (hypothesis H10): Indiana sportsbook prices that beat Pinnacle's fair price.
+"""Market scanner (hypothesis H10): prices on the owner's apps (and other Indiana apps) that beat Pinnacle's fair price.
 
 The soccer timing study (58,740 matches, 2018-26) found that when a soft book's price sits above the market at
 the same moment, the market closes toward it (true-close CLV +3.8% and +4.9% in two periods). This scanner looks
-for the same thing every snapshot: the paid snapshot (odds/multibook/, 10 books at once) gives every Indiana book
-we can bet (odds/books.json "bet") and Pinnacle at the same moment. Pinnacle's prices with the margin removed
-(no-vig) are the fair price; any Indiana price above it is a positive expected-value bet if Pinnacle is right.
+for the same thing every snapshot: the paid snapshot (odds/multibook/, 10 books at once) gives the owner's four
+apps (odds/books.json "primary": DraftKings, FanDuel, BetMGM, Kalshi), four other Indiana apps ("other") and Pinnacle
+at the same moment. Pinnacle's prices with the margin removed (no-vig) are the fair price; any price above it is a
+positive expected-value bet if Pinnacle is right. Exchange prices (Kalshi) get their trading fee added first
+(taker fee 0.07 x P x (1 - P) per $1 contract), so their edges are after fees.
 
   python engine/market_edges.py           scan the latest snapshot: data/site/market_edges.json (today's list for
                                           the picks run) and data/market_edges/<UTC date>.csv (every price at or
@@ -15,7 +17,10 @@ Rules: spreads and totals are compared only at the same line as Pinnacle's (a di
 bet); a Pinnacle price last updated more than 60 minutes before the book's is treated as stale and skipped
 (Pinnacle's prices come from its public website with a delay). When Pinnacle has no price, the average no-vig
 price of the other reference books stands in (refBook "consensus"). The record grades one bet per game, market
-and side: the best Indiana price in the first snapshot that showed it.
+and side: the best price in the first snapshot that showed it, separately for the four main apps and the others.
+data/site/market_edges.json: "candidates" are the best main-app price per game, market and side (ev >= +0.5%);
+"otherBigEdges" are other apps at +3% or better that beat the best main-app price by 2+ points (a short list the
+owner can use to decide whether an app is worth downloading).
 """
 import csv
 import datetime as dt
@@ -30,12 +35,22 @@ LEAGUE = {"basketball_ncaab": "cbb", "basketball_nba": "nba", "icehockey_nhl": "
           "americanfootball_ncaaf": "cfb", "soccer_epl": "epl"}
 STALE_MIN = 60
 LOG_COLS = ["snapshot_utc", "sport", "league", "event_id", "espn_id", "commence_utc", "home", "away", "market", "side",
-            "point", "book", "price", "ref_book", "ref_price", "fair_prob", "ev", "ref_age_min", "book_age_min"]
+            "point", "book", "role", "price", "ref_book", "ref_price", "fair_prob", "ev", "ref_age_min", "book_age_min"]
+BIG_EV, BIG_MARGIN = 0.03, 0.02
 
 
 def books():
+    """(primary, other, reference, fees) from odds/books.json; an older file with one "bet" list counts as primary."""
     b = read_json(path("odds", "books.json"), {}) or {}
-    return b.get("bet", {}), b.get("reference", {})
+    return b.get("primary", b.get("bet", {})), b.get("other", {}), b.get("reference", {}), b.get("fees", {})
+
+
+def eff_dec(american, fee=None):
+    """Decimal payout per unit staked, after an exchange's taker fee (Kalshi: 0.07 x P x (1 - P) per $1 contract)."""
+    if not fee:
+        return dec(american)
+    p = 1 / dec(american)                                 # contract price in dollars
+    return 1 / (p + fee.get("rate", 0.07) * p * (1 - p))
 
 
 def dec(american):
@@ -86,8 +101,9 @@ def sides_for(market, three_way):
     return s + [("draw", "price_draw")] if three_way else s
 
 
-def compare(group, bet_books, ref_books, snap):
+def compare(group, bet_books, ref_books, snap, fees=None, roles=None):
     """group: rows of one snapshot x event x market. Returns candidate dicts (one per bet book and side)."""
+    fees, roles = fees or {}, roles or {}
     by_book = {r["book"]: r for r in group}
     market = group[0]["market"]
     three = market == "h2h" and any(num(r.get("price_draw")) for r in group)
@@ -127,11 +143,12 @@ def compare(group, bet_books, ref_books, snap):
             price = num(r.get(col))
             if price is None:
                 continue
-            ev = dec(price) * fair[k] - 1
+            ev = eff_dec(price, fees.get(b)) * fair[k] - 1
             pt = num(r.get("point"))
             side_point = None if market == "h2h" else (pt if side in ("home", "over", "under") else -pt)
             ref_r = by_book.get("pinnacle") if ref_name == "pinnacle" else None
-            out.append({"side": side, "point": side_point, "book": b, "price": int(price), "ref_book": ref_name,
+            out.append({"side": side, "point": side_point, "book": b, "role": roles.get(b, "primary"), "price": int(price),
+                        "fee": bool(fees.get(b)), "ref_book": ref_name,
                         "ref_price": int(num(ref_r.get(col))) if ref_r is not None and num(ref_r.get(col)) is not None else None,
                         "fair_prob": round(fair[k], 4), "ev": round(ev, 4),
                         "ref_age_min": None if ref_age is None else round(ref_age), "book_age_min": None if book_age is None else round(book_age)})
@@ -140,7 +157,9 @@ def compare(group, bet_books, ref_books, snap):
 
 def scan(now=None):
     now = now or now_utc()
-    bet_books, ref_books = books()
+    primary, other, ref_books, fees = books()
+    roles = dict({b: "primary" for b in primary}, **{b: "other" for b in other})
+    bet_books = list(primary) + list(other)
     days = {str((now - dt.timedelta(days=d)).date()) for d in (0, 1)}
     rows = load_multibook(days)
     latest = {}
@@ -157,7 +176,7 @@ def scan(now=None):
     espn = {}
     for (sport, eid, market), g in groups.items():
         league = LEAGUE.get(sport, sport)
-        res = compare(g, bet_books, ref_books, g[0]["snapshot_utc"])
+        res = compare(g, bet_books, ref_books, g[0]["snapshot_utc"], fees, roles)
         compared += len(res)
         if not res:
             continue
@@ -191,19 +210,27 @@ def scan(now=None):
                 w.writeheader()
             w.writerows(new)
         logged += len(new)
-    best = {}
-    for c in cands:                                      # best Indiana price per game, market and side
+    best, best_other = {}, {}
+    for c in cands:                                      # best price per game, market and side: main apps, other apps
         k = (c["event_id"], c["market"], c["side"])
-        if k not in best or c["ev"] > best[k]["ev"]:
-            best[k] = c
+        pool = best if c["role"] == "primary" else best_other
+        if k not in pool or c["ev"] > pool[k]["ev"]:
+            pool[k] = c
     top = sorted(best.values(), key=lambda c: -c["ev"])
+    big = sorted((c for k, c in best_other.items() if c["ev"] >= BIG_EV and c["ev"] >= (best[k]["ev"] if k in best else 0) + BIG_MARGIN),
+                 key=lambda c: -c["ev"])
+    for c in big:
+        k = (c["event_id"], c["market"], c["side"])
+        c["best_main"] = {"book": best[k]["book"], "price": best[k]["price"], "ev": best[k]["ev"]} if k in best else None
     write_json(path("data", "site", "market_edges.json"), {
-        "builtAt": now.isoformat(timespec="minutes"), "snapshots": latest, "betBooks": bet_books, "referenceBooks": ref_books,
-        "rule": "fair = Pinnacle no-vig at the same moment (same line for spreads and totals); ev = decimal price x fair - 1",
+        "builtAt": now.isoformat(timespec="minutes"), "snapshots": latest, "primaryBooks": primary, "otherBooks": other,
+        "referenceBooks": ref_books, "fees": fees,
+        "rule": "fair = Pinnacle no-vig at the same moment (same line for spreads and totals); ev = decimal price (after exchange fees) x fair - 1",
         "compared": compared, "positive": len(cands), "positiveByBook": by_book,
-        "atLeast1pct": sum(1 for c in top if c["ev"] >= 0.01), "candidates": [c for c in top if c["ev"] >= 0.005][:80]})
+        "atLeast1pct": sum(1 for c in top if c["ev"] >= 0.01), "candidates": [c for c in top if c["ev"] >= 0.005][:80],
+        "otherBigEdges": big[:10]})
     print(f"market edges: {compared} prices compared, {len(cands)} at or above fair, {sum(1 for c in top if c['ev'] >= 0.01)} "
-          f"games/sides at +1% or better; logged {logged}")
+          f"main-app games/sides at +1% or better, {len(big)} big edges on other apps; logged {logged}")
     return top
 
 
@@ -247,7 +274,7 @@ def grade_one(c, fin, home_swapped):
     return (1.0 if s > 0 else 0.0), (1.0 if abs(s) == 2 else 0.5)
 
 
-def clv_of(c, close):
+def clv_of(c, close, fee=None):
     """Closing value against DraftKings' close: points for spreads and totals, expected value at the close's no-vig
     price for moneylines."""
     if not close:
@@ -270,7 +297,7 @@ def clv_of(c, close):
     k = {"home": 0, "away": 1, "draw": 2}[side]
     if k >= len(ps):
         return None
-    return round(dec(num(c["price"])) * ps[k] - 1, 4)
+    return round(eff_dec(num(c["price"]), fee) * ps[k] - 1, 4)
 
 
 def summarize(bets):
@@ -295,10 +322,12 @@ def grade(now=None):
             rows += list(csv.DictReader(fh))
     first = {}
     for r in sorted(rows, key=lambda r: (r["snapshot_utc"], -float(r["ev"]))):
-        k = (r["sport"], r["event_id"], r["market"], r["side"])
+        r["role"] = r.get("role") or "primary"
+        k = (r["sport"], r["event_id"], r["market"], r["side"], r["role"])
         if k not in first:
-            first[k] = r                                  # earliest snapshot, best price in it
+            first[k] = r                                  # earliest snapshot, best price in it, per role
     fin, cl = finals(), closes()
+    fees = books()[3] or {}
     graded = []
     for c in first.values():
         lg = c["league"]
@@ -315,20 +344,24 @@ def grade(now=None):
             swapped = match_game(c["home"], c["away"], parse_ts(c["commence_utc"]), [{"home": f["home"], "away": f["away"], "start": parse_ts(f["start_utc"])}])[1]
         won, wt = grade_one(c, f, swapped)
         price = num(c["price"])
-        profit = 0.0 if won is None else wt * ((dec(price) - 1) if won else -1)
+        fee = fees.get(c["book"])
+        profit = 0.0 if won is None else wt * ((eff_dec(price, fee) - 1) if won else -1)
         graded.append({"date": c["commence_utc"][:10], "sport": c["sport"], "league": lg, "game": f"{c['away']} at {c['home']}",
-                       "market": c["market"], "side": c["side"], "point": num(c["point"]), "book": c["book"], "price": int(price),
+                       "market": c["market"], "side": c["side"], "point": num(c["point"]), "book": c["book"], "role": c["role"], "price": int(price),
                        "ev": float(c["ev"]), "won": won, "wt": wt, "profit": round(profit, 4),
-                       "clv": clv_of(c, cl.get((lg, f["espn_id"]))) if not swapped else None,
+                       "clv": clv_of(c, cl.get((lg, f["espn_id"])), fee) if not swapped else None,
                        "final": f"{f['away']} {f['away_score']}, {f['home']} {f['home_score']}"})
     band = lambda e: "3%+" if e >= 0.03 else "1-3%" if e >= 0.01 else "0-1%"  # noqa: E731
-    rec = {"builtAt": now.isoformat(timespec="minutes"), "all": summarize(graded),
-           "byEv": {b: summarize([g for g in graded if band(g["ev"]) == b]) for b in ("0-1%", "1-3%", "3%+")},
-           "byMarket": {m: summarize([g for g in graded if g["market"] == m]) for m in sorted({g["market"] for g in graded})},
-           "bySport": {s: summarize([g for g in graded if g["sport"] == s]) for s in sorted({g["sport"] for g in graded})},
+    main = [g for g in graded if g["role"] == "primary"]
+    rec = {"builtAt": now.isoformat(timespec="minutes"), "all": summarize(main),
+           "otherApps": summarize([g for g in graded if g["role"] == "other"]),
+           "byEv": {b: summarize([g for g in main if band(g["ev"]) == b]) for b in ("0-1%", "1-3%", "3%+")},
+           "byMarket": {m: summarize([g for g in main if g["market"] == m]) for m in sorted({g["market"] for g in main})},
+           "bySport": {s: summarize([g for g in main if g["sport"] == s]) for s in sorted({g["sport"] for g in main})},
            "byBook": {b: summarize([g for g in graded if g["book"] == b]) for b in sorted({g["book"] for g in graded})},
            "recent": sorted(graded, key=lambda g: g["date"], reverse=True)[:25],
-           "note": "One bet per game, market and side: the best Indiana price in the first snapshot at or above Pinnacle's fair price. "
+           "note": "One bet per game, market and side: the best price on the owner's four apps (all, byEv, byMarket, bySport) or on the "
+                   "other Indiana apps (otherApps) in the first snapshot at or above Pinnacle's fair price; Kalshi after its taker fee. "
                    "Hypothesis H10 needs 300+ graded bets with positive closing value and return before it changes a rule."}
     write_json(path("data", "site", "market_edges_record.json"), rec)
     a = rec["all"]

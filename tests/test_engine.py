@@ -611,7 +611,8 @@ def test_market_edges_scan_and_grade(tmp_path, monkeypatch):
     root = tmp_path
     for d in ("odds/multibook", "odds/espn", "data/results", "data/game_lines", "data/site"):
         (root / d).mkdir(parents=True)
-    (root / "odds" / "books.json").write_text(_json.dumps({"bet": {"draftkings": "DK", "betmgm": "MGM"}, "reference": {"pinnacle": "P", "lowvig": "L"}}))
+    (root / "odds" / "books.json").write_text(_json.dumps({"primary": {"draftkings": "DK", "betmgm": "MGM", "kalshi": "K"}, "other": {"hardrockbet": "HR"},
+                                                          "reference": {"pinnacle": "P", "lowvig": "L"}, "fees": {"kalshi": {"rate": 0.07}}}))
     head = "snapshot_utc,sport,event_id,commence_utc,home,away,book,market,point,price_home,price_away,price_draw,book_last_update\n"
     s, c = "2026-12-05T12:17+00:00", "2026-12-06T01:00:00Z"
     (root / "odds" / "multibook" / "2026-12-05.csv").write_text(head +
@@ -620,6 +621,8 @@ def test_market_edges_scan_and_grade(tmp_path, monkeypatch):
         f"{s},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,pinnacle,spreads,4.5,-110,-110,,2026-12-05T12:10:00Z\n"
         f"{s},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,betmgm,spreads,4.5,100,-120,,2026-12-05T12:12:00Z\n"
         f"{s},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,draftkings,spreads,5.0,-110,-110,,2026-12-05T12:12:00Z\n"
+        f"{s},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,kalshi,h2h,,160,-190,,2026-12-05T12:12:00Z\n"
+        f"{s},basketball_nba,e1,{c},Chicago Bulls,Boston Celtics,hardrockbet,h2h,,-150,190,,2026-12-05T12:12:00Z\n"
         f"{s},basketball_nba,e2,{c},Utah Jazz,Denver Nuggets,pinnacle,h2h,,200,-240,,2026-12-05T09:00:00Z\n"
         f"{s},basketball_nba,e2,{c},Utah Jazz,Denver Nuggets,draftkings,h2h,,260,-330,,2026-12-05T12:12:00Z\n")
     (root / "odds" / "espn" / "2026-12-05.csv").write_text("first_seen_utc,last_seen_utc,league,espn_id,start_utc,home,away\n"
@@ -632,12 +635,18 @@ def test_market_edges_scan_and_grade(tmp_path, monkeypatch):
     assert not any(k[2] == "draftkings" and k[0] == "spreads" for k in got)          # different line (5.0): not compared
     assert not any(t["event_id"] == "e2" for t in top)                              # Pinnacle 3 hours stale: skipped
     assert got[("h2h", "home", "draftkings")]["espn_id"] == "401"
+    site = _json.loads((root / "data" / "site" / "market_edges.json").read_text())
+    assert all(c["role"] == "primary" for c in site["candidates"])                  # real picks: the owner's apps only
+    big = site["otherBigEdges"]
+    assert len(big) == 1 and big[0]["book"] == "hardrockbet" and big[0]["side"] == "away" and big[0]["ev"] > 0.08
+    assert ME.eff_dec(100, {"rate": 0.07}) < 2.0 and abs(1 / ME.eff_dec(100, {"rate": 0.07}) - 0.5175) < 1e-9   # 50c + 1.75c fee
     (root / "data" / "results" / "2026-12-05.csv").write_text(
         "league,espn_id,start_utc,state,status,completed,neutral,home,away,home_score,away_score,espn_spread,espn_total,season_type\n"
         f"nba,401,{c},post,final,True,False,Chicago Bulls,Boston Celtics,108,104,,,2\n")
     (root / "data" / "game_lines" / "2026-12-05.csv").write_text(
         "game_key,league,espn_id,close_home_spread,close_total,close_home_ml,close_away_ml,close_draw_ml\nnba|401,nba,401,3.5,,140,-160,\n")
     rec = ME.grade(now=ME.parse_ts("2026-12-06T10:00+00:00"))
-    assert rec["all"]["bets"] == 2 and rec["all"]["won"] == 2                       # Bulls won outright: both bets win
+    assert rec["all"]["bets"] == 2 and rec["all"]["won"] == 2                       # Bulls won outright: both main-app bets win
+    assert rec["otherApps"]["bets"] == 1 and rec["otherApps"]["lost"] == 1           # Hard Rock's Celtics price lost
     sp = [g for g in rec["recent"] if g["market"] == "spreads"][0]
     assert sp["clv"] == 1.0                                                         # took +4.5, closed +3.5

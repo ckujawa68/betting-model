@@ -27,11 +27,11 @@ OPTIONAL_MORNING = {
     "soccer_epl": "h2h",
 }
 OPTIONAL_MIN_CREDITS = 150
-# Up to 10 books cost the same as 2 (one "region"): the Indiana books we can bet plus Pinnacle and two other
-# reference books (odds/books.json). odds/lines/ keeps only DraftKings and FanDuel, as before (the warehouse,
+# Up to 10 books cost the same as 2 (one "region"): the owner's four apps, four other Indiana apps, and Pinnacle
+# and BetOnline as references (odds/books.json). odds/lines/ keeps only DraftKings and FanDuel, as before (the warehouse,
 # the closing lines and the picks read it); every book goes to odds/multibook/<UTC date>.csv for the market scanner.
 _BOOKS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "books.json")))
-BOOK_KEYS = list(_BOOKS["bet"]) + list(_BOOKS["reference"])
+BOOK_KEYS = list(_BOOKS["primary"]) + list(_BOOKS["other"]) + list(_BOOKS["reference"])
 assert len(BOOK_KEYS) <= 10, "more than 10 books doubles the credit cost"
 BOOKMAKERS = os.environ.get("ODDS_BOOKMAKERS", ",".join(BOOK_KEYS))
 LINES_BOOKS = ("draftkings", "fanduel")
