@@ -1,8 +1,8 @@
 """Pre-game check: has the market moved toward or away from today's picks since the morning?
 
-The morning snapshot (6:17 AM Central) prices every book; picks are made from it at about 7:30. About an hour
+The morning snapshot (6:17 AM Eastern) prices every book; picks are made from it at about 7:30 AM Eastern. About an hour
 before the first pick's game, one more paid snapshot of every book is bought for the sports with picks (same
-credits as the old fixed 5:37 PM snapshot, which now skips sports already re-checked), and this script compares
+credits as the old fixed 6:37 PM Eastern snapshot, which now skips sports already re-checked), and this script compares
 each pick's morning price with the current one on the owner's four apps, DraftKings' half-hourly line from ESPN,
 and Pinnacle's fair price (the sharp market).
 
@@ -30,6 +30,7 @@ import glob
 import json
 import os
 import sys
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CT, path, read_json, write_json, now_utc, parse_ts, ct_date, match_game, norm  # noqa: E402
@@ -39,7 +40,8 @@ from market_edges import books, eff_dec, num, novig, load_multibook, finals, clo
 SPORT_KEY = {"cbb": "basketball_ncaab", "nba": "basketball_nba", "nhl": "icehockey_nhl", "nfl": "americanfootball_nfl"}
 LEAGUE_OF = {v: k for k, v in SPORT_KEY.items()}
 MARKET = {"spread": "spreads", "puckline": "spreads", "total": "totals", "moneyline": "h2h"}
-EARLIEST_CT = (10, 30)          # picks starting before 10:30 AM Central are too close to the brief for a re-check
+EARLIEST_ET = (10, 30)          # picks starting before 10:30 AM Eastern are too close to the brief for a re-check
+ET = ZoneInfo("America/New_York")
 WINDOW_MIN = (40, 80)           # buy the pre-game snapshot 40-80 minutes before the first pick's game
 MIN_CREDITS = 40
 STATE = path("odds", "pregame_state.json")
@@ -128,7 +130,7 @@ def plan(now=None):
     if st.get("date") != str(today):
         st = {"date": str(today), "pulled": {}}
     rows = [r for r in load_multibook({str(now.date()), str(now.date() - dt.timedelta(days=1))}) if ct_date(r["commence_utc"]) == today]
-    earliest = dt.datetime.combine(today, dt.time(*EARLIEST_CT), CT).astimezone(dt.timezone.utc)
+    earliest = dt.datetime.combine(today, dt.time(*EARLIEST_ET), ET).astimezone(dt.timezone.utc)
     picks = [p for p in load_picks(day=today) if start_of(p) >= earliest]
     if picks:
         target = min(start_of(p) for p in picks)

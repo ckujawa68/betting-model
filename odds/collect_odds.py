@@ -1,8 +1,8 @@
 """Save a snapshot of current betting lines from The Odds API.
 
 Runs on a schedule in GitHub Actions (see .github/workflows/collect-odds.yml):
-6:17 AM and 5:37 PM Central, plus a 6:58 AM backup that skips itself if the morning run worked. The half-hourly
-lines workflow also runs it once a day for the pre-game check (ONLY_SPORTS, engine/pregame.py), and the 5:37 PM
+6:17 AM and 6:37 PM Eastern, plus a 6:58 AM backup that skips itself if the morning run worked. The half-hourly
+lines workflow also runs it once a day for the pre-game check (ONLY_SPORTS, engine/pregame.py), and the 6:37 PM
 run then skips those sports (SKIP_PREGAME_HOURS).
 Needs the repository secret ODDS_API_KEY. Uses only the Python standard library.
 

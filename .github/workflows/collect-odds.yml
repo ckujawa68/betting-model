@@ -3,13 +3,13 @@ name: Collect odds
 on:
   schedule:
     # Times are UTC, on odd minutes on purpose: GitHub drops more scheduled runs at :00 and :30.
-    # 12:17 UTC = 6:17 AM Central, the morning snapshot (picks run at 7:22 AM).
-    # 12:58 UTC = 6:58 AM Central, backup: skips itself when a snapshot under 3 hours old exists.
-    # 23:37 UTC = 5:37 PM Central, near tip-off for most evening games. Skips a sport already re-priced by the
+    # 11:17 UTC = 6:17 AM Eastern, the morning snapshot (picks run at 7:22 AM Eastern; the owner is in Indiana, Eastern time).
+    # 11:58 UTC = 6:58 AM Eastern, backup: skips itself when a snapshot under 3 hours old exists.
+    # 23:37 UTC = 6:37 PM Eastern, near tip-off for most evening games. Skips a sport already re-priced by the
     # pre-game check (engine/pregame.py, run from the half-hourly lines workflow) in the last 4 hours, so the
     # month's credits stay the same.
-    - cron: "17 12 * * *"
-    - cron: "58 12 * * *"
+    - cron: "17 11 * * *"
+    - cron: "58 11 * * *"
     - cron: "37 23 * * *"
   workflow_dispatch: {}   # lets you run it by hand from the Actions tab
 
@@ -31,7 +31,7 @@ jobs:
       - name: Fetch lines
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          SKIP_IF_FRESH_HOURS: ${{ github.event.schedule == '58 12 * * *' && '3' || '' }}
+          SKIP_IF_FRESH_HOURS: ${{ github.event.schedule == '58 11 * * *' && '3' || '' }}
           SKIP_PREGAME_HOURS: ${{ github.event.schedule == '37 23 * * *' && '4' || '' }}
         run: python odds/collect_odds.py
       - name: Market scanner (the owner's apps vs Pinnacle's fair price)

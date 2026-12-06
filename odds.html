@@ -129,7 +129,7 @@ const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const am = (p) => (p == null ? "" : p > 0 ? "+" + Math.round(p) : String(Math.round(p)));
 const pt = (x) => (x == null ? "" : x > 0 ? "+" + x : String(x));
-const ct = (iso) => new Date(iso).toLocaleString("en-US", { timeZone: "America/Chicago", weekday: "short", hour: "numeric", minute: "2-digit" });
+const ct = (iso) => new Date(iso).toLocaleString("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", minute: "2-digit" });
 
 function sidesFor(market, g) {
   if (market === "totals") return [["over", "Over"], ["under", "Under"]];
@@ -229,11 +229,11 @@ $("#leanOnly").addEventListener("change", (e) => { st.leanOnly = e.target.checke
 (async () => {
   try {
     board = await fetch("data/site/odds_board.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
-    $("#asof").textContent = "Updated " + ct(board.builtAt) + " Central";
+    $("#asof").textContent = "Updated " + ct(board.builtAt) + " Eastern";
     renderSports(); render();
   } catch (e) {
     $("#asof").textContent = "No odds board yet";
-    $("#boards").innerHTML = `<div class="panel empty">The board appears after the next paid snapshot (6:17 AM Central).</div>`;
+    $("#boards").innerHTML = `<div class="panel empty">The board appears after the next paid snapshot (6:17 AM Eastern).</div>`;
   }
   fetch("data/site/pregame.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then(renderPregame).catch(() => {});
 })();
