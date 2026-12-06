@@ -818,12 +818,13 @@
   "edge": 0.0863,
   "prob": 0.5211,
   "why": "nhl-ratings-v1: Tampa Bay Lightning 52.1% vs break-even 43.5% at +130 (no-vig home 58.3%)",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Tampa Bay Lightning 0, Ottawa Senators 4",
+  "margin": -4,
+  "closeLine": 130,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-ha-401892870",
@@ -854,12 +855,13 @@
   "edge": 0.0511,
   "prob": 0.3108,
   "why": "nhl-ratings-v1: Vancouver Canucks 31.1% vs break-even 26.0% at +285 (no-vig home 24.9%)",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Dallas Stars 5, Vancouver Canucks 2",
+  "margin": -3,
+  "closeLine": 285,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401909497",
@@ -892,12 +894,13 @@
   "rawEdge": 3.1,
   "prob": 0.6065,
   "why": "Model fair line Creighton Bluejays -1.6; posted +1.5 (draftkings); edge 3.1 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Nebraska Cornhuskers 78, Creighton Bluejays 73",
+  "margin": -5,
+  "closeLine": -1.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401909508",
@@ -930,12 +933,13 @@
   "rawEdge": 5.6,
   "prob": 0.6873,
   "why": "Model fair line DePaul Blue Demons -13.1; posted -7.5 (draftkings); edge 5.6 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "SMU Mustangs 61, DePaul Blue Demons 57",
+  "margin": -4,
+  "closeLine": -7.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401909538",
@@ -968,12 +972,13 @@
   "rawEdge": 4.7,
   "prob": 0.659,
   "why": "Model fair line Rhode Island Rams -0.2; posted +4.5 (fanduel); edge 4.7 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Providence Friars 71, Rhode Island Rams 75",
+  "margin": 4,
+  "closeLine": 5.5,
+  "clv": -1.0,
+  "units": 0.909,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401909547",
@@ -1006,12 +1011,13 @@
   "rawEdge": 6.5,
   "prob": 0.7145,
   "why": "Model fair line Cincinnati Bearcats -10; posted -3.5 (draftkings); edge 6.5 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Xavier Musketeers 81, Cincinnati Bearcats 95",
+  "margin": 14,
+  "closeLine": -3.5,
+  "clv": 0.0,
+  "units": 0.926,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401909557",
@@ -1044,12 +1050,13 @@
   "rawEdge": -7.4,
   "prob": 0.7406,
   "why": "Model fair line Boston College Eagles -9.1; posted -16.5 (draftkings); edge 7.4 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "UMass Lowell River Hawks 59, Boston College Eagles 75",
+  "margin": -16,
+  "closeLine": 16.5,
+  "clv": 0.0,
+  "units": 0.943,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401909754",
@@ -1082,12 +1089,13 @@
   "rawEdge": -4.2,
   "prob": 0.6429,
   "why": "Model fair line Baylor Bears -5.3; posted -9.5 (fanduel); edge 4.2 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Memphis Tigers 76, Baylor Bears 90",
+  "margin": -14,
+  "closeLine": 10.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401909765",
@@ -1120,12 +1128,13 @@
   "rawEdge": 3.6,
   "prob": 0.6232,
   "why": "Model fair line Colorado Buffaloes -7.1; posted -3.5 (draftkings); edge 3.6 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Colorado State Rams 60, Colorado Buffaloes 75",
+  "margin": 15,
+  "closeLine": -3.5,
+  "clv": 0.0,
+  "units": 0.893,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401909777",
@@ -1158,12 +1167,13 @@
   "rawEdge": -4.6,
   "prob": 0.6558,
   "why": "Model fair line Iowa State Cyclones -4.9; posted -9.5 (draftkings); edge 4.6 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Purdue Boilermakers 43, Iowa State Cyclones 69",
+  "margin": -26,
+  "closeLine": 9.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401911039",
@@ -1196,12 +1206,13 @@
   "rawEdge": 4.7,
   "prob": 0.659,
   "why": "Model fair line Toledo Rockets -6.2; posted -1.5 (draftkings); edge 4.7 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Kent State Golden Flashes 72, Toledo Rockets 56",
+  "margin": -16,
+  "closeLine": -1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401911383",
@@ -1234,12 +1245,13 @@
   "rawEdge": -4.5,
   "prob": 0.6526,
   "why": "Model fair line South Carolina State Bulldogs +6; posted +1.5 (draftkings); edge 4.5 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Charleston Southern Buccaneers 54, South Carolina State Bulldogs 59",
+  "margin": -5,
+  "closeLine": -1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401911709",
@@ -1272,12 +1284,13 @@
   "rawEdge": -8.2,
   "prob": 0.7627,
   "why": "Model fair line Florida A&M Rattlers +26.7; posted +18.5 (draftkings); edge 8.2 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Tennessee State Tigers 93, Florida A&M Rattlers 56",
+  "margin": 37,
+  "closeLine": -18.5,
+  "clv": 0.0,
+  "units": 0.885,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401911823",
@@ -1310,12 +1323,13 @@
   "rawEdge": 4.9,
   "prob": 0.6654,
   "why": "Model fair line Mercer Bears -9.4; posted -4.5 (draftkings); edge 4.9 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Wofford Terriers 70, Mercer Bears 74",
+  "margin": 4,
+  "closeLine": -4.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401911824",
@@ -1348,12 +1362,13 @@
   "rawEdge": 7.5,
   "prob": 0.7434,
   "why": "Model fair line Tennessee Tech Golden Eagles -16; posted -8.5 (draftkings); edge 7.5 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Samford Bulldogs 101, Tennessee Tech Golden Eagles 108",
+  "margin": 7,
+  "closeLine": -8.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401913422",
@@ -1386,12 +1401,13 @@
   "rawEdge": 3.2,
   "prob": 0.6099,
   "why": "Model fair line Portland State Vikings -10.7; posted -7.5 (draftkings); edge 3.2 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Idaho Vandals 71, Portland State Vikings 78",
+  "margin": 7,
+  "closeLine": -7.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401913423",
@@ -1424,12 +1440,13 @@
   "rawEdge": -5.5,
   "prob": 0.6842,
   "why": "Model fair line Utah Tech Trailblazers +2; posted -3.5 (draftkings); edge 5.5 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Idaho State Bengals 74, Utah Tech Trailblazers 84",
+  "margin": -10,
+  "closeLine": 3.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401917380",
@@ -1462,12 +1479,13 @@
   "rawEdge": 8.0,
   "prob": 0.7572,
   "why": "Model fair line UC Santa Barbara Gauchos -18.5; posted -10.5 (draftkings); edge 8.0 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Cal Poly Mustangs 56, UC Santa Barbara Gauchos 72",
+  "margin": 16,
+  "closeLine": -11.5,
+  "clv": 1.0,
+  "units": 0.885,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401917381",
@@ -1500,12 +1518,13 @@
   "rawEdge": 6.0,
   "prob": 0.6995,
   "why": "Model fair line Cal State Fullerton Titans -14.5; posted -8.5 (draftkings); edge 6.0 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Long Beach State Beach 91, Cal State Fullerton Titans 84",
+  "margin": -7,
+  "closeLine": -8.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401917383",
@@ -1538,12 +1557,13 @@
   "rawEdge": 7.2,
   "prob": 0.7349,
   "why": "Model fair line UC Riverside Highlanders -14.7; posted -7.5 (draftkings); edge 7.2 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "California Baptist Lancers 73, UC Riverside Highlanders 62",
+  "margin": -11,
+  "closeLine": -7.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401917384",
@@ -1576,12 +1596,13 @@
   "rawEdge": 10.5,
   "prob": 0.82,
   "why": "Model fair line UC Irvine Anteaters -17; posted -6.5 (draftkings); edge 10.5 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "UC San Diego Tritons 57, UC Irvine Anteaters 77",
+  "margin": 20,
+  "closeLine": -6.5,
+  "clv": 0.0,
+  "units": 0.893,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401917385",
@@ -1614,12 +1635,13 @@
   "rawEdge": 6.0,
   "prob": 0.6995,
   "why": "Model fair line Cal State Bakersfield Roadrunners -4.5; posted +1.5 (draftkings); edge 6.0 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Cal State Northridge Matadors 90, Cal State Bakersfield Roadrunners 84",
+  "margin": -6,
+  "closeLine": 1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401917559",
@@ -1652,12 +1674,13 @@
   "rawEdge": -4.5,
   "prob": 0.6526,
   "why": "Model fair line Pepperdine Waves -5; posted -9.5 (draftkings); edge 4.5 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Florida Gulf Coast Eagles 67, Pepperdine Waves 75",
+  "margin": -8,
+  "closeLine": 9.5,
+  "clv": 0.0,
+  "units": 0.893,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401917560",
@@ -1690,12 +1713,13 @@
   "rawEdge": 5.8,
   "prob": 0.6935,
   "why": "Model fair line Wyoming Cowboys -14.3; posted -8.5 (draftkings); edge 5.8 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "San Diego Toreros 62, Wyoming Cowboys 65",
+  "margin": 3,
+  "closeLine": -8.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401918951",
@@ -1728,12 +1752,13 @@
   "rawEdge": -5.1,
   "prob": 0.6717,
   "why": "Model fair line Michigan Wolverines +9.6; posted +4.5 (draftkings); edge 5.1 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Louisville Cardinals 74, Michigan Wolverines 91",
+  "margin": -17,
+  "closeLine": -4.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401919023",
@@ -1766,12 +1791,13 @@
   "rawEdge": 4.1,
   "prob": 0.6396,
   "why": "Model fair line Troy Trojans -1.6; posted +2.5 (draftkings); edge 4.1 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "UAB Blazers 84, Troy Trojans 75",
+  "margin": -9,
+  "closeLine": 2.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401919035",
@@ -1804,12 +1830,13 @@
   "rawEdge": 3.9,
   "prob": 0.6331,
   "why": "Model fair line Wichita State Shockers -8.4; posted -4.5 (draftkings); edge 3.9 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Boise State Broncos 75, Wichita State Shockers 93",
+  "margin": 18,
+  "closeLine": -4.5,
+  "clv": 0.0,
+  "units": 0.893,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401920384",
@@ -1842,12 +1869,13 @@
   "rawEdge": 3.3,
   "prob": 0.6132,
   "why": "Model fair line West Virginia Mountaineers -10.8; posted -7.5 (draftkings); edge 3.3 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Virginia Tech Hokies 59, West Virginia Mountaineers 64",
+  "margin": 5,
+  "closeLine": -7.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401921805",
@@ -1880,12 +1908,13 @@
   "rawEdge": -7.4,
   "prob": 0.7406,
   "why": "Model fair line Kentucky Wildcats -10.1; posted -17.5 (fanduel); edge 7.4 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "App State Mountaineers 65, Kentucky Wildcats 76",
+  "margin": -11,
+  "closeLine": 17.5,
+  "clv": 0.0,
+  "units": 0.98,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401922033",
@@ -1918,12 +1947,13 @@
   "rawEdge": 3.4,
   "prob": 0.6165,
   "why": "Model fair line Utah State Aggies -27.9; posted -24.5 (draftkings); edge 3.4 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Montana Grizzlies 47, Utah State Aggies 97",
+  "margin": 50,
+  "closeLine": -24.5,
+  "clv": 0.0,
+  "units": 0.87,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401924956",
@@ -1956,12 +1986,13 @@
   "rawEdge": -5.9,
   "prob": 0.6965,
   "why": "Model fair line McNeese Cowboys -3.6; posted -9.5 (draftkings); edge 5.9 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Houston Christian Huskies 72, McNeese Cowboys 92",
+  "margin": -20,
+  "closeLine": 9.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401925015",
@@ -1994,12 +2025,13 @@
   "rawEdge": 7.3,
   "prob": 0.7378,
   "why": "Model fair line Lamar Cardinals -20.8; posted -13.5 (draftkings); edge 7.3 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Northwestern State Demons 70, Lamar Cardinals 69",
+  "margin": -1,
+  "closeLine": -13.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401925069",
@@ -2032,12 +2064,13 @@
   "rawEdge": -3.3,
   "prob": 0.6132,
   "why": "Model fair line Nicholls Colonels +4.8; posted +1.5 (draftkings); edge 3.3 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Texas A&M-Corpus Christi Islanders 86, Nicholls Colonels 66",
+  "margin": 20,
+  "closeLine": -1.5,
+  "clv": 0.0,
+  "units": 0.952,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401925704",
@@ -2070,12 +2103,13 @@
   "rawEdge": -4.9,
   "prob": 0.6654,
   "why": "Model fair line Houston Cougars -18.6; posted -23.5 (draftkings); edge 4.9 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Texas State Bobcats 51, Houston Cougars 73",
+  "margin": -22,
+  "closeLine": 23.5,
+  "clv": 0.0,
+  "units": 0.885,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401926147",
@@ -2108,12 +2142,13 @@
   "rawEdge": -5.1,
   "prob": 0.6717,
   "why": "Model fair line SIU Edwardsville Cougars +3.6; posted -1.5 (draftkings); edge 5.1 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Denver Pioneers 56, SIU Edwardsville Cougars 58",
+  "margin": -2,
+  "closeLine": 1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401929193",
@@ -2146,12 +2181,13 @@
   "rawEdge": 6.0,
   "prob": 0.6995,
   "why": "Model fair line Oregon State Beavers -23.5; posted -17.5 (draftkings); edge 6.0 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Southern Miss Golden Eagles 85, Oregon State Beavers 99",
+  "margin": 14,
+  "closeLine": -17.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401929279",
@@ -2184,12 +2220,13 @@
   "rawEdge": 5.3,
   "prob": 0.678,
   "why": "Model fair line Pennsylvania Quakers -2.8; posted +2.5 (draftkings); edge 5.3 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Temple Owls 88, Pennsylvania Quakers 94",
+  "margin": 6,
+  "closeLine": 2.5,
+  "clv": 0.0,
+  "units": 0.917,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401929290",
@@ -2222,12 +2259,13 @@
   "rawEdge": 4.2,
   "prob": 0.6429,
   "why": "Model fair line Howard Bison -11.7; posted -7.5 (draftkings); edge 4.2 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Hampton Pirates 60, Howard Bison 64",
+  "margin": 4,
+  "closeLine": -7.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-m-401929374",
@@ -2260,12 +2298,13 @@
   "rawEdge": -7.8,
   "prob": 0.7518,
   "why": "Model fair line Arkansas Razorbacks -14.7; posted -22.5 (draftkings); edge 7.8 pts",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "win",
+  "final": "Oral Roberts Golden Eagles 69, Arkansas Razorbacks 80",
+  "margin": -11,
+  "closeLine": 22.5,
+  "clv": 0.0,
+  "units": 0.885,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-05-na-401909452",
@@ -2296,12 +2335,13 @@
   "edge": 5.9,
   "prob": 0.6763,
   "why": "nba-ratings-v1: fair home spread -0.4, posted +5.5; edge 5.9 pts, cover 67.6%",
-  "result": "pending",
-  "final": null,
-  "margin": null,
-  "closeLine": null,
-  "clv": null,
-  "units": null
+  "result": "loss",
+  "final": "Boston Celtics 117, Detroit Pistons 103",
+  "margin": -14,
+  "closeLine": 5.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "closeSource": "game_lines"
  },
  {
   "id": "2026-12-06-na-401937100",

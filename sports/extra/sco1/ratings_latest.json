@@ -1,46 +1,46 @@
 {
  "model": "sco1-ratings-v0",
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "season": "2026-27",
- "gamesUsed": 95,
- "hca": 0.207,
+ "gamesUsed": 100,
+ "hca": 0.199,
  "prior": "2025-26 (228 games)",
  "ratings": [
   {
+   "team": "Heart of Midlothian",
+   "rating": 0.84
+  },
+  {
    "team": "Celtic",
-   "rating": 0.73
+   "rating": 0.83
   },
   {
    "team": "Rangers",
-   "rating": 0.71
-  },
-  {
-   "team": "Heart of Midlothian",
    "rating": 0.7
   },
   {
    "team": "Falkirk",
-   "rating": 0.22
+   "rating": 0.17
   },
   {
    "team": "Motherwell",
-   "rating": 0.02
-  },
-  {
-   "team": "St Johnstone",
-   "rating": -0.08
+   "rating": -0.03
   },
   {
    "team": "Dundee United",
-   "rating": -0.16
+   "rating": -0.13
   },
   {
    "team": "Hibernian",
    "rating": -0.16
   },
   {
+   "team": "St Johnstone",
+   "rating": -0.18
+  },
+  {
    "team": "Aberdeen",
-   "rating": -0.24
+   "rating": -0.27
   },
   {
    "team": "Livingston",
@@ -48,15 +48,15 @@
   },
   {
    "team": "Dundee",
-   "rating": -0.41
+   "rating": -0.36
   },
   {
    "team": "Kilmarnock",
-   "rating": -0.48
+   "rating": -0.43
   },
   {
    "team": "St Mirren",
-   "rating": -0.5
+   "rating": -0.63
   }
  ]
 }

@@ -1,29 +1,29 @@
 {
- "builtAt": "2026-12-05T18:29+00:00",
+ "builtAt": "2026-12-06T18:21+00:00",
  "sports": {
   "cbb": {
    "label": "College basketball",
-   "games": 42,
+   "games": 155,
    "first": "2026-12-03",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "leagues": 1,
-   "withOpen": 42
+   "withOpen": 155
   },
   "soccer": {
    "label": "Soccer",
-   "games": 5,
+   "games": 80,
    "first": "2026-12-03",
-   "last": "2026-12-04",
-   "leagues": 5,
-   "withOpen": 5
+   "last": "2026-12-05",
+   "leagues": 23,
+   "withOpen": 80
   },
   "nba": {
    "label": "NBA",
-   "games": 5,
+   "games": 7,
    "first": "2026-12-03",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "leagues": 1,
-   "withOpen": 5
+   "withOpen": 7
   },
   "nfl": {
    "label": "NFL",
@@ -35,19 +35,27 @@
   },
   "nhl": {
    "label": "NHL",
-   "games": 16,
+   "games": 28,
    "first": "2026-12-03",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "leagues": 1,
-   "withOpen": 16
+   "withOpen": 28
   },
   "cfb": {
    "label": "College football",
-   "games": 5,
+   "games": 10,
    "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "leagues": 1,
-   "withOpen": 5
+   "withOpen": 10
+  },
+  "wcbb": {
+   "label": "Women's college basketball",
+   "games": 8,
+   "first": "2026-12-05",
+   "last": "2026-12-05",
+   "leagues": 1,
+   "withOpen": 8
   }
  }
 }

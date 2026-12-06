@@ -1,6 +1,6 @@
 # NBA ratings model (`nba-ratings-v1`)
 
-*Champion, NBA. Card rebuilt 2026-12-05.*
+*Champion, NBA. Card rebuilt 2026-12-06.*
 
 ## What it does
 One margin rating per team plus home advantage, turned into a fair spread and a cover probability.
@@ -20,8 +20,8 @@ Walk-forward, 19,182 games (2011-12 to 2025-26), against closing spreads.
 - Model edges of 3+ points: 3173-3246 (49.4%, ROI -5.6%)
 
 ## Live record
-- Its bets: 0-0, +0.00 units, 0 pending
-- Every game on the board: 2 scored, log loss 0.6454 vs market 0.7197 (skill +0.0744)
+- Its bets: 0-1, -1.00 units, average CLV +0.00 (1), 3 pending
+- Every game on the board: 4 scored, log loss 0.6915 vs market 0.6974 (skill +0.0060)
 
 ## Limits
 No rest, back-to-backs, travel or injuries, which is most of what moves NBA lines. Overconfident: its '60-70%' sides covered 49.5%.

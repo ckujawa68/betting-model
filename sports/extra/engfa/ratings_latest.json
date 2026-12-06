@@ -1,9 +1,9 @@
 {
  "model": "engfa-ratings-v0",
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "season": "2026-27",
- "gamesUsed": 42,
- "hca": 0.382,
+ "gamesUsed": 55,
+ "hca": 0.398,
  "prior": "2025-26 (123 games)",
  "ratings": [
   {
@@ -11,16 +11,24 @@
    "rating": 0.46
   },
   {
+   "team": "Leicester City",
+   "rating": 0.46
+  },
+  {
    "team": "Manchester City",
    "rating": 0.43
   },
   {
-   "team": "Burton Albion",
-   "rating": 0.4
-  },
-  {
    "team": "Chelsea",
    "rating": 0.39
+  },
+  {
+   "team": "York City",
+   "rating": 0.37
+  },
+  {
+   "team": "Burton Albion",
+   "rating": 0.34
   },
   {
    "team": "Salisbury FC",
@@ -28,18 +36,22 @@
   },
   {
    "team": "Reading",
+   "rating": 0.29
+  },
+  {
+   "team": "Mansfield Town",
    "rating": 0.26
   },
   {
-   "team": "Barnsley",
-   "rating": 0.23
+   "team": "Rotherham United",
+   "rating": 0.25
   },
   {
    "team": "Milton Keynes Dons",
    "rating": 0.21
   },
   {
-   "team": "Mansfield Town",
+   "team": "Barnsley",
    "rating": 0.19
   },
   {
@@ -47,39 +59,31 @@
    "rating": 0.18
   },
   {
-   "team": "York City",
-   "rating": 0.18
-  },
-  {
    "team": "Arsenal",
    "rating": 0.17
   },
   {
-   "team": "Leicester City",
-   "rating": 0.17
+   "team": "Kidderminster Harriers",
+   "rating": 0.16
+  },
+  {
+   "team": "Leyton Orient",
+   "rating": 0.16
   },
   {
    "team": "Plymouth Argyle",
    "rating": 0.16
   },
   {
-   "team": "Leyton Orient",
-   "rating": 0.15
-  },
-  {
-   "team": "Kidderminster Harriers",
-   "rating": 0.14
-  },
-  {
-   "team": "Barnet",
-   "rating": 0.13
+   "team": "Wigan Athletic",
+   "rating": 0.16
   },
   {
    "team": "Leeds United",
    "rating": 0.13
   },
   {
-   "team": "Barrow",
+   "team": "Barnet",
    "rating": 0.12
   },
   {
@@ -87,23 +91,27 @@
    "rating": 0.12
   },
   {
-   "team": "Wigan Athletic",
+   "team": "Chesterfield",
    "rating": 0.12
   },
   {
-   "team": "Cheltenham Town",
+   "team": "Grimsby Town",
+   "rating": 0.12
+  },
+  {
+   "team": "Newport County",
    "rating": 0.11
   },
   {
-   "team": "Stockport County",
-   "rating": 0.11
+   "team": "Barrow",
+   "rating": 0.1
   },
   {
    "team": "Brentford",
    "rating": 0.1
   },
   {
-   "team": "Bristol Rovers",
+   "team": "Exeter City",
    "rating": 0.1
   },
   {
@@ -111,32 +119,24 @@
    "rating": 0.1
   },
   {
-   "team": "Rotherham United",
-   "rating": 0.1
-  },
-  {
    "team": "Southampton",
    "rating": 0.1
-  },
-  {
-   "team": "Grimsby Town",
-   "rating": 0.09
   },
   {
    "team": "Liverpool",
    "rating": 0.09
   },
   {
-   "team": "Dover Athletic",
+   "team": "Shrewsbury Town",
+   "rating": 0.09
+  },
+  {
+   "team": "Stockport County",
    "rating": 0.08
   },
   {
    "team": "Wolverhampton Wanderers",
    "rating": 0.08
-  },
-  {
-   "team": "Rochdale",
-   "rating": 0.07
   },
   {
    "team": "Bristol City",
@@ -151,23 +151,11 @@
    "rating": 0.05
   },
   {
-   "team": "Stevenage",
-   "rating": 0.05
-  },
-  {
    "team": "Swindon Town",
    "rating": 0.05
   },
   {
    "team": "Fulham",
-   "rating": 0.04
-  },
-  {
-   "team": "Port Vale",
-   "rating": 0.04
-  },
-  {
-   "team": "Shrewsbury Town",
    "rating": 0.04
   },
   {
@@ -183,19 +171,11 @@
    "rating": 0.03
   },
   {
-   "team": "Chesterfield",
-   "rating": 0.03
-  },
-  {
    "team": "Guiseley",
    "rating": 0.03
   },
   {
-   "team": "Newport County",
-   "rating": 0.03
-  },
-  {
-   "team": "Oldham Athletic",
+   "team": "Notts County",
    "rating": 0.03
   },
   {
@@ -203,11 +183,11 @@
    "rating": 0.03
   },
   {
-   "team": "Notts County",
+   "team": "Cheltenham Town",
    "rating": 0.02
   },
   {
-   "team": "Salford City",
+   "team": "Port Vale",
    "rating": 0.02
   },
   {
@@ -219,19 +199,7 @@
    "rating": 0.01
   },
   {
-   "team": "Carlisle United",
-   "rating": 0.01
-  },
-  {
-   "team": "Colchester United",
-   "rating": 0.01
-  },
-  {
    "team": "Crewe Alexandra",
-   "rating": 0.01
-  },
-  {
-   "team": "Exeter City",
    "rating": 0.01
   },
   {
@@ -244,6 +212,10 @@
   },
   {
    "team": "Nottingham Forest",
+   "rating": 0.01
+  },
+  {
+   "team": "Salford City",
    "rating": 0.01
   },
   {
@@ -260,6 +232,10 @@
   },
   {
    "team": "Ipswich Town",
+   "rating": -0.0
+  },
+  {
+   "team": "Oldham Athletic",
    "rating": -0.0
   },
   {
@@ -288,6 +264,10 @@
   },
   {
    "team": "Queens Park Rangers",
+   "rating": -0.01
+  },
+  {
+   "team": "Rochdale",
    "rating": -0.01
   },
   {
@@ -363,14 +343,6 @@
    "rating": -0.03
   },
   {
-   "team": "Wimborne Town",
-   "rating": -0.03
-  },
-  {
-   "team": "Worcester City",
-   "rating": -0.03
-  },
-  {
    "team": "Yeovil Town",
    "rating": -0.03
   },
@@ -387,6 +359,18 @@
    "rating": -0.04
   },
   {
+   "team": "Stevenage",
+   "rating": -0.04
+  },
+  {
+   "team": "Wimborne Town",
+   "rating": -0.04
+  },
+  {
+   "team": "Worcester City",
+   "rating": -0.04
+  },
+  {
    "team": "Wrexham",
    "rating": -0.04
   },
@@ -400,6 +384,10 @@
   },
   {
    "team": "Braintree Town",
+   "rating": -0.05
+  },
+  {
+   "team": "Bristol Rovers",
    "rating": -0.05
   },
   {
@@ -427,11 +415,23 @@
    "rating": -0.06
   },
   {
-   "team": "Cambridge United",
+   "team": "Colchester United",
+   "rating": -0.06
+  },
+  {
+   "team": "Walsall",
    "rating": -0.06
   },
   {
    "team": "AFC Hornchurch",
+   "rating": -0.07
+  },
+  {
+   "team": "AFC Wimbledon",
+   "rating": -0.07
+  },
+  {
+   "team": "Cambridge United",
    "rating": -0.07
   },
   {
@@ -455,14 +455,6 @@
    "rating": -0.07
   },
   {
-   "team": "Walsall",
-   "rating": -0.07
-  },
-  {
-   "team": "AFC Wimbledon",
-   "rating": -0.08
-  },
-  {
    "team": "Millwall",
    "rating": -0.08
   },
@@ -483,12 +475,12 @@
    "rating": -0.09
   },
   {
-   "team": "Huddersfield Town",
+   "team": "Forest Green Rovers",
    "rating": -0.09
   },
   {
-   "team": "Forest Green Rovers",
-   "rating": -0.1
+   "team": "Huddersfield Town",
+   "rating": -0.09
   },
   {
    "team": "Hull City",
@@ -507,15 +499,15 @@
    "rating": -0.1
   },
   {
+   "team": "Oxford City",
+   "rating": -0.11
+  },
+  {
    "team": "Accrington Stanley",
    "rating": -0.12
   },
   {
    "team": "Doncaster Rovers",
-   "rating": -0.12
-  },
-  {
-   "team": "Oxford City",
    "rating": -0.12
   },
   {
@@ -527,19 +519,23 @@
    "rating": -0.13
   },
   {
+   "team": "Bromley",
+   "rating": -0.14
+  },
+  {
    "team": "Crawley Town",
    "rating": -0.14
   },
   {
    "team": "Wealdstone",
-   "rating": -0.14
-  },
-  {
-   "team": "Bromley",
-   "rating": -0.15
+   "rating": -0.16
   },
   {
    "team": "AFC Rushden & Diamonds",
+   "rating": -0.18
+  },
+  {
+   "team": "Carlisle United",
    "rating": -0.18
   },
   {
@@ -547,36 +543,40 @@
    "rating": -0.18
   },
   {
-   "team": "Harrogate Town",
+   "team": "Alvechurch",
    "rating": -0.19
   },
   {
-   "team": "Alvechurch",
-   "rating": -0.2
+   "team": "Harborough Town",
+   "rating": -0.19
+  },
+  {
+   "team": "Harrogate Town",
+   "rating": -0.19
   },
   {
    "team": "Boreham Wood",
    "rating": -0.2
   },
   {
-   "team": "Harborough Town",
-   "rating": -0.2
+   "team": "Dover Athletic",
+   "rating": -0.21
   },
   {
    "team": "Northampton Town",
-   "rating": -0.22
+   "rating": -0.21
   },
   {
    "team": "Aldershot Town",
    "rating": -0.26
   },
   {
-   "team": "Sholing",
+   "team": "Peterborough United",
    "rating": -0.3
   },
   {
-   "team": "Peterborough United",
-   "rating": -0.31
+   "team": "Sholing",
+   "rating": -0.3
   },
   {
    "team": "Marine",

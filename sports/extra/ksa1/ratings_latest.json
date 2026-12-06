@@ -1,9 +1,9 @@
 {
  "model": "ksa1-ratings-v0",
- "asof": "2026-12-05",
+ "asof": "2026-12-06",
  "season": "2026-27",
- "gamesUsed": 121,
- "hca": 0.243,
+ "gamesUsed": 123,
+ "hca": 0.235,
  "prior": "2025-26 (306 games)",
  "ratings": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "team": "Al Qadsiah",
-   "rating": 0.98
+   "rating": 0.97
   },
   {
    "team": "Al Nassr",
@@ -36,7 +36,15 @@
   },
   {
    "team": "Al Ettifaq",
-   "rating": -0.05
+   "rating": -0.06
+  },
+  {
+   "team": "Al Fayha",
+   "rating": -0.15
+  },
+  {
+   "team": "Al Hazem",
+   "rating": -0.15
   },
   {
    "team": "Al Diriyah",
@@ -47,12 +55,8 @@
    "rating": -0.19
   },
   {
-   "team": "Al Fayha",
-   "rating": -0.21
-  },
-  {
    "team": "Al Khaleej",
-   "rating": -0.24
+   "rating": -0.23
   },
   {
    "team": "Al Faisaly",
@@ -61,10 +65,6 @@
   {
    "team": "Al Kholood",
    "rating": -0.29
-  },
-  {
-   "team": "Al Hazem",
-   "rating": -0.3
   },
   {
    "team": "Al Taawoun",
@@ -84,11 +84,11 @@
   },
   {
    "team": "Al Fateh",
-   "rating": -0.46
+   "rating": -0.52
   },
   {
    "team": "Al Riyadh",
-   "rating": -0.6
+   "rating": -0.75
   }
  ]
 }
