@@ -1,7 +1,7 @@
 {
  "model": "cbb-ratings-v1",
  "challenger": "cbb-blend-v1",
- "builtAt": "2026-12-06T19:16+00:00",
+ "builtAt": "2026-12-06T19:32+00:00",
  "edgeMin": 3.0,
  "blend": {
   "weightEarly": 0.082,
@@ -18,28 +18,6 @@
   "refit": "Re-run experiments/blend_v1.py once a season, or when the champion model changes."
  },
  "games": [
-  {
-   "date": "2026-12-06",
-   "espnId": 401902284,
-   "oddsEventId": "2e8375cf2c85b7f2efdc2ff607e47875",
-   "game": "Butler Bulldogs @ North Carolina Tar Heels",
-   "neutral": false,
-   "postedHomeSpread": -6.5,
-   "homeOddsName": "North Carolina Tar Heels",
-   "homePrice": -114,
-   "awayPrice": -106,
-   "fairHomeSpread": -5.6,
-   "edge": -0.9,
-   "prob": 0.5313,
-   "blendFairHomeSpread": -6.43,
-   "blendEdge": -0.07,
-   "blendProb": 0.5024,
-   "blendWeight": 0.082,
-   "sigma": 11.47,
-   "start": "2026-12-06T20:00+00:00",
-   "book": "draftkings",
-   "snapshotUtc": "2026-12-06T19:16+00:00"
-  },
   {
    "date": "2026-12-06",
    "espnId": 401909791,
@@ -103,28 +81,6 @@
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-07T01:00+00:00",
-   "book": "draftkings",
-   "snapshotUtc": "2026-12-06T19:16+00:00"
-  },
-  {
-   "date": "2026-12-06",
-   "espnId": 401929382,
-   "oddsEventId": "1a7f640b9d8ec47fb7f8b6645ee4eaf2",
-   "game": "Little Rock Trojans @ Arkansas State Red Wolves",
-   "neutral": false,
-   "postedHomeSpread": -10.5,
-   "homeOddsName": "Arkansas St Red Wolves",
-   "homePrice": -110,
-   "awayPrice": -110,
-   "fairHomeSpread": -15.4,
-   "edge": 4.9,
-   "prob": 0.6654,
-   "blendFairHomeSpread": -10.9,
-   "blendEdge": 0.4,
-   "blendProb": 0.5139,
-   "blendWeight": 0.082,
-   "sigma": 11.47,
-   "start": "2026-12-06T20:00+00:00",
    "book": "draftkings",
    "snapshotUtc": "2026-12-06T19:16+00:00"
   },
