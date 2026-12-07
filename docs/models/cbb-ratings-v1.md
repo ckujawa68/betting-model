@@ -1,6 +1,6 @@
 # College basketball ratings model (`cbb-ratings-v1`)
 
-*Champion, CBB. Card rebuilt 2026-12-06.*
+*Champion, CBB. Card rebuilt 2026-12-07.*
 
 ## What it does
 Adjusted offensive and defensive efficiency and tempo for every Division I team (KenPom-style), turned into a fair spread and total for each game.
@@ -20,8 +20,8 @@ Walk-forward, 24,509 games (2018-19 to 2023-24), against closing spreads.
 - Model edges of 3+ points: 4175-4049 (50.8%, ROI -3.1% at -110)
 
 ## Live record
-- Its bets: 23-34, -13.19 units, average CLV -0.02 (57), 0 pending
-- Every game on the board: 96 scored, log loss 0.7646 vs market 0.693 (skill -0.0715)
+- Its bets: 27-37, -12.55 units, average CLV +0.00 (64), 8 pending
+- Every game on the board: 111 scored, log loss 0.7614 vs market 0.6925 (skill -0.0689)
 
 ## Limits
 No injuries, lineups or travel. Its edges are badly overconfident: in the walk-forward test a 10+ point edge claimed 87% and covered 54%.

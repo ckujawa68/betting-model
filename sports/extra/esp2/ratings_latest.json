@@ -1,18 +1,18 @@
 {
  "model": "esp2-ratings-v0",
- "asof": "2026-12-06",
+ "asof": "2026-12-07",
  "season": "2026-27",
- "gamesUsed": 177,
- "hca": 0.365,
+ "gamesUsed": 182,
+ "hca": 0.371,
  "prior": "2025-26 (468 games)",
  "ratings": [
   {
    "team": "Castell\u00f3n",
-   "rating": 0.69
+   "rating": 0.74
   },
   {
    "team": "Almer\u00eda",
-   "rating": 0.53
+   "rating": 0.48
   },
   {
    "team": "Eibar",
@@ -20,7 +20,11 @@
   },
   {
    "team": "Girona",
-   "rating": 0.3
+   "rating": 0.34
+  },
+  {
+   "team": "Mallorca",
+   "rating": 0.26
   },
   {
    "team": "M\u00e1laga",
@@ -29,10 +33,6 @@
   {
    "team": "Racing Santander",
    "rating": 0.25
-  },
-  {
-   "team": "Mallorca",
-   "rating": 0.23
   },
   {
    "team": "Granada",
@@ -56,7 +56,7 @@
   },
   {
    "team": "Real Valladolid",
-   "rating": 0.02
+   "rating": -0.03
   },
   {
    "team": "CD Sabadell",
@@ -68,7 +68,7 @@
   },
   {
    "team": "Real Oviedo",
-   "rating": -0.07
+   "rating": -0.08
   },
   {
    "team": "Sporting Gij\u00f3n",
@@ -99,12 +99,12 @@
    "rating": -0.2
   },
   {
-   "team": "RC Celta Fortuna",
-   "rating": -0.21
-  },
-  {
    "team": "FC Andorra",
    "rating": -0.23
+  },
+  {
+   "team": "RC Celta Fortuna",
+   "rating": -0.24
   },
   {
    "team": "Cultural Leonesa",
@@ -120,7 +120,7 @@
   },
   {
    "team": "Ceuta",
-   "rating": -0.74
+   "rating": -0.73
   }
  ]
 }

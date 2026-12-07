@@ -1,9 +1,9 @@
 {
  "model": "engfa-ratings-v0",
- "asof": "2026-12-06",
+ "asof": "2026-12-07",
  "season": "2026-27",
- "gamesUsed": 55,
- "hca": 0.398,
+ "gamesUsed": 59,
+ "hca": 0.375,
  "prior": "2025-26 (123 games)",
  "ratings": [
   {
@@ -31,8 +31,8 @@
    "rating": 0.34
   },
   {
-   "team": "Salisbury FC",
-   "rating": 0.3
+   "team": "Blackpool",
+   "rating": 0.32
   },
   {
    "team": "Reading",
@@ -47,16 +47,20 @@
    "rating": 0.25
   },
   {
+   "team": "Luton Town",
+   "rating": 0.24
+  },
+  {
    "team": "Milton Keynes Dons",
    "rating": 0.21
   },
   {
-   "team": "Barnsley",
-   "rating": 0.19
+   "team": "Barnet",
+   "rating": 0.2
   },
   {
-   "team": "AFC Fylde",
-   "rating": 0.18
+   "team": "Barnsley",
+   "rating": 0.19
   },
   {
    "team": "Arsenal",
@@ -71,10 +75,6 @@
    "rating": 0.16
   },
   {
-   "team": "Plymouth Argyle",
-   "rating": 0.16
-  },
-  {
    "team": "Wigan Athletic",
    "rating": 0.16
   },
@@ -83,19 +83,15 @@
    "rating": 0.13
   },
   {
-   "team": "Barnet",
-   "rating": 0.12
-  },
-  {
-   "team": "Blackpool",
-   "rating": 0.12
-  },
-  {
    "team": "Chesterfield",
    "rating": 0.12
   },
   {
    "team": "Grimsby Town",
+   "rating": 0.12
+  },
+  {
+   "team": "Plymouth Argyle",
    "rating": 0.12
   },
   {
@@ -115,7 +111,7 @@
    "rating": 0.1
   },
   {
-   "team": "Luton Town",
+   "team": "Salisbury FC",
    "rating": 0.1
   },
   {
@@ -147,12 +143,20 @@
    "rating": 0.05
   },
   {
+   "team": "Crewe Alexandra",
+   "rating": 0.05
+  },
+  {
    "team": "Norwich City",
    "rating": 0.05
   },
   {
    "team": "Swindon Town",
    "rating": 0.05
+  },
+  {
+   "team": "AFC Fylde",
+   "rating": 0.04
   },
   {
    "team": "Fulham",
@@ -175,15 +179,11 @@
    "rating": 0.03
   },
   {
-   "team": "Notts County",
-   "rating": 0.03
-  },
-  {
-   "team": "Plymouth Parkway",
-   "rating": 0.03
-  },
-  {
    "team": "Cheltenham Town",
+   "rating": 0.02
+  },
+  {
+   "team": "Notts County",
    "rating": 0.02
   },
   {
@@ -196,10 +196,6 @@
   },
   {
    "team": "AFC Bournemouth",
-   "rating": 0.01
-  },
-  {
-   "team": "Crewe Alexandra",
    "rating": 0.01
   },
   {
@@ -275,6 +271,10 @@
    "rating": -0.01
   },
   {
+   "team": "Stafford Rangers",
+   "rating": -0.01
+  },
+  {
    "team": "Swansea City",
    "rating": -0.01
   },
@@ -287,10 +287,6 @@
    "rating": -0.02
   },
   {
-   "team": "Stafford Rangers",
-   "rating": -0.02
-  },
-  {
    "team": "Stoke City",
    "rating": -0.02
   },
@@ -300,10 +296,6 @@
   },
   {
    "team": "Aston Villa",
-   "rating": -0.03
-  },
-  {
-   "team": "Berkhamsted",
    "rating": -0.03
   },
   {
@@ -343,11 +335,23 @@
    "rating": -0.03
   },
   {
+   "team": "Wimborne Town",
+   "rating": -0.03
+  },
+  {
    "team": "Yeovil Town",
    "rating": -0.03
   },
   {
+   "team": "Berkhamsted",
+   "rating": -0.04
+  },
+  {
    "team": "Middlesbrough",
+   "rating": -0.04
+  },
+  {
+   "team": "Plymouth Parkway",
    "rating": -0.04
   },
   {
@@ -360,10 +364,6 @@
   },
   {
    "team": "Stevenage",
-   "rating": -0.04
-  },
-  {
-   "team": "Wimborne Town",
    "rating": -0.04
   },
   {
@@ -407,6 +407,10 @@
    "rating": -0.05
   },
   {
+   "team": "AFC Hornchurch",
+   "rating": -0.06
+  },
+  {
    "team": "Bolton Wanderers",
    "rating": -0.06
   },
@@ -421,10 +425,6 @@
   {
    "team": "Walsall",
    "rating": -0.06
-  },
-  {
-   "team": "AFC Hornchurch",
-   "rating": -0.07
   },
   {
    "team": "AFC Wimbledon",
@@ -455,6 +455,10 @@
    "rating": -0.07
   },
   {
+   "team": "Huddersfield Town",
+   "rating": -0.08
+  },
+  {
    "team": "Millwall",
    "rating": -0.08
   },
@@ -476,10 +480,6 @@
   },
   {
    "team": "Forest Green Rovers",
-   "rating": -0.09
-  },
-  {
-   "team": "Huddersfield Town",
    "rating": -0.09
   },
   {
@@ -543,19 +543,19 @@
    "rating": -0.18
   },
   {
-   "team": "Alvechurch",
-   "rating": -0.19
-  },
-  {
    "team": "Harborough Town",
    "rating": -0.19
   },
   {
-   "team": "Harrogate Town",
-   "rating": -0.19
+   "team": "Alvechurch",
+   "rating": -0.2
   },
   {
    "team": "Boreham Wood",
+   "rating": -0.2
+  },
+  {
+   "team": "Harrogate Town",
    "rating": -0.2
   },
   {
@@ -576,7 +576,7 @@
   },
   {
    "team": "Sholing",
-   "rating": -0.3
+   "rating": -0.31
   },
   {
    "team": "Marine",

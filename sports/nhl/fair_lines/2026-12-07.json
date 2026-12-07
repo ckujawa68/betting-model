@@ -1,0 +1,59 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2026-12-07",
+ "builtAt": "2026-12-07T12:25+00:00",
+ "fair": [
+  {
+   "gameId": "401892877",
+   "startUtc": "2026-12-07T18:00Z",
+   "homeName": "New York Islanders",
+   "awayName": "Colorado Avalanche",
+   "date": "2026-12-07",
+   "home": "NYI",
+   "away": "COL",
+   "fairHomeMargin": -0.81,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.3618,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892878",
+   "startUtc": "2026-12-08T00:00Z",
+   "homeName": "Tampa Bay Lightning",
+   "awayName": "Columbus Blue Jackets",
+   "date": "2026-12-07",
+   "home": "TBL",
+   "away": "CBJ",
+   "fairHomeMargin": 0.69,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6173,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892879",
+   "startUtc": "2026-12-08T00:00Z",
+   "homeName": "New York Rangers",
+   "awayName": "New Jersey Devils",
+   "date": "2026-12-07",
+   "home": "NYR",
+   "away": "NJD",
+   "fairHomeMargin": -0.08,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.4863,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892880",
+   "startUtc": "2026-12-08T02:00Z",
+   "homeName": "Vancouver Canucks",
+   "awayName": "Washington Capitals",
+   "date": "2026-12-07",
+   "home": "VAN",
+   "away": "WSH",
+   "fairHomeMargin": -1.06,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.3227,
+   "sigma": 2.3
+  }
+ ]
+}
