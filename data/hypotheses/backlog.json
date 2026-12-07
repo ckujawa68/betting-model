@@ -2787,5 +2787,58 @@
    }
   },
   "checked": "2026-12-07"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "home",
+   "dog",
+   "line_0_3"
+  ],
+  "title": "Short CBB home underdogs (0-3 points)",
+  "story": "Casual money lays small numbers with the better-known road team, and in thin college markets home court in close games may be underpriced; our real 0-3 home dogs are 7-3 (tiny sample, which is why it goes to the lab).",
+  "id": "L035",
+  "source": "story",
+  "since": "2026-12-07",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "tot_steam_down",
+   "either_b2b"
+  ],
+  "title": "NHL unders after downward total steam with a back-to-back team",
+  "story": "Downward total moves usually reflect goalie or lineup news; when a back-to-back team is involved the close may still lag tired legs and a backup goalie.",
+  "id": "L036",
+  "source": "story",
+  "since": "2026-12-07",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "low_major",
+   "weekday",
+   "steam_for"
+  ],
+  "title": "Follow weekday low-major CBB steam (bet at the close)",
+  "story": "Weekday low-major markets are thin and slow, so a sharp move on limited information may not be fully priced even at the close; L029 tested steam on all games, this isolates the weakest markets.",
+  "id": "L037",
+  "source": "story",
+  "since": "2026-12-07",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]

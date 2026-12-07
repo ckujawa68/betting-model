@@ -3785,8 +3785,8 @@
   "betType": "spread",
   "blendedRate": 0.5,
   "checkAt": "",
-  "closeLine": null,
-  "clv": null,
+  "closeLine": -11.5,
+  "clv": -1,
   "condition": "",
   "confident": false,
   "date": "2026-12-04",
@@ -3797,23 +3797,34 @@
   "factors": [
    "outside-model"
   ],
-  "final": "",
+  "final": "Jacksonville State Gamecocks 20, Liberty Flames 17",
   "game": "Jacksonville State at Liberty",
   "league": "Conference USA Championship",
   "line": -12.5,
   "linePick": -12.5,
   "linePickTime": "2026-12-04T07:35[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "factor-failed",
+  "margin": -15.5,
   "number1": false,
   "odds": -110,
   "oddsEventId": null,
   "openLine": -13.5,
   "oppOdds": -110,
   "pick": "Liberty -12.5",
-  "postmortem": null,
+  "postmortem": {
+   "category": "bad read (the factor we relied on did not show up)",
+   "factorCheck": [
+    {
+     "factor": "outside-model",
+     "held": false,
+     "note": "sports-data model liked Liberty by 1.5% win prob; Liberty lost outright"
+    }
+   ],
+   "lesson": "A negative-edge fill favorite in a rematch title game; laying double digits with no information edge lost. Fill picks should lean to dogs or small numbers.",
+   "whatHappened": "Jacksonville State won 20-17 outright; Liberty -12.5 lost by 15.5. Close -11.5 (ESPN DraftKings 1:18 PM CT, 222 min before, not a true close): CLV -1."
+  },
   "priorRate": 0.5,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 61,
   "side": "Liberty Flames",
   "similar": [],
@@ -3832,7 +3843,8 @@
   "waitingOn": "",
   "why": "DraftKings -12.5 -110 via ESPN hourly 10:22 UTC (3.2 h old; no fresher source covers CFB); opened -13.5 (Predictem, Dec 1), so we get a point back. Sports-data model Liberty 81.8% vs 80.3% no-vig (+1.5% win probability, worth roughly +1% cover). QB Deshawn Purdie healthy, one interception all season. No situational prior (CFB 50%). Est 51.5% vs 52.4% break-even: slightly negative, the 5th pick on a board with no better option. Best number -12.5; pass at -13.5 or worse.",
   "id": "2026-12-04-liberty-jaxst",
-  "gameKey": "cfb|401869535"
+  "gameKey": "cfb|401869535",
+  "closeMinutesBefore": 222
  },
  {
   "bestBook": "FanDuel",
@@ -3841,8 +3853,8 @@
   "betType": "spread",
   "blendedRate": 0.535,
   "checkAt": "",
-  "closeLine": null,
-  "clv": null,
+  "closeLine": 4.5,
+  "clv": 0,
   "condition": "",
   "confident": true,
   "date": "2026-12-04",
@@ -3854,14 +3866,14 @@
    "underdog",
    "early-season-prior"
   ],
-  "final": "",
+  "final": "Merrimack Warriors 75, Siena Saints 78",
   "game": "Merrimack at Siena",
   "league": "NCAAM (MAAC)",
   "line": 4.5,
   "linePick": 4.5,
   "linePickTime": "2026-12-04T07:35[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 1.5,
   "modelEdge": 1.4,
   "modelFairSpread": -5.9,
   "number1": false,
@@ -3870,9 +3882,25 @@
   "openLine": 4.5,
   "oppOdds": -109,
   "pick": "Merrimack +4.5",
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read",
+   "factorCheck": [
+    {
+     "factor": "underdog",
+     "held": true,
+     "note": "3-point game"
+    },
+    {
+     "factor": "early-season-prior",
+     "held": true,
+     "note": ""
+    }
+   ],
+   "lesson": "Road dog at a key number held; our model (Siena by 5.9) was too high on Siena.",
+   "whatHappened": "Siena won 78-75; Merrimack +4.5 covered by 1.5. Close +4.5 (DraftKings snapshot 2:46 PM CT, 194 min before, not a true close): CLV 0."
+  },
   "priorRate": 0.53,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 59,
   "side": "Merrimack Warriors",
   "similar": [
@@ -3902,7 +3930,8 @@
   "waitingOn": "",
   "why": "DraftKings +4.5 -111 via snapshot 11:40 UTC; FanDuel +4.5 -105 better; opened +4.5. Prior 53% (Nov-Dec 3.5-7 dogs), blended 53.5%; our ratings model has Siena by 5.9 (1.4 against us), so est trimmed to 52.8%. No injury news found. Est edge +0.2% (+2.0% at FanDuel -105). Best number +4.5; skip at +3.5.",
   "id": "2026-12-04-merrimack-siena",
-  "gameKey": "cbb|401924812"
+  "gameKey": "cbb|401924812",
+  "closeMinutesBefore": 194
  },
  {
   "bestBook": "DraftKings",
@@ -3911,8 +3940,8 @@
   "betType": "spread",
   "blendedRate": 0.498,
   "checkAt": "",
-  "closeLine": null,
-  "clv": null,
+  "closeLine": 9.5,
+  "clv": 0,
   "condition": "",
   "confident": false,
   "date": "2026-12-04",
@@ -3925,23 +3954,39 @@
    "pace-total",
    "line-move"
   ],
-  "final": "",
+  "final": "North Dakota State Bison 27, New Mexico Lobos 30",
   "game": "North Dakota State at New Mexico",
   "league": "Mountain West Championship",
   "line": 9.5,
   "linePick": 9.5,
   "linePickTime": "2026-12-04T07:35[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 6.5,
   "number1": false,
   "odds": -105,
   "oddsEventId": null,
   "openLine": 7,
   "oppOdds": -115,
   "pick": "North Dakota State +9.5",
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read",
+   "factorCheck": [
+    {
+     "factor": "pace-total",
+     "held": true,
+     "note": "57 points vs a 37.5-39.5 total; low-scoring game kept it close"
+    },
+    {
+     "factor": "line-move",
+     "held": true,
+     "note": "took the bigger number after a 2.5-pt move; it covered (line-move tag now 2-4)"
+    }
+   ],
+   "lesson": "Low-total big dog covered; one result, no change.",
+   "whatHappened": "New Mexico won 30-27; NDSU +9.5 covered by 6.5. Close +9.5 (ESPN DraftKings 7:56 PM CT, 4 min before: true close): CLV 0."
+  },
   "priorRate": 0.5,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 60,
   "side": "North Dakota State Bison",
   "similar": [
@@ -3976,7 +4021,8 @@
   "waitingOn": "",
   "why": "DraftKings +9.5 -105 via ESPN hourly 10:22 UTC (3.2 h old), confirmed +9.5 on the Fox Sports odds page (no price shown); opened +7 on Dec 3, so the market moved 2.5 against NDSU for no reason I could find. New Mexico won the October meeting only 21-16; both defenses top-10 (14.7 and 12.9 ppg allowed), total 39.5. Prior: CFB dogs 50%; low-total big dogs 48.9% (n=318), so no situational edge. Sports-data model UNM 77% vs 75% no-vig leans the other way; unexplained moves have been right against us (line-move tag 0-5). Est 51% vs 51.2% break-even: about zero, taken as the 4th-best bet on a thin board. Best number +9.5; do not take less than +9.",
   "id": "2026-12-04-ndsu-newmexico",
-  "gameKey": "cfb|401874049"
+  "gameKey": "cfb|401874049",
+  "closeMinutesBefore": 4
  },
  {
   "bestBook": "FanDuel",
@@ -3985,8 +4031,8 @@
   "betType": "spread",
   "blendedRate": 0.535,
   "checkAt": "",
-  "closeLine": null,
-  "clv": null,
+  "closeLine": 3.5,
+  "clv": 0,
   "condition": "",
   "confident": true,
   "date": "2026-12-04",
@@ -3998,14 +4044,14 @@
    "underdog",
    "early-season-prior"
   ],
-  "final": "",
+  "final": "Quinnipiac Bobcats 82, Iona Gaels 86",
   "game": "Quinnipiac at Iona",
   "league": "NCAAM (MAAC)",
   "line": 3.5,
   "linePick": 3.5,
   "linePickTime": "2026-12-04T07:35[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "variance-close",
+  "margin": -0.5,
   "modelEdge": -0.6,
   "modelFairSpread": -2.9,
   "number1": false,
@@ -4014,9 +4060,25 @@
   "openLine": 3.5,
   "oppOdds": -107,
   "pick": "Quinnipiac +3.5",
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "factorCheck": [
+    {
+     "factor": "underdog",
+     "held": true,
+     "note": "4-point game"
+    },
+    {
+     "factor": "early-season-prior",
+     "held": true,
+     "note": "priced spot, lost by half a point"
+    }
+   ],
+   "lesson": "Half-point loss: variance, no change.",
+   "whatHappened": "Iona won 86-82; Quinnipiac +3.5 lost by 0.5. Close +3.5 (DraftKings snapshot 2:46 PM CT, 194 min before, not a true close): CLV 0."
+  },
   "priorRate": 0.53,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 58,
   "side": "Quinnipiac Bobcats",
   "similar": [
@@ -4056,7 +4118,8 @@
   "waitingOn": "",
   "why": "DraftKings +3.5 -113 via snapshot 11:40 UTC (5:40 AM CT), FanDuel +3.5 -105 is the better price; opened +3.5. Prior: CBB Nov-Dec 3.5-7 underdogs 53% (complement of the 47% favorite rate, n=923), blended 53.5% with our CBB underdog record (real 14-7 in similar spots, practice 32-28). Our ratings model has Iona by only 2.9 (leans Quinnipiac by 0.6). No injury news found for either team at 7:30. Est edge +0.7% at -113, about +2.6% at FanDuel -105. Best number: +3.5; skip at +2.5.",
   "id": "2026-12-04-quinnipiac-iona",
-  "gameKey": "cbb|401921193"
+  "gameKey": "cbb|401921193",
+  "closeMinutesBefore": 194
  },
  {
   "bestBook": "DraftKings/BetMGM",
@@ -4065,8 +4128,8 @@
   "betType": "spread",
   "blendedRate": 0.537,
   "checkAt": "",
-  "closeLine": null,
-  "clv": null,
+  "closeLine": 1.5,
+  "clv": 1,
   "condition": "",
   "confident": true,
   "date": "2026-12-04",
@@ -4079,23 +4142,39 @@
    "neutral-site",
    "qb-status"
   ],
-  "final": "",
+  "final": "Texas Tech Red Raiders 33, Utah Utes 34",
   "game": "Texas Tech vs. Utah",
   "league": "Big 12 Championship",
   "line": 2.5,
   "linePick": 2.5,
   "linePickTime": "2026-12-04T07:35[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 1.5,
   "number1": true,
   "odds": -105,
   "oddsEventId": null,
   "openLine": 2.5,
   "oppOdds": -115,
   "pick": "Texas Tech +2.5",
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read",
+   "factorCheck": [
+    {
+     "factor": "qb-status",
+     "held": true,
+     "note": "Castellanos-led offense scored 33 vs a top defense"
+    },
+    {
+     "factor": "neutral-site",
+     "held": true,
+     "note": "one-score game as priced"
+    }
+   ],
+   "lesson": "Neutral-site CFB dog with QB info held; the market moved toward us before the close.",
+   "whatHappened": "Utah won 34-33; Texas Tech +2.5 covered by 1.5. Close +1.5 (ESPN DraftKings 1:18 PM CT, 342 min before kickoff, not a true close): CLV +1."
+  },
   "priorRate": 0.542,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 57,
   "side": "Texas Tech Red Raiders",
   "similar": [
@@ -4135,6 +4214,2848 @@
   "waitingOn": "",
   "why": "#1 PICK. DraftKings +2.5 -105 (Utah -2.5 -115) via ESPN hourly, last confirmed 10:22 UTC (3.2 h old, feed not flagged stuck but no CFB line has changed in 15 h), matching SI/BetMGM page the same morning; opened +2.5. Neutral site (AT&T Stadium). Prior: CFB Nov-Jan neutral-site underdogs 54.2% (n=215, ci 47.5-61%), blended 53.7% with our CFB dog record; shrunk to 52.5% because the CBB neutral-dog bump failed its holdout and Utah grades better on season EPA (5th vs 25th). Information the season ratings understate: Texas Tech averaged 41.4 pts and 482.6 yds in five starts since Thomas Castellanos took over at QB (Deseret News, Nov 30); X-rays on his ribs were clear (ClutchPoints, Nov 15). Utah RB Wayshawn Parker expected full go; DT Karson Kaufusi uncertain (Salt Lake Tribune, Dec 1). Sports-data model 44.6% TTU vs 44.9% no-vig (no edge from it). Est edge about +1.3%. Best number: +2.5; +2 still playable, pass at +1.5.",
   "id": "2026-12-04-ttu-utah",
-  "gameKey": "cfb|401869533"
+  "gameKey": "cfb|401869533",
+  "closeMinutesBefore": 342
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 2.5,
+  "bestOdds": -101,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 2.5,
+  "closeMinutesBefore": 196,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0025,
+  "edgeTier": "edge",
+  "espnId": "401911041",
+  "estCover": 0.505,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.4795,
+   "modelAdj": -0.0028,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior"
+  ],
+  "final": "Ball State Cardinals 87, Eastern Michigan Eagles 83",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "Eastern Michigan Eagles at Ball State Cardinals",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 2.5,
+  "linePick": 2.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "",
+  "margin": 6.5,
+  "modelEdge": -0.7,
+  "modelFairSpread": 3.2,
+  "noVigHomeProb": 0.417,
+  "number1": false,
+  "odds": -101,
+  "oddsEventId": "50af733df7c1063a130be70b8eb46a3a",
+  "openLine": 3.5,
+  "oppOdds": -120,
+  "pick": "Ball State +2.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": true,
+     "note": "home underdog 0-3"
+    }
+   ],
+   "lesson": "Situation held.",
+   "whatHappened": "Ball State +2.5 win: final Ball State Cardinals 87, Eastern Michigan Eagles 83; cover margin +6.5. Closing line +2.5 (espn at 14:44 UTC, 196 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "win",
+  "sheetRow": 72,
+  "side": "Ball State Cardinals",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "0-3",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-05T12:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796477355652,
+  "waitingOn": "",
+  "why": "DraftKings Ball State Cardinals +2.5 -101 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair Ball +3.2 vs posted +2.5 (edge -0.7; unproven, H3 38-37 so far). Opened Ball State +3.5; market moved 1 pt toward Ball State, so we get the worse number. Est 50.5% vs 50.2% break-even = edge +0.2%. Best number: +2.0; skip below that.",
+  "id": "2026-12-05-ballst-emu",
+  "gameKey": "cbb|401911041"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 1.5,
+  "bestOdds": 100,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 3.5,
+  "closeMinutesBefore": 316,
+  "clv": -2,
+  "condition": "",
+  "confident": true,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.027,
+  "edgeTier": "edge",
+  "espnId": "401911043",
+  "estCover": 0.527,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.4773,
+   "modelAdj": 0.02,
+   "outsideAdj": 0.0016,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "own-model",
+   "outside-model"
+  ],
+  "final": "Central Michigan Chippewas 77, Ohio Bobcats 91",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "Ohio Bobcats at Central Michigan Chippewas",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 1.5,
+  "linePick": 1.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "model-wrong-on-team",
+  "margin": -12.5,
+  "modelEdge": 6.5,
+  "modelFairSpread": -5,
+  "noVigHomeProb": 0.4573,
+  "number1": true,
+  "odds": 100,
+  "oddsEventId": "58a98f438d123252a52b3677dbe5f3c1",
+  "openLine": 1.5,
+  "oppOdds": -121,
+  "pick": "Central Michigan +1.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "model-wrong-on-team",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "home underdog 0-3"
+    }
+   ],
+   "lesson": "Blowout: the favorite was much better than the line; the situational prior added nothing.",
+   "whatHappened": "Central Michigan +1.5 loss: final Central Michigan Chippewas 77, Ohio Bobcats 91; cover margin -12.5. Closing line +3.5 (espn at 14:44 UTC, 316 min before start (not a true close)); CLV -2."
+  },
+  "priorRate": 0.525,
+  "result": "loss",
+  "sheetRow": 62,
+  "side": "Central Michigan Chippewas",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "0-3",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": 0.46,
+  "src": "picks",
+  "stakeRec": 1,
+  "start": "2026-12-05T14:00[America/Chicago]",
+  "top3": true,
+  "ts": 1796477355651,
+  "waitingOn": "",
+  "why": "#1 PICK. DraftKings Central Michigan Chippewas +1.5 +100 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair Central -5.0 vs posted +1.5 (edge +6.5; unproven, H3 38-37 so far). Sports-data model Central 46.0% to win vs 45.7% no-vig ML (agrees). MAC opener at Mount Pleasant. Est 52.7% vs 50.0% break-even = edge +2.7%. Best number: +1.5; skip below that.",
+  "id": "2026-12-05-cmu-ohio",
+  "gameKey": "cbb|401911043"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 1.5,
+  "bestOdds": -110,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 2.5,
+  "closeMinutesBefore": 256,
+  "clv": -1,
+  "condition": "",
+  "confident": true,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0242,
+  "edgeTier": "edge",
+  "espnId": "401920908",
+  "estCover": 0.548,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5,
+   "modelAdj": 0.02,
+   "outsideAdj": 0.0003,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "own-model",
+   "outside-model"
+  ],
+  "final": "Delaware Blue Hens 76, Yale Bulldogs 58",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "Yale Bulldogs at Delaware Blue Hens",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 1.5,
+  "linePick": 1.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "",
+  "margin": 19.5,
+  "modelEdge": 5.6,
+  "modelFairSpread": -4.1,
+  "noVigHomeProb": 0.4675,
+  "number1": false,
+  "odds": -110,
+  "oddsEventId": "1679a7207b8be5a9d620add9960cd483",
+  "openLine": 1.5,
+  "oppOdds": -110,
+  "pick": "Delaware +1.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": true,
+     "note": "home underdog 0-3"
+    }
+   ],
+   "lesson": "Situation held.",
+   "whatHappened": "Delaware +1.5 win: final Delaware Blue Hens 76, Yale Bulldogs 58; cover margin +19.5. Closing line +2.5 (espn at 14:44 UTC, 256 min before start (not a true close)); CLV -1."
+  },
+  "priorRate": 0.525,
+  "result": "win",
+  "sheetRow": 63,
+  "side": "Delaware Blue Hens",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "0-3",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": 0.468,
+  "src": "picks",
+  "stakeRec": 1,
+  "start": "2026-12-05T13:00[America/Chicago]",
+  "top3": true,
+  "ts": 1796477355651,
+  "waitingOn": "",
+  "why": "Top 3. DraftKings Delaware Blue Hens +1.5 -110 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair Delaware -4.1 vs posted +1.5 (edge +5.6; unproven, H3 38-37 so far). Sports-data model Delaware 46.8% to win vs 46.8% no-vig ML (agrees). Est 54.8% vs 52.4% break-even = edge +2.4%. Best number: +1.5; skip below that.",
+  "id": "2026-12-05-delaware-yale",
+  "gameKey": "cbb|401920908"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 3.5,
+  "bestOdds": -112,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 3.5,
+  "closeMinutesBefore": 256,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0087,
+  "edgeTier": "edge",
+  "espnId": "401921089",
+  "estCover": 0.537,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5043,
+   "modelAdj": 0.01,
+   "outsideAdj": -0.0055,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "own-model",
+   "outside-model"
+  ],
+  "final": "Delaware State Hornets 60, UMBC Retrievers 64",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "UMBC Retrievers at Delaware State Hornets",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 3.5,
+  "linePick": 3.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "variance-close",
+  "margin": -0.5,
+  "modelEdge": 5.9,
+  "modelFairSpread": -2.4,
+  "noVigHomeProb": 0.3962,
+  "number1": false,
+  "odds": -112,
+  "oddsEventId": "0ea8f4e1ec02add89dd06f66a26f9d7a",
+  "openLine": 4.5,
+  "oppOdds": -108,
+  "pick": "Delaware State +3.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "variance-close",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "home underdog 3.5-7"
+    }
+   ],
+   "lesson": "Close loss; not held against the situation.",
+   "whatHappened": "Delaware State +3.5 loss: final Delaware State Hornets 60, UMBC Retrievers 64; cover margin -0.5. Closing line +3.5 (espn at 14:44 UTC, 256 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "loss",
+  "sheetRow": 68,
+  "side": "Delaware State Hornets",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": 0.387,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-05T13:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796477355652,
+  "waitingOn": "",
+  "why": "DraftKings Delaware State Hornets +3.5 -112 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair Delaware -2.4 vs posted +3.5 (edge +5.9; unproven, H3 38-37 so far). Sports-data model Delaware 38.7% to win vs 39.6% no-vig ML (leans the other way). Opened DSU +4.5; market moved 1 pt toward DSU. Est 53.7% vs 52.8% break-even = edge +0.9%. Best number: +3.0; skip below that.",
+  "id": "2026-12-05-delst-umbc",
+  "gameKey": "cbb|401921089"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 4.5,
+  "bestOdds": -116,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 3.5,
+  "closeMinutesBefore": 196,
+  "clv": 1,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.006,
+  "edgeTier": "edge",
+  "espnId": "401919210",
+  "estCover": 0.543,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.513,
+   "modelAdj": 0.0024,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior"
+  ],
+  "final": "Detroit Mercy Titans 63, Northern Kentucky Norse 69",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "Northern Kentucky Norse at Detroit Mercy Titans",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 4.5,
+  "linePick": 4.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "variance-close",
+  "margin": -1.5,
+  "modelEdge": 0.6,
+  "modelFairSpread": 3.9,
+  "noVigHomeProb": 0.3908,
+  "number1": false,
+  "odds": -116,
+  "oddsEventId": "9eb5d6199808c422e7ce1ef400f3a393",
+  "openLine": 4.5,
+  "oppOdds": -104,
+  "pick": "Detroit Mercy +4.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "variance-close",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "home underdog 3.5-7"
+    }
+   ],
+   "lesson": "Close loss; not held against the situation.",
+   "whatHappened": "Detroit Mercy +4.5 loss: final Detroit Mercy Titans 63, Northern Kentucky Norse 69; cover margin -1.5. Closing line +3.5 (espn at 14:44 UTC, 196 min before start (not a true close)); CLV +1."
+  },
+  "priorRate": 0.525,
+  "result": "loss",
+  "sheetRow": 71,
+  "side": "Detroit Mercy Titans",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-05T12:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796477355652,
+  "waitingOn": "",
+  "why": "DraftKings Detroit Mercy Titans +4.5 -116 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair Detroit +3.9 vs posted +4.5 (edge +0.6; unproven, H3 38-37 so far). Est 54.3% vs 53.7% break-even = edge +0.6%. Best number: +4.0; skip below that.",
+  "id": "2026-12-05-detroit-nku",
+  "gameKey": "cbb|401919210"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 5.5,
+  "bestOdds": -102,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 6.5,
+  "closeMinutesBefore": 196,
+  "clv": -1,
+  "condition": "",
+  "confident": true,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.01,
+  "edgeTier": "edge",
+  "espnId": "401923308",
+  "estCover": 0.515,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.4826,
+   "modelAdj": 0.0044,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior"
+  ],
+  "final": "Maine Black Bears 50, Stony Brook Seawolves 65",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "Stony Brook Seawolves at Maine Black Bears",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 5.5,
+  "linePick": 5.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "factor-failed",
+  "margin": -9.5,
+  "modelEdge": 1.1,
+  "modelFairSpread": 4.4,
+  "noVigHomeProb": 0.325,
+  "number1": false,
+  "odds": -102,
+  "oddsEventId": "8f82484f2d1c3a7ddd5e0412b9244b1e",
+  "openLine": 5.5,
+  "oppOdds": -118,
+  "pick": "Maine +5.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "factor-failed",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "home underdog 3.5-7"
+    }
+   ],
+   "lesson": "Situational prior did not hold in this game.",
+   "whatHappened": "Maine +5.5 loss: final Maine Black Bears 50, Stony Brook Seawolves 65; cover margin -9.5. Closing line +6.5 (espn at 14:44 UTC, 196 min before start (not a true close)); CLV -1."
+  },
+  "priorRate": 0.525,
+  "result": "loss",
+  "sheetRow": 64,
+  "side": "Maine Black Bears",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.75,
+  "start": "2026-12-05T12:00[America/Chicago]",
+  "top3": true,
+  "ts": 1796477355651,
+  "waitingOn": "",
+  "why": "Top 3. DraftKings Maine Black Bears +5.5 -102 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair Maine +4.4 vs posted +5.5 (edge +1.1; unproven, H3 38-37 so far). Est 51.5% vs 50.5% break-even = edge +1.0%. Best number: +5.0; skip below that.",
+  "id": "2026-12-05-maine-stonybrook",
+  "gameKey": "cbb|401923308"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 4.5,
+  "bestOdds": -108,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 5.5,
+  "closeMinutesBefore": 34,
+  "clv": -1,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0088,
+  "edgeTier": "edge",
+  "espnId": "401921880",
+  "estCover": 0.528,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.4967,
+   "modelAdj": 0.0028,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior"
+  ],
+  "final": "Oregon Ducks 75, USC Trojans 81",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "USC Trojans at Oregon Ducks",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 4.5,
+  "linePick": 4.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "variance-close",
+  "margin": -1.5,
+  "modelEdge": 0.7,
+  "modelFairSpread": 3.8,
+  "noVigHomeProb": 0.3425,
+  "number1": false,
+  "odds": -108,
+  "oddsEventId": "b837971ee6cd0cdbadd28a1cc27e175d",
+  "openLine": 4.5,
+  "oppOdds": -111,
+  "pick": "Oregon +4.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "variance-close",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "home underdog 3.5-7"
+    }
+   ],
+   "lesson": "Close loss; not held against the situation.",
+   "whatHappened": "Oregon +4.5 loss: final Oregon Ducks 75, USC Trojans 81; cover margin -1.5. Closing line +5.5 (paid:draftkings at 20:26 UTC, 34 min before start); CLV -1."
+  },
+  "priorRate": 0.525,
+  "result": "loss",
+  "sheetRow": 67,
+  "side": "Oregon Ducks",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-05T15:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796477355652,
+  "waitingOn": "",
+  "why": "DraftKings Oregon Ducks +4.5 -108 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair Oregon +3.8 vs posted +4.5 (edge +0.7; unproven, H3 38-37 so far). Est 52.8% vs 51.9% break-even = edge +0.9%. Best number: +4.0; skip below that.",
+  "id": "2026-12-05-oregon-usc",
+  "gameKey": "cbb|401921880"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 5.5,
+  "bestOdds": -114,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 5.5,
+  "closeMinutesBefore": 256,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0023,
+  "edgeTier": "edge",
+  "espnId": "401921160",
+  "estCover": 0.535,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5087,
+   "modelAdj": 0.008,
+   "outsideAdj": 0,
+   "similarAdj": -0.01,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "line-move"
+  ],
+  "final": "Maryland Eastern Shore Hawks 41, North Carolina A&T Aggies 72",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "North Carolina A&T Aggies at Maryland Eastern Shore Hawks",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 5.5,
+  "linePick": 5.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "model-wrong-on-team",
+  "margin": -25.5,
+  "modelEdge": 2,
+  "modelFairSpread": 3.5,
+  "noVigHomeProb": 0.3425,
+  "number1": false,
+  "odds": -114,
+  "oddsEventId": "d2ed28e20d3ccf84d3de96abd181b501",
+  "openLine": 4.5,
+  "oppOdds": -106,
+  "pick": "Maryland Eastern Shore +5.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "model-wrong-on-team",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "home underdog 3.5-7"
+    }
+   ],
+   "lesson": "Blowout: the favorite was much better than the line; the situational prior added nothing.",
+   "whatHappened": "Maryland Eastern Shore +5.5 loss: final Maryland Eastern Shore Hawks 41, North Carolina A&T Aggies 72; cover margin -25.5. Closing line +5.5 (espn at 14:44 UTC, 256 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "loss",
+  "sheetRow": 73,
+  "side": "Maryland Eastern Shore Hawks",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-05T13:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796477355652,
+  "waitingOn": "",
+  "why": "DraftKings Maryland Eastern Shore Hawks +5.5 -114 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair Maryland +3.5 vs posted +5.5 (edge +2.0; unproven, H3 38-37 so far). Opened UMES +4.5; moved 1 pt toward NC A&T. Est 53.5% vs 53.3% break-even = edge +0.2%. Best number: +5.0; skip below that.",
+  "id": "2026-12-05-umes-ncat",
+  "gameKey": "cbb|401921160"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 7.5,
+  "bestOdds": -110,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 7.5,
+  "closeMinutesBefore": 256,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0082,
+  "edgeTier": "edge",
+  "espnId": "401911822",
+  "estCover": 0.532,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5,
+   "modelAdj": 0.0036,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior"
+  ],
+  "final": "UNC Greensboro Spartans 73, Furman Paladins 78",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "Furman Paladins at UNC Greensboro Spartans",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 7.5,
+  "linePick": 7.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "",
+  "margin": 2.5,
+  "modelEdge": 0.9,
+  "modelFairSpread": 6.6,
+  "noVigHomeProb": 0.2665,
+  "number1": false,
+  "odds": -110,
+  "oddsEventId": "383d2af36799a8f35e744b3e34a1c87c",
+  "openLine": 7.5,
+  "oppOdds": -110,
+  "pick": "UNC Greensboro +7.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": true,
+     "note": "home underdog 7.5-12"
+    }
+   ],
+   "lesson": "Situation held.",
+   "whatHappened": "UNC Greensboro +7.5 win: final UNC Greensboro Spartans 73, Furman Paladins 78; cover margin +2.5. Closing line +7.5 (espn at 14:44 UTC, 256 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "win",
+  "sheetRow": 69,
+  "side": "UNC Greensboro Spartans",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "7.5-12",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-05T13:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796477355652,
+  "waitingOn": "",
+  "why": "DraftKings UNC Greensboro Spartans +7.5 -110 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair UNC +6.6 vs posted +7.5 (edge +0.9; unproven, H3 38-37 so far). Est 53.2% vs 52.4% break-even = edge +0.8%. Best number: +7.0; skip below that.",
+  "id": "2026-12-05-uncg-furman",
+  "gameKey": "cbb|401911822"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 5.5,
+  "bestOdds": -111,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 5.5,
+  "closeMinutesBefore": 136,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0089,
+  "edgeTier": "edge",
+  "espnId": "401909538",
+  "estCover": 0.535,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5022,
+   "modelAdj": 0.01,
+   "outsideAdj": -0.0048,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "own-model",
+   "outside-model"
+  ],
+  "final": "Rhode Island Rams 75, Providence Friars 71",
+  "firstSeenUtc": "2026-12-04T20:46+00:00",
+  "game": "Providence Friars at Rhode Island Rams",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 5.5,
+  "linePick": 5.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "",
+  "margin": 9.5,
+  "modelEdge": 5.7,
+  "modelFairSpread": -0.2,
+  "noVigHomeProb": 0.325,
+  "number1": false,
+  "odds": -111,
+  "oddsEventId": "a72636545ee57f9eb3fe16f491364d80",
+  "openLine": 4.5,
+  "oppOdds": -109,
+  "pick": "Rhode Island +5.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": true,
+     "note": "home underdog 3.5-7"
+    }
+   ],
+   "lesson": "Situation held.",
+   "whatHappened": "Rhode Island +5.5 win: final Rhode Island Rams 75, Providence Friars 71; cover margin +9.5. Closing line +5.5 (espn at 14:44 UTC, 136 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "win",
+  "sheetRow": 66,
+  "side": "Rhode Island Rams",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": 0.317,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-05T11:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796477355652,
+  "waitingOn": "",
+  "why": "DraftKings Rhode Island Rams +5.5 -111 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair Rhode -0.2 vs posted +5.5 (edge +5.7; unproven, H3 38-37 so far). Sports-data model Rhode 31.7% to win vs 32.5% no-vig ML (leans the other way). Rivalry game in Kingston. Est 53.5% vs 52.6% break-even = edge +0.9%. Best number: +5.0; skip below that.",
+  "id": "2026-12-05-uri-providence",
+  "gameKey": "cbb|401909538"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 3.5,
+  "bestOdds": -118,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 3.5,
+  "closeMinutesBefore": 196,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0097,
+  "edgeTier": "edge",
+  "espnId": "401911821",
+  "estCover": 0.551,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5162,
+   "modelAdj": 0.0164,
+   "outsideAdj": 0,
+   "similarAdj": -0.01,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "own-model",
+   "line-move"
+  ],
+  "final": "VMI Keydets 68, East Tennessee State Buccaneers 70",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "East Tennessee State Buccaneers at VMI Keydets",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 3.5,
+  "linePick": 3.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "",
+  "margin": 1.5,
+  "modelEdge": 4.1,
+  "modelFairSpread": -0.6,
+  "noVigHomeProb": 0.417,
+  "number1": false,
+  "odds": -118,
+  "oddsEventId": "e1b19a0a2a77631c3f113ffa53b107bb",
+  "openLine": 3.5,
+  "oppOdds": -103,
+  "pick": "VMI +3.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": true,
+     "note": "home underdog 3.5-7"
+    }
+   ],
+   "lesson": "Situation held.",
+   "whatHappened": "VMI +3.5 win: final VMI Keydets 68, East Tennessee State Buccaneers 70; cover margin +1.5. Closing line +3.5 (espn at 14:44 UTC, 196 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "win",
+  "sheetRow": 65,
+  "side": "VMI Keydets",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-05T12:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796477355651,
+  "waitingOn": "",
+  "why": "DraftKings VMI Keydets +3.5 -118 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair VMI -0.6 vs posted +3.5 (edge +4.1; unproven, H3 38-37 so far). Opened VMI +1.5; moved 2 pts toward ETSU overnight (bigger number for us, but an unexplained move against our side: line-move lesson applied). Est 55.1% vs 54.1% break-even = edge +1.0%. Best number: +3.0; skip below that.",
+  "id": "2026-12-05-vmi-etsu",
+  "gameKey": "cbb|401911821"
+ },
+ {
+  "bestBook": "DraftKings",
+  "bestLine": 9.5,
+  "bestOdds": -115,
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": 9.5,
+  "closeMinutesBefore": 196,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-05",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0071,
+  "edgeTier": "edge",
+  "espnId": "401911397",
+  "estCover": 0.542,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5108,
+   "modelAdj": 0.0086,
+   "outsideAdj": -0.0056,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "own-model",
+   "outside-model"
+  ],
+  "final": "Gardner-Webb Runnin' Bulldogs 75, Queens University Royals 86",
+  "firstSeenUtc": "2026-12-05T01:56+00:00",
+  "game": "Queens University Royals at Gardner-Webb Runnin' Bulldogs",
+  "labMatches": [],
+  "league": "NCAAM",
+  "line": 9.5,
+  "linePick": 9.5,
+  "linePickTime": "2026-12-05T07:30[America/Chicago]",
+  "lossReason": "variance-close",
+  "margin": -1.5,
+  "modelEdge": 4.3,
+  "modelFairSpread": 5.2,
+  "noVigHomeProb": 0.2133,
+  "number1": false,
+  "odds": -115,
+  "oddsEventId": null,
+  "openLine": 9.5,
+  "oppOdds": -105,
+  "pick": "Gardner-Webb +9.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "variance-close",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "home underdog 7.5-12"
+    }
+   ],
+   "lesson": "Close loss; not held against the situation.",
+   "whatHappened": "Gardner-Webb +9.5 loss: final Gardner-Webb Runnin' Bulldogs 75, Queens University Royals 86; cover margin -1.5. Closing line +9.5 (espn at 14:44 UTC, 196 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "loss",
+  "sheetRow": 70,
+  "side": "Gardner-Webb Runnin' Bulldogs",
+  "similar": [
+   {
+    "id": "2026-11-29-p-newhampshi-holycross",
+    "result": "loss",
+    "why": "practice; home dog 3.5-7; variance-close"
+   },
+   {
+    "id": "2026-12-03-p-jmu-elon",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-12-03-p-uvu-lbsu",
+    "result": "win",
+    "why": "practice; home dog 3.5-7"
+   },
+   {
+    "id": "2026-11-29-p-utahstate-newmexico",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-vermont-hofstra",
+    "result": "win",
+    "why": "practice; home dog 0-3"
+   },
+   {
+    "id": "2026-11-29-p-davidson-floridaatl",
+    "result": "loss",
+    "why": "practice; home dog 0-3; model-wrong-on-team"
+   }
+  ],
+  "situation": {
+   "band": "7.5-12",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": 0.204,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-05T12:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796477355652,
+  "waitingOn": "",
+  "why": "DraftKings Gardner-Webb Runnin' Bulldogs +9.5 -115 read 7:30 AM CT from ESPN's DraftKings odds feed (repo's paid snapshot is from 10:42 PM CT and the hourly ESPN file stopped at 7:56 PM CT, so both were stale; no multi-book snapshot this morning, so other Indiana apps were not shopped). Nov-Dec college basketball home underdog: prior 52.5% (nine-season re-check, n=2,055, used instead of r15's 57%), blended 52.8% with our record (real 8-5, practice 5-5). Our ratings model: fair Gardner-Webb +5.2 vs posted +9.5 (edge +4.3; unproven, H3 38-37 so far). Sports-data model Gardner-Webb 20.4% to win vs 21.3% no-vig ML (leans the other way). Est 54.2% vs 53.5% break-even = edge +0.7%. Best number: +9.0; skip below that.",
+  "id": "2026-12-05-webb-queens",
+  "gameKey": "cbb|401911397"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 4.5,
+  "bestOdds": -107,
+  "betTiming": "now",
+  "betType": "spread",
+  "blendedRate": 0.5475,
+  "checkAt": null,
+  "closeLine": 4.5,
+  "closeMinutesBefore": 74,
+  "clv": 0,
+  "condition": "",
+  "confident": true,
+  "date": "2026-12-06",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0189,
+  "edgeTier": "edge",
+  "espnId": "401911315",
+  "estCover": 0.5358,
+  "estParts": {
+   "blended": 0.0475,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.4935,
+   "modelAdj": -0.0052,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "neutral-site",
+   "early-season-prior"
+  ],
+  "final": "Central Connecticut Blue Devils 76, Brown Bears 65",
+  "firstSeenUtc": "2026-12-06T03:08+00:00",
+  "game": "Brown Bears vs. Central Connecticut Blue Devils",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": null,
+  "leanSize": null,
+  "line": 4.5,
+  "linePick": 4.5,
+  "linePickTime": "2026-12-06T07:45[America/Chicago]",
+  "lossReason": "",
+  "margin": 15.5,
+  "modelEdge": -1.3,
+  "modelFairSpread": 5.8,
+  "noVigHomeProb": 0.331,
+  "number1": true,
+  "odds": -107,
+  "oddsEventId": "42cb4e04908218f8acca5bb57ff95e77",
+  "openLine": 5.5,
+  "oppOdds": -113,
+  "pick": "Central Connecticut +4.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": true,
+     "note": "neutral underdog 3.5-7"
+    }
+   ],
+   "lesson": "Situation held.",
+   "whatHappened": "Central Connecticut +4.5 win: final Central Connecticut Blue Devils 76, Brown Bears 65; cover margin +15.5. Closing line +4.5 (paid:draftkings at 19:16 UTC, 74 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.543,
+  "result": "win",
+  "sheetRow": 74,
+  "side": "Central Connecticut Blue Devils",
+  "similar": [],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "neutral"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.75,
+  "start": "2026-12-06T14:30[America/Chicago]",
+  "top3": true,
+  "ts": 1796560159400,
+  "waitingOn": "",
+  "why": "DraftKings Central Connecticut Blue Devils +4.5 -107 via ESPN hourly 7:16 AM ET (repo's morning paid snapshot had not landed; latest paid snapshot 11:16 PM ET was 8 h old; no multi-book file or market scanner yet, so FanDuel/BetMGM/Kalshi not shopped). Nov-Dec college basketball neutral-site underdog of 3.5-7: history 54.3% (n=282), blended 54.4% with our neutral dogs (real 3-1). Played at the Hall of Fame Classic in Springfield, Mass. (neutral; confirmed by Brown's and CCSU's athletics sites). Our ratings model fair CCSU +5.8 vs posted +4.5 (disagrees by 1.3; unproven). The line already moved from +5.5 to +4.5 toward CCSU. Est 53.6% vs 51.7% break-even = edge +1.9%. Best number: +5; still playable at +4.5, skip at +4.",
+  "id": "2026-12-06-brown-ccsu",
+  "gameKey": "cbb|401911315"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 8.5,
+  "bestOdds": -110,
+  "betTiming": "wait",
+  "betType": "spread",
+  "blendedRate": 0.537,
+  "checkAt": null,
+  "closeLine": 8.5,
+  "closeMinutesBefore": 42,
+  "clv": 0,
+  "condition": "",
+  "confident": true,
+  "date": "2026-12-06",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0113,
+  "edgeTier": "edge",
+  "espnId": "401873105",
+  "estCover": 0.5351,
+  "estParts": {
+   "blended": 0.037,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5011,
+   "modelAdj": 0,
+   "outsideAdj": -0.003,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog"
+  ],
+  "final": "New England Patriots 26, Buffalo Bills 24",
+  "firstSeenUtc": "2026-12-03T19:36+00:00",
+  "game": "Buffalo Bills at New England Patriots",
+  "labMatches": [],
+  "league": "NFL",
+  "leanSide": null,
+  "leanSize": null,
+  "line": 8.5,
+  "linePick": 8.5,
+  "linePickTime": "2026-12-06T07:45[America/Chicago]",
+  "lossReason": "",
+  "margin": 10.5,
+  "noVigHomeProb": 0.2104,
+  "number1": false,
+  "odds": -110,
+  "oddsEventId": null,
+  "openLine": 8.5,
+  "oppOdds": -109,
+  "pick": "Patriots +8.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": true,
+     "note": "home underdog 7.5-12"
+    }
+   ],
+   "lesson": "Situation held.",
+   "whatHappened": "Patriots +8.5 win: final New England Patriots 26, Buffalo Bills 24; cover margin +10.5. Closing line +8.5 (espn at 20:43 UTC, 42 min before start); CLV +0."
+  },
+  "priorRate": 0.537,
+  "result": "win",
+  "sheetRow": 77,
+  "side": "New England Patriots",
+  "similar": [],
+  "situation": {
+   "band": "7.5-12",
+   "role": "underdog",
+   "timing": "midseason",
+   "venue": "home"
+  },
+  "sport": "nfl",
+  "sportsDataHomeProb": 0.206,
+  "src": "picks",
+  "stakeRec": 0.75,
+  "start": "2026-12-06T15:25[America/Chicago]",
+  "top3": false,
+  "ts": 1796560159400,
+  "waitingOn": "",
+  "why": "DraftKings New England Patriots +8.5 -110 via ESPN hourly 7:16 AM ET (repo's morning paid snapshot had not landed; latest paid snapshot 11:16 PM ET was 8 h old; no multi-book file or market scanner yet, so FanDuel/BetMGM/Kalshi not shopped). NFL home dog of 8.5: history 53.7% for dogs of 7.5-12 (n=250). Drake Maye (fibula) ruled out days ago and priced; scout notes the Bills moneyline drifting -534 to -457 with the spread steady at 8.5. Forecast at Gillette: light wind (5-8 mph), upper 30s, no weather angle. Sports-data model NE 20.6% vs 21.1% no-vig. Est 53.5% vs 52.4% break-even = edge +1.1%. Best number: +8.5; still playable at +8, skip at +7.5.",
+  "id": "2026-12-06-buf-ne-ne85",
+  "gameKey": "nfl|401873105"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 6.5,
+  "bestOdds": -113,
+  "betTiming": "wait",
+  "betType": "spread",
+  "blendedRate": 0.5475,
+  "checkAt": null,
+  "closeLine": 5.5,
+  "closeMinutesBefore": 77,
+  "clv": 1,
+  "condition": "",
+  "confident": true,
+  "date": "2026-12-06",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0119,
+  "edgeTier": "edge",
+  "espnId": "401909791",
+  "estCover": 0.5424,
+  "estParts": {
+   "blended": 0.0475,
+   "infoAdj": -0.01,
+   "labAdj": 0,
+   "marketBase": 0.5065,
+   "modelAdj": -0.0016,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "neutral-site",
+   "early-season-prior",
+   "rotation-spot"
+  ],
+  "final": "Missouri Tigers 64, Kansas Jayhawks 97",
+  "firstSeenUtc": "2026-12-05T20:26+00:00",
+  "game": "Kansas Jayhawks vs. Missouri Tigers",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": null,
+  "leanSize": null,
+  "line": 6.5,
+  "linePick": 6.5,
+  "linePickTime": "2026-12-06T07:45[America/Chicago]",
+  "lossReason": "model-wrong-on-team",
+  "margin": -26.5,
+  "modelEdge": -0.4,
+  "modelFairSpread": 6.9,
+  "noVigHomeProb": 0.3092,
+  "number1": false,
+  "odds": -113,
+  "oddsEventId": "dfc6e3be06b93704ddcf56bec61818f2",
+  "openLine": 5.5,
+  "oppOdds": -107,
+  "pick": "Missouri +6.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "model-wrong-on-team",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "neutral underdog 3.5-7"
+    }
+   ],
+   "lesson": "Blowout: the favorite was much better than the line; the situational prior added nothing.",
+   "whatHappened": "Missouri +6.5 loss: final Missouri Tigers 64, Kansas Jayhawks 97; cover margin -26.5. Closing line +5.5 (paid:draftkings at 20:43 UTC, 77 min before start (not a true close)); CLV +1."
+  },
+  "priorRate": 0.543,
+  "result": "loss",
+  "sheetRow": 76,
+  "side": "Missouri Tigers",
+  "similar": [],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "neutral"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.75,
+  "start": "2026-12-06T16:00[America/Chicago]",
+  "top3": true,
+  "ts": 1796560159400,
+  "waitingOn": "",
+  "why": "DraftKings Missouri Tigers +6.5 -113 via ESPN hourly 7:16 AM ET (repo's morning paid snapshot had not landed; latest paid snapshot 11:16 PM ET was 8 h old; no multi-book file or market scanner yet, so FanDuel/BetMGM/Kalshi not shopped). Border War in Kansas City (neutral site per ESPN's schedule; last year's was at T-Mobile Center): Nov-Dec neutral-site dog of 3.5-7, history 54.3% (n=282). Kansas City leans toward Kansas, so -1 pt for crowd. Our ratings model fair Missouri +6.9 vs +6.5 (about even). Line opened Kansas -5.5, now -6.5 (no news found), so we get the bigger number. Est 54.2% vs 53.0% break-even = edge +1.2%. Best number: +6.5; still playable at +6, skip at +5.5.",
+  "id": "2026-12-06-kansas-missouri",
+  "gameKey": "cbb|401909791"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 4.5,
+  "bestOdds": -104,
+  "betTiming": "wait",
+  "betType": "spread",
+  "blendedRate": 0.527,
+  "checkAt": null,
+  "closeLine": 4.5,
+  "closeMinutesBefore": 330,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-06",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0044,
+  "edgeTier": "edge",
+  "espnId": "401920282",
+  "estCover": 0.5142,
+  "estParts": {
+   "blended": 0.027,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.486,
+   "modelAdj": 0.0172,
+   "outsideAdj": -0.006,
+   "similarAdj": 0,
+   "uncertaintyAdj": -0.01
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "own-model",
+   "line-move"
+  ],
+  "final": "Canisius Golden Griffins 65, Mount St. Mary's Mountaineers 68",
+  "firstSeenUtc": "2026-12-05T22:02+00:00",
+  "game": "Mount St. Mary's Mountaineers at Canisius Golden Griffins",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": null,
+  "leanSize": null,
+  "line": 4.5,
+  "linePick": 4.5,
+  "linePickTime": "2026-12-06T07:45[America/Chicago]",
+  "lossReason": "",
+  "margin": 1.5,
+  "modelEdge": 4.3,
+  "modelFairSpread": 0.2,
+  "noVigHomeProb": 0.3553,
+  "number1": false,
+  "odds": -104,
+  "oddsEventId": "47a2cbe2f72d31e2da1a4e76f588ff16",
+  "openLine": 2.5,
+  "oppOdds": -117,
+  "pick": "Canisius +4.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": true,
+     "note": "home underdog 3.5-7"
+    }
+   ],
+   "lesson": "Situation held.",
+   "whatHappened": "Canisius +4.5 win: final Canisius Golden Griffins 65, Mount St. Mary's Mountaineers 68; cover margin +1.5. Closing line +4.5 (espn at 12:30 UTC, 330 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "win",
+  "sheetRow": 81,
+  "side": "Canisius Golden Griffins",
+  "similar": [],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": 0.345,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-06T12:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796560159400,
+  "waitingOn": "",
+  "why": "DraftKings Canisius Golden Griffins +4.5 -104 via ESPN hourly 7:16 AM ET (repo's morning paid snapshot had not landed; latest paid snapshot 11:16 PM ET was 8 h old; no multi-book file or market scanner yet, so FanDuel/BetMGM/Kalshi not shopped). Nov-Dec home underdog: history 52.5%, blended 52.7%. Our ratings model fair Canisius +0.2 vs +4.5 (agrees by 4.3, the biggest gap on today's home dogs; model unproven, H3). Line moved +3.5 to +4.5 with no news: -1 pt (H4). Sports-data model Canisius 34.5% vs 35.5% no-vig. Est 51.4% vs 51.0% break-even = edge +0.4%. Best number: +4.5; still playable at +4, skip at +3.5.",
+  "id": "2026-12-06-msm-canisius",
+  "gameKey": "cbb|401920282"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 1.5,
+  "bestOdds": -123,
+  "betTiming": "wait",
+  "betType": "spread",
+  "blendedRate": 0.527,
+  "checkAt": null,
+  "closeLine": 1.5,
+  "closeMinutesBefore": 330,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-06",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0064,
+  "edgeTier": "edge",
+  "espnId": "401920749",
+  "estCover": 0.558,
+  "estParts": {
+   "blended": 0.027,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5258,
+   "modelAdj": -0.0008,
+   "outsideAdj": 0.006,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "outside-model"
+  ],
+  "final": "Northeastern Huskies 77, Princeton Tigers 72",
+  "firstSeenUtc": "2026-12-05T22:02+00:00",
+  "game": "Princeton Tigers at Northeastern Huskies",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": null,
+  "leanSize": null,
+  "line": 1.5,
+  "linePick": 1.5,
+  "linePickTime": "2026-12-06T07:45[America/Chicago]",
+  "lossReason": "",
+  "margin": 6.5,
+  "modelEdge": -0.2,
+  "modelFairSpread": 1.7,
+  "noVigHomeProb": 0.4892,
+  "number1": false,
+  "odds": -123,
+  "oddsEventId": "dcbcff1b91fd52ab0391c8f6c6a91116",
+  "openLine": 1.5,
+  "oppOdds": 101,
+  "pick": "Northeastern +1.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": true,
+     "note": "home underdog 0-3"
+    }
+   ],
+   "lesson": "Situation held.",
+   "whatHappened": "Northeastern +1.5 win: final Northeastern Huskies 77, Princeton Tigers 72; cover margin +6.5. Closing line +1.5 (espn at 12:30 UTC, 330 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "win",
+  "sheetRow": 79,
+  "side": "Northeastern Huskies",
+  "similar": [],
+  "situation": {
+   "band": "0-3",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": 0.499,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-06T12:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796560159400,
+  "waitingOn": "",
+  "why": "DraftKings Northeastern Huskies +1.5 -123 via ESPN hourly 7:16 AM ET (repo's morning paid snapshot had not landed; latest paid snapshot 11:16 PM ET was 8 h old; no multi-book file or market scanner yet, so FanDuel/BetMGM/Kalshi not shopped). Nov-Dec home underdog: history 52.5% (n=2,055), blended 52.7% with our home dogs (real 8-5 before yesterday). Sports-data model has Northeastern 49.9% to win vs 48.9% no-vig (+1.0). Our ratings model fair +1.7 vs +1.5 (even). Est 55.8% vs 55.2% break-even = edge +0.6%. Best number: +1.5; still playable at +1.5 -125, skip at +1.",
+  "id": "2026-12-06-princeton-northeastern",
+  "gameKey": "cbb|401920749"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 1.5,
+  "bestOdds": -126,
+  "betTiming": "wait",
+  "betType": "spread",
+  "blendedRate": 0.527,
+  "checkAt": null,
+  "closeLine": 1.5,
+  "closeMinutesBefore": 390,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-06",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.006,
+  "edgeTier": "edge",
+  "espnId": "401924878",
+  "estCover": 0.5636,
+  "estParts": {
+   "blended": 0.027,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5321,
+   "modelAdj": 0.0044,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior"
+  ],
+  "final": "Saint Peter's Peacocks 79, Sacred Heart Pioneers 64",
+  "firstSeenUtc": "2026-12-05T22:02+00:00",
+  "game": "Sacred Heart Pioneers at Saint Peter's Peacocks",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": null,
+  "leanSize": null,
+  "line": 1.5,
+  "linePick": 1.5,
+  "linePickTime": "2026-12-06T07:45[America/Chicago]",
+  "lossReason": "",
+  "margin": 16.5,
+  "modelEdge": 1.1,
+  "modelFairSpread": 0.4,
+  "noVigHomeProb": 0.4892,
+  "number1": false,
+  "odds": -126,
+  "oddsEventId": "ac16ffa6bff52bd529f9d5792a27fd14",
+  "openLine": 1.5,
+  "oppOdds": 104,
+  "pick": "Saint Peter's +1.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": true,
+     "note": "home underdog 0-3"
+    }
+   ],
+   "lesson": "Situation held.",
+   "whatHappened": "Saint Peter's +1.5 win: final Saint Peter's Peacocks 79, Sacred Heart Pioneers 64; cover margin +16.5. Closing line +1.5 (espn at 12:30 UTC, 390 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "win",
+  "sheetRow": 80,
+  "side": "Saint Peter's Peacocks",
+  "similar": [],
+  "situation": {
+   "band": "0-3",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-06T13:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796560159400,
+  "waitingOn": "",
+  "why": "DraftKings Saint Peter's Peacocks +1.5 -126 via ESPN hourly 7:16 AM ET (repo's morning paid snapshot had not landed; latest paid snapshot 11:16 PM ET was 8 h old; no multi-book file or market scanner yet, so FanDuel/BetMGM/Kalshi not shopped). Nov-Dec home underdog: history 52.5%, blended 52.7%. Our ratings model fair Saint Peter's +0.4 vs +1.5 (agrees by 1.1). Est 56.4% vs 55.8% break-even = edge +0.6%. Best number: +1.5; still playable at +1.5 -125, skip at +1.",
+  "id": "2026-12-06-sacredheart-saintpeters",
+  "gameKey": "cbb|401924878"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 7.5,
+  "bestOdds": -115,
+  "betTiming": "wait",
+  "betType": "spread",
+  "blendedRate": 0.537,
+  "checkAt": null,
+  "closeLine": 7.5,
+  "closeMinutesBefore": 330,
+  "clv": 0,
+  "condition": "",
+  "confident": true,
+  "date": "2026-12-06",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0121,
+  "edgeTier": "edge",
+  "espnId": "401873095",
+  "estCover": 0.547,
+  "estParts": {
+   "blended": 0.037,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.512,
+   "modelAdj": 0,
+   "outsideAdj": -0.002,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "key-number",
+   "qb-status"
+  ],
+  "final": "New York Giants 23, San Francisco 49ers 33",
+  "firstSeenUtc": "2026-12-03T19:36+00:00",
+  "game": "San Francisco 49ers at New York Giants",
+  "labMatches": [],
+  "league": "NFL",
+  "leanSide": null,
+  "leanSize": null,
+  "line": 7.5,
+  "linePick": 7.5,
+  "linePickTime": "2026-12-06T07:45[America/Chicago]",
+  "lossReason": "variance-close",
+  "margin": -2.5,
+  "noVigHomeProb": 0.2428,
+  "number1": false,
+  "odds": -115,
+  "oddsEventId": null,
+  "openLine": 6.5,
+  "oppOdds": -104,
+  "pick": "Giants +7.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "variance-close",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "home underdog 7.5-12"
+    }
+   ],
+   "lesson": "Close loss; not held against the situation.",
+   "whatHappened": "Giants +7.5 loss: final New York Giants 23, San Francisco 49ers 33; cover margin -2.5. Closing line +7.5 (espn at 12:30 UTC, 330 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.537,
+  "result": "loss",
+  "sheetRow": 75,
+  "side": "New York Giants",
+  "similar": [],
+  "situation": {
+   "band": "7.5-12",
+   "role": "underdog",
+   "timing": "midseason",
+   "venue": "home"
+  },
+  "sport": "nfl",
+  "sportsDataHomeProb": 0.239,
+  "src": "picks",
+  "stakeRec": 0.75,
+  "start": "2026-12-06T12:00[America/Chicago]",
+  "top3": true,
+  "ts": 1796560159400,
+  "waitingOn": "",
+  "why": "DraftKings New York Giants +7.5 -115 via ESPN hourly 7:16 AM ET (repo's morning paid snapshot had not landed; latest paid snapshot 11:16 PM ET was 8 h old; no multi-book file or market scanner yet, so FanDuel/BetMGM/Kalshi not shopped). NFL home dog at 7.5 (past the key number 7): history 53.7% for NFL dogs of 7.5-12 (n=250). Line moved from 5.5 to 7.5 on Brock Purdy's return (confirmed by the 49ers and the scout), so the move is explained, not steam. Giants are without RBs Skattebo and Tracy; that is in the number. Sports-data model NYG 23.9% to win vs 24.3% no-vig (agrees with market). Est 54.7% vs 53.5% break-even = edge +1.2%. Best number: +7.5; still playable at +7.5 -120, skip at +7.",
+  "id": "2026-12-06-sf-nyg-nyg75",
+  "gameKey": "nfl|401873095"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 11.5,
+  "bestOdds": -116,
+  "betTiming": "wait",
+  "betType": "spread",
+  "blendedRate": 0.527,
+  "checkAt": null,
+  "closeLine": 10.5,
+  "closeMinutesBefore": 197,
+  "clv": 1,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-06",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0038,
+  "edgeTier": "edge",
+  "espnId": "401925868",
+  "estCover": 0.5408,
+  "estParts": {
+   "blended": 0.027,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.513,
+   "modelAdj": 0.0108,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": -0.01
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "line-move"
+  ],
+  "final": "Missouri State Bears 50, Tulsa Golden Hurricane 75",
+  "firstSeenUtc": "2026-12-05T22:02+00:00",
+  "game": "Tulsa Golden Hurricane at Missouri State Bears",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": null,
+  "leanSize": null,
+  "line": 11.5,
+  "linePick": 11.5,
+  "linePickTime": "2026-12-06T07:45[America/Chicago]",
+  "lossReason": "model-wrong-on-team",
+  "margin": -13.5,
+  "modelEdge": 2.7,
+  "modelFairSpread": 8.8,
+  "noVigHomeProb": 0.1729,
+  "number1": false,
+  "odds": -116,
+  "oddsEventId": "060dd02666d2ef4023093aa2774d6529",
+  "openLine": 10.5,
+  "oppOdds": -104,
+  "pick": "Missouri State +11.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "model-wrong-on-team",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "home underdog 7.5-12"
+    }
+   ],
+   "lesson": "Blowout: the favorite was much better than the line; the situational prior added nothing.",
+   "whatHappened": "Missouri State +11.5 loss: final Missouri State Bears 50, Tulsa Golden Hurricane 75; cover margin -13.5. Closing line +10.5 (paid:draftkings at 20:43 UTC, 197 min before start (not a true close)); CLV +1."
+  },
+  "priorRate": 0.525,
+  "result": "loss",
+  "sheetRow": 82,
+  "side": "Missouri State Bears",
+  "similar": [],
+  "situation": {
+   "band": "7.5-12",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-06T18:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796560159400,
+  "waitingOn": "",
+  "why": "DraftKings Missouri State Bears +11.5 -116 via ESPN hourly 7:16 AM ET (repo's morning paid snapshot had not landed; latest paid snapshot 11:16 PM ET was 8 h old; no multi-book file or market scanner yet, so FanDuel/BetMGM/Kalshi not shopped). Nov-Dec home underdog: history 52.5%, blended 52.7%. Our ratings model fair Missouri State +8.8 vs +11.5 (agrees by 2.7). Tulsa moved from -10.5 to -11.5 with no news: -1 pt (H4). Est 54.1% vs 53.7% break-even = edge +0.4%. Best number: +11.5; still playable at +11, skip at +10.5.",
+  "id": "2026-12-06-tulsa-missouristate",
+  "gameKey": "cbb|401925868"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 9.5,
+  "bestOdds": -104,
+  "betTiming": "wait",
+  "betType": "spread",
+  "blendedRate": 0.527,
+  "checkAt": null,
+  "closeLine": 9.5,
+  "closeMinutesBefore": 257,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-06",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0008,
+  "edgeTier": "edge",
+  "espnId": "401918059",
+  "estCover": 0.5106,
+  "estParts": {
+   "blended": 0.027,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.486,
+   "modelAdj": -0.0024,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "early-season-prior"
+  ],
+  "final": "California Golden Bears 70, Vanderbilt Commodores 87",
+  "firstSeenUtc": "2026-12-05T20:26+00:00",
+  "game": "Vanderbilt Commodores at California Golden Bears",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": null,
+  "leanSize": null,
+  "line": 9.5,
+  "linePick": 9.5,
+  "linePickTime": "2026-12-06T07:45[America/Chicago]",
+  "lossReason": "factor-failed",
+  "margin": -7.5,
+  "modelEdge": -0.6,
+  "modelFairSpread": 10.1,
+  "noVigHomeProb": 0.2086,
+  "number1": false,
+  "odds": -104,
+  "oddsEventId": "4b623e9b4f63cef0f5a8d05d8656e5ef",
+  "openLine": 9.5,
+  "oppOdds": -117,
+  "pick": "California +9.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "factor-failed",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "home underdog 7.5-12"
+    }
+   ],
+   "lesson": "Situational prior did not hold in this game.",
+   "whatHappened": "California +9.5 loss: final California Golden Bears 70, Vanderbilt Commodores 87; cover margin -7.5. Closing line +9.5 (paid:draftkings at 20:43 UTC, 257 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.525,
+  "result": "loss",
+  "sheetRow": 83,
+  "side": "California Golden Bears",
+  "similar": [],
+  "situation": {
+   "band": "7.5-12",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-06T19:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796560159400,
+  "waitingOn": "",
+  "why": "DraftKings California Golden Bears +9.5 -104 via ESPN hourly 7:16 AM ET (repo's morning paid snapshot had not landed; latest paid snapshot 11:16 PM ET was 8 h old; no multi-book file or market scanner yet, so FanDuel/BetMGM/Kalshi not shopped). Nov-Dec home underdog: history 52.5%, blended 52.7%. Our ratings model fair Cal +10.1 vs +9.5 (disagrees by 0.6). Est 51.1% vs 51.0% break-even = edge +0.1%. Best number: +9.5; still playable at +9.5 -110, skip at +9.",
+  "id": "2026-12-06-vanderbilt-california",
+  "gameKey": "cbb|401918059"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 11.5,
+  "bestOdds": -115,
+  "betTiming": "wait",
+  "betType": "spread",
+  "blendedRate": 0.5376,
+  "checkAt": null,
+  "closeLine": 11.5,
+  "closeMinutesBefore": 330,
+  "clv": 0,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-06",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0088,
+  "edgeTier": "edge",
+  "espnId": "401909732",
+  "estCover": 0.5437,
+  "estParts": {
+   "blended": 0.0376,
+   "infoAdj": -0.01,
+   "labAdj": 0,
+   "marketBase": 0.5108,
+   "modelAdj": 0.0052,
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "underdog",
+   "neutral-site",
+   "early-season-prior",
+   "line-move"
+  ],
+  "final": "Massachusetts Minutemen 59, Wake Forest Demon Deacons 88",
+  "firstSeenUtc": "2026-12-05T22:02+00:00",
+  "game": "Wake Forest Demon Deacons vs. Massachusetts Minutemen",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": null,
+  "leanSize": null,
+  "line": 11.5,
+  "linePick": 11.5,
+  "linePickTime": "2026-12-06T07:45[America/Chicago]",
+  "lossReason": "model-wrong-on-team",
+  "margin": -17.5,
+  "modelEdge": 1.3,
+  "modelFairSpread": 10.2,
+  "noVigHomeProb": 0.1535,
+  "number1": false,
+  "odds": -115,
+  "oddsEventId": "c9ee589895d08ed3607c5f9efb6e44d2",
+  "openLine": 9.5,
+  "oppOdds": -105,
+  "pick": "UMass +11.5",
+  "pinnacleFairProb": null,
+  "postmortem": {
+   "category": "model-wrong-on-team",
+   "factorCheck": [
+    {
+     "factor": "situational prior",
+     "held": false,
+     "note": "neutral underdog 7.5-12"
+    }
+   ],
+   "lesson": "Blowout: the favorite was much better than the line; the situational prior added nothing.",
+   "whatHappened": "UMass +11.5 loss: final Massachusetts Minutemen 59, Wake Forest Demon Deacons 88; cover margin -17.5. Closing line +11.5 (espn at 12:30 UTC, 330 min before start (not a true close)); CLV +0."
+  },
+  "priorRate": 0.535,
+  "result": "loss",
+  "sheetRow": 78,
+  "side": "Massachusetts Minutemen",
+  "similar": [],
+  "situation": {
+   "band": "7.5-12",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "neutral"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": 0.139,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-06T12:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796560159400,
+  "waitingOn": "",
+  "why": "DraftKings Massachusetts Minutemen +11.5 -115 via ESPN hourly 7:16 AM ET (repo's morning paid snapshot had not landed; latest paid snapshot 11:16 PM ET was 8 h old; no multi-book file or market scanner yet, so FanDuel/BetMGM/Kalshi not shopped). Hall of Fame Classic at Springfield's MassMutual Center (neutral; scout and preview agree), 30 miles from UMass's campus. Nov-Dec neutral dog: history 53.5% (n=611). Our ratings model fair UMass +10.2 vs +11.5 (agrees by 1.3). Wake moved from -9.5 to -11.5 with no news: -1 pt (H4 caution). Est 54.4% vs 53.5% break-even = edge +0.9%. Best number: +11.5; still playable at +11, skip at +10.5.",
+  "id": "2026-12-06-wake-umass",
+  "gameKey": "cbb|401909732"
+ },
+ {
+  "date": "2026-12-07",
+  "result": "pending",
+  "final": "",
+  "margin": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "postmortem": null,
+  "lossReason": "",
+  "checkAt": null,
+  "waitingOn": "",
+  "condition": "",
+  "decision": "",
+  "decisionNote": "",
+  "src": "picks",
+  "ts": 1796646643184,
+  "linePickTime": "2026-12-07T06:23[America/Chicago]",
+  "labMatches": [],
+  "sportsDataHomeProb": null,
+  "bestContractPrice": null,
+  "sport": "cbb",
+  "league": "NCAAM",
+  "game": "Mercyhurst Lakers at Coppin St Eagles",
+  "start": "2026-12-07T18:00[America/Chicago]",
+  "pick": "Coppin State +1.5",
+  "betType": "spread",
+  "side": "Coppin St Eagles",
+  "line": 1.5,
+  "odds": -121,
+  "oppOdds": 100,
+  "espnId": "401919832",
+  "oddsEventId": "cef70db873bd2fe3dfc718fde3063e2c",
+  "estParts": {
+   "marketBase": 0.5227,
+   "blended": 0.025,
+   "modelAdj": 0.0144,
+   "outsideAdj": 0,
+   "infoAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": -0.02,
+   "labAdj": 0
+  },
+  "bestBook": "fanduel",
+  "bestLine": 1.5,
+  "bestOdds": -108,
+  "betTiming": "now",
+  "leanSide": null,
+  "leanSize": null,
+  "noVigHomeProb": 0.5227,
+  "pinnacleFairProb": null,
+  "openLine": 3.5,
+  "linePick": 1.5,
+  "firstSeenUtc": "2026-12-07T02:07+00:00",
+  "modelFairSpread": -2.1,
+  "modelEdge": 3.6,
+  "priorRate": 0.525,
+  "blendedRate": 0.525,
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "own-model",
+   "line-move"
+  ],
+  "situation": {
+   "role": "underdog",
+   "band": "0-3",
+   "venue": "home",
+   "timing": "early-season"
+  },
+  "similar": [
+   {
+    "id": "2026-12-05-ballst-emu",
+    "result": "win",
+    "why": "CBB home dog 0-3"
+   },
+   {
+    "id": "2026-12-05-cmu-ohio",
+    "result": "loss",
+    "why": "CBB home dog 0-3 (model-wrong-on-team)"
+   },
+   {
+    "id": "2026-12-03-nicholls-utrgv",
+    "result": "loss",
+    "why": "CBB home dog 0-3 (line-moved-against)"
+   },
+   {
+    "id": "2026-12-02-njit-navy",
+    "result": "win",
+    "why": "CBB home dog 0-3"
+   }
+  ],
+  "top3": true,
+  "number1": true,
+  "sheetRow": 84,
+  "why": "DraftKings Coppin St +1.5 -121 via snapshot 7:23 AM ET; FanDuel has the same +1.5 at -108 (13 cents better; consensus fair 52.8% at +1.5 per the repo scanner, no Pinnacle line yet). Nov-Dec CBB home underdog: history 52.5%, blended 52.5% (our 0-3 home dogs: real 7-3). Our ratings model fair Coppin -2.1 vs +1.5 posted (agrees by 3.6; unproven, H3). -1 pt: line moved from +3.5 at open to +1.5 against Coppin with no news found; -1 pt: low-major, no outside model. Est 54.2% vs 51.9% break-even at FanDuel -108 = edge +2.3%. Best number: +1.5 at -110 or better; still playable at +1 -105, skip at +1 -115.",
+  "estCover": 0.5421,
+  "edge": 0.0229,
+  "stakeRec": 1.0,
+  "edgeTier": "edge",
+  "confident": true,
+  "id": "2026-12-07-mercyhurst-coppinst",
+  "gameKey": "cbb|401919832"
+ },
+ {
+  "date": "2026-12-07",
+  "result": "pending",
+  "final": "",
+  "margin": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "postmortem": null,
+  "lossReason": "",
+  "checkAt": null,
+  "waitingOn": "",
+  "condition": "",
+  "decision": "",
+  "decisionNote": "",
+  "src": "picks",
+  "ts": 1796646643184,
+  "linePickTime": "2026-12-07T06:23[America/Chicago]",
+  "labMatches": [],
+  "sportsDataHomeProb": null,
+  "bestContractPrice": null,
+  "sport": "cbb",
+  "league": "NCAAM",
+  "game": "Alabama St Hornets at Oklahoma Sooners",
+  "start": "2026-12-07T20:00[America/Chicago]",
+  "pick": "Alabama State +25.5",
+  "betType": "spread",
+  "side": "Alabama St Hornets",
+  "line": 25.5,
+  "odds": -111,
+  "oppOdds": -108,
+  "espnId": "401906810",
+  "oddsEventId": "ccb45767b884d18d5aae1766d223d6c6",
+  "estParts": {
+   "marketBase": 0.5033,
+   "blended": 0.004,
+   "modelAdj": 0.02,
+   "outsideAdj": 0,
+   "infoAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": -0.005,
+   "labAdj": 0
+  },
+  "bestBook": "fanduel",
+  "bestLine": 25.5,
+  "bestOdds": -104,
+  "betTiming": "now",
+  "leanSide": null,
+  "leanSize": null,
+  "noVigHomeProb": 0.4967,
+  "pinnacleFairProb": null,
+  "openLine": 25.5,
+  "linePick": 25.5,
+  "firstSeenUtc": "2026-12-07T03:17+00:00",
+  "modelFairSpread": -15.7,
+  "modelEdge": -9.8,
+  "priorRate": 0.497,
+  "blendedRate": 0.504,
+  "factors": [
+   "underdog",
+   "own-model"
+  ],
+  "situation": {
+   "role": "underdog",
+   "band": "12+",
+   "venue": "away",
+   "timing": "early-season"
+  },
+  "similar": [
+   {
+    "id": "practice: CBB dogs 12+",
+    "result": "16-10",
+    "why": "practice picks, same role and band"
+   },
+   {
+    "id": "practice: CBB away dogs 12+ with model 5+",
+    "result": "5-2",
+    "why": "practice"
+   }
+  ],
+  "top3": true,
+  "number1": false,
+  "sheetRow": 85,
+  "why": "DraftKings Alabama St +25.5 -111 via snapshot 7:23 AM ET; FanDuel +25.5 -104 (7 cents better). Line steady at 25.5 since it opened. Our ratings model fair Oklahoma -15.7 vs -25.5 (model on Alabama State by 9.8, capped at +2 pts; unproven, and only 13-14 when it disagrees by 7+, so -0.5 pt). Passes the blowout check (r29): our model's fair line is far better than the posted number. CBB dogs of 12+ in practice 16-10. Est 52.2% vs 51.0% break-even at FanDuel -104 = edge +1.3%. Best number: +25.5 at -110 or better; still playable at +25, skip at +24.5.",
+  "estCover": 0.5223,
+  "edge": 0.0125,
+  "stakeRec": 0.75,
+  "edgeTier": "edge",
+  "confident": true,
+  "id": "2026-12-07-alabamast-oklahoma",
+  "gameKey": "cbb|401906810"
+ },
+ {
+  "date": "2026-12-07",
+  "result": "pending",
+  "final": "",
+  "margin": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "postmortem": null,
+  "lossReason": "",
+  "checkAt": null,
+  "waitingOn": "",
+  "condition": "",
+  "decision": "",
+  "decisionNote": "",
+  "src": "picks",
+  "ts": 1796646643184,
+  "linePickTime": "2026-12-07T06:23[America/Chicago]",
+  "labMatches": [],
+  "sportsDataHomeProb": null,
+  "bestContractPrice": null,
+  "sport": "nhl",
+  "league": "NHL",
+  "game": "New Jersey Devils at New York Rangers",
+  "start": "2026-12-07T18:10[America/Chicago]",
+  "pick": "Under 6.5",
+  "betType": "total",
+  "side": "Under",
+  "line": 6.5,
+  "odds": -125,
+  "oppOdds": 105,
+  "espnId": "401892879",
+  "oddsEventId": "9d93c623423eec36efdac5ce24a6d018",
+  "estParts": {
+   "marketBase": 0.5578,
+   "blended": 0,
+   "modelAdj": 0,
+   "outsideAdj": 0,
+   "infoAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0,
+   "labAdj": 0
+  },
+  "bestBook": "draftkings",
+  "bestLine": 6.5,
+  "bestOdds": -125,
+  "betTiming": "wait",
+  "leanSide": "none",
+  "leanSize": 0.18,
+  "noVigHomeProb": null,
+  "pinnacleFairProb": 0.5578,
+  "openLine": 6.5,
+  "linePick": 6.5,
+  "firstSeenUtc": "2026-12-06T19:16+00:00",
+  "priorRate": 0.5,
+  "blendedRate": 0.5,
+  "_clean": false,
+  "factors": [
+   "goalie-edge",
+   "pace-total"
+  ],
+  "situation": {
+   "role": "under",
+   "band": "mid",
+   "venue": "home",
+   "timing": "midseason"
+  },
+  "similar": [
+   {
+    "id": "2026-12-01-col-bos-u65",
+    "result": "loss",
+    "why": "NHL under 6.5 (factor-failed)"
+   },
+   {
+    "id": "2026-12-03-nyi-phi-u55",
+    "result": "win",
+    "why": "NHL under"
+   },
+   {
+    "id": "practice: NHL unders",
+    "result": "4-0",
+    "why": "practice"
+   }
+  ],
+  "top3": true,
+  "number1": false,
+  "sheetRow": 86,
+  "why": "DraftKings Under 6.5 -125 via snapshot 7:23 AM ET (best of the four apps; FanDuel -132, Kalshi 55c = about -131 after fee). Pinnacle has the total at 6.0 (Under -101); moved to 6.5 by how often NHL games land on exactly 6, Pinnacle's fair price for Under 6.5 is about 55.8%. Projected starters (scout, unconfirmed): Hellebuyck for New Jersey, Garand for the Rangers, with Adam Fox day-to-day; New Jersey is on a 7-game win streak. Sharp lean toward the under is small (0.18 goals). Est 55.8% vs 55.6% break-even = edge +0.2%. Best number: Under 6.5 at -125 or better; skip at -135 or at 6.0.",
+  "estCover": 0.5578,
+  "edge": 0.0022,
+  "stakeRec": 0.5,
+  "edgeTier": "edge",
+  "confident": false,
+  "id": "2026-12-07-njd-nyr-u65",
+  "gameKey": "nhl|401892879"
+ },
+ {
+  "date": "2026-12-07",
+  "result": "pending",
+  "final": "",
+  "margin": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "postmortem": null,
+  "lossReason": "",
+  "checkAt": null,
+  "waitingOn": "",
+  "condition": "",
+  "decision": "",
+  "decisionNote": "",
+  "src": "picks",
+  "ts": 1796646643184,
+  "linePickTime": "2026-12-07T06:23[America/Chicago]",
+  "labMatches": [],
+  "sportsDataHomeProb": null,
+  "bestContractPrice": null,
+  "sport": "cbb",
+  "league": "NCAAM",
+  "game": "Incarnate Word Cardinals at McNeese Cowboys",
+  "start": "2026-12-07T18:30[America/Chicago]",
+  "pick": "Under 142.5",
+  "betType": "total",
+  "side": "Under",
+  "line": 142.5,
+  "odds": -105,
+  "oppOdds": -115,
+  "espnId": "401924994",
+  "oddsEventId": "6bba72706477961301f1266ebd9b93ec",
+  "estParts": {
+   "marketBase": 0.522,
+   "blended": 0,
+   "modelAdj": 0,
+   "outsideAdj": 0,
+   "infoAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": -0.004,
+   "labAdj": 0
+  },
+  "bestBook": "fanduel",
+  "bestLine": 142.5,
+  "bestOdds": -105,
+  "betTiming": "now",
+  "leanSide": null,
+  "leanSize": null,
+  "noVigHomeProb": null,
+  "pinnacleFairProb": null,
+  "openLine": 141.5,
+  "linePick": 142.5,
+  "firstSeenUtc": "2026-12-07T03:17+00:00",
+  "priorRate": 0.5,
+  "blendedRate": 0.5,
+  "factors": [
+   "key-number"
+  ],
+  "situation": {
+   "role": "under",
+   "band": "mid",
+   "venue": "home",
+   "timing": "early-season"
+  },
+  "similar": [
+   {
+    "id": "2026-11-26-isu-tenn-u1405",
+    "result": "win",
+    "why": "CBB under"
+   }
+  ],
+  "top3": false,
+  "number1": false,
+  "sheetRow": 87,
+  "why": "FanDuel Under 142.5 -105 via snapshot 7:23 AM ET (DraftKings, Kalshi and BetOnline are at 141.5; BetMGM 142.5 -115). The repo scanner puts consensus fair for Under 142.5 at 52.2% (no Pinnacle line yet). Our ratings model's totals run about 6 points above the posted total on every game today, so it is not used here. -0.4 pt: consensus reference, not Pinnacle. Est 51.8% vs 51.2% break-even = edge +0.6%. Best number: Under 142.5 at -110 or better; skip at 141.5.",
+  "estCover": 0.518,
+  "edge": 0.0058,
+  "stakeRec": 0.5,
+  "edgeTier": "edge",
+  "confident": false,
+  "id": "2026-12-07-uiw-mcneese-u1425",
+  "gameKey": "cbb|401924994"
+ },
+ {
+  "date": "2026-12-07",
+  "result": "pending",
+  "final": "",
+  "margin": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "postmortem": null,
+  "lossReason": "",
+  "checkAt": null,
+  "waitingOn": "",
+  "condition": "",
+  "decision": "",
+  "decisionNote": "",
+  "src": "picks",
+  "ts": 1796646643184,
+  "linePickTime": "2026-12-07T06:23[America/Chicago]",
+  "labMatches": [],
+  "sportsDataHomeProb": null,
+  "bestContractPrice": null,
+  "sport": "cbb",
+  "league": "NCAAM",
+  "game": "Pennsylvania Quakers at Lafayette Leopards",
+  "start": "2026-12-07T18:00[America/Chicago]",
+  "pick": "Lafayette +4.5",
+  "betType": "spread",
+  "side": "Lafayette Leopards",
+  "line": 4.5,
+  "odds": -111,
+  "oppOdds": -109,
+  "espnId": "401921188",
+  "oddsEventId": "23e4cc35a26caa465383277d83270926",
+  "estParts": {
+   "marketBase": 0.5023,
+   "blended": 0.025,
+   "modelAdj": 0.0116,
+   "outsideAdj": 0,
+   "infoAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": -0.01,
+   "labAdj": 0
+  },
+  "bestBook": "draftkings",
+  "bestLine": 4.5,
+  "bestOdds": -111,
+  "betTiming": "wait",
+  "leanSide": null,
+  "leanSize": null,
+  "noVigHomeProb": 0.5023,
+  "pinnacleFairProb": null,
+  "openLine": 3.5,
+  "linePick": 4.5,
+  "firstSeenUtc": "2026-12-07T03:17+00:00",
+  "modelFairSpread": 1.6,
+  "modelEdge": 2.9,
+  "priorRate": 0.525,
+  "blendedRate": 0.525,
+  "factors": [
+   "underdog",
+   "early-season-prior",
+   "own-model",
+   "line-move"
+  ],
+  "situation": {
+   "role": "underdog",
+   "band": "3.5-7",
+   "venue": "home",
+   "timing": "early-season"
+  },
+  "similar": [
+   {
+    "id": "2026-12-06-msm-canisius",
+    "result": "win",
+    "why": "CBB home dog 3.5-7 after a move from the open"
+   },
+   {
+    "id": "2026-12-02-marshall-uncw",
+    "result": "loss",
+    "why": "CBB home dog 3.5-7 (model-wrong-on-team)"
+   },
+   {
+    "id": "2026-12-01-troy-furman",
+    "result": "win",
+    "why": "CBB home dog 3.5-7"
+   }
+  ],
+  "top3": false,
+  "number1": false,
+  "sheetRow": 88,
+  "why": "DraftKings Lafayette +4.5 -111 via snapshot 7:23 AM ET (FanDuel and BetMGM -110, within 5 cents; Kalshi +3.5 at 47c). Nov-Dec CBB home underdog: history 52.5%, blended 52.5% (our home dogs 3.5-7: real 8-8). Our ratings model fair Lafayette +1.6 vs +4.5 (agrees by 2.9; unproven). -1 pt: line moved from +3.5 at open to +4.5 with no news found (H4). Est 52.9% vs 52.6% break-even = edge +0.3%. Best number: +4.5; still playable at +4 -110, skip at +3.5 -110.",
+  "estCover": 0.5289,
+  "edge": 0.0028,
+  "stakeRec": 0.5,
+  "edgeTier": "edge",
+  "confident": false,
+  "id": "2026-12-07-penn-lafayette",
+  "gameKey": "cbb|401921188"
  }
 ]
