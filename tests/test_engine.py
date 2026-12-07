@@ -605,6 +605,21 @@ def test_books_list_is_one_credit_and_compact_rows():
     assert rows[1][7:11] == ["totals", 221.5, -110, -110]
 
 
+def test_morning_snapshot_state(tmp_path):
+    import json as _json
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    co = _load_collector()
+    et = ZoneInfo("America/New_York")
+    st = tmp_path / "morning_state.json"
+    assert co.morning_done(str(st), datetime(2026, 12, 7, 7, 25, tzinfo=et)) == ""          # no file yet
+    st.write_text(_json.dumps({"date": "2026-12-07", "at": "2026-12-07T12:25+00:00"}))
+    assert co.morning_done(str(st), datetime(2026, 12, 7, 14, 16, tzinfo=et)) == "2026-12-07T12:25+00:00"  # late run skips
+    assert co.morning_done(str(st), datetime(2026, 12, 8, 6, 17, tzinfo=et)) == ""          # next morning buys
+    assert co.is_morning(datetime(2026, 12, 7, 6, 17, tzinfo=et)) and co.is_morning(datetime(2026, 12, 7, 12, 59, tzinfo=et))
+    assert not co.is_morning(datetime(2026, 12, 6, 23, 33, tzinfo=et))                     # a late evening run is not a morning one
+
+
 def test_market_edges_scan_and_grade(tmp_path, monkeypatch):
     import json as _json
     import market_edges as ME

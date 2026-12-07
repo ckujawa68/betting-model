@@ -1,7 +1,9 @@
 """Save a snapshot of current betting lines from The Odds API.
 
 Runs on a schedule in GitHub Actions (see .github/workflows/collect-odds.yml):
-6:17 AM and 6:37 PM Eastern, plus a 6:58 AM backup that skips itself if the morning run worked. The half-hourly
+6:17 AM and 6:37 PM Eastern, plus a 6:58 AM backup that skips itself if the morning run worked. GitHub often
+starts scheduled runs hours late, so the 7:22 AM picks run starts this workflow by hand when the morning
+snapshot is missing, and late scheduled morning runs then skip (odds/morning_state.json). The half-hourly
 lines workflow also runs it once a day for the pre-game check (ONLY_SPORTS, engine/pregame.py), and the 6:37 PM
 run then skips those sports (SKIP_PREGAME_HOURS).
 Needs the repository secret ODDS_API_KEY. Uses only the Python standard library.
@@ -59,6 +61,20 @@ def has_games_soon(sport, key, now, hours=36):
         return True   # when unsure, buy the snapshot as before
 
 
+def is_morning(et_now):
+    """The morning snapshot's window in Eastern time (on time at 6:17 AM; the picks run may start it by hand)."""
+    return 4 <= et_now.hour < 13
+
+
+def morning_done(state_path, et_now):
+    """When today's (Eastern) morning snapshot was taken, or '' if it has not been."""
+    try:
+        st = json.load(open(state_path))
+    except Exception:
+        return ""
+    return st.get("at", "") if st.get("date") == et_now.strftime("%Y-%m-%d") else ""
+
+
 def compact_rows(events, sport, snap_iso):
     """One row per event x book x market: point (home spread or the total), home/over price, away/under price,
     draw price. Half the rows of the long format, for every book."""
@@ -111,6 +127,15 @@ def main():
             if age_h < float(skip_h):
                 print(f"Fresh snapshot already saved {age_h:.1f} hours ago; skipping this backup run.")
                 return
+    # GitHub often starts scheduled runs hours late, so the picks run starts the morning snapshot by hand when it
+    # is missing. The scheduled morning runs set SKIP_IF_MORNING_DONE: once today's morning snapshot exists
+    # (odds/morning_state.json, Eastern date), a late scheduled run skips instead of buying a second one.
+    et_now = now.astimezone(ZoneInfo("America/New_York"))
+    state_path = os.path.join("odds", "morning_state.json")
+    if morning_done(state_path, et_now) and os.environ.get("SKIP_IF_MORNING_DONE") and not ONLY:
+        print(f"Today's morning snapshot was already taken ({morning_done(state_path, et_now)}); "
+              "skipping this late scheduled run (no credits used).")
+        return
     # The evening run sets SKIP_PREGAME_HOURS: a sport the pre-game check re-priced that recently is skipped.
     skip_pg = float(os.environ["SKIP_PREGAME_HOURS"]) if os.environ.get("SKIP_PREGAME_HOURS") else None
     try:
@@ -125,10 +150,12 @@ def main():
     except Exception:
         known = None
     todo = dict(SPORTS)
-    if not ONLY and now.hour < 18:            # the morning snapshot (12:17 UTC) can add the optional sports
+    morning = is_morning(et_now) and not ONLY  # 4 AM - 1 PM Eastern: the morning snapshot can add the optional sports
+    if morning:
         for sp, mk in OPTIONAL_MORNING.items():
             if known is None or known >= OPTIONAL_MIN_CREDITS:
                 todo[sp] = mk
+    fetched = 0
     os.makedirs(os.path.join("odds", "multibook"), exist_ok=True)
     multi_path = os.path.join("odds", "multibook", f"{day}.csv")
     multi_new = not os.path.exists(multi_path)
@@ -154,6 +181,7 @@ def main():
                 continue
             try:
                 events, remaining = fetch(sport, markets, key)
+                fetched += 1
             except Exception as e:  # keep going if one sport fails
                 print(f"{sport}: failed ({e})")
                 continue
@@ -175,6 +203,10 @@ def main():
                             rows += 1
             print(f"{sport}: {len(events)} events, {rows} DraftKings/FanDuel rows, {len(mrows)} rows across {len({r[6] for r in mrows})} books")
     mf.close()
+    if morning and fetched:
+        with open(state_path, "w") as out:
+            json.dump({"date": et_now.strftime("%Y-%m-%d"), "at": now.isoformat(timespec="minutes")}, out)
+            out.write("\n")
     print(f"credits remaining: {remaining}")
     if remaining is not None:   # read by the hourly ESPN check before it spends credits on a fallback
         with open(os.path.join("odds", "credits.json"), "w") as out:

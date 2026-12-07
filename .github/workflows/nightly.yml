@@ -28,8 +28,10 @@ jobs:
         run: |
           TODAY=$(TZ=America/Chicago date +%F)
           ASOF=$(python3 -c "import json;print((json.load(open('sports/cbb/status.json')) or {}).get('asof',''))" 2>/dev/null || true)
-          if [ "${{ github.event.schedule }}" != "47 9 * * *" ] && [ "${{ github.event_name }}" = "schedule" ] && [ "$ASOF" = "$TODAY" ]; then
-            echo "Already ran today ($ASOF); backup run skips."; echo "skip=true" >> "$GITHUB_OUTPUT"
+          # Any scheduled run (main or backup) skips once today's refit exists: GitHub often starts them hours
+          # late, after the 7:22 AM picks run has already started this workflow by hand (workflow_dispatch).
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$ASOF" = "$TODAY" ]; then
+            echo "Already ran today ($ASOF); this scheduled run skips."; echo "skip=true" >> "$GITHUB_OUTPUT"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
           fi
