@@ -1,18 +1,18 @@
 {
- "builtAt": "2026-12-07T12:26+00:00",
+ "builtAt": "2026-12-08T12:27+00:00",
  "all": {
-  "bets": 0,
-  "graded": 0,
-  "won": 0,
-  "lost": 0,
+  "bets": 2,
+  "graded": 2,
+  "won": 1.0,
+  "lost": 1.0,
   "pushes": 0,
-  "units": 0,
-  "roi": null,
-  "avgClaimedEv": null,
+  "units": -0.09,
+  "roi": -0.0454,
+  "avgClaimedEv": 0.0,
   "moneylineEvAtClose": null,
   "moneylineClvN": 0,
-  "pointsVsClose": null,
-  "pointsClvN": 0
+  "pointsVsClose": 0.5,
+  "pointsClvN": 2
  },
  "byAgreement": {
   "agree": {
@@ -58,35 +58,66 @@
    "pointsClvN": 0
   },
   "no-model": {
-   "bets": 0,
-   "graded": 0,
-   "won": 0,
-   "lost": 0,
+   "bets": 2,
+   "graded": 2,
+   "won": 1.0,
+   "lost": 1.0,
    "pushes": 0,
-   "units": 0,
-   "roi": null,
-   "avgClaimedEv": null,
+   "units": -0.09,
+   "roi": -0.0454,
+   "avgClaimedEv": 0.0,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": null,
-   "pointsClvN": 0
+   "pointsVsClose": 0.5,
+   "pointsClvN": 2
   }
  },
- "byLeague": {},
+ "byLeague": {
+  "nba": {
+   "agree": {
+    "bets": 0,
+    "graded": 0,
+    "won": 0,
+    "lost": 0,
+    "pushes": 0,
+    "units": 0,
+    "roi": null,
+    "avgClaimedEv": null,
+    "moneylineEvAtClose": null,
+    "moneylineClvN": 0,
+    "pointsVsClose": null,
+    "pointsClvN": 0
+   },
+   "disagree": {
+    "bets": 0,
+    "graded": 0,
+    "won": 0,
+    "lost": 0,
+    "pushes": 0,
+    "units": 0,
+    "roi": null,
+    "avgClaimedEv": null,
+    "moneylineEvAtClose": null,
+    "moneylineClvN": 0,
+    "pointsVsClose": null,
+    "pointsClvN": 0
+   }
+  }
+ },
  "byLeanSize": {
   "0.5-1 pt": {
-   "bets": 0,
-   "graded": 0,
-   "won": 0,
-   "lost": 0,
+   "bets": 2,
+   "graded": 2,
+   "won": 1.0,
+   "lost": 1.0,
    "pushes": 0,
-   "units": 0,
-   "roi": null,
-   "avgClaimedEv": null,
+   "units": -0.09,
+   "roi": -0.0454,
+   "avgClaimedEv": 0.0,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": null,
-   "pointsClvN": 0
+   "pointsVsClose": 0.5,
+   "pointsClvN": 2
   },
   "1-2 pts": {
    "bets": 0,
@@ -117,6 +148,41 @@
    "pointsClvN": 0
   }
  },
- "recent": [],
+ "recent": [
+  {
+   "date": "2026-12-07",
+   "league": "nba",
+   "market": "spreads",
+   "agree": "no-model",
+   "game": "Miami Heat at Indiana Pacers",
+   "side": "away",
+   "point": 1.5,
+   "price": -110,
+   "leanSize": 0.5,
+   "modelEdge": null,
+   "won": 0.0,
+   "wt": 1.0,
+   "profit": -1.0,
+   "ev": 0.0,
+   "clv": 0.0
+  },
+  {
+   "date": "2026-12-07",
+   "league": "nba",
+   "market": "spreads",
+   "agree": "no-model",
+   "game": "Golden State Warriors at New Orleans Pelicans",
+   "side": "home",
+   "point": 3.5,
+   "price": -110,
+   "leanSize": 0.5,
+   "modelEdge": null,
+   "won": 1.0,
+   "wt": 1.0,
+   "profit": 0.9091,
+   "ev": 0.0,
+   "clv": 1.0
+  }
+ ],
  "note": "H13: DraftKings' price on the side Pinnacle's fair line leans to, logged once per game each morning; 'agree' = our model points the same way by a clear margin. Decision at 300 graded 'agree' bets: closing value above zero and return >= 0 in two separate periods, and better than 'disagree'. A test only; it changes no pick."
 }

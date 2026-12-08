@@ -1,0 +1,33 @@
+{
+ "model": "nba-ratings-v1",
+ "asof": "2026-12-08",
+ "builtAt": "2026-12-08T12:26+00:00",
+ "fair": [
+  {
+   "gameId": "401937079",
+   "startUtc": "2026-12-09T00:00Z",
+   "homeName": "Atlanta Hawks",
+   "awayName": "Boston Celtics",
+   "date": "2026-12-08",
+   "home": "ATL",
+   "away": "BOS",
+   "fairHomeMargin": -2.99,
+   "fairHomeSpread": 3.0,
+   "homeWinProb": 0.4084,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401937080",
+   "startUtc": "2026-12-09T02:30Z",
+   "homeName": "Memphis Grizzlies",
+   "awayName": "San Antonio Spurs",
+   "date": "2026-12-08",
+   "home": "MEM",
+   "away": "SAS",
+   "fairHomeMargin": -4.24,
+   "fairHomeSpread": 4.2,
+   "homeWinProb": 0.3713,
+   "sigma": 12.901
+  }
+ ]
+}

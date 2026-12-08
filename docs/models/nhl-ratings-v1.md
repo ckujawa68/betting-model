@@ -1,6 +1,6 @@
 # NHL ratings model (`nhl-ratings-v1`)
 
-*Champion, NHL. Card rebuilt 2026-12-07.*
+*Champion, NHL. Card rebuilt 2026-12-08.*
 
 ## What it does
 One goal-margin rating per team plus home advantage, turned into a home-win probability for the moneyline.

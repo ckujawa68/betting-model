@@ -1,114 +1,118 @@
 {
  "model": "nba-ratings-v1",
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "season": "2026-27",
- "gamesUsed": 336,
- "hca": 1.442,
+ "gamesUsed": 340,
+ "hca": 1.475,
  "prior": "2025-26 (history, 1322 games)",
  "ratings": [
   {
    "team": "SAS",
-   "rating": 8.3
+   "rating": 8.26
   },
   {
    "team": "HOU",
-   "rating": 6.92
+   "rating": 6.9
   },
   {
    "team": "BOS",
-   "rating": 6.72
+   "rating": 6.7
   },
   {
    "team": "MIN",
-   "rating": 6.22
+   "rating": 6.19
   },
   {
    "team": "DET",
-   "rating": 4.73
+   "rating": 4.71
   },
   {
    "team": "POR",
-   "rating": 3.78
-  },
-  {
-   "team": "LAL",
-   "rating": 3.72
-  },
-  {
-   "team": "NYK",
-   "rating": 3.63
+   "rating": 3.77
   },
   {
    "team": "OKC",
-   "rating": 3.63
+   "rating": 3.7
+  },
+  {
+   "team": "LAL",
+   "rating": 3.69
+  },
+  {
+   "team": "NYK",
+   "rating": 3.6
   },
   {
    "team": "MEM",
-   "rating": 2.51
+   "rating": 2.55
   },
   {
    "team": "ATL",
-   "rating": 2.23
-  },
-  {
-   "team": "MIA",
-   "rating": 1.46
+   "rating": 2.24
   },
   {
    "team": "TOR",
-   "rating": 1.26
+   "rating": 1.24
   },
   {
    "team": "DEN",
-   "rating": 0.98
+   "rating": 0.99
   },
   {
    "team": "PHI",
+   "rating": 0.52
+  },
+  {
+   "team": "MIA",
    "rating": 0.5
   },
   {
    "team": "CLE",
-   "rating": 0.03
+   "rating": -0.02
   },
   {
    "team": "ORL",
-   "rating": -0.5
+   "rating": -0.48
   },
   {
    "team": "GSW",
-   "rating": -0.57
+   "rating": -0.67
   },
   {
    "team": "PHX",
-   "rating": -0.85
+   "rating": -0.86
   },
   {
    "team": "DAL",
-   "rating": -1.31
+   "rating": -1.27
   },
   {
    "team": "LAC",
-   "rating": -2.13
+   "rating": -2.14
   },
   {
    "team": "IND",
-   "rating": -3.27
+   "rating": -2.31
   },
   {
    "team": "CHA",
-   "rating": -4.19
-  },
-  {
-   "team": "CHI",
-   "rating": -4.22
+   "rating": -4.12
   },
   {
    "team": "UTA",
-   "rating": -4.43
+   "rating": -4.46
+  },
+  {
+   "team": "CHI",
+   "rating": -5.15
   },
   {
    "team": "NOP",
-   "rating": -5.54
+   "rating": -5.43
+  },
+  {
+   "team": "BKN",
+   "rating": -6.32
   },
   {
    "team": "MIL",
@@ -116,15 +120,11 @@
   },
   {
    "team": "WAS",
-   "rating": -6.82
-  },
-  {
-   "team": "BKN",
-   "rating": -7.34
+   "rating": -6.87
   },
   {
    "team": "SAC",
-   "rating": -9.06
+   "rating": -9.08
   }
  ]
 }
