@@ -3015,5 +3015,56 @@
    }
   },
   "checked": "2026-12-08"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "tot_steam_up",
+   "weekday"
+  ],
+  "title": "NHL overs after upward total steam on weekdays",
+  "story": "Weekday NHL totals are set early and move late on goalie news; when the total steams up, soft books that hang the old number (5.5 at a modest price) lag the sharp move, so the over should still beat the close.",
+  "id": "L038",
+  "source": "story",
+  "since": "2026-12-08",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "low_major",
+   "tot_steam_down"
+  ],
+  "title": "Low-major CBB unders after downward total steam",
+  "story": "Low-major totals are thin markets set off weak numbers; a sharp downward move usually reflects injury or pace information the public never sees, and the under keeps value after the move because recreational money leans over.",
+  "id": "L039",
+  "source": "story",
+  "since": "2026-12-08",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "weekday",
+   "tot_steam_up"
+  ],
+  "title": "Weekday CBB overs after upward total steam",
+  "story": "Weekday college totals get little attention; upward steam is mostly informed money (lineups, pace), and books that hang the older lower total are slow to follow, so following the move should carry closing value.",
+  "id": "L040",
+  "source": "story",
+  "since": "2026-12-08",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
