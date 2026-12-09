@@ -1,26 +1,26 @@
 {
  "model": "nba-ratings-v1",
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "season": "2026-27",
- "gamesUsed": 340,
- "hca": 1.475,
+ "gamesUsed": 342,
+ "hca": 1.403,
  "prior": "2025-26 (history, 1322 games)",
  "ratings": [
   {
    "team": "SAS",
-   "rating": 8.26
-  },
-  {
-   "team": "HOU",
-   "rating": 6.9
+   "rating": 8.67
   },
   {
    "team": "BOS",
-   "rating": 6.7
+   "rating": 7.02
+  },
+  {
+   "team": "HOU",
+   "rating": 6.91
   },
   {
    "team": "MIN",
-   "rating": 6.19
+   "rating": 6.18
   },
   {
    "team": "DET",
@@ -28,31 +28,31 @@
   },
   {
    "team": "POR",
-   "rating": 3.77
+   "rating": 3.76
   },
   {
    "team": "OKC",
-   "rating": 3.7
-  },
-  {
-   "team": "LAL",
    "rating": 3.69
   },
   {
+   "team": "LAL",
+   "rating": 3.68
+  },
+  {
    "team": "NYK",
-   "rating": 3.6
+   "rating": 3.61
   },
   {
    "team": "MEM",
-   "rating": 2.55
+   "rating": 2.13
   },
   {
    "team": "ATL",
-   "rating": 2.24
+   "rating": 1.9
   },
   {
    "team": "TOR",
-   "rating": 1.24
+   "rating": 1.25
   },
   {
    "team": "DEN",
@@ -60,11 +60,11 @@
   },
   {
    "team": "PHI",
-   "rating": 0.52
+   "rating": 0.5
   },
   {
    "team": "MIA",
-   "rating": 0.5
+   "rating": 0.48
   },
   {
    "team": "CLE",
@@ -80,11 +80,11 @@
   },
   {
    "team": "PHX",
-   "rating": -0.86
+   "rating": -0.83
   },
   {
    "team": "DAL",
-   "rating": -1.27
+   "rating": -1.22
   },
   {
    "team": "LAC",
@@ -92,7 +92,7 @@
   },
   {
    "team": "IND",
-   "rating": -2.31
+   "rating": -2.35
   },
   {
    "team": "CHA",
@@ -100,31 +100,31 @@
   },
   {
    "team": "UTA",
-   "rating": -4.46
+   "rating": -4.45
   },
   {
    "team": "CHI",
-   "rating": -5.15
+   "rating": -5.13
   },
   {
    "team": "NOP",
    "rating": -5.43
   },
   {
-   "team": "BKN",
-   "rating": -6.32
+   "team": "MIL",
+   "rating": -6.34
   },
   {
-   "team": "MIL",
-   "rating": -6.37
+   "team": "BKN",
+   "rating": -6.35
   },
   {
    "team": "WAS",
-   "rating": -6.87
+   "rating": -6.9
   },
   {
    "team": "SAC",
-   "rating": -9.08
+   "rating": -9.05
   }
  ]
 }

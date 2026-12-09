@@ -1,9 +1,9 @@
 {
  "model": "ita2-ratings-v0",
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "season": "2026-27",
- "gamesUsed": 150,
- "hca": 0.294,
+ "gamesUsed": 155,
+ "hca": 0.298,
  "prior": "2025-26 (390 games)",
  "ratings": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "team": "Modena",
-   "rating": 0.54
+   "rating": 0.49
   },
   {
    "team": "Venezia",
@@ -27,27 +27,31 @@
    "rating": 0.3
   },
   {
+   "team": "Mantova",
+   "rating": 0.21
+  },
+  {
    "team": "Ascoli",
-   "rating": 0.18
+   "rating": 0.16
   },
   {
    "team": "US Avellino",
    "rating": 0.16
   },
   {
-   "team": "Mantova",
-   "rating": 0.12
-  },
-  {
-   "team": "Pisa",
-   "rating": 0.12
-  },
-  {
    "team": "Benevento",
-   "rating": 0.06
+   "rating": 0.11
+  },
+  {
+   "team": "Carrarese",
+   "rating": 0.07
   },
   {
    "team": "Hellas Verona",
+   "rating": 0.06
+  },
+  {
+   "team": "Pisa",
    "rating": 0.06
   },
   {
@@ -55,16 +59,12 @@
    "rating": 0.02
   },
   {
-   "team": "Carrarese",
-   "rating": 0.01
-  },
-  {
    "team": "Cesena",
    "rating": -0.03
   },
   {
    "team": "Catanzaro",
-   "rating": -0.07
+   "rating": -0.06
   },
   {
    "team": "Pescara",
@@ -72,11 +72,15 @@
   },
   {
    "team": "Juve Stabia",
-   "rating": -0.13
+   "rating": -0.11
   },
   {
    "team": "Spezia",
    "rating": -0.13
+  },
+  {
+   "team": "Sampdoria",
+   "rating": -0.18
   },
   {
    "team": "Bari",
@@ -91,20 +95,16 @@
    "rating": -0.21
   },
   {
-   "team": "Sampdoria",
-   "rating": -0.23
-  },
-  {
-   "team": "Padova",
-   "rating": -0.24
-  },
-  {
    "team": "Virtus Entella",
    "rating": -0.26
   },
   {
+   "team": "Padova",
+   "rating": -0.29
+  },
+  {
    "team": "Vicenza",
-   "rating": -0.3
+   "rating": -0.4
   },
   {
    "team": "Empoli",
@@ -112,7 +112,7 @@
   },
   {
    "team": "Arezzo",
-   "rating": -0.46
+   "rating": -0.45
   }
  ]
 }

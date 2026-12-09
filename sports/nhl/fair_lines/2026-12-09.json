@@ -1,0 +1,46 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2026-12-09",
+ "builtAt": "2026-12-09T12:26+00:00",
+ "fair": [
+  {
+   "gameId": "401892891",
+   "startUtc": "2026-12-10T00:00Z",
+   "homeName": "New Jersey Devils",
+   "awayName": "Detroit Red Wings",
+   "date": "2026-12-09",
+   "home": "NJD",
+   "away": "DET",
+   "fairHomeMargin": 0.75,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.628,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892892",
+   "startUtc": "2026-12-10T00:30Z",
+   "homeName": "Dallas Stars",
+   "awayName": "Toronto Maple Leafs",
+   "date": "2026-12-09",
+   "home": "DAL",
+   "away": "TOR",
+   "fairHomeMargin": 0.75,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6276,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892893",
+   "startUtc": "2026-12-10T02:30Z",
+   "homeName": "Los Angeles Kings",
+   "awayName": "San Jose Sharks",
+   "date": "2026-12-09",
+   "home": "LAK",
+   "away": "SJS",
+   "fairHomeMargin": 0.88,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.649,
+   "sigma": 2.3
+  }
+ ]
+}

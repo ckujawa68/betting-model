@@ -1,7 +1,7 @@
 {
  "weekStart": "2026-11-30",
  "weekEnd": "2026-12-06",
- "builtOn": "2026-12-08",
+ "builtOn": "2026-12-09",
  "real": {
   "week": {
    "w": 24,
@@ -34,14 +34,14 @@
    "pending": 0
   },
   "season": {
-   "w": 33,
-   "l": 32,
+   "w": 34,
+   "l": 36,
    "p": 2,
-   "units": -2.08,
-   "hit": 0.508,
-   "clv": -0.08,
-   "clvN": 49,
-   "pending": 5
+   "units": -5.13,
+   "hit": 0.486,
+   "clv": -0.06,
+   "clvN": 54,
+   "pending": 8
   },
   "bySport": {
    "cbb": {
@@ -108,14 +108,14 @@
    "pending": 0
   },
   "season": {
-   "w": 192,
-   "l": 211,
+   "w": 198,
+   "l": 215,
    "p": 2,
-   "units": -30.85,
-   "hit": 0.476,
-   "clv": -0.01,
-   "clvN": 156,
-   "pending": 10
+   "units": -29.33,
+   "hit": 0.479,
+   "clv": -0.02,
+   "clvN": 166,
+   "pending": 36
   }
  },
  "scout": {
@@ -153,13 +153,13 @@
     "pending": 0
    },
    "season": {
-    "w": 31,
-    "l": 41,
+    "w": 41,
+    "l": 49,
     "p": 0,
-    "units": -12.93,
-    "hit": 0.431,
-    "clv": 0.03,
-    "clvN": 72,
+    "units": -11.71,
+    "hit": 0.456,
+    "clv": 0.02,
+    "clvN": 90,
     "pending": 18
    }
   },
@@ -176,13 +176,13 @@
    },
    "season": {
     "w": 1,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "units": -2.09,
-    "hit": 0.25,
-    "clv": 1.0,
-    "clvN": 4,
-    "pending": 1
+    "units": -3.09,
+    "hit": 0.2,
+    "clv": 0.6,
+    "clvN": 5,
+    "pending": 0
    }
   },
   "nhl-ratings-v1": {
@@ -212,47 +212,47 @@
   {
    "id": "real",
    "label": "Real picks",
-   "scored": 65,
-   "logLoss": 0.6888,
-   "marketLogLoss": 0.6892,
-   "skill": 0.0003,
-   "clv": -0.08
+   "scored": 70,
+   "logLoss": 0.6935,
+   "marketLogLoss": 0.6915,
+   "skill": -0.0019,
+   "clv": -0.06
   },
   {
    "id": "practice",
    "label": "Practice picks",
-   "scored": 403,
+   "scored": 413,
    "logLoss": 0.6867,
-   "marketLogLoss": 0.6834,
-   "skill": -0.0033,
-   "clv": -0.01
+   "marketLogLoss": 0.6837,
+   "skill": -0.0031,
+   "clv": -0.02
   },
   {
    "id": "model-board-raw",
    "label": "CBB ratings model, every game",
-   "scored": 125,
-   "logLoss": 0.7647,
-   "marketLogLoss": 0.6927,
-   "skill": -0.072,
-   "clv": 0.14
+   "scored": 168,
+   "logLoss": 0.746,
+   "marketLogLoss": 0.6934,
+   "skill": -0.0526,
+   "clv": 0.1
   },
   {
    "id": "model-board-blend",
    "label": "CBB market blend, every game",
-   "scored": 94,
-   "logLoss": 0.6962,
-   "marketLogLoss": 0.6926,
-   "skill": -0.0037,
-   "clv": 0.21
+   "scored": 137,
+   "logLoss": 0.6943,
+   "marketLogLoss": 0.6934,
+   "skill": -0.0008,
+   "clv": 0.15
   },
   {
    "id": "model-picks-raw",
    "label": "CBB ratings model, its bets",
-   "scored": 56,
-   "logLoss": 0.8222,
-   "marketLogLoss": 0.6939,
-   "skill": -0.1283,
-   "clv": 0.03
+   "scored": 74,
+   "logLoss": 0.7922,
+   "marketLogLoss": 0.6954,
+   "skill": -0.0968,
+   "clv": 0.02
   },
   {
    "id": "model-picks-blend",
@@ -266,29 +266,29 @@
   {
    "id": "nba-board-raw",
    "label": "NBA ratings model, every game",
-   "scored": 11,
-   "logLoss": 0.7479,
-   "marketLogLoss": 0.6961,
-   "skill": -0.0518,
-   "clv": 0.18
+   "scored": 13,
+   "logLoss": 0.7587,
+   "marketLogLoss": 0.6996,
+   "skill": -0.0591,
+   "clv": -0.08
   },
   {
    "id": "nba-board-blend",
    "label": "NBA market blend, every game",
-   "scored": 11,
-   "logLoss": 0.6963,
-   "marketLogLoss": 0.6961,
-   "skill": -0.0002,
-   "clv": 0.18
+   "scored": 13,
+   "logLoss": 0.6971,
+   "marketLogLoss": 0.6996,
+   "skill": 0.0024,
+   "clv": -0.08
   },
   {
    "id": "nba-picks-raw",
    "label": "NBA ratings model, its bets",
-   "scored": 4,
-   "logLoss": 0.8881,
-   "marketLogLoss": 0.703,
-   "skill": -0.1851,
-   "clv": 1.0
+   "scored": 5,
+   "logLoss": 0.8927,
+   "marketLogLoss": 0.7067,
+   "skill": -0.186,
+   "clv": 0.6
   },
   {
    "id": "nba-picks-blend",
@@ -344,7 +344,7 @@
  },
  "healthOk": true,
  "healthProblems": [
-  "Closing-line quality: 2026-12-06: median close confirmed 197 min before tip over 135 games (target 60 or less)"
+  "Closing-line quality: 2026-12-07: median close confirmed 354 min before tip over 35 games (target 60 or less)"
  ],
  "realPicks": [
   {

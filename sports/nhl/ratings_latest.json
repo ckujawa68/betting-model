@@ -1,22 +1,22 @@
 {
  "model": "nhl-ratings-v1",
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "season": "2026-27",
- "gamesUsed": 477,
- "hca": 0.144,
+ "gamesUsed": 487,
+ "hca": 0.161,
  "prior": "2025-26 (history, 1498 games)",
  "ratings": [
   {
    "team": "CAR",
-   "rating": 0.94
+   "rating": 0.99
   },
   {
    "team": "COL",
-   "rating": 0.85
+   "rating": 0.81
   },
   {
    "team": "MIN",
-   "rating": 0.48
+   "rating": 0.43
   },
   {
    "team": "TBL",
@@ -27,12 +27,12 @@
    "rating": 0.35
   },
   {
-   "team": "VGK",
-   "rating": 0.32
+   "team": "EDM",
+   "rating": 0.35
   },
   {
-   "team": "EDM",
-   "rating": 0.31
+   "team": "VGK",
+   "rating": 0.34
   },
   {
    "team": "NJD",
@@ -40,7 +40,7 @@
   },
   {
    "team": "OTT",
-   "rating": 0.26
+   "rating": 0.31
   },
   {
    "team": "WSH",
@@ -48,27 +48,27 @@
   },
   {
    "team": "FLA",
-   "rating": 0.14
+   "rating": 0.18
   },
   {
    "team": "BUF",
    "rating": 0.13
   },
   {
-   "team": "BOS",
+   "team": "STL",
    "rating": 0.12
   },
   {
-   "team": "STL",
-   "rating": 0.08
-  },
-  {
-   "team": "MTL",
+   "team": "BOS",
    "rating": 0.07
   },
   {
+   "team": "MTL",
+   "rating": 0.05
+  },
+  {
    "team": "WPG",
-   "rating": -0.03
+   "rating": -0.02
   },
   {
    "team": "LAK",
@@ -84,10 +84,6 @@
   },
   {
    "team": "NSH",
-   "rating": -0.07
-  },
-  {
-   "team": "NYR",
    "rating": -0.08
   },
   {
@@ -95,15 +91,19 @@
    "rating": -0.12
   },
   {
-   "team": "ANA",
-   "rating": -0.17
+   "team": "NYR",
+   "rating": -0.13
   },
   {
-   "team": "PHI",
-   "rating": -0.22
+   "team": "ANA",
+   "rating": -0.21
   },
   {
    "team": "PIT",
+   "rating": -0.22
+  },
+  {
+   "team": "PHI",
    "rating": -0.23
   },
   {
@@ -116,18 +116,18 @@
   },
   {
    "team": "SEA",
-   "rating": -0.3
+   "rating": -0.31
   },
   {
    "team": "CGY",
-   "rating": -0.58
-  },
-  {
-   "team": "CHI",
-   "rating": -0.76
+   "rating": -0.56
   },
   {
    "team": "SJS",
+   "rating": -0.77
+  },
+  {
+   "team": "CHI",
    "rating": -0.78
   },
   {
