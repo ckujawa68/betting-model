@@ -7146,9 +7146,9 @@
   "betType": "total",
   "blendedRate": 0.497,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 5.5,
+  "closeMinutesBefore": 697,
+  "clv": 0,
   "condition": "",
   "confident": false,
   "date": "2026-12-08",
@@ -7172,7 +7172,7 @@
    "soft-book-lag",
    "pace-total"
   ],
-  "final": "",
+  "final": "Boston Bruins 3, Florida Panthers 7",
   "firstSeenUtc": "2026-12-08T00:50+00:00",
   "game": "Boston Bruins at Florida Panthers",
   "labMatches": [],
@@ -7183,7 +7183,7 @@
   "linePick": 5.5,
   "linePickTime": "2026-12-08T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 4.5,
   "noVigHomeProb": null,
   "number1": false,
   "odds": -135,
@@ -7193,9 +7193,25 @@
   "pick": "Over 5.5",
   "pickDate": "2026-12-08",
   "pinnacleFairProb": 0.5585,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": false,
+     "note": "no edge left after the correction"
+    },
+    {
+     "factor": "pace-total",
+     "held": true,
+     "note": "10 goals"
+    }
+   ],
+   "lesson": "A no-edge win; does not support the pick.",
+   "whatHappened": "Over 5.5 won with 10 goals. Fill pick (no edge after the 6-goal-share correction). Close 5.5 from paid:draftkings 2026-12-08T12:23+00:00 (697 min before start: not a true close)."
+  },
   "priorRate": 0.473,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 91,
   "side": "Over",
   "similar": [
@@ -7232,9 +7248,9 @@
   "betType": "total",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 143.5,
+  "closeMinutesBefore": 727,
+  "clv": 1,
   "condition": "",
   "confident": false,
   "date": "2026-12-08",
@@ -7257,7 +7273,7 @@
   "factors": [
    "pace-total"
   ],
-  "final": "",
+  "final": "Bryant Bulldogs 42, Kentucky Wildcats 75",
   "firstSeenUtc": "2026-12-08T07:33+00:00",
   "game": "Bryant Bulldogs at Kentucky Wildcats",
   "labMatches": [],
@@ -7267,8 +7283,8 @@
   "line": 142.5,
   "linePick": 142.5,
   "linePickTime": "2026-12-08T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "our-cold-shooting",
+  "margin": -25.5,
   "noVigHomeProb": null,
   "number1": false,
   "odds": -110,
@@ -7278,9 +7294,25 @@
   "pick": "Over 142.5",
   "pickDate": "2026-12-08",
   "pinnacleFairProb": null,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "FanDuel 142.5 vs 143.5 elsewhere"
+    },
+    {
+     "factor": "pace-total",
+     "held": false,
+     "note": "Bryant shot cold, 42 points"
+    }
+   ],
+   "lesson": "Cold-shooting blowout; the price edge held.",
+   "whatHappened": "117 total; Bryant scored 42. Our 142.5 was a point better than the 143.5 market (CLV +1 vs the morning market, not a true close). Close 143.5 from paid:draftkings 2026-12-08T12:23+00:00 (727 min before start: not a true close)."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 94,
   "side": "Over",
   "similar": [],
@@ -7311,9 +7343,9 @@
   "betType": "spread",
   "blendedRate": 0.517,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": -9.5,
+  "closeMinutesBefore": 697,
+  "clv": 1,
   "condition": "",
   "confident": true,
   "date": "2026-12-08",
@@ -7336,7 +7368,7 @@
   "factors": [
    "key-number"
   ],
-  "final": "",
+  "final": "Boston University Terriers 63, Saint Joseph's Hawks 74",
   "firstSeenUtc": "2026-12-08T07:33+00:00",
   "game": "Boston University Terriers at Saint Joseph's Hawks",
   "labMatches": [],
@@ -7347,7 +7379,7 @@
   "linePick": -8.5,
   "linePickTime": "2026-12-08T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 2.5,
   "modelEdge": -0.4,
   "modelFairSpread": -8.1,
   "noVigHomeProb": null,
@@ -7359,9 +7391,20 @@
   "pick": "Saint Joseph's -8.5",
   "pickDate": "2026-12-08",
   "pinnacleFairProb": null,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "Kalshi a point better than the market all morning"
+    }
+   ],
+   "lesson": "Kalshi alternate numbers a point better than the market are worth tracking (H10).",
+   "whatHappened": "Saint Joseph's won by 11, covering -8.5 by 2.5; the Kalshi -8.5 was a point better than the -9.5 everywhere else (close -9.5 at the 7:23 AM snapshot). Close -9.5 from paid:draftkings 2026-12-08T12:23+00:00 (697 min before start: not a true close)."
+  },
   "priorRate": 0.518,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 90,
   "side": "Saint Joseph's Hawks",
   "similar": [
@@ -7398,9 +7441,9 @@
   "betType": "total",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 160.5,
+  "closeMinutesBefore": 697,
+  "clv": 1,
   "condition": "",
   "confident": false,
   "date": "2026-12-08",
@@ -7425,7 +7468,7 @@
    "market-lean",
    "pace-total"
   ],
-  "final": "",
+  "final": "Illinois Fighting Illini 91, Minnesota Golden Gophers 77",
   "firstSeenUtc": "2026-12-08T00:50+00:00",
   "game": "Illinois Fighting Illini at Minnesota Golden Gophers",
   "labMatches": [],
@@ -7436,7 +7479,7 @@
   "linePick": 159.5,
   "linePickTime": "2026-12-08T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 8.5,
   "noVigHomeProb": null,
   "number1": false,
   "odds": -110,
@@ -7446,9 +7489,25 @@
   "pick": "Over 159.5",
   "pickDate": "2026-12-08",
   "pinnacleFairProb": 0.5308,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "BetMGM 159.5 vs market 160.5"
+    },
+    {
+     "factor": "market-lean",
+     "held": true,
+     "note": "lean over 0.8 held"
+    }
+   ],
+   "lesson": "Pinnacle-referenced price edge with the lean on our side won.",
+   "whatHappened": "168 total, over by 8.5; DraftKings later sat at 160.5. Close 160.5 from paid:draftkings 2026-12-08T12:23+00:00 (697 min before start: not a true close)."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 92,
   "side": "Over",
   "similar": [
@@ -7485,9 +7544,9 @@
   "betType": "total",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 163.5,
+  "closeMinutesBefore": 817,
+  "clv": 1,
   "condition": "",
   "confident": false,
   "date": "2026-12-08",
@@ -7511,7 +7570,7 @@
    "line-move",
    "pace-total"
   ],
-  "final": "",
+  "final": "IU Indianapolis Jaguars 66, Kansas State Wildcats 81",
   "firstSeenUtc": "2026-12-08T00:50+00:00",
   "game": "IU Indianapolis Jaguars at Kansas State Wildcats",
   "labMatches": [],
@@ -7521,8 +7580,8 @@
   "line": 162.5,
   "linePick": 162.5,
   "linePickTime": "2026-12-08T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "our-cold-shooting",
+  "margin": -15.5,
   "noVigHomeProb": null,
   "number1": false,
   "odds": -110,
@@ -7532,9 +7591,25 @@
   "pick": "Over 162.5",
   "pickDate": "2026-12-08",
   "pinnacleFairProb": null,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "FanDuel a point better (consensus reference)"
+    },
+    {
+     "factor": "pace-total",
+     "held": false,
+     "note": "slow, cold game"
+    }
+   ],
+   "lesson": "Consensus-referenced +0.2% edges are thin; keep stakes small.",
+   "whatHappened": "147 total, under by 15.5. FanDuel 162.5 vs 163.5 elsewhere. Close 163.5 from paid:draftkings 2026-12-08T12:23+00:00 (817 min before start: not a true close)."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 95,
   "side": "Over",
   "similar": [
@@ -7571,9 +7646,9 @@
   "betType": "total",
   "blendedRate": 0.497,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 5.5,
+  "closeMinutesBefore": 757,
+  "clv": 0,
   "condition": "",
   "confident": false,
   "date": "2026-12-08",
@@ -7597,7 +7672,7 @@
    "soft-book-lag",
    "pace-total"
   ],
-  "final": "",
+  "final": "Nashville Predators 5, Calgary Flames 6",
   "firstSeenUtc": "2026-12-08T00:50+00:00",
   "game": "Nashville Predators at Calgary Flames",
   "labMatches": [],
@@ -7608,7 +7683,7 @@
   "linePick": 5.5,
   "linePickTime": "2026-12-08T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 5.5,
   "noVigHomeProb": null,
   "number1": false,
   "odds": -135,
@@ -7618,9 +7693,25 @@
   "pick": "Over 5.5",
   "pickDate": "2026-12-08",
   "pinnacleFairProb": 0.5706,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": false,
+     "note": "no edge left after the correction"
+    },
+    {
+     "factor": "pace-total",
+     "held": true,
+     "note": "11 goals"
+    }
+   ],
+   "lesson": "A no-edge win; does not support the pick.",
+   "whatHappened": "Over 5.5 won with 11 goals. Fill pick. Close 5.5 from paid:draftkings 2026-12-08T12:23+00:00 (757 min before start: not a true close)."
+  },
   "priorRate": 0.473,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 89,
   "side": "Over",
   "similar": [
@@ -7657,9 +7748,9 @@
   "betType": "total",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 139.5,
+  "closeMinutesBefore": 817,
+  "clv": 1,
   "condition": "",
   "confident": false,
   "date": "2026-12-08",
@@ -7684,7 +7775,7 @@
    "market-lean",
    "line-move"
   ],
-  "final": "",
+  "final": "Purdue Boilermakers 65, Wisconsin Badgers 62",
   "firstSeenUtc": "2026-12-08T00:50+00:00",
   "game": "Purdue Boilermakers at Wisconsin Badgers",
   "labMatches": [],
@@ -7695,7 +7786,7 @@
   "linePick": 140.5,
   "linePickTime": "2026-12-08T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 13.5,
   "noVigHomeProb": null,
   "number1": false,
   "odds": -110,
@@ -7705,9 +7796,20 @@
   "pick": "Under 140.5",
   "pickDate": "2026-12-08",
   "pinnacleFairProb": 0.5243,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "FanDuel 140.5 vs market 139.5"
+    }
+   ],
+   "lesson": "Stale-number edge won.",
+   "whatHappened": "127 total, under by 13.5. Close 139.5 from paid:draftkings 2026-12-08T12:23+00:00 (817 min before start: not a true close)."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 96,
   "side": "Under",
   "similar": [
@@ -7744,9 +7846,9 @@
   "betType": "total",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 139.5,
+  "closeMinutesBefore": 757,
+  "clv": 0,
   "condition": "",
   "confident": false,
   "date": "2026-12-08",
@@ -7769,7 +7871,7 @@
   "factors": [
    "pace-total"
   ],
-  "final": "",
+  "final": "UT Rio Grande Valley Vaqueros 51, Texas State Bobcats 57",
   "firstSeenUtc": "2026-12-08T07:33+00:00",
   "game": "UT Rio Grande Valley Vaqueros at Texas State Bobcats",
   "labMatches": [],
@@ -7780,7 +7882,7 @@
   "linePick": 139.5,
   "linePickTime": "2026-12-08T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 31.5,
   "noVigHomeProb": null,
   "number1": false,
   "odds": -116,
@@ -7790,9 +7892,20 @@
   "pick": "Under 139.5",
   "pickDate": "2026-12-08",
   "pinnacleFairProb": null,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "BetMGM -105 vs DraftKings -116"
+    }
+   ],
+   "lesson": "Price edge; result far beyond the margin, mostly luck.",
+   "whatHappened": "108 total, under by 31.5. Close 139.5 from paid:draftkings 2026-12-08T12:23+00:00 (757 min before start: not a true close)."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 93,
   "side": "Under",
   "similar": [
@@ -7824,5 +7937,523 @@
   "why": "BetMGM Under 139.5 -105 via snapshot 7:23 AM ET (DraftKings -116 on the same number, 11 cents worse). No Pinnacle line on this game at 7:23 AM; the repo's consensus fair for Under 139.5 is 52.2%. -0.3 pt because the reference is a consensus, not Pinnacle. Our ratings model's fair total is 146.7 (disagrees by 7; its totals are unproven and not used, but treat this one as thin). Est 51.9% vs 51.2% = edge +0.7%. Best number: Under 139.5 at -105; still playable at -108; skip at -110 or at 138.5.",
   "id": "2026-12-08-utrgv-txst-u1395",
   "gameKey": "cbb|401925110"
+ },
+ {
+  "bestBook": "kalshi",
+  "bestContractPrice": 44,
+  "bestLine": -12.5,
+  "bestOdds": 119,
+  "betTiming": "now",
+  "betType": "spread",
+  "blendedRate": 0.5029,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": true,
+  "date": "2026-12-09",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0224,
+  "edgeTier": "edge",
+  "espnId": "401920745",
+  "estCover": 0.4797,
+  "estParts": {
+   "blended": 0.003,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.4767,
+   "modelAdj": 0.005,
+   "notes": "marketBase: Pinnacle -11.5 (-111/-105) no-vig 50.7%, moved to -12.5 = 47.7%. blended: CBB favorite 12+ prior 50.3%. modelAdj: our fair line Davidson -15.0 (2.5 pts our way) at half weight, model-only track is losing. similarAdj: our real CBB favorites 1-5.",
+   "outsideAdj": 0,
+   "similarAdj": -0.005,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag"
+  ],
+  "final": "",
+  "firstSeenUtc": "2026-12-09T06:36+00:00",
+  "game": "Campbell Fighting Camels at Davidson Wildcats",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "none",
+  "leanSize": 0,
+  "line": -12.5,
+  "linePick": -12.5,
+  "linePickTime": "2026-12-09T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": 2.5,
+  "modelFairSpread": -15,
+  "noVigHomeProb": 0.5065,
+  "number1": true,
+  "odds": 119,
+  "oddsEventId": "0a9fb63874032b43f8881d343760ab56",
+  "openLine": -11.5,
+  "oppOdds": -133,
+  "pick": "Davidson -12.5",
+  "pickDate": "2026-12-09",
+  "pinnacleFairProb": 0.4767,
+  "postmortem": null,
+  "priorRate": 0.503,
+  "result": "pending",
+  "sheetRow": 97,
+  "side": "Davidson Wildcats",
+  "similar": [
+   {
+    "id": "2026-12-08-bu-sju-m85",
+    "result": "win",
+    "why": "Saint Joseph's -8.5"
+   },
+   {
+    "id": "2026-12-08-p-utsa-smu",
+    "result": "win",
+    "why": "practice: SMU Mustangs -18.5"
+   },
+   {
+    "id": "2026-12-08-p-south-montana",
+    "result": "loss",
+    "why": "practice: Montana Grizzlies -3.5"
+   }
+  ],
+  "situation": {
+   "band": "12+",
+   "role": "favorite",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 1,
+  "start": "2026-12-09T18:30[America/Chicago]",
+  "top3": true,
+  "ts": 1796819760124,
+  "waitingOn": "",
+  "why": "Kalshi Davidson wins by 12.5+ at 44c (about +119 after the 1.7c fee) via snapshot 7:23 AM ET; every other app is at -11.5 (DraftKings -11.5 -113). Pinnacle -11.5 (-111) moved to -12.5 gives a fair 47.7%; the Kalshi contract needs 45.7% after its fee, so it beats Pinnacle's fair price by about 4% in return. Our ratings model's fair line is Davidson -15.0 (agrees; counted at half weight). Our real CBB favorites are 1-5: -0.5 pt. Est 48.0% vs 45.7% = edge +2.2%. Kalshi price not re-checked after 7:23 AM (thin alternate-number market). Best number: -12.5 at 44c; still playable at 46c; skip at 47c or worse (or take DraftKings -11.5 only at -105 or better).",
+  "id": "2026-12-09-camp-dav-m125",
+  "gameKey": "cbb|401920745"
+ },
+ {
+  "bestBook": "kalshi",
+  "bestContractPrice": 48,
+  "bestLine": 6.5,
+  "bestOdds": 101,
+  "betTiming": "now",
+  "betType": "spread",
+  "blendedRate": 0.528,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": true,
+  "date": "2026-12-09",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0235,
+  "edgeTier": "edge",
+  "espnId": "401918982",
+  "estCover": 0.521,
+  "estParts": {
+   "blended": 0.028,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5038,
+   "modelAdj": -0.0058,
+   "notes": "marketBase: Pinnacle ECU -7.0 (+100/-117) no-vig, moved to +6.5 = 50.4%. blended: Nov-Dec CBB 3.5-7 underdogs 53.0% (n=923), blended with our record 52.8%. modelAdj: our fair line ECU -9.4 (2.9 against) at half weight. similarAdj: our real 3.5-7 band picks 11-16.",
+   "outsideAdj": 0,
+   "similarAdj": -0.005,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "underdog",
+   "early-season-prior"
+  ],
+  "final": "",
+  "firstSeenUtc": "2026-12-09T06:36+00:00",
+  "game": "Coastal Carolina Chanticleers at East Carolina Pirates",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "none",
+  "leanSize": 0.14,
+  "line": 6.5,
+  "linePick": 6.5,
+  "linePickTime": "2026-12-09T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": 2.9,
+  "modelFairSpread": -9.4,
+  "noVigHomeProb": 0.5043,
+  "number1": false,
+  "odds": 101,
+  "oddsEventId": "b30fbd5a87d6cc0c007927f6b2aec1cf",
+  "openLine": 6.5,
+  "oppOdds": -113,
+  "pick": "Coastal Carolina +6.5",
+  "pickDate": "2026-12-09",
+  "pinnacleFairProb": 0.5038,
+  "postmortem": null,
+  "priorRate": 0.53,
+  "result": "pending",
+  "sheetRow": 98,
+  "side": "Coastal Carolina Chanticleers",
+  "similar": [
+   {
+    "id": "2026-12-07-penn-lafayette",
+    "result": "loss",
+    "why": "variance-close"
+   },
+   {
+    "id": "2026-12-07-alabamast-oklahoma",
+    "result": "loss",
+    "why": "model-wrong-on-team"
+   },
+   {
+    "id": "2026-12-06-msm-canisius",
+    "result": "win",
+    "why": "Canisius +4.5"
+   },
+   {
+    "id": "2026-12-06-kansas-missouri",
+    "result": "loss",
+    "why": "model-wrong-on-team"
+   },
+   {
+    "id": "2026-12-08-p-wagner-st",
+    "result": "win",
+    "why": "practice: Wagner Seahawks +40.5"
+   },
+   {
+    "id": "2026-12-08-p-southern-washington",
+    "result": "loss",
+    "why": "practice: Southern Utah Thunderbirds +19.5"
+   }
+  ],
+  "situation": {
+   "band": "3.5-7",
+   "role": "underdog",
+   "timing": "early-season",
+   "venue": "away"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 1,
+  "start": "2026-12-09T18:00[America/Chicago]",
+  "top3": true,
+  "ts": 1796819760124,
+  "waitingOn": "",
+  "why": "Kalshi Coastal Carolina +6.5 at 48c (about +101 after the 1.7c fee) via snapshot 7:23 AM ET; DraftKings +6.5 -108 is 2 points of win probability worse, so Kalshi is named. Pinnacle has ECU -7.0 (Coastal +7 -117); moved to +6.5 its fair price is 50.4% vs Kalshi's 49.7% after fee. History: Nov-Dec CBB favorites of 3.5-7 covered only 47.0% (n=923), so +2.8 pts after blending with our record. Our ratings model's fair line is ECU -9.4 (disagrees by 2.9; -0.6 pt at half weight). Our real picks in this band are 11-16: -0.5 pt. Est 52.1% vs 49.7% = edge +2.4%; most of it is the situational prior, so treat it as a smaller-confidence edge than the price edges. Best number: +6.5 at 48c; still playable at +6.5 -108 on DraftKings; skip at +6 or worse.",
+  "id": "2026-12-09-ccar-ecu-p65",
+  "gameKey": "cbb|401918982"
+ },
+ {
+  "bestBook": "kalshi",
+  "bestContractPrice": 47,
+  "bestLine": -13.5,
+  "bestOdds": 105,
+  "betTiming": "now",
+  "betType": "spread",
+  "blendedRate": 0.5029,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-09",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0078,
+  "edgeTier": "edge",
+  "espnId": "401911461",
+  "estCover": 0.4952,
+  "estParts": {
+   "blended": 0.003,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.4894,
+   "modelAdj": 0.0078,
+   "notes": "marketBase: Pinnacle -12.5 (-114/-102) no-vig, moved to -13.5 = 48.9%. blended: CBB favorite 12+ prior 50.3%. modelAdj: our fair line Nevada -16.4 (3.9 our way) at half weight. similarAdj: our real CBB favorites 1-5.",
+   "outsideAdj": 0,
+   "similarAdj": -0.005,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "own-model"
+  ],
+  "final": "",
+  "firstSeenUtc": "2026-12-09T06:36+00:00",
+  "game": "Loyola Marymount Lions at Nevada Wolf Pack",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "none",
+  "leanSize": 0.01,
+  "line": -13.5,
+  "linePick": -13.5,
+  "linePickTime": "2026-12-09T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": 3.9,
+  "modelFairSpread": -16.4,
+  "noVigHomeProb": 0.5118,
+  "number1": false,
+  "odds": 105,
+  "oddsEventId": "2fc127dcbfcf4166d38e3de79a27e540",
+  "openLine": -12.5,
+  "oppOdds": -117,
+  "pick": "Nevada -13.5",
+  "pickDate": "2026-12-09",
+  "pinnacleFairProb": 0.4894,
+  "postmortem": null,
+  "priorRate": 0.503,
+  "result": "pending",
+  "sheetRow": 99,
+  "side": "Nevada Wolf Pack",
+  "similar": [
+   {
+    "id": "2026-12-08-bu-sju-m85",
+    "result": "win",
+    "why": "Saint Joseph's -8.5"
+   },
+   {
+    "id": "2026-12-08-p-utsa-smu",
+    "result": "win",
+    "why": "practice: SMU Mustangs -18.5"
+   },
+   {
+    "id": "2026-12-08-p-south-montana",
+    "result": "loss",
+    "why": "practice: Montana Grizzlies -3.5"
+   }
+  ],
+  "situation": {
+   "band": "12+",
+   "role": "favorite",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-09T21:00[America/Chicago]",
+  "top3": true,
+  "ts": 1796819760124,
+  "waitingOn": "",
+  "why": "Kalshi Nevada wins by 13.5+ at 47c (about +105 after the 1.7c fee) via snapshot 7:23 AM ET; the other apps are at -12.5 (DraftKings -12.5 -116). Pinnacle -12.5 (-114) moved to -13.5 gives a fair 48.9% vs 48.7% needed after the fee. Our ratings model's fair line is Nevada -16.4 (agrees by 3.9; +0.8 pt at half weight). Our real CBB favorites are 1-5: -0.5 pt. Est 49.5% vs 48.7% = edge +0.8%, thin and partly from our unproven model. Kalshi price not re-checked after 7:23 AM. Best number: -13.5 at 47c; still playable at 48c; skip at 49c or worse (DraftKings -12.5 only at -108 or better).",
+  "id": "2026-12-09-lmu-nev-m135",
+  "gameKey": "cbb|401911461"
+ },
+ {
+  "bestBook": "fanduel",
+  "bestContractPrice": null,
+  "bestLine": 148.5,
+  "bestOdds": -105,
+  "betTiming": "now",
+  "betType": "total",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-09",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0063,
+  "edgeTier": "edge",
+  "espnId": "401909519",
+  "estCover": 0.5185,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5185,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle 148.0 (O -107 / U -114) no-vig, moved to 148.5 = 51.85%. No historical prior for CBB home totals (market used). Our model fair total 156.3 is not used (totals unproven).",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag"
+  ],
+  "final": "",
+  "firstSeenUtc": "2026-12-09T06:36+00:00",
+  "game": "Rider Broncs at Georgetown Hoyas",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "none",
+  "leanSize": 0.23,
+  "line": 148.5,
+  "linePick": 148.5,
+  "linePickTime": "2026-12-09T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": 1,
+  "modelFairSpread": -28.5,
+  "noVigHomeProb": null,
+  "number1": false,
+  "odds": -105,
+  "oddsEventId": "18458a06f3e2f6edb60db3aeaa9ab4a3",
+  "openLine": 147.5,
+  "oppOdds": -115,
+  "pick": "Under 148.5",
+  "pickDate": "2026-12-09",
+  "pinnacleFairProb": 0.5185,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 100,
+  "side": "Under",
+  "similar": [
+   {
+    "id": "2026-12-08-utrgv-txst-u1395",
+    "result": "win",
+    "why": "Under 139.5"
+   },
+   {
+    "id": "2026-12-08-pur-wis-u1405",
+    "result": "win",
+    "why": "Under 140.5"
+   },
+   {
+    "id": "2026-12-07-uiw-mcneese-u1425",
+    "result": "win",
+    "why": "Under 142.5"
+   },
+   {
+    "id": "2026-11-26-isu-tenn-u1405",
+    "result": "win",
+    "why": "Iowa State-Tennessee Under 140.5"
+   },
+   {
+    "id": "2026-11-28-p-sie-hall",
+    "result": "loss",
+    "why": "practice: opponent-hot-shooting"
+   }
+  ],
+  "situation": {
+   "band": "mid",
+   "role": "under",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-09T17:30[America/Chicago]",
+  "top3": false,
+  "ts": 1796819760124,
+  "waitingOn": "",
+  "why": "FanDuel Under 148.5 -105 via snapshot 7:23 AM ET (DraftKings and BetMGM are at 147.5, DraftKings Under -106). Pinnacle 148.0 (Under -114) moved to 148.5 gives a fair 51.9% vs FanDuel's 51.2% break-even. The sharp market leans under by 0.2 (below the 0.5 threshold). Our ratings model's fair total is 156.3 (disagrees; its totals are unproven and not used). Est 51.9% vs 51.2% = edge +0.6%. Best number: Under 148.5 at -105; still playable at -108; skip at 147.5.",
+  "id": "2026-12-09-rid-gtown-u1485",
+  "gameKey": "cbb|401909519"
+ },
+ {
+  "bestBook": "fanduel",
+  "bestContractPrice": null,
+  "bestLine": 147.5,
+  "bestOdds": -110,
+  "betTiming": "wait",
+  "betType": "total",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-09",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0016,
+  "edgeTier": "edge",
+  "espnId": "401926230",
+  "estCover": 0.5254,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5284,
+   "modelAdj": 0,
+   "notes": "marketBase: repo consensus fair for Over 147.5 (BetOnline 148 -118/-102; no Pinnacle line). uncertaintyAdj -0.3 pt for a consensus reference. Our model fair total 139.2 is not used (totals unproven).",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": -0.003
+  },
+  "factors": [
+   "pace-total"
+  ],
+  "final": "",
+  "firstSeenUtc": "2026-12-09T06:36+00:00",
+  "game": "Sam Houston St Bearkats at Denver Pioneers",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "none",
+  "leanSize": null,
+  "line": 147.5,
+  "linePick": 147.5,
+  "linePickTime": "2026-12-09T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": null,
+  "modelFairSpread": 10,
+  "noVigHomeProb": null,
+  "number1": false,
+  "odds": -110,
+  "oddsEventId": "b03165875e9a8b34a96ea39f947b2548",
+  "openLine": 148.5,
+  "oppOdds": -110,
+  "pick": "Over 147.5",
+  "pickDate": "2026-12-09",
+  "pinnacleFairProb": null,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 101,
+  "side": "Over",
+  "similar": [
+   {
+    "id": "2026-12-08-iui-ksu-o1625",
+    "result": "loss",
+    "why": "Over 162.5"
+   },
+   {
+    "id": "2026-12-08-ill-min-o1595",
+    "result": "win",
+    "why": "Over 159.5"
+   },
+   {
+    "id": "2026-12-08-bryant-uk-o1425",
+    "result": "loss",
+    "why": "Over 142.5"
+   }
+  ],
+  "situation": {
+   "band": "mid",
+   "role": "over",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-09T15:00[America/Chicago]",
+  "top3": false,
+  "ts": 1796819760124,
+  "waitingOn": "",
+  "why": "FanDuel Over 147.5 -110 via snapshot 7:23 AM ET (DraftKings and BetMGM are at 148.5, Kalshi 149.5). No Pinnacle line; the repo's consensus fair price for Over 147.5 is 52.8% (BetOnline 148.0 Over -118), -0.3 pt for a consensus reference. Our ratings model's fair total is 139.2 (disagrees by 8; totals unproven and not used, but a reason to keep the stake small). Est 52.5% vs 52.4% = edge +0.2%, the thinnest of the day. Best number: Over 147.5 at -110; skip at 148.5.",
+  "id": "2026-12-09-shsu-den-o1475",
+  "gameKey": "cbb|401926230"
  }
 ]
