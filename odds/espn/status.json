@@ -1,8 +1,8 @@
 {
- "ranAt": "2026-12-09T07:14+00:00",
- "games": 169,
- "changed": 25,
- "newGames": 0,
+ "ranAt": "2026-12-09T22:35+00:00",
+ "games": 178,
+ "changed": 151,
+ "newGames": 34,
  "errors": [],
  "errorCount": 0,
  "leagues": {
@@ -15,12 +15,12 @@
    "stuck": false
   },
   "cbb": {
-   "gamesNext24h": 38,
-   "changedLast4h": 38,
-   "hoursSinceAnyChange": 0.6,
+   "gamesNext24h": 36,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": 15.4,
    "paidAgree": 0,
    "paidDisagree": 0,
-   "stuck": false
+   "stuck": true
   },
   "cfb": {
    "gamesNext24h": 0,
@@ -30,18 +30,10 @@
    "paidDisagree": 0,
    "stuck": false
   },
-  "eng2": {
-   "gamesNext24h": 4,
-   "changedLast4h": 4,
-   "hoursSinceAnyChange": 0.6,
-   "paidAgree": 0,
-   "paidDisagree": 0,
-   "stuck": false
-  },
   "eng3": {
-   "gamesNext24h": 0,
+   "gamesNext24h": 1,
    "changedLast4h": 0,
-   "hoursSinceAnyChange": null,
+   "hoursSinceAnyChange": 16.0,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -54,34 +46,18 @@
    "paidDisagree": 0,
    "stuck": false
   },
-  "esp2": {
-   "gamesNext24h": 3,
-   "changedLast4h": 3,
-   "hoursSinceAnyChange": 0.6,
-   "paidAgree": 0,
-   "paidDisagree": 0,
-   "stuck": false
-  },
-  "ita2": {
-   "gamesNext24h": 5,
-   "changedLast4h": 5,
-   "hoursSinceAnyChange": 0.6,
-   "paidAgree": 0,
-   "paidDisagree": 0,
-   "stuck": false
-  },
   "ksa1": {
-   "gamesNext24h": 0,
+   "gamesNext24h": 3,
    "changedLast4h": 0,
-   "hoursSinceAnyChange": null,
+   "hoursSinceAnyChange": 16.0,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
   },
   "laliga": {
-   "gamesNext24h": 1,
+   "gamesNext24h": 0,
    "changedLast4h": 0,
-   "hoursSinceAnyChange": 131.6,
+   "hoursSinceAnyChange": null,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -102,6 +78,14 @@
    "paidDisagree": 0,
    "stuck": false
   },
+  "nba": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
   "nfl": {
    "gamesNext24h": 0,
    "changedLast4h": 0,
@@ -112,8 +96,8 @@
   },
   "nhl": {
    "gamesNext24h": 3,
-   "changedLast4h": 3,
-   "hoursSinceAnyChange": 0.6,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": 15.4,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -126,24 +110,24 @@
    "paidDisagree": 0,
    "stuck": false
   },
-  "ucl": {
-   "gamesNext24h": 9,
-   "changedLast4h": 9,
-   "hoursSinceAnyChange": 0.6,
-   "paidAgree": 0,
-   "paidDisagree": 0,
-   "stuck": false
-  },
   "uecl": {
-   "gamesNext24h": 0,
+   "gamesNext24h": 17,
    "changedLast4h": 0,
-   "hoursSinceAnyChange": null,
+   "hoursSinceAnyChange": 15.4,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
   },
   "uel": {
-   "gamesNext24h": 0,
+   "gamesNext24h": 18,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": 15.4,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": true
+  },
+  "wcbb": {
+   "gamesNext24h": 5,
    "changedLast4h": 0,
    "hoursSinceAnyChange": null,
    "paidAgree": 0,
@@ -153,8 +137,10 @@
  },
  "fallback": {
   "date": "2026-12-09",
-  "count": 0,
-  "sports": [],
-  "creditsRemaining": 414
+  "count": 1,
+  "sports": [
+   "basketball_ncaab"
+  ],
+  "creditsRemaining": 396
  }
 }
