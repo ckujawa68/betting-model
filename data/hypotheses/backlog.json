@@ -3490,5 +3490,57 @@
    }
   },
   "checked": "2026-12-10"
+ },
+ {
+  "sport": "nhl",
+  "market": "ml",
+  "bet": "team",
+  "when": [
+   "pub_low",
+   "dog"
+  ],
+  "title": "Unpopular NHL underdogs (moneyline)",
+  "story": "Recreational NHL money piles onto favorites and name teams on the moneyline; books shade those favorites, so underdogs taking a small share of bets may be priced slightly long. Public-money angle in a market with low limits and heavy recreational action.",
+  "id": "L044",
+  "source": "story",
+  "since": "2026-12-10",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "low_major",
+   "weekday",
+   "tot_low"
+  ],
+  "title": "Weekday low-major CBB low totals go under",
+  "story": "Weekday low-major totals get the least betting attention and the books post them off generic pace numbers; low totals in slow low-major games may still be set a touch high because recreational bettors prefer overs. Weak-market timing angle, complement to L042 (high totals).",
+  "id": "L045",
+  "source": "story",
+  "since": "2026-12-10",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nba",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "both_prev_over",
+   "weekday"
+  ],
+  "title": "NBA weekday unders after both teams went over",
+  "story": "Recreational bettors chase overs after both teams just played high-scoring games, and weekday NBA totals see thinner sharp action; books may shade the total up a point. Public-money recency angle on totals.",
+  "id": "L046",
+  "source": "story",
+  "since": "2026-12-10",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
