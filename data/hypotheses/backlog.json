@@ -3253,5 +3253,23 @@
   "status": "",
   "createdBy": "picks-run",
   "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "home",
+   "cold_ats",
+   "opp_hot_ats"
+  ],
+  "title": "Home teams cold against the spread vs opponents hot against it",
+  "story": "Found by the 15-dimension pattern hunt (H22/H23): a linear projection backing home teams whose season-to-date cover margin is poor against opponents who keep covering beat the home base rate in all 11 seasons, but only 51.6% in the 2025-26 vault. The market may overreact to cover streaks; the edge, if any, is small and may only pay at shopped prices.",
+  "id": "L043",
+  "source": "story",
+  "since": "2026-12-10",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
