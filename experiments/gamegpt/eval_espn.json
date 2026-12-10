@@ -1,0 +1,31 @@
+{
+ "games": 190,
+ "home_win_rate": 0.6105263157894737,
+ "brier": {
+  "gamegpt": 0.26716644210526314,
+  "espn_pregame": 0.19754699127240508,
+  "coin_flip_0.5": 0.25,
+  "blend": 0.21437424256416784
+ },
+ "logloss": {
+  "gamegpt": 0.7634437701272584,
+  "espn_pregame": 0.5756352720371649,
+  "blend": 0.6171285434666085
+ },
+ "margin_rmse": {
+  "gamegpt": 15.728755061652961,
+  "season_avg_baseline": 12.033858435346653,
+  "always_home_by_3": 13.207653283727502
+ },
+ "margin_corr": {
+  "gamegpt_vs_actual": 0.022328768968749396,
+  "baseline_vs_actual": 0.43405495052200854,
+  "gamegpt_vs_espn_prob": -0.04826237980760125
+ },
+ "totals": {
+  "sim_mean": 153.58752631578946,
+  "actual_mean": 152.92631578947368,
+  "rmse": 21.32057031181513,
+  "corr": 0.21717083282976746
+ }
+}
