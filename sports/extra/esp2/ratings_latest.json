@@ -1,34 +1,30 @@
 {
  "model": "esp2-ratings-v0",
- "asof": "2026-12-09",
+ "asof": "2026-12-10",
  "season": "2026-27",
- "gamesUsed": 184,
- "hca": 0.379,
+ "gamesUsed": 187,
+ "hca": 0.377,
  "prior": "2025-26 (468 games)",
  "ratings": [
   {
    "team": "Castell\u00f3n",
-   "rating": 0.74
+   "rating": 0.78
   },
   {
    "team": "Almer\u00eda",
    "rating": 0.48
   },
   {
-   "team": "Eibar",
-   "rating": 0.34
-  },
-  {
    "team": "Girona",
    "rating": 0.34
   },
   {
-   "team": "C\u00f3rdoba",
-   "rating": 0.27
+   "team": "Eibar",
+   "rating": 0.3
   },
   {
-   "team": "Mallorca",
-   "rating": 0.26
+   "team": "C\u00f3rdoba",
+   "rating": 0.27
   },
   {
    "team": "M\u00e1laga",
@@ -39,12 +35,16 @@
    "rating": 0.25
   },
   {
-   "team": "Granada",
-   "rating": 0.22
+   "team": "Mallorca",
+   "rating": 0.23
   },
   {
    "team": "Deportivo",
    "rating": 0.17
+  },
+  {
+   "team": "Granada",
+   "rating": 0.13
   },
   {
    "team": "Burgos",
@@ -52,7 +52,7 @@
   },
   {
    "team": "Las Palmas",
-   "rating": 0.07
+   "rating": 0.06
   },
   {
    "team": "Real Valladolid",
@@ -64,6 +64,10 @@
   },
   {
    "team": "Eldense",
+   "rating": -0.07
+  },
+  {
+   "team": "Tenerife",
    "rating": -0.07
   },
   {
@@ -79,16 +83,16 @@
    "rating": -0.11
   },
   {
-   "team": "Tenerife",
-   "rating": -0.16
-  },
-  {
    "team": "Mirand\u00e9s",
    "rating": -0.17
   },
   {
    "team": "C\u00e1diz",
    "rating": -0.18
+  },
+  {
+   "team": "FC Andorra",
+   "rating": -0.2
   },
   {
    "team": "Huesca",
@@ -103,16 +107,12 @@
    "rating": -0.23
   },
   {
-   "team": "FC Andorra",
-   "rating": -0.24
-  },
-  {
    "team": "Cultural Leonesa",
    "rating": -0.27
   },
   {
    "team": "Legan\u00e9s",
-   "rating": -0.31
+   "rating": -0.3
   },
   {
    "team": "Real Sociedad II",
@@ -120,7 +120,7 @@
   },
   {
    "team": "Ceuta",
-   "rating": -0.73
+   "rating": -0.72
   }
  ]
 }

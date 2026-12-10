@@ -1,7 +1,7 @@
 {
  "weekStart": "2026-11-30",
  "weekEnd": "2026-12-06",
- "builtOn": "2026-12-09",
+ "builtOn": "2026-12-10",
  "real": {
   "week": {
    "w": 24,
@@ -34,14 +34,14 @@
    "pending": 0
   },
   "season": {
-   "w": 34,
-   "l": 36,
+   "w": 40,
+   "l": 38,
    "p": 2,
-   "units": -5.13,
-   "hit": 0.486,
-   "clv": -0.06,
-   "clvN": 54,
-   "pending": 8
+   "units": -2.14,
+   "hit": 0.513,
+   "clv": 0.03,
+   "clvN": 62,
+   "pending": 5
   },
   "bySport": {
    "cbb": {
@@ -108,14 +108,14 @@
    "pending": 0
   },
   "season": {
-   "w": 198,
-   "l": 215,
+   "w": 218,
+   "l": 231,
    "p": 2,
-   "units": -29.33,
-   "hit": 0.479,
-   "clv": -0.02,
-   "clvN": 166,
-   "pending": 36
+   "units": -27.11,
+   "hit": 0.486,
+   "clv": -0.01,
+   "clvN": 202,
+   "pending": 33
   }
  },
  "scout": {
@@ -153,14 +153,14 @@
     "pending": 0
    },
    "season": {
-    "w": 41,
-    "l": 49,
+    "w": 47,
+    "l": 61,
     "p": 0,
-    "units": -11.71,
-    "hit": 0.456,
-    "clv": 0.02,
-    "clvN": 90,
-    "pending": 18
+    "units": -18.28,
+    "hit": 0.435,
+    "clv": 0.0,
+    "clvN": 108,
+    "pending": 3
    }
   },
   "nba-ratings-v1": {
@@ -212,47 +212,47 @@
   {
    "id": "real",
    "label": "Real picks",
-   "scored": 70,
-   "logLoss": 0.6935,
-   "marketLogLoss": 0.6915,
-   "skill": -0.0019,
-   "clv": -0.06
+   "scored": 78,
+   "logLoss": 0.6886,
+   "marketLogLoss": 0.6882,
+   "skill": -0.0004,
+   "clv": 0.03
   },
   {
    "id": "practice",
    "label": "Practice picks",
-   "scored": 413,
-   "logLoss": 0.6867,
-   "marketLogLoss": 0.6837,
-   "skill": -0.0031,
-   "clv": -0.02
+   "scored": 449,
+   "logLoss": 0.6868,
+   "marketLogLoss": 0.6846,
+   "skill": -0.0022,
+   "clv": -0.01
   },
   {
    "id": "model-board-raw",
    "label": "CBB ratings model, every game",
-   "scored": 168,
-   "logLoss": 0.746,
-   "marketLogLoss": 0.6934,
-   "skill": -0.0526,
+   "scored": 172,
+   "logLoss": 0.7442,
+   "marketLogLoss": 0.6932,
+   "skill": -0.0511,
    "clv": 0.1
   },
   {
    "id": "model-board-blend",
    "label": "CBB market blend, every game",
-   "scored": 137,
-   "logLoss": 0.6943,
-   "marketLogLoss": 0.6934,
+   "scored": 141,
+   "logLoss": 0.694,
+   "marketLogLoss": 0.6932,
    "skill": -0.0008,
-   "clv": 0.15
+   "clv": 0.14
   },
   {
    "id": "model-picks-raw",
    "label": "CBB ratings model, its bets",
-   "scored": 74,
-   "logLoss": 0.7922,
-   "marketLogLoss": 0.6954,
-   "skill": -0.0968,
-   "clv": 0.02
+   "scored": 92,
+   "logLoss": 0.7992,
+   "marketLogLoss": 0.6953,
+   "skill": -0.1039,
+   "clv": 0.0
   },
   {
    "id": "model-picks-blend",
@@ -342,9 +342,10 @@
   "gameLineDays": 5,
   "scoutReports": 3
  },
- "healthOk": true,
+ "healthOk": false,
  "healthProblems": [
-  "Closing-line quality: 2026-12-07: median close confirmed 354 min before tip over 35 games (target 60 or less)"
+  "Hourly ESPN lines: last run 2026-12-09T07:14+00:00 (5.2 h ago), 169 games with lines, 0 fetch errors",
+  "Closing-line quality: 2026-12-08: median close confirmed 697 min before tip over 77 games (target 60 or less)"
  ],
  "realPicks": [
   {
