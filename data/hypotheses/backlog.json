@@ -3739,5 +3739,40 @@
    }
   },
   "checked": "2026-12-11"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "either_b2b",
+   "tot_low"
+  ],
+  "title": "Low NHL totals go over when a team is on a back-to-back",
+  "story": "Teams on the second night of a back-to-back usually start their backup goalie and play tired defense, but books open most NHL games at 5.5 and recreational bettors lean under when they see a tired team; the low total may not fully price the weaker goalie. Timing/weak-market angle on NHL totals (today: Islanders and Flames both on back-to-backs).",
+  "id": "L047",
+  "source": "story",
+  "since": "2026-12-11",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "pub_low",
+   "weekend"
+  ],
+  "title": "Unpopular CBB underdogs on weekends",
+  "story": "Weekend college basketball draws the most recreational money, which piles onto name favorites; books shade those favorites, so the underdog taking a small share of bets may get an extra half point to a point that the weekday market would not give.",
+  "id": "L048",
+  "source": "story",
+  "since": "2026-12-11",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
