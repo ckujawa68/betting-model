@@ -1,0 +1,59 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2026-12-11",
+ "builtAt": "2026-12-11T12:26+00:00",
+ "fair": [
+  {
+   "gameId": "401892905",
+   "startUtc": "2026-12-12T00:00Z",
+   "homeName": "Detroit Red Wings",
+   "awayName": "New York Rangers",
+   "date": "2026-12-11",
+   "home": "DET",
+   "away": "NYR",
+   "fairHomeMargin": -0.04,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.493,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892906",
+   "startUtc": "2026-12-12T00:00Z",
+   "homeName": "Philadelphia Flyers",
+   "awayName": "Calgary Flames",
+   "date": "2026-12-11",
+   "home": "PHI",
+   "away": "CGY",
+   "fairHomeMargin": 0.49,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.584,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892907",
+   "startUtc": "2026-12-12T00:00Z",
+   "homeName": "Carolina Hurricanes",
+   "awayName": "New York Islanders",
+   "date": "2026-12-11",
+   "home": "CAR",
+   "away": "NYI",
+   "fairHomeMargin": 1.29,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.7131,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892908",
+   "startUtc": "2026-12-12T03:00Z",
+   "homeName": "San Jose Sharks",
+   "awayName": "Los Angeles Kings",
+   "date": "2026-12-11",
+   "home": "SJS",
+   "away": "LAK",
+   "fairHomeMargin": -0.6,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.3972,
+   "sigma": 2.3
+  }
+ ]
+}

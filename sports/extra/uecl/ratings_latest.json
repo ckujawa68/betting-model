@@ -1,53 +1,61 @@
 {
  "model": "uecl-ratings-v0",
- "asof": "2026-12-10",
+ "asof": "2026-12-11",
  "season": "2026-27",
- "gamesUsed": 72,
- "hca": 0.343,
+ "gamesUsed": 90,
+ "hca": 0.304,
  "prior": "2025-26 (153 games)",
  "ratings": [
   {
-   "team": "Ajax Amsterdam",
-   "rating": 0.47
+   "team": "Brighton & Hove Albion",
+   "rating": 0.39
   },
   {
-   "team": "Brighton & Hove Albion",
-   "rating": 0.4
+   "team": "Ajax Amsterdam",
+   "rating": 0.38
   },
   {
    "team": "AS Monaco",
-   "rating": 0.31
+   "rating": 0.34
+  },
+  {
+   "team": "Sint-Truidense",
+   "rating": 0.32
+  },
+  {
+   "team": "Atalanta",
+   "rating": 0.29
   },
   {
    "team": "Crystal Palace",
    "rating": 0.25
   },
   {
-   "team": "Sint-Truidense",
-   "rating": 0.22
+   "team": "Trabzonspor",
+   "rating": 0.23
   },
   {
    "team": "FC Lugano",
-   "rating": 0.2
+   "rating": 0.21
+  },
+  {
+   "team": "FC Nordsj\u00e6lland",
+   "rating": 0.18
   },
   {
    "team": "Panathinaikos",
-   "rating": 0.2
-  },
-  {
-   "team": "FC Twente",
-   "rating": 0.19
+   "rating": 0.17
   },
   {
    "team": "Rayo Vallecano",
    "rating": 0.17
   },
   {
-   "team": "Braga",
-   "rating": 0.15
+   "team": "AGF",
+   "rating": 0.16
   },
   {
-   "team": "Trabzonspor",
+   "team": "FC Twente",
    "rating": 0.15
   },
   {
@@ -63,15 +71,15 @@
    "rating": 0.12
   },
   {
-   "team": "AGF",
-   "rating": 0.11
+   "team": "Universitatea Craiova",
+   "rating": 0.12
   },
   {
    "team": "AZ Alkmaar",
    "rating": 0.11
   },
   {
-   "team": "Mj\u00e4llby AIF",
+   "team": "Braga",
    "rating": 0.11
   },
   {
@@ -91,23 +99,27 @@
    "rating": 0.08
   },
   {
-   "team": "Jablonec",
+   "team": "SC Freiburg",
    "rating": 0.08
-  },
-  {
-   "team": "F.C. K\u00f8benhavn",
-   "rating": 0.07
   },
   {
    "team": "Fiorentina",
    "rating": 0.07
   },
   {
+   "team": "F.C. K\u00f8benhavn",
+   "rating": 0.06
+  },
+  {
    "team": "Mainz",
    "rating": 0.06
   },
   {
-   "team": "Atalanta",
+   "team": "Red Star Belgrade",
+   "rating": 0.06
+  },
+  {
+   "team": "FC Midtjylland",
    "rating": 0.05
   },
   {
@@ -115,11 +127,15 @@
    "rating": 0.05
   },
   {
-   "team": "SC Freiburg",
-   "rating": 0.04
+   "team": "SK Brann",
+   "rating": 0.05
   },
   {
    "team": "Dynamo Kyiv",
+   "rating": 0.01
+  },
+  {
+   "team": "Egnatia",
    "rating": 0.01
   },
   {
@@ -127,15 +143,15 @@
    "rating": 0.01
   },
   {
-   "team": "Red Star Belgrade",
-   "rating": 0.01
-  },
-  {
-   "team": "SK Brann",
+   "team": "Mj\u00e4llby AIF",
    "rating": 0.01
   },
   {
    "team": "Jagiellonia Bialystok",
+   "rating": 0.0
+  },
+  {
+   "team": "KAA Gent",
    "rating": 0.0
   },
   {
@@ -147,19 +163,15 @@
    "rating": 0.0
   },
   {
+   "team": "Jablonec",
+   "rating": -0.01
+  },
+  {
    "team": "Sparta Prague",
    "rating": -0.01
   },
   {
-   "team": "FC Nordsj\u00e6lland",
-   "rating": -0.03
-  },
-  {
    "team": "Omonia Nicosia",
-   "rating": -0.04
-  },
-  {
-   "team": "Universitatea Craiova",
    "rating": -0.04
   },
   {
@@ -167,11 +179,7 @@
    "rating": -0.05
   },
   {
-   "team": "Hajduk Split",
-   "rating": -0.05
-  },
-  {
-   "team": "KAA Gent",
+   "team": "CSKA Sofia",
    "rating": -0.05
   },
   {
@@ -179,15 +187,15 @@
    "rating": -0.05
   },
   {
-   "team": "Egnatia",
-   "rating": -0.06
-  },
-  {
    "team": "Slovan Bratislava",
    "rating": -0.06
   },
   {
    "team": "Breidablik",
+   "rating": -0.07
+  },
+  {
+   "team": "Getafe",
    "rating": -0.07
   },
   {
@@ -199,20 +207,8 @@
    "rating": -0.08
   },
   {
-   "team": "Iberia 1999",
-   "rating": -0.08
-  },
-  {
    "team": "Shamrock Rovers",
    "rating": -0.09
-  },
-  {
-   "team": "Borac Banja Luka",
-   "rating": -0.1
-  },
-  {
-   "team": "CSKA Sofia",
-   "rating": -0.11
   },
   {
    "team": "Drita Gjilan",
@@ -231,56 +227,60 @@
    "rating": -0.11
   },
   {
-   "team": "Inter D'Escaldes",
-   "rating": -0.12
-  },
-  {
-   "team": "Kairat Almaty",
-   "rating": -0.12
-  },
-  {
-   "team": "Riga FC",
+   "team": "Iberia 1999",
    "rating": -0.13
+  },
+  {
+   "team": "Borac Banja Luka",
+   "rating": -0.14
   },
   {
    "team": "Aberdeen",
    "rating": -0.16
   },
   {
-   "team": "FC Midtjylland",
-   "rating": -0.16
+   "team": "Heart of Midlothian",
+   "rating": -0.17
   },
   {
    "team": "Rapid Vienna",
    "rating": -0.17
   },
   {
+   "team": "Pafos",
+   "rating": -0.2
+  },
+  {
    "team": "FC Thun",
-   "rating": -0.18
+   "rating": -0.25
   },
   {
-   "team": "Getafe",
-   "rating": -0.21
+   "team": "Inter D'Escaldes",
+   "rating": -0.25
   },
   {
-   "team": "Heart of Midlothian",
-   "rating": -0.22
+   "team": "Hajduk Split",
+   "rating": -0.27
   },
   {
-   "team": "Lincoln Red Imps",
+   "team": "Kairat Almaty",
    "rating": -0.28
   },
   {
-   "team": "Pafos",
-   "rating": -0.29
+   "team": "Riga FC",
+   "rating": -0.39
   },
   {
    "team": "Kauno Zalgiris",
-   "rating": -0.33
+   "rating": -0.41
   },
   {
    "team": "KuPS Kuopio",
-   "rating": -0.41
+   "rating": -0.45
+  },
+  {
+   "team": "Lincoln Red Imps",
+   "rating": -0.49
   }
  ]
 }

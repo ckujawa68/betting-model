@@ -1,18 +1,18 @@
 {
  "model": "chky-ratings-v0",
- "asof": "2026-12-10",
+ "asof": "2026-12-11",
  "season": "2026-27",
- "gamesUsed": 495,
+ "gamesUsed": 499,
  "hca": 0.368,
  "prior": "2025-26 (1148 games)",
  "ratings": [
   {
-   "team": "Wisconsin Badgers",
-   "rating": 0.83
+   "team": "Providence Friars",
+   "rating": 0.8
   },
   {
-   "team": "Providence Friars",
-   "rating": 0.81
+   "team": "Wisconsin Badgers",
+   "rating": 0.8
   },
   {
    "team": "Quinnipiac Bobcats",
@@ -24,7 +24,7 @@
   },
   {
    "team": "Dartmouth Big Green",
-   "rating": 0.63
+   "rating": 0.7
   },
   {
    "team": "Western Michigan Broncos",
@@ -36,7 +36,7 @@
   },
   {
    "team": "Minnesota Duluth Bulldogs",
-   "rating": 0.58
+   "rating": 0.57
   },
   {
    "team": "Denver Pioneers",
@@ -60,11 +60,11 @@
   },
   {
    "team": "Army Black Knights",
-   "rating": 0.3
+   "rating": 0.27
   },
   {
    "team": "Northeastern Huskies",
-   "rating": 0.28
+   "rating": 0.27
   },
   {
    "team": "Michigan Tech Huskies",
@@ -91,11 +91,11 @@
    "rating": 0.15
   },
   {
-   "team": "Augustana University (SD) Vikings",
-   "rating": 0.12
+   "team": "Omaha Mavericks",
+   "rating": 0.14
   },
   {
-   "team": "Omaha Mavericks",
+   "team": "Augustana University (SD) Vikings",
    "rating": 0.12
   },
   {
@@ -103,11 +103,11 @@
    "rating": 0.1
   },
   {
-   "team": "Princeton Tigers",
-   "rating": 0.06
+   "team": "Maryville (Mo) Saints",
+   "rating": 0.05
   },
   {
-   "team": "Maryville (Mo) Saints",
+   "team": "Princeton Tigers",
    "rating": 0.05
   },
   {
@@ -155,6 +155,10 @@
    "rating": -0.07
   },
   {
+   "team": "Vermont Catamounts",
+   "rating": -0.12
+  },
+  {
    "team": "Yale Bulldogs",
    "rating": -0.12
   },
@@ -175,19 +179,15 @@
    "rating": -0.15
   },
   {
+   "team": "Penn State Nittany Lions",
+   "rating": -0.18
+  },
+  {
    "team": "UConn Huskies",
    "rating": -0.18
   },
   {
-   "team": "Vermont Catamounts",
-   "rating": -0.18
-  },
-  {
    "team": "Alaska Bulldogs",
-   "rating": -0.21
-  },
-  {
-   "team": "Penn State Nittany Lions",
    "rating": -0.21
   },
   {
@@ -227,10 +227,6 @@
    "rating": -0.34
   },
   {
-   "team": "Stonehill Stonehill",
-   "rating": -0.35
-  },
-  {
    "team": "Colgate Raiders",
    "rating": -0.36
   },
@@ -247,8 +243,8 @@
    "rating": -0.41
   },
   {
-   "team": "St. Lawrence Saints",
-   "rating": -0.45
+   "team": "Stonehill Stonehill",
+   "rating": -0.41
   },
   {
    "team": "Long Island University Long Island University",
@@ -259,11 +255,15 @@
    "rating": -0.48
   },
   {
-   "team": "Brown Bears",
-   "rating": -0.54
+   "team": "St. Lawrence Saints",
+   "rating": -0.51
   },
   {
    "team": "Ferris State Bulldogs",
+   "rating": -0.53
+  },
+  {
+   "team": "Brown Bears",
    "rating": -0.54
   },
   {
@@ -272,7 +272,7 @@
   },
   {
    "team": "Alaska Anchorage Seawolves",
-   "rating": -0.89
+   "rating": -0.88
   }
  ]
 }

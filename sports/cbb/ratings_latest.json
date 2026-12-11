@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "gamesUsed": 1693,
  "hca": 2.05,
  "ratings": [
   {
    "teamId": 356,
    "team": "Illinois",
-   "O": 39.4,
+   "O": 39.3,
    "D": 19.5,
    "net": 58.8
   },
@@ -78,14 +78,7 @@
    "team": "Arizona",
    "O": 22.3,
    "D": 17.9,
-   "net": 40.3
-  },
-  {
-   "teamId": 26,
-   "team": "UCLA",
-   "O": 19.7,
-   "D": 20.1,
-   "net": 39.8
+   "net": 40.2
   },
   {
    "teamId": 2599,
@@ -93,6 +86,13 @@
    "O": 19.9,
    "D": 19.9,
    "net": 39.8
+  },
+  {
+   "teamId": 26,
+   "team": "UCLA",
+   "O": 19.7,
+   "D": 20.1,
+   "net": 39.7
   },
   {
    "teamId": 2641,
@@ -111,14 +111,14 @@
   {
    "teamId": 251,
    "team": "Texas",
-   "O": 18.3,
+   "O": 18.2,
    "D": 21.2,
    "net": 39.5
   },
   {
    "teamId": 41,
    "team": "UConn",
-   "O": 20.2,
+   "O": 20.1,
    "D": 18.9,
    "net": 39.0
   },
@@ -146,8 +146,8 @@
   {
    "teamId": 30,
    "team": "USC",
-   "O": 15.0,
-   "D": 22.0,
+   "O": 14.9,
+   "D": 21.9,
    "net": 36.9
   },
   {
@@ -162,7 +162,7 @@
    "team": "Texas A&M",
    "O": 17.3,
    "D": 18.9,
-   "net": 36.3
+   "net": 36.2
   },
   {
    "teamId": 2250,
@@ -190,13 +190,13 @@
    "team": "TCU",
    "O": 20.3,
    "D": 13.0,
-   "net": 33.4
+   "net": 33.3
   },
   {
    "teamId": 66,
    "team": "Iowa State",
    "O": 9.6,
-   "D": 23.7,
+   "D": 23.6,
    "net": 33.2
   },
   {
@@ -217,7 +217,7 @@
    "teamId": 252,
    "team": "BYU",
    "O": 23.1,
-   "D": 10.0,
+   "D": 9.9,
    "net": 33.1
   },
   {
@@ -239,7 +239,7 @@
    "team": "San Diego State",
    "O": 18.1,
    "D": 13.5,
-   "net": 31.7
+   "net": 31.6
   },
   {
    "teamId": 127,
@@ -259,14 +259,14 @@
    "teamId": 2633,
    "team": "Tennessee",
    "O": 12.4,
-   "D": 18.6,
+   "D": 18.5,
    "net": 31.0
   },
   {
    "teamId": 2724,
    "team": "Wichita State",
-   "O": 17.4,
-   "D": 13.2,
+   "O": 17.3,
+   "D": 13.1,
    "net": 30.5
   },
   {
@@ -293,14 +293,14 @@
   {
    "teamId": 52,
    "team": "Florida State",
-   "O": 20.7,
+   "O": 20.6,
    "D": 7.8,
    "net": 28.5
   },
   {
    "teamId": 164,
    "team": "Rutgers",
-   "O": 19.1,
+   "O": 19.0,
    "D": 9.5,
    "net": 28.5
   },
@@ -314,7 +314,7 @@
   {
    "teamId": 156,
    "team": "Creighton",
-   "O": 15.3,
+   "O": 15.2,
    "D": 13.1,
    "net": 28.4
   },
@@ -343,7 +343,7 @@
    "teamId": 130,
    "team": "Michigan",
    "O": 16.8,
-   "D": 11.1,
+   "D": 11.0,
    "net": 27.9
   },
   {
@@ -354,24 +354,10 @@
    "net": 27.7
   },
   {
-   "teamId": 152,
-   "team": "NC State",
-   "O": 23.8,
-   "D": 3.7,
-   "net": 27.5
-  },
-  {
    "teamId": 153,
    "team": "North Carolina",
    "O": 13.2,
    "D": 14.3,
-   "net": 27.5
-  },
-  {
-   "teamId": 344,
-   "team": "Mississippi State",
-   "O": 15.7,
-   "D": 11.8,
    "net": 27.5
   },
   {
@@ -382,18 +368,25 @@
    "net": 27.4
   },
   {
+   "teamId": 152,
+   "team": "NC State",
+   "O": 23.8,
+   "D": 3.7,
+   "net": 27.4
+  },
+  {
+   "teamId": 344,
+   "team": "Mississippi State",
+   "O": 15.7,
+   "D": 11.8,
+   "net": 27.4
+  },
+  {
    "teamId": 142,
    "team": "Missouri",
    "O": 17.0,
    "D": 10.4,
    "net": 27.3
-  },
-  {
-   "teamId": 96,
-   "team": "Kentucky",
-   "O": 17.3,
-   "D": 9.8,
-   "net": 27.2
   },
   {
    "teamId": 305,
@@ -403,11 +396,18 @@
    "net": 27.2
   },
   {
+   "teamId": 96,
+   "team": "Kentucky",
+   "O": 17.3,
+   "D": 9.8,
+   "net": 27.1
+  },
+  {
    "teamId": 167,
    "team": "New Mexico",
    "O": 15.1,
    "D": 11.1,
-   "net": 26.3
+   "net": 26.2
   },
   {
    "teamId": 2483,
@@ -424,18 +424,18 @@
    "net": 26.0
   },
   {
-   "teamId": 25,
-   "team": "California",
-   "O": 15.4,
-   "D": 10.3,
-   "net": 25.8
-  },
-  {
    "teamId": 2550,
    "team": "Seton Hall",
    "O": 5.1,
    "D": 20.7,
    "net": 25.8
+  },
+  {
+   "teamId": 25,
+   "team": "California",
+   "O": 15.4,
+   "D": 10.3,
+   "net": 25.7
   },
   {
    "teamId": 259,
@@ -455,7 +455,7 @@
    "teamId": 2272,
    "team": "High Point",
    "O": 9.8,
-   "D": 15.4,
+   "D": 15.3,
    "net": 25.2
   },
   {
@@ -510,37 +510,37 @@
   {
    "teamId": 2253,
    "team": "Grand Canyon",
-   "O": 13.2,
+   "O": 13.1,
    "D": 10.9,
    "net": 24.0
   },
   {
    "teamId": 204,
    "team": "Oregon State",
-   "O": 17.5,
+   "O": 17.4,
    "D": 6.5,
    "net": 23.9
   },
   {
    "teamId": 2116,
    "team": "UCF",
-   "O": 17.7,
+   "O": 17.6,
    "D": 6.2,
    "net": 23.9
   },
   {
    "teamId": 38,
    "team": "Colorado",
-   "O": 10.0,
+   "O": 9.9,
    "D": 13.6,
-   "net": 23.6
+   "net": 23.5
   },
   {
    "teamId": 139,
    "team": "Saint Louis",
    "O": 16.0,
    "D": 7.5,
-   "net": 23.6
+   "net": 23.5
   },
   {
    "teamId": 2540,
@@ -582,7 +582,7 @@
    "team": "Tulsa",
    "O": 7.8,
    "D": 14.0,
-   "net": 21.8
+   "net": 21.7
   },
   {
    "teamId": 2509,
@@ -617,7 +617,7 @@
    "team": "Boise State",
    "O": 14.2,
    "D": 6.5,
-   "net": 20.7
+   "net": 20.6
   },
   {
    "teamId": 120,
@@ -652,7 +652,7 @@
    "team": "Stanford",
    "O": 6.6,
    "D": 13.5,
-   "net": 20.1
+   "net": 20.0
   },
   {
    "teamId": 222,
@@ -757,7 +757,7 @@
    "team": "Charlotte",
    "O": 9.0,
    "D": 6.4,
-   "net": 15.5
+   "net": 15.4
   },
   {
    "teamId": 213,
@@ -783,7 +783,7 @@
   {
    "teamId": 2459,
    "team": "Northern Illinois",
-   "O": 17.7,
+   "O": 17.6,
    "D": -2.9,
    "net": 14.7
   },
@@ -818,7 +818,7 @@
   {
    "teamId": 2006,
    "team": "Akron",
-   "O": 4.0,
+   "O": 4.1,
    "D": 9.4,
    "net": 13.4
   },
@@ -979,7 +979,7 @@
   {
    "teamId": 2184,
    "team": "Duquesne",
-   "O": 6.4,
+   "O": 6.3,
    "D": 3.6,
    "net": 10.0
   },
@@ -1001,7 +1001,7 @@
    "teamId": 2561,
    "team": "Siena",
    "O": 13.5,
-   "D": -3.9,
+   "D": -3.8,
    "net": 9.6
   },
   {
@@ -1050,7 +1050,7 @@
    "teamId": 2711,
    "team": "Western Michigan",
    "O": 3.6,
-   "D": 5.1,
+   "D": 5.2,
    "net": 8.8
   },
   {
@@ -1089,18 +1089,18 @@
    "net": 8.3
   },
   {
+   "teamId": 163,
+   "team": "Princeton",
+   "O": 2.8,
+   "D": 5.4,
+   "net": 8.2
+  },
+  {
    "teamId": 2535,
    "team": "Samford",
    "O": 12.8,
    "D": -4.6,
    "net": 8.2
-  },
-  {
-   "teamId": 163,
-   "team": "Princeton",
-   "O": 2.8,
-   "D": 5.4,
-   "net": 8.1
   },
   {
    "teamId": 119,
@@ -1152,17 +1152,17 @@
    "net": 7.5
   },
   {
-   "teamId": 2492,
-   "team": "Pepperdine",
-   "O": 8.8,
-   "D": -1.4,
-   "net": 7.4
-  },
-  {
    "teamId": 2638,
    "team": "UTEP",
    "O": 4.3,
    "D": 3.2,
+   "net": 7.5
+  },
+  {
+   "teamId": 2492,
+   "team": "Pepperdine",
+   "O": 8.8,
+   "D": -1.4,
    "net": 7.4
   },
   {
@@ -1208,18 +1208,25 @@
    "net": 7.0
   },
   {
-   "teamId": 339,
-   "team": "Evansville",
-   "O": 5.4,
-   "D": 1.4,
-   "net": 6.9
-  },
-  {
    "teamId": 2515,
    "team": "Radford",
    "O": 1.8,
    "D": 5.1,
    "net": 6.9
+  },
+  {
+   "teamId": 339,
+   "team": "Evansville",
+   "O": 5.4,
+   "D": 1.4,
+   "net": 6.8
+  },
+  {
+   "teamId": 2057,
+   "team": "Belmont",
+   "O": 2.2,
+   "D": 4.6,
+   "net": 6.8
   },
   {
    "teamId": 2210,
@@ -1229,11 +1236,11 @@
    "net": 6.8
   },
   {
-   "teamId": 2057,
-   "team": "Belmont",
-   "O": 2.2,
-   "D": 4.6,
-   "net": 6.7
+   "teamId": 82,
+   "team": "UIC",
+   "O": 2.6,
+   "D": 3.8,
+   "net": 6.5
   },
   {
    "teamId": 2351,
@@ -1241,13 +1248,6 @@
    "O": 3.0,
    "D": 3.5,
    "net": 6.5
-  },
-  {
-   "teamId": 82,
-   "team": "UIC",
-   "O": 2.6,
-   "D": 3.8,
-   "net": 6.4
   },
   {
    "teamId": 2717,
@@ -1267,7 +1267,7 @@
    "teamId": 279,
    "team": "Pacific",
    "O": 3.3,
-   "D": 2.8,
+   "D": 2.9,
    "net": 6.2
   },
   {
@@ -1303,7 +1303,7 @@
    "team": "Valparaiso",
    "O": 3.5,
    "D": 2.2,
-   "net": 5.6
+   "net": 5.7
   },
   {
    "teamId": 2065,
@@ -1320,13 +1320,6 @@
    "net": 5.5
   },
   {
-   "teamId": 166,
-   "team": "New Mexico State",
-   "O": 0.1,
-   "D": 5.3,
-   "net": 5.4
-  },
-  {
    "teamId": 2463,
    "team": "Cal State Northridge",
    "O": 4.1,
@@ -1338,6 +1331,13 @@
    "team": "Hawai'i",
    "O": -2.6,
    "D": 7.9,
+   "net": 5.3
+  },
+  {
+   "teamId": 166,
+   "team": "New Mexico State",
+   "O": 0.1,
+   "D": 5.3,
    "net": 5.3
   },
   {
@@ -1407,14 +1407,14 @@
    "teamId": 70,
    "team": "Idaho",
    "O": 6.8,
-   "D": -2.6,
+   "D": -2.5,
    "net": 4.3
   },
   {
    "teamId": 250,
    "team": "UT Arlington",
    "O": 4.2,
-   "D": -0.1,
+   "D": -0.0,
    "net": 4.1
   },
   {
@@ -1448,7 +1448,7 @@
   {
    "teamId": 2771,
    "team": "Merrimack",
-   "O": -1.1,
+   "O": -1.0,
    "D": 5.0,
    "net": 3.9
   },
@@ -1484,7 +1484,7 @@
    "teamId": 13,
    "team": "Cal Poly",
    "O": 2.2,
-   "D": 1.1,
+   "D": 1.0,
    "net": 3.3
   },
   {
@@ -1502,18 +1502,18 @@
    "net": 3.3
   },
   {
+   "teamId": 43,
+   "team": "Yale",
+   "O": 1.3,
+   "D": 1.8,
+   "net": 3.2
+  },
+  {
    "teamId": 2193,
    "team": "East Tennessee State",
    "O": 1.3,
    "D": 1.9,
    "net": 3.2
-  },
-  {
-   "teamId": 43,
-   "team": "Yale",
-   "O": 1.3,
-   "D": 1.8,
-   "net": 3.1
   },
   {
    "teamId": 2382,
@@ -1589,7 +1589,7 @@
    "teamId": 140,
    "team": "Kansas City",
    "O": 6.5,
-   "D": -5.4,
+   "D": -5.3,
    "net": 1.2
   },
   {
@@ -1616,7 +1616,7 @@
   {
    "teamId": 2627,
    "team": "Tarleton State",
-   "O": -3.7,
+   "O": -3.6,
    "D": 4.8,
    "net": 1.1
   },
@@ -1653,7 +1653,7 @@
    "team": "Youngstown State",
    "O": -2.5,
    "D": 3.0,
-   "net": 0.5
+   "net": 0.6
   },
   {
    "teamId": 6,
@@ -1679,8 +1679,8 @@
   {
    "teamId": 322,
    "team": "Lafayette",
-   "O": -0.1,
-   "D": 0.1,
+   "O": -0.0,
+   "D": 0.2,
    "net": 0.1
   },
   {
@@ -1764,8 +1764,15 @@
    "teamId": 2466,
    "team": "Northwestern State",
    "O": -3.3,
-   "D": 2.1,
+   "D": 2.0,
    "net": -1.2
+  },
+  {
+   "teamId": 233,
+   "team": "South Dakota",
+   "O": 0.2,
+   "D": -1.8,
+   "net": -1.6
   },
   {
    "teamId": 2453,
@@ -1780,13 +1787,6 @@
    "O": 3.6,
    "D": -5.2,
    "net": -1.6
-  },
-  {
-   "teamId": 233,
-   "team": "South Dakota",
-   "O": 0.2,
-   "D": -1.8,
-   "net": -1.7
   },
   {
    "teamId": 290,
@@ -1810,6 +1810,13 @@
    "net": -1.9
   },
   {
+   "teamId": 288,
+   "team": "Lipscomb",
+   "O": 0.1,
+   "D": -2.2,
+   "net": -2.0
+  },
+  {
    "teamId": 2678,
    "team": "VMI",
    "O": -0.7,
@@ -1821,13 +1828,6 @@
    "team": "Indiana State",
    "O": -4.0,
    "D": 2.0,
-   "net": -2.1
-  },
-  {
-   "teamId": 288,
-   "team": "Lipscomb",
-   "O": 0.1,
-   "D": -2.2,
    "net": -2.1
   },
   {
@@ -1855,7 +1855,7 @@
    "teamId": 2506,
    "team": "Presbyterian",
    "O": 3.3,
-   "D": -6.0,
+   "D": -5.9,
    "net": -2.6
   },
   {
@@ -1880,25 +1880,25 @@
    "net": -2.9
   },
   {
-   "teamId": 331,
-   "team": "Eastern Washington",
-   "O": -3.5,
-   "D": 0.4,
-   "net": -3.0
-  },
-  {
    "teamId": 2545,
    "team": "SE Louisiana",
-   "O": 1.7,
+   "O": 1.6,
    "D": -4.6,
-   "net": -3.0
+   "net": -2.9
   },
   {
    "teamId": 85,
    "team": "IU Indianapolis",
    "O": 1.7,
    "D": -4.8,
-   "net": -3.1
+   "net": -3.0
+  },
+  {
+   "teamId": 331,
+   "team": "Eastern Washington",
+   "O": -3.5,
+   "D": 0.4,
+   "net": -3.0
   },
   {
    "teamId": 2856,
@@ -1910,7 +1910,7 @@
   {
    "teamId": 108,
    "team": "Harvard",
-   "O": -4.2,
+   "O": -4.1,
    "D": 0.9,
    "net": -3.3
   },
@@ -2057,7 +2057,7 @@
   {
    "teamId": 314,
    "team": "Iona",
-   "O": -7.8,
+   "O": -7.7,
    "D": 1.5,
    "net": -6.2
   },
@@ -2066,7 +2066,7 @@
    "team": "New Hampshire",
    "O": -14.1,
    "D": 7.7,
-   "net": -6.5
+   "net": -6.4
   },
   {
    "teamId": 2681,
@@ -2115,7 +2115,7 @@
    "team": "Air Force",
    "O": 3.4,
    "D": -10.4,
-   "net": -7.1
+   "net": -7.0
   },
   {
    "teamId": 2083,
@@ -2127,14 +2127,14 @@
   {
    "teamId": 2447,
    "team": "Nicholls",
-   "O": -5.7,
+   "O": -5.6,
    "D": -1.5,
    "net": -7.2
   },
   {
    "teamId": 94,
    "team": "Northern Kentucky",
-   "O": -6.2,
+   "O": -6.1,
    "D": -1.4,
    "net": -7.5
   },
@@ -2184,7 +2184,7 @@
    "teamId": 253,
    "team": "Southern Utah",
    "O": -1.8,
-   "D": -6.5,
+   "D": -6.4,
    "net": -8.3
   },
   {
@@ -2197,7 +2197,7 @@
   {
    "teamId": 71,
    "team": "Bradley",
-   "O": -11.5,
+   "O": -11.4,
    "D": 3.0,
    "net": -8.5
   },
@@ -2209,17 +2209,17 @@
    "net": -8.6
   },
   {
-   "teamId": 2296,
-   "team": "Jackson State",
-   "O": -11.8,
-   "D": 3.1,
-   "net": -8.6
-  },
-  {
    "teamId": 2514,
    "team": "Quinnipiac",
    "O": -4.3,
    "D": -4.4,
+   "net": -8.6
+  },
+  {
+   "teamId": 2296,
+   "team": "Jackson State",
+   "O": -11.8,
+   "D": 3.1,
    "net": -8.7
   },
   {
@@ -2258,17 +2258,17 @@
    "net": -9.0
   },
   {
-   "teamId": 2385,
-   "team": "Mercyhurst",
-   "O": -7.4,
-   "D": -1.8,
-   "net": -9.2
-  },
-  {
    "teamId": 2529,
    "team": "Sacred Heart",
    "O": 5.9,
    "D": -15.1,
+   "net": -9.1
+  },
+  {
+   "teamId": 2385,
+   "team": "Mercyhurst",
+   "O": -7.4,
+   "D": -1.8,
    "net": -9.2
   },
   {
@@ -2283,7 +2283,7 @@
    "team": "Le Moyne",
    "O": -8.5,
    "D": -0.9,
-   "net": -9.4
+   "net": -9.3
   },
   {
    "teamId": 2433,
@@ -2303,7 +2303,7 @@
    "teamId": 2169,
    "team": "Delaware State",
    "O": -7.6,
-   "D": -2.1,
+   "D": -2.0,
    "net": -9.6
   },
   {
@@ -2311,7 +2311,7 @@
    "team": "West Georgia",
    "O": -5.7,
    "D": -4.0,
-   "net": -9.7
+   "net": -9.6
   },
   {
    "teamId": 284,
@@ -2330,8 +2330,8 @@
   {
    "teamId": 2368,
    "team": "Marist",
-   "O": -13.0,
-   "D": 2.6,
+   "O": -12.9,
+   "D": 2.7,
    "net": -10.3
   },
   {
@@ -2346,7 +2346,7 @@
    "team": "Manhattan",
    "O": -4.2,
    "D": -6.5,
-   "net": -10.7
+   "net": -10.6
   },
   {
    "teamId": 2378,
@@ -2360,7 +2360,7 @@
    "team": "Gardner-Webb",
    "O": -3.8,
    "D": -7.1,
-   "net": -11.0
+   "net": -10.9
   },
   {
    "teamId": 2428,
@@ -2380,7 +2380,7 @@
    "teamId": 2441,
    "team": "New Haven",
    "O": -12.8,
-   "D": 1.2,
+   "D": 1.3,
    "net": -11.6
   },
   {
@@ -2388,7 +2388,7 @@
    "team": "South Carolina Upstate",
    "O": -10.3,
    "D": -1.5,
-   "net": -11.8
+   "net": -11.7
   },
   {
    "teamId": 2523,
@@ -2398,18 +2398,18 @@
    "net": -12.1
   },
   {
-   "teamId": 2154,
-   "team": "Coppin State",
-   "O": -14.2,
-   "D": 1.4,
+   "teamId": 2115,
+   "team": "Central Connecticut",
+   "O": -9.6,
+   "D": -3.1,
    "net": -12.7
   },
   {
-   "teamId": 2115,
-   "team": "Central Connecticut",
-   "O": -9.7,
-   "D": -3.1,
-   "net": -12.8
+   "teamId": 2154,
+   "team": "Coppin State",
+   "O": -14.1,
+   "D": 1.4,
+   "net": -12.7
   },
   {
    "teamId": 349,
@@ -2479,14 +2479,14 @@
    "team": "Mount St. Mary's",
    "O": -13.3,
    "D": -3.6,
-   "net": -16.9
+   "net": -16.8
   },
   {
    "teamId": 2174,
    "team": "Detroit Mercy",
    "O": -8.1,
    "D": -9.5,
-   "net": -17.6
+   "net": -17.5
   },
   {
    "teamId": 2426,
@@ -2505,7 +2505,7 @@
   {
    "teamId": 107,
    "team": "Holy Cross",
-   "O": -16.6,
+   "O": -16.5,
    "D": -3.4,
    "net": -19.9
   },
@@ -2519,14 +2519,14 @@
   {
    "teamId": 2415,
    "team": "Morgan State",
-   "O": -12.0,
+   "O": -11.9,
    "D": -9.0,
    "net": -20.9
   },
   {
    "teamId": 2352,
    "team": "Loyola Maryland",
-   "O": -14.0,
+   "O": -13.9,
    "D": -7.8,
    "net": -21.7
   },
@@ -2534,14 +2534,14 @@
    "teamId": 2099,
    "team": "Canisius",
    "O": -13.7,
-   "D": -9.4,
+   "D": -9.3,
    "net": -23.0
   },
   {
    "teamId": 2016,
    "team": "Alcorn State",
    "O": -13.0,
-   "D": -11.1,
+   "D": -11.0,
    "net": -24.0
   },
   {
