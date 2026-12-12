@@ -1,11 +1,11 @@
 {
- "builtAt": "2026-12-12T12:23+00:00",
+ "builtAt": "2026-12-12T12:28+00:00",
  "snapshots": {
-  "basketball_ncaab": "2026-12-12T12:23+00:00",
-  "basketball_nba": "2026-12-12T12:23+00:00",
-  "icehockey_nhl": "2026-12-12T12:23+00:00",
-  "soccer_epl": "2026-12-12T12:23+00:00",
-  "americanfootball_nfl": "2026-12-12T12:23+00:00"
+  "basketball_ncaab": "2026-12-12T12:28+00:00",
+  "basketball_nba": "2026-12-12T12:28+00:00",
+  "icehockey_nhl": "2026-12-12T12:28+00:00",
+  "soccer_epl": "2026-12-12T12:28+00:00",
+  "americanfootball_nfl": "2026-12-12T12:28+00:00"
  },
  "primaryBooks": {
   "draftkings": "DraftKings",
@@ -38,7 +38,7 @@
    "start": "2026-12-12T15:00:00Z",
    "home": "Fulham",
    "away": "Brentford",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -144,7 +144,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 229,
+       "to": 229
+      },
+      "draftkings": {
+       "from": 220,
+       "to": 220
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -155,15 +165,15 @@
    "start": "2026-12-12T15:00:00Z",
    "home": "Ipswich Town",
    "away": "Newcastle United",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
       "pinnacle": {
        "point": null,
-       "home": 282.0,
-       "away": 103.0,
-       "draw": 269.0,
+       "home": 286.0,
+       "away": 102.0,
+       "draw": 270.0,
        "role": "reference"
       },
       "kalshi": {
@@ -190,14 +200,14 @@
       "betrivers": {
        "point": null,
        "home": 260.0,
-       "away": 102.0,
+       "away": 104.0,
        "draw": 255.0,
        "role": "other"
       },
       "ballybet": {
        "point": null,
        "home": 260.0,
-       "away": 102.0,
+       "away": 104.0,
        "draw": 255.0,
        "role": "other"
       },
@@ -235,33 +245,43 @@
        "book": "draftkings",
        "price": 265,
        "point": null,
-       "ev": -0.0682
+       "ev": -0.0769
       },
       "away": {
        "book": "kalshi",
        "price": 113,
        "point": null,
-       "ev": -0.0134
+       "ev": -0.0075
       },
       "draw": {
        "book": "betmgm",
        "price": 275,
        "point": null,
-       "ev": -0.0089
+       "ev": -0.0106
       }
      },
      "lean": {
       "side": "away",
-      "size": 0.0052,
+      "size": 0.0076,
       "units": "prob",
       "pinFair": [
-       0.2553,
-       0.4804,
-       0.2643
+       0.2529,
+       0.4833,
+       0.2638
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 282,
+       "to": 286
+      },
+      "draftkings": {
+       "from": 265,
+       "to": 265
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -272,21 +292,21 @@
    "start": "2026-12-12T15:00:00Z",
    "home": "Liverpool",
    "away": "Leeds United",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
       "pinnacle": {
        "point": null,
-       "home": 103.0,
-       "away": 278.0,
+       "home": 102.0,
+       "away": 279.0,
        "draw": 274.0,
        "role": "reference"
       },
       "kalshi": {
        "point": null,
        "home": 100.0,
-       "away": 300.0,
+       "away": 285.0,
        "draw": 285.0,
        "role": "primary"
       },
@@ -352,33 +372,43 @@
        "book": "draftkings",
        "price": 100,
        "point": null,
-       "ev": -0.0384
+       "ev": -0.0353
       },
       "away": {
-       "book": "kalshi",
-       "price": 300,
+       "book": "fanduel",
+       "price": 270,
        "point": null,
-       "ev": -0.0187
+       "ev": -0.0487
       },
       "draw": {
        "book": "betmgm",
        "price": 280,
        "point": null,
-       "ev": -0.0083
+       "ev": -0.01
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.0021,
+      "size": 0.0036,
       "units": "prob",
       "pinFair": [
-       0.4808,
-       0.2582,
-       0.261
+       0.4824,
+       0.2571,
+       0.2605
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 103,
+       "to": 102
+      },
+      "draftkings": {
+       "from": 100,
+       "to": 100
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -389,7 +419,7 @@
    "start": "2026-12-12T17:00:00Z",
    "home": "Boston College Eagles",
    "away": "GW Revolutionaries",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -486,7 +516,17 @@
       "bookFair": -3.37,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "draftkings": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -583,7 +623,17 @@
       "bookFair": 136.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 136.5,
+       "to": 136.5
+      },
+      "draftkings": {
+       "from": 136.5,
+       "to": 136.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -594,7 +644,7 @@
    "start": "2026-12-12T17:00:00Z",
    "home": "Indiana Hoosiers",
    "away": "UCF Knights",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -691,7 +741,17 @@
       "bookFair": -12.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -12.5,
+       "to": -12.5
+      },
+      "draftkings": {
+       "from": -12.5,
+       "to": -12.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -788,7 +848,17 @@
       "bookFair": 157.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 157.0,
+       "to": 157.0
+      },
+      "draftkings": {
+       "from": 157.5,
+       "to": 157.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -799,7 +869,7 @@
    "start": "2026-12-12T17:00:00Z",
    "home": "Villanova Wildcats",
    "away": "Wisconsin Badgers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -896,7 +966,17 @@
       "bookFair": -4.63,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -4.5,
+       "to": -4.5
+      },
+      "draftkings": {
+       "from": -4.5,
+       "to": -4.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -993,7 +1073,17 @@
       "bookFair": 144.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 144.5,
+       "to": 144.5
+      },
+      "draftkings": {
+       "from": 144.5,
+       "to": 144.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -1004,7 +1094,7 @@
    "start": "2026-12-12T17:00:43Z",
    "home": "Georgetown Hoyas",
    "away": "North Carolina Tar Heels",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -1101,7 +1191,17 @@
       "bookFair": -1.69,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -1.0,
+       "to": -1.0
+      },
+      "draftkings": {
+       "from": -1.5,
+       "to": -1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -1198,7 +1298,17 @@
       "bookFair": 158.7,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 159.0,
+       "to": 159.0
+      },
+      "draftkings": {
+       "from": 158.5,
+       "to": 158.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -1209,7 +1319,7 @@
    "start": "2026-12-12T17:00:59Z",
    "home": "Florida Gators",
    "away": "Georgia Tech Yellow Jackets",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -1306,7 +1416,17 @@
       "bookFair": -23.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -23.5,
+       "to": -23.5
+      },
+      "draftkings": {
+       "from": -23.5,
+       "to": -23.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -1403,7 +1523,17 @@
       "bookFair": 156.2,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 155.5,
+       "to": 155.5
+      },
+      "draftkings": {
+       "from": 156.5,
+       "to": 156.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -1414,7 +1544,7 @@
    "start": "2026-12-12T17:30:00Z",
    "home": "George Mason Patriots",
    "away": "Old Dominion Monarchs",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -1428,7 +1558,7 @@
       "kalshi": {
        "point": -12.5,
        "home": 133.0,
-       "away": -150.0,
+       "away": -144.0,
        "draw": null,
        "role": "primary"
       },
@@ -1511,7 +1641,17 @@
       "bookFair": -11.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -11.0,
+       "to": -11.0
+      },
+      "draftkings": {
+       "from": -11.5,
+       "to": -11.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -1524,8 +1664,8 @@
       },
       "kalshi": {
        "point": 127.5,
-       "home": 108.0,
-       "away": -113.0,
+       "home": 113.0,
+       "away": -117.0,
        "draw": null,
        "role": "primary"
       },
@@ -1589,9 +1729,9 @@
      "best": {
       "over": {
        "book": "kalshi",
-       "price": 108,
+       "price": 113,
        "point": 127.5,
-       "ev": -0.0403
+       "ev": -0.018
       },
       "under": {
        "book": "fanduel",
@@ -1608,7 +1748,17 @@
       "bookFair": 126.89,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 127.0,
+       "to": 127.0
+      },
+      "draftkings": {
+       "from": 126.5,
+       "to": 126.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -1619,15 +1769,15 @@
    "start": "2026-12-12T17:30:00Z",
    "home": "Manchester City",
    "away": "Chelsea",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
       "pinnacle": {
        "point": null,
-       "home": -143.0,
-       "away": 374.0,
-       "draw": 332.0,
+       "home": -150.0,
+       "away": 395.0,
+       "draw": 339.0,
        "role": "reference"
       },
       "kalshi": {
@@ -1674,9 +1824,9 @@
       },
       "betmgm": {
        "point": null,
-       "home": -155.0,
-       "away": 320.0,
-       "draw": 340.0,
+       "home": -160.0,
+       "away": 310.0,
+       "draw": 350.0,
        "role": "primary"
       },
       "betonlineag": {
@@ -1699,33 +1849,43 @@
        "book": "draftkings",
        "price": -150,
        "point": null,
-       "ev": -0.0486
+       "ev": -0.0289
       },
       "away": {
        "book": "kalshi",
        "price": 400,
        "point": null,
-       "ev": -0.0311
+       "ev": -0.0712
       },
       "draw": {
-       "book": "fanduel",
-       "price": 340,
+       "book": "betmgm",
+       "price": 350,
        "point": null,
-       "ev": -0.012
+       "ev": -0.0046
       }
      },
      "lean": {
-      "side": "away",
-      "size": 0.0006,
+      "side": "home",
+      "size": 0.0112,
       "units": "prob",
       "pinFair": [
-       0.5708,
-       0.2046,
-       0.2245
+       0.5826,
+       0.1962,
+       0.2212
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -143,
+       "to": -150
+      },
+      "draftkings": {
+       "from": -150,
+       "to": -150
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -1736,7 +1896,7 @@
    "start": "2026-12-12T18:00:00Z",
    "home": "Gardner-Webb Bulldogs",
    "away": "Campbell Fighting Camels",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -1812,7 +1972,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 7.5,
+       "to": 7.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -1888,7 +2054,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 146.5,
+       "to": 146.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -1899,7 +2071,7 @@
    "start": "2026-12-12T18:00:00Z",
    "home": "High Point Panthers",
    "away": "Miami (OH) RedHawks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -1975,7 +2147,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -9.5,
+       "to": -9.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -1994,16 +2172,16 @@
        "role": "primary"
       },
       "espnbet": {
-       "point": 157.5,
-       "home": -105.0,
-       "away": -115.0,
+       "point": 156.5,
+       "home": -115.0,
+       "away": -110.0,
        "draw": null,
        "role": "other"
       },
       "draftkings": {
        "point": 156.5,
-       "home": -112.0,
-       "away": -108.0,
+       "home": -108.0,
+       "away": -112.0,
        "draw": null,
        "role": "primary"
       },
@@ -2038,20 +2216,26 @@
      },
      "best": {
       "over": {
-       "book": "kalshi",
-       "price": 108,
-       "point": 157.5,
-       "ev": -0.0186
-      },
-      "under": {
        "book": "draftkings",
        "price": -108,
        "point": 156.5,
-       "ev": -0.0582
+       "ev": -0.0159
+      },
+      "under": {
+       "book": "fanduel",
+       "price": -110,
+       "point": 156.5,
+       "ev": -0.0665
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 156.5,
+       "to": 156.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -2062,7 +2246,7 @@
    "start": "2026-12-12T18:00:00Z",
    "home": "LIU Sharks",
    "away": "Princeton Tigers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -2138,7 +2322,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -2214,7 +2404,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 142.5,
+       "to": 142.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -2225,7 +2421,7 @@
    "start": "2026-12-12T18:00:00Z",
    "home": "Maine Black Bears",
    "away": "Boston Univ. Terriers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -2301,7 +2497,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 4.5,
+       "to": 4.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -2377,7 +2579,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 137.5,
+       "to": 137.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -2388,7 +2596,7 @@
    "start": "2026-12-12T18:00:00Z",
    "home": "New Hampshire Wildcats",
    "away": "Dartmouth Big Green",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -2457,7 +2665,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -2526,7 +2740,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 140.5,
+       "to": 140.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -2537,7 +2757,7 @@
    "start": "2026-12-12T18:00:00Z",
    "home": "Tarleton State Texans",
    "away": "Missouri St Bears",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -2634,7 +2854,17 @@
       "bookFair": -7.64,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -8.0,
+       "to": -8.0
+      },
+      "draftkings": {
+       "from": -7.5,
+       "to": -7.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -2731,7 +2961,17 @@
       "bookFair": 135.99,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 136.0,
+       "to": 136.0
+      },
+      "draftkings": {
+       "from": 135.5,
+       "to": 135.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -2742,7 +2982,7 @@
    "start": "2026-12-12T18:00:00Z",
    "home": "Wagner Seahawks",
    "away": "UMBC Retrievers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -2818,7 +3058,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -2894,7 +3140,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 132.5,
+       "to": 132.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -2905,7 +3157,7 @@
    "start": "2026-12-12T18:10:00Z",
    "home": "Boston Bruins",
    "away": "New Jersey Devils",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -3004,7 +3256,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 133,
+       "to": 133
+      },
+      "draftkings": {
+       "from": 130,
+       "to": 130
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -3101,7 +3363,17 @@
       "bookFair": 6.42,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -3112,7 +3384,7 @@
    "start": "2026-12-12T18:10:00Z",
    "home": "Columbus Blue Jackets",
    "away": "Montr\u00e9al Canadiens",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -3211,7 +3483,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 112,
+       "to": 112
+      },
+      "draftkings": {
+       "from": 105,
+       "to": 105
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -3308,7 +3590,17 @@
       "bookFair": 6.19,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.0,
+       "to": 6.0
+      },
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -3319,14 +3611,14 @@
    "start": "2026-12-12T18:30:00Z",
    "home": "SMU Mustangs",
    "away": "Minnesota Golden Gophers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
       "betonlineag": {
        "point": 1.5,
-       "home": -110.0,
-       "away": -110.0,
+       "home": -107.0,
+       "away": -113.0,
        "draw": null,
        "role": "reference"
       },
@@ -3416,7 +3708,17 @@
       "bookFair": 1.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 2.0,
+       "to": 2.0
+      },
+      "draftkings": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -3513,7 +3815,17 @@
       "bookFair": 146.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 146.0,
+       "to": 146.0
+      },
+      "draftkings": {
+       "from": 146.5,
+       "to": 146.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -3524,7 +3836,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Buffalo Bulls",
    "away": "Fort Wayne Mastodons",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -3621,7 +3933,17 @@
       "bookFair": -6.64,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -7.0,
+       "to": -7.0
+      },
+      "draftkings": {
+       "from": -6.5,
+       "to": -6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -3718,7 +4040,17 @@
       "bookFair": 145.3,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 145.0,
+       "to": 145.0
+      },
+      "draftkings": {
+       "from": 145.5,
+       "to": 145.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -3729,7 +4061,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Delaware St Hornets",
    "away": "Longwood Lancers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -3805,7 +4137,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -3881,7 +4219,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 147.5,
+       "to": 147.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -3892,7 +4236,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Eastern Michigan Eagles",
    "away": "Central Michigan Chippewas",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -3989,7 +4333,17 @@
       "bookFair": -6.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -6.5,
+       "to": -6.5
+      },
+      "draftkings": {
+       "from": -6.5,
+       "to": -6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -4086,7 +4440,17 @@
       "bookFair": 143.8,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 143.0,
+       "to": 143.0
+      },
+      "draftkings": {
+       "from": 143.5,
+       "to": 143.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -4097,7 +4461,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Illinois Fighting Illini",
    "away": "Penn State Nittany Lions",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -4194,7 +4558,17 @@
       "bookFair": -30.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -30.0,
+       "to": -30.0
+      },
+      "draftkings": {
+       "from": -30.5,
+       "to": -30.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -4291,7 +4665,17 @@
       "bookFair": 175.2,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 175.0,
+       "to": 175.0
+      },
+      "draftkings": {
+       "from": 175.5,
+       "to": 175.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -4302,7 +4686,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Lindenwood Lions",
    "away": "Northern Illinois Huskies",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -4392,7 +4776,17 @@
       "bookFair": 5.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "draftkings": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -4489,7 +4883,17 @@
       "bookFair": 144.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 145.0,
+       "to": 145.0
+      },
+      "draftkings": {
+       "from": 144.5,
+       "to": 144.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -4500,7 +4904,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Michigan St Spartans",
    "away": "Merrimack Warriors",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -4541,15 +4945,15 @@
       },
       "betrivers": {
        "point": -27.5,
-       "home": -115.0,
-       "away": -108.0,
+       "home": -114.0,
+       "away": -109.0,
        "draw": null,
        "role": "other"
       },
       "ballybet": {
-       "point": -28.5,
-       "home": 102.0,
-       "away": -124.0,
+       "point": -27.5,
+       "home": -114.0,
+       "away": -107.0,
        "draw": null,
        "role": "other"
       },
@@ -4562,8 +4966,8 @@
       },
       "hardrockbet": {
        "point": -27.5,
-       "home": -115.0,
-       "away": -105.0,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "other"
       }
@@ -4590,7 +4994,17 @@
       "bookFair": -28.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -28.0,
+       "to": -28.0
+      },
+      "draftkings": {
+       "from": -28.5,
+       "to": -28.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -4638,8 +5052,8 @@
       },
       "betrivers": {
        "point": 133.5,
-       "home": -115.0,
-       "away": -108.0,
+       "home": -117.0,
+       "away": -107.0,
        "draw": null,
        "role": "other"
       },
@@ -4687,7 +5101,17 @@
       "bookFair": 133.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 134.0,
+       "to": 134.0
+      },
+      "draftkings": {
+       "from": 133.5,
+       "to": 133.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -4698,7 +5122,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Ole Miss Rebels",
    "away": "UL Monroe Warhawks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -4788,14 +5212,24 @@
       "bookFair": -30.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -30.5,
+       "to": -30.5
+      },
+      "draftkings": {
+       "from": -30.5,
+       "to": -30.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
       "betonlineag": {
        "point": 150.5,
-       "home": -110.0,
-       "away": -110.0,
+       "home": -115.0,
+       "away": -105.0,
        "draw": null,
        "role": "reference"
       },
@@ -4885,7 +5319,17 @@
       "bookFair": 150.7,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 151.0,
+       "to": 151.0
+      },
+      "draftkings": {
+       "from": 150.5,
+       "to": 150.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -4896,7 +5340,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Providence Friars",
    "away": "Butler Bulldogs",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -4993,7 +5437,17 @@
       "bookFair": -7.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -7.5,
+       "to": -7.5
+      },
+      "draftkings": {
+       "from": -7.5,
+       "to": -7.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -5090,7 +5544,17 @@
       "bookFair": 151.99,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 151.0,
+       "to": 151.0
+      },
+      "draftkings": {
+       "from": 151.5,
+       "to": 151.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -5101,7 +5565,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Quinnipiac Bobcats",
    "away": "Hofstra Pride",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -5198,7 +5662,17 @@
       "bookFair": 3.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 3.0,
+       "to": 3.0
+      },
+      "draftkings": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -5295,7 +5769,17 @@
       "bookFair": 133.8,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 134.0,
+       "to": 134.0
+      },
+      "draftkings": {
+       "from": 133.5,
+       "to": 133.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -5306,7 +5790,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "South Dakota Coyotes",
    "away": "North Florida Ospreys",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -5382,7 +5866,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -6.5,
+       "to": -6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -5458,7 +5948,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 157.5,
+       "to": 157.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -5469,7 +5965,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Stony Brook Seawolves",
    "away": "La Salle Explorers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -5566,7 +6062,17 @@
       "bookFair": -3.31,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.0,
+       "to": -3.0
+      },
+      "draftkings": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -5663,7 +6169,17 @@
       "bookFair": 141.89,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 141.5,
+       "to": 141.5
+      },
+      "draftkings": {
+       "from": 141.5,
+       "to": 141.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -5674,7 +6190,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Temple Owls",
    "away": "St. Bonaventure Bonnies",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -5771,7 +6287,17 @@
       "bookFair": 2.25,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 3.0,
+       "to": 3.0
+      },
+      "draftkings": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -5868,7 +6394,17 @@
       "bookFair": 143.7,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 144.0,
+       "to": 144.0
+      },
+      "draftkings": {
+       "from": 143.5,
+       "to": 143.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -5879,7 +6415,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Tulane Green Wave",
    "away": "Rhode Island Rams",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -5976,7 +6512,17 @@
       "bookFair": 3.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 4.0,
+       "to": 4.0
+      },
+      "draftkings": {
+       "from": 3.5,
+       "to": 3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -6073,7 +6619,17 @@
       "bookFair": 147.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 146.0,
+       "to": 146.0
+      },
+      "draftkings": {
+       "from": 147.5,
+       "to": 147.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -6084,7 +6640,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "UMass Lowell River Hawks",
    "away": "Stonehill Skyhawks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -6160,7 +6716,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -10.5,
+       "to": -10.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -6229,7 +6791,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 137.5,
+       "to": 137.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -6240,7 +6808,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Vanderbilt Commodores",
    "away": "West Georgia Wolves",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -6330,7 +6898,17 @@
       "bookFair": -41.63,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -42.5,
+       "to": -42.5
+      },
+      "draftkings": {
+       "from": -42.5,
+       "to": -42.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -6427,7 +7005,17 @@
       "bookFair": 157.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 157.0,
+       "to": 157.0
+      },
+      "draftkings": {
+       "from": 157.5,
+       "to": 157.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -6438,7 +7026,7 @@
    "start": "2026-12-12T19:00:00Z",
    "home": "Western Michigan Broncos",
    "away": "Toledo Rockets",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -6457,9 +7045,9 @@
        "role": "primary"
       },
       "draftkings": {
-       "point": -2.5,
-       "home": -118.0,
-       "away": -102.0,
+       "point": -3.5,
+       "home": -105.0,
+       "away": -116.0,
        "draw": null,
        "role": "primary"
       },
@@ -6515,10 +7103,10 @@
      },
      "best": {
       "home": {
-       "book": "draftkings",
-       "price": -118,
-       "point": -2.5,
-       "ev": -0.0483
+       "book": "kalshi",
+       "price": 104,
+       "point": -3.5,
+       "ev": -0.0523
       },
       "away": {
        "book": "betmgm",
@@ -6529,13 +7117,23 @@
      },
      "lean": {
       "side": "away",
-      "size": 0.0,
+      "size": 0.15,
       "units": "points",
       "pinFair": -3.0,
-      "bookFair": -3.0,
+      "bookFair": -3.15,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -6548,7 +7146,7 @@
       },
       "kalshi": {
        "point": 149.5,
-       "home": 100.0,
+       "home": -104.0,
        "away": -104.0,
        "draw": null,
        "role": "primary"
@@ -6632,7 +7230,17 @@
       "bookFair": 149.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 149.0,
+       "to": 149.0
+      },
+      "draftkings": {
+       "from": 149.5,
+       "to": 149.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -6643,7 +7251,7 @@
    "start": "2026-12-12T19:30:00Z",
    "home": "Arizona Wildcats",
    "away": "Tennessee Tech Golden Eagles",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -6733,7 +7341,17 @@
       "bookFair": -24.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -24.5,
+       "to": -24.5
+      },
+      "draftkings": {
+       "from": -24.5,
+       "to": -24.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -6746,7 +7364,7 @@
       },
       "kalshi": {
        "point": 176.5,
-       "home": 113.0,
+       "home": 108.0,
        "away": -117.0,
        "draw": null,
        "role": "primary"
@@ -6830,7 +7448,17 @@
       "bookFair": 174.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 175.0,
+       "to": 175.0
+      },
+      "draftkings": {
+       "from": 174.5,
+       "to": 174.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -6841,7 +7469,7 @@
    "start": "2026-12-12T19:30:00Z",
    "home": "Boise State Broncos",
    "away": "Texas A&M-CC Islanders",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -6917,7 +7545,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -17.5,
+       "to": -17.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -6931,7 +7565,7 @@
       "kalshi": {
        "point": 157.5,
        "home": 100.0,
-       "away": -108.0,
+       "away": -117.0,
        "draw": null,
        "role": "primary"
       },
@@ -6993,7 +7627,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 156.5,
+       "to": 156.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -7004,7 +7644,7 @@
    "start": "2026-12-12T19:30:00Z",
    "home": "Florida Atlantic Owls",
    "away": "VCU Rams",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -7101,7 +7741,17 @@
       "bookFair": 10.21,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 10.5,
+       "to": 10.5
+      },
+      "draftkings": {
+       "from": 10.5,
+       "to": 10.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -7198,7 +7848,17 @@
       "bookFair": 154.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 154.0,
+       "to": 154.0
+      },
+      "draftkings": {
+       "from": 154.5,
+       "to": 154.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -7209,7 +7869,7 @@
    "start": "2026-12-12T19:30:00Z",
    "home": "Notre Dame Fighting Irish",
    "away": "Ohio State Buckeyes",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -7299,7 +7959,17 @@
       "bookFair": -0.35,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 1.0,
+       "to": 1.0
+      },
+      "draftkings": {
+       "from": -1.5,
+       "to": -1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -7313,7 +7983,7 @@
       "kalshi": {
        "point": 149.5,
        "home": 100.0,
-       "away": -108.0,
+       "away": -104.0,
        "draw": null,
        "role": "primary"
       },
@@ -7396,7 +8066,17 @@
       "bookFair": 150.01,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 149.5,
+       "to": 149.5
+      },
+      "draftkings": {
+       "from": 150.5,
+       "to": 150.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -7407,7 +8087,7 @@
    "start": "2026-12-12T19:30:18Z",
    "home": "Oklahoma Sooners",
    "away": "Oklahoma St Cowboys",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -7497,7 +8177,17 @@
       "bookFair": 6.64,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 7.0,
+       "to": 7.0
+      },
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -7587,7 +8277,17 @@
       "bookFair": 149.11,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 149.5,
+       "to": 149.5
+      },
+      "draftkings": {
+       "from": 149.5,
+       "to": 149.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -7598,7 +8298,7 @@
    "start": "2026-12-12T20:00:00Z",
    "home": "California Golden Bears",
    "away": "UC Riverside Highlanders",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -7695,7 +8395,17 @@
       "bookFair": -16.22,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -16.5,
+       "to": -16.5
+      },
+      "draftkings": {
+       "from": -15.5,
+       "to": -15.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -7792,7 +8502,17 @@
       "bookFair": 151.3,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 151.0,
+       "to": 151.0
+      },
+      "draftkings": {
+       "from": 151.5,
+       "to": 151.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -7803,7 +8523,7 @@
    "start": "2026-12-12T20:00:00Z",
    "home": "Eastern Illinois Panthers",
    "away": "Arkansas-Pine Bluff Golden Lions",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -7879,7 +8599,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -13.5,
+       "to": -13.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -7955,7 +8681,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 144.5,
+       "to": 144.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -7966,7 +8698,7 @@
    "start": "2026-12-12T20:00:00Z",
    "home": "Georgia St Panthers",
    "away": "Texas Southern Tigers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -8042,7 +8774,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -14.5,
+       "to": -14.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -8118,7 +8856,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 150.5,
+       "to": 150.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -8129,7 +8873,7 @@
    "start": "2026-12-12T20:00:00Z",
    "home": "Milwaukee Panthers",
    "away": "UIC Flames",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -8226,7 +8970,17 @@
       "bookFair": 5.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.0,
+       "to": 6.0
+      },
+      "draftkings": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -8323,7 +9077,17 @@
       "bookFair": 142.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 143.5,
+       "to": 143.5
+      },
+      "draftkings": {
+       "from": 142.5,
+       "to": 142.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -8334,7 +9098,7 @@
    "start": "2026-12-12T20:00:00Z",
    "home": "Oral Roberts Golden Eagles",
    "away": "Louisiana Ragin' Cajuns",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -8431,7 +9195,17 @@
       "bookFair": -5.63,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -6.0,
+       "to": -6.0
+      },
+      "draftkings": {
+       "from": -5.5,
+       "to": -5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -8528,7 +9302,17 @@
       "bookFair": 133.99,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 134.5,
+       "to": 134.5
+      },
+      "draftkings": {
+       "from": 133.5,
+       "to": 133.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -8539,7 +9323,7 @@
    "start": "2026-12-12T20:00:00Z",
    "home": "St. Thomas (MN) Tommies",
    "away": "Arkansas St Red Wolves",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -8587,8 +9371,8 @@
       },
       "pinnacle": {
        "point": -2.0,
-       "home": -113.0,
-       "away": -103.0,
+       "home": -112.0,
+       "away": -104.0,
        "draw": null,
        "role": "reference"
       },
@@ -8612,24 +9396,34 @@
        "book": "fanduel",
        "price": -105,
        "point": -2.5,
-       "ev": -0.0352
+       "ev": -0.0396
       },
       "away": {
        "book": "betmgm",
        "price": -110,
        "point": 2.5,
-       "ev": -0.0343
+       "ev": -0.03
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.11,
+      "size": 0.04,
       "units": "points",
-      "pinFair": -2.33,
+      "pinFair": -2.26,
       "bookFair": -2.22,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -2.0,
+       "to": -2.0
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -8719,7 +9513,17 @@
       "bookFair": 168.2,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 168.0,
+       "to": 168.0
+      },
+      "draftkings": {
+       "from": 168.5,
+       "to": 168.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -8730,7 +9534,7 @@
    "start": "2026-12-12T20:00:00Z",
    "home": "Texas A&M Aggies",
    "away": "Florida St Seminoles",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -8827,7 +9631,17 @@
       "bookFair": -5.25,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -5.0,
+       "to": -5.0
+      },
+      "draftkings": {
+       "from": -5.5,
+       "to": -5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -8924,7 +9738,17 @@
       "bookFair": 171.94,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 172.0,
+       "to": 172.0
+      },
+      "draftkings": {
+       "from": 171.5,
+       "to": 171.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -8935,7 +9759,7 @@
    "start": "2026-12-12T20:00:00Z",
    "home": "Tulsa Golden Hurricane",
    "away": "Florida A&M Rattlers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -9004,7 +9828,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -32.5,
+       "to": -32.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -9080,7 +9910,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 145.5,
+       "to": 145.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -9091,7 +9927,7 @@
    "start": "2026-12-12T20:00:00Z",
    "home": "Valparaiso Beacons",
    "away": "Chicago St Cougars",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -9104,7 +9940,7 @@
       },
       "kalshi": {
        "point": -16.5,
-       "home": 113.0,
+       "home": 117.0,
        "away": -122.0,
        "draw": null,
        "role": "primary"
@@ -9155,9 +9991,9 @@
      "best": {
       "home": {
        "book": "kalshi",
-       "price": 113,
+       "price": 117,
        "point": -16.5,
-       "ev": -0.0248
+       "ev": -0.0071
       },
       "away": {
        "book": "fanduel",
@@ -9167,7 +10003,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -15.5,
+       "to": -15.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -9243,7 +10085,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 138.5,
+       "to": 138.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -9254,7 +10102,7 @@
    "start": "2026-12-12T20:30:00Z",
    "home": "Alabama Crimson Tide",
    "away": "St. John's Red Storm",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -9344,7 +10192,17 @@
       "bookFair": 3.69,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 4.0,
+       "to": 4.0
+      },
+      "draftkings": {
+       "from": 3.5,
+       "to": 3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -9441,7 +10299,17 @@
       "bookFair": 174.2,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 174.5,
+       "to": 174.5
+      },
+      "draftkings": {
+       "from": 174.5,
+       "to": 174.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -9452,7 +10320,7 @@
    "start": "2026-12-12T20:40:00Z",
    "home": "Minnesota Wild",
    "away": "Winnipeg Jets",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -9551,7 +10419,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -198,
+       "to": -198
+      },
+      "draftkings": {
+       "from": -198,
+       "to": -198
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -9648,7 +10526,17 @@
       "bookFair": 6.27,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -9659,7 +10547,7 @@
    "start": "2026-12-12T20:40:00Z",
    "home": "Tampa Bay Lightning",
    "away": "Pittsburgh Penguins",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -9758,7 +10646,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -153,
+       "to": -153
+      },
+      "draftkings": {
+       "from": -155,
+       "to": -155
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -9855,7 +10753,17 @@
       "bookFair": 6.31,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.0,
+       "to": 6.0
+      },
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -9866,7 +10774,7 @@
    "start": "2026-12-12T20:45:00Z",
    "home": "UNLV Rebels",
    "away": "Washington St Cougars",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -9880,7 +10788,7 @@
       "kalshi": {
        "point": -3.5,
        "home": -127.0,
-       "away": 122.0,
+       "away": 117.0,
        "draw": null,
        "role": "primary"
       },
@@ -9963,7 +10871,17 @@
       "bookFair": -5.31,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -5.0,
+       "to": -5.0
+      },
+      "draftkings": {
+       "from": -5.5,
+       "to": -5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -10060,7 +10978,17 @@
       "bookFair": 155.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 155.0,
+       "to": 155.0
+      },
+      "draftkings": {
+       "from": 155.5,
+       "to": 155.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -10071,7 +10999,7 @@
    "start": "2026-12-12T21:00:00Z",
    "home": "Davidson Wildcats",
    "away": "South Carolina Upstate Spartans",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -10147,7 +11075,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -21.5,
+       "to": -21.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -10223,7 +11157,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 138.5,
+       "to": 138.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -10234,7 +11174,7 @@
    "start": "2026-12-12T21:00:00Z",
    "home": "Furman Paladins",
    "away": "North Carolina A&T Aggies",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -10331,7 +11271,17 @@
       "bookFair": -11.28,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -11.0,
+       "to": -11.0
+      },
+      "draftkings": {
+       "from": -11.5,
+       "to": -11.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -10428,7 +11378,17 @@
       "bookFair": 147.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 147.0,
+       "to": 147.0
+      },
+      "draftkings": {
+       "from": 147.5,
+       "to": 147.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -10439,7 +11399,7 @@
    "start": "2026-12-12T21:00:00Z",
    "home": "Hampton Pirates",
    "away": "Norfolk St Spartans",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -10515,7 +11475,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -10591,7 +11557,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 133.5,
+       "to": 133.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -10602,7 +11574,7 @@
    "start": "2026-12-12T21:00:00Z",
    "home": "Kentucky Wildcats",
    "away": "Louisville Cardinals",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -10699,7 +11671,17 @@
       "bookFair": 2.12,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "draftkings": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -10796,7 +11778,17 @@
       "bookFair": 152.89,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 153.0,
+       "to": 153.0
+      },
+      "draftkings": {
+       "from": 152.5,
+       "to": 152.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -10807,14 +11799,14 @@
    "start": "2026-12-12T21:00:00Z",
    "home": "Louisiana Tech Bulldogs",
    "away": "Stephen F. Austin Lumberjacks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
       "betonlineag": {
-       "point": -1.0,
-       "home": -118.0,
-       "away": -102.0,
+       "point": -1.5,
+       "home": -113.0,
+       "away": -107.0,
        "draw": null,
        "role": "reference"
       },
@@ -10826,9 +11818,9 @@
        "role": "primary"
       },
       "espnbet": {
-       "point": -1.5,
-       "home": -115.0,
-       "away": -105.0,
+       "point": -2.5,
+       "home": -105.0,
+       "away": -115.0,
        "draw": null,
        "role": "other"
       },
@@ -10866,17 +11858,23 @@
        "book": "kalshi",
        "price": -104,
        "point": -1.5,
-       "ev": -0.0511
+       "ev": -0.0394
       },
       "away": {
        "book": "kalshi",
        "price": 100,
        "point": 1.5,
-       "ev": -0.0345
+       "ev": -0.0464
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -1.5,
+       "to": -1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -10945,7 +11943,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 139.5,
+       "to": 139.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -10956,7 +11960,7 @@
    "start": "2026-12-12T21:00:00Z",
    "home": "Oregon Ducks",
    "away": "Indiana St Sycamores",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -11053,7 +12057,17 @@
       "bookFair": -20.05,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -20.0,
+       "to": -20.0
+      },
+      "draftkings": {
+       "from": -20.5,
+       "to": -20.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -11150,7 +12164,17 @@
       "bookFair": 146.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 146.0,
+       "to": 146.0
+      },
+      "draftkings": {
+       "from": 146.5,
+       "to": 146.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -11161,7 +12185,7 @@
    "start": "2026-12-12T21:00:00Z",
    "home": "South Carolina Gamecocks",
    "away": "Youngstown St Penguins",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -11258,7 +12282,17 @@
       "bookFair": -17.95,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -18.0,
+       "to": -18.0
+      },
+      "draftkings": {
+       "from": -17.5,
+       "to": -17.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -11355,7 +12389,17 @@
       "bookFair": 143.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 143.5,
+       "to": 143.5
+      },
+      "draftkings": {
+       "from": 143.5,
+       "to": 143.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -11366,7 +12410,7 @@
    "start": "2026-12-12T21:30:00Z",
    "home": "BYU Cougars",
    "away": "CSU Fullerton Titans",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -11463,7 +12507,17 @@
       "bookFair": -22.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -22.0,
+       "to": -22.0
+      },
+      "draftkings": {
+       "from": -21.5,
+       "to": -21.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -11560,7 +12614,17 @@
       "bookFair": 172.8,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 173.0,
+       "to": 173.0
+      },
+      "draftkings": {
+       "from": 172.5,
+       "to": 172.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -11571,7 +12635,7 @@
    "start": "2026-12-12T21:30:00Z",
    "home": "Fresno St Bulldogs",
    "away": "San Francisco Dons",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -11668,7 +12732,17 @@
       "bookFair": -2.63,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.0,
+       "to": -3.0
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -11765,7 +12839,17 @@
       "bookFair": 145.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 146.0,
+       "to": 146.0
+      },
+      "draftkings": {
+       "from": 145.5,
+       "to": 145.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -11776,7 +12860,7 @@
    "start": "2026-12-12T21:30:00Z",
    "home": "Michigan Wolverines",
    "away": "Northwestern Wildcats",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -11789,7 +12873,7 @@
       },
       "kalshi": {
        "point": -17.5,
-       "home": -104.0,
+       "home": -108.0,
        "away": 100.0,
        "draw": null,
        "role": "primary"
@@ -11838,8 +12922,8 @@
       },
       "pinnacle": {
        "point": -17.5,
-       "home": -103.0,
-       "away": -113.0,
+       "home": -113.0,
+       "away": -103.0,
        "draw": null,
        "role": "reference"
       },
@@ -11856,24 +12940,34 @@
        "book": "draftkings",
        "price": -109,
        "point": -17.5,
-       "ev": -0.0626
+       "ev": -0.0199
       },
       "away": {
        "book": "kalshi",
        "price": 100,
        "point": 17.5,
-       "ev": -0.0123
+       "ev": -0.0553
       }
      },
      "lean": {
-      "side": "away",
+      "side": "home",
       "size": 0.46,
       "units": "points",
-      "pinFair": -17.04,
+      "pinFair": -17.96,
       "bookFair": -17.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -17.5,
+       "to": -17.5
+      },
+      "draftkings": {
+       "from": -17.5,
+       "to": -17.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -11935,8 +13029,8 @@
       },
       "pinnacle": {
        "point": 150.5,
-       "home": -116.0,
-       "away": -104.0,
+       "home": -117.0,
+       "away": -103.0,
        "draw": null,
        "role": "reference"
       },
@@ -11953,24 +13047,34 @@
        "book": "fanduel",
        "price": -115,
        "point": 150.5,
-       "ev": -0.0409
+       "ev": -0.0368
       },
       "under": {
        "book": "fanduel",
        "price": -105,
        "point": 150.5,
-       "ev": -0.0492
+       "ev": -0.0535
       }
      },
      "lean": {
-      "side": "under",
-      "size": 0.0,
+      "side": "over",
+      "size": 0.19,
       "units": "points",
-      "pinFair": 151.0,
+      "pinFair": 151.19,
       "bookFair": 151.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 150.5,
+       "to": 150.5
+      },
+      "draftkings": {
+       "from": 151.5,
+       "to": 151.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -11981,7 +13085,7 @@
    "start": "2026-12-12T21:30:00Z",
    "home": "Rutgers Scarlet Knights",
    "away": "Seton Hall Pirates",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -12078,7 +13182,17 @@
       "bookFair": -2.69,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -12175,7 +13289,17 @@
       "bookFair": 140.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 140.5,
+       "to": 140.5
+      },
+      "draftkings": {
+       "from": 140.5,
+       "to": 140.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -12186,7 +13310,7 @@
    "start": "2026-12-12T21:30:00Z",
    "home": "SE Missouri St Redhawks",
    "away": "UMKC Kangaroos",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -12283,7 +13407,17 @@
       "bookFair": -1.69,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -2.0,
+       "to": -2.0
+      },
+      "draftkings": {
+       "from": -1.5,
+       "to": -1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -12380,7 +13514,17 @@
       "bookFair": 149.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 149.5,
+       "to": 149.5
+      },
+      "draftkings": {
+       "from": 149.5,
+       "to": 149.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -12391,7 +13535,7 @@
    "start": "2026-12-12T21:30:00Z",
    "home": "TCU Horned Frogs",
    "away": "Clemson Tigers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -12405,7 +13549,7 @@
       "kalshi": {
        "point": -9.5,
        "home": -104.0,
-       "away": -104.0,
+       "away": 100.0,
        "draw": null,
        "role": "primary"
       },
@@ -12488,7 +13632,17 @@
       "bookFair": -9.72,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -10.0,
+       "to": -10.0
+      },
+      "draftkings": {
+       "from": -9.5,
+       "to": -9.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -12585,7 +13739,17 @@
       "bookFair": 143.2,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 144.0,
+       "to": 144.0
+      },
+      "draftkings": {
+       "from": 143.5,
+       "to": 143.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -12596,7 +13760,7 @@
    "start": "2026-12-12T22:00:00Z",
    "home": "Georgia Southern Eagles",
    "away": "UNC Wilmington Seahawks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -12693,7 +13857,17 @@
       "bookFair": 7.14,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 7.5,
+       "to": 7.5
+      },
+      "draftkings": {
+       "from": 7.5,
+       "to": 7.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -12706,7 +13880,7 @@
       },
       "kalshi": {
        "point": 162.5,
-       "home": -104.0,
+       "home": 100.0,
        "away": -104.0,
        "draw": null,
        "role": "primary"
@@ -12790,7 +13964,17 @@
       "bookFair": 161.99,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 162.0,
+       "to": 162.0
+      },
+      "draftkings": {
+       "from": 161.5,
+       "to": 161.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -12801,7 +13985,7 @@
    "start": "2026-12-12T22:00:00Z",
    "home": "Jacksonville St Gamecocks",
    "away": "East Tennessee St Buccaneers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -12891,7 +14075,17 @@
       "bookFair": 0.58,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 1.0,
+       "to": 1.0
+      },
+      "draftkings": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -12988,7 +14182,17 @@
       "bookFair": 134.89,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 134.5,
+       "to": 134.5
+      },
+      "draftkings": {
+       "from": 134.5,
+       "to": 134.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -12999,7 +14203,7 @@
    "start": "2026-12-12T22:00:00Z",
    "home": "Pacific Tigers",
    "away": "Utah Valley Wolverines",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -13096,7 +14300,17 @@
       "bookFair": -3.18,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.0,
+       "to": -3.0
+      },
+      "draftkings": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -13193,7 +14407,17 @@
       "bookFair": 140.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 140.0,
+       "to": 140.0
+      },
+      "draftkings": {
+       "from": 140.5,
+       "to": 140.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -13204,7 +14428,7 @@
    "start": "2026-12-12T22:00:00Z",
    "home": "Syracuse Orange",
    "away": "Mercyhurst Lakers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -13273,7 +14497,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -23.5,
+       "to": -23.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -13349,7 +14579,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 134.5,
+       "to": 134.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -13360,7 +14596,7 @@
    "start": "2026-12-12T22:10:00Z",
    "home": "Memphis Grizzlies",
    "away": "Milwaukee Bucks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -13459,7 +14695,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -395,
+       "to": -395
+      },
+      "draftkings": {
+       "from": -386,
+       "to": -386
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
@@ -13556,7 +14802,17 @@
       "bookFair": -9.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -9.0,
+       "to": -9.0
+      },
+      "draftkings": {
+       "from": -8.5,
+       "to": -8.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -13567,7 +14823,7 @@
    "start": "2026-12-12T22:30:00Z",
    "home": "Cal Poly Mustangs",
    "away": "Montana Grizzlies",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -13657,7 +14913,17 @@
       "bookFair": -3.95,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -4.0,
+       "to": -4.0
+      },
+      "draftkings": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -13754,7 +15020,17 @@
       "bookFair": 153.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 153.0,
+       "to": 153.0
+      },
+      "draftkings": {
+       "from": 153.5,
+       "to": 153.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -13765,7 +15041,7 @@
    "start": "2026-12-12T22:30:00Z",
    "home": "South Dakota St Jackrabbits",
    "away": "Idaho Vandals",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -13862,7 +15138,17 @@
       "bookFair": -4.37,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -4.5,
+       "to": -4.5
+      },
+      "draftkings": {
+       "from": -4.5,
+       "to": -4.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -13959,7 +15245,17 @@
       "bookFair": 145.7,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 145.0,
+       "to": 145.0
+      },
+      "draftkings": {
+       "from": 145.5,
+       "to": 145.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -13970,7 +15266,7 @@
    "start": "2026-12-12T22:30:00Z",
    "home": "Texas Longhorns",
    "away": "Miami Hurricanes",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -14060,7 +15356,17 @@
       "bookFair": -0.56,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -1.0,
+       "to": -1.0
+      },
+      "draftkings": {
+       "from": -1.5,
+       "to": -1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -14157,7 +15463,17 @@
       "bookFair": 153.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 152.5,
+       "to": 152.5
+      },
+      "draftkings": {
+       "from": 153.5,
+       "to": 153.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -14168,7 +15484,7 @@
    "start": "2026-12-12T23:00:00Z",
    "home": "Richmond Spiders",
    "away": "Elon Phoenix",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -14265,7 +15581,17 @@
       "bookFair": -7.79,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -8.0,
+       "to": -8.0
+      },
+      "draftkings": {
+       "from": -7.5,
+       "to": -7.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -14279,7 +15605,7 @@
       "kalshi": {
        "point": 146.5,
        "home": -113.0,
-       "away": 108.0,
+       "away": 104.0,
        "draw": null,
        "role": "primary"
       },
@@ -14362,7 +15688,17 @@
       "bookFair": 147.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 147.5,
+       "to": 147.5
+      },
+      "draftkings": {
+       "from": 146.5,
+       "to": 146.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -14373,7 +15709,7 @@
    "start": "2026-12-12T23:00:00Z",
    "home": "Xavier Musketeers",
    "away": "Florida Int'l Golden Panthers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -14463,7 +15799,17 @@
       "bookFair": -22.63,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -23.0,
+       "to": -23.0
+      },
+      "draftkings": {
+       "from": -23.5,
+       "to": -23.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -14560,7 +15906,17 @@
       "bookFair": 167.3,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 167.0,
+       "to": 167.0
+      },
+      "draftkings": {
+       "from": 167.5,
+       "to": 167.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -14571,7 +15927,7 @@
    "start": "2026-12-12T23:30:00Z",
    "home": "Marquette Golden Eagles",
    "away": "Mississippi St Bulldogs",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -14668,7 +16024,17 @@
       "bookFair": -8.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -8.5,
+       "to": -8.5
+      },
+      "draftkings": {
+       "from": -8.5,
+       "to": -8.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -14765,7 +16131,17 @@
       "bookFair": 143.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 143.0,
+       "to": 143.0
+      },
+      "draftkings": {
+       "from": 143.5,
+       "to": 143.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -14776,7 +16152,7 @@
    "start": "2026-12-12T23:30:00Z",
    "home": "New Mexico Lobos",
    "away": "Saint Mary's Gaels",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -14866,7 +16242,17 @@
       "bookFair": -5.18,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -5.0,
+       "to": -5.0
+      },
+      "draftkings": {
+       "from": -5.5,
+       "to": -5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -14963,7 +16349,17 @@
       "bookFair": 156.2,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 155.5,
+       "to": 155.5
+      },
+      "draftkings": {
+       "from": 156.5,
+       "to": 156.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -14974,7 +16370,7 @@
    "start": "2026-12-12T23:30:00Z",
    "home": "Saint Louis Billikens",
    "away": "DePaul Blue Demons",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -15071,7 +16467,17 @@
       "bookFair": -2.31,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -15168,7 +16574,17 @@
       "bookFair": 147.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 147.0,
+       "to": 147.0
+      },
+      "draftkings": {
+       "from": 147.5,
+       "to": 147.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -15179,7 +16595,7 @@
    "start": "2026-12-13T00:00:00Z",
    "home": "Albany Great Danes",
    "away": "Siena Saints",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -15193,7 +16609,7 @@
       "kalshi": {
        "point": 8.5,
        "home": 117.0,
-       "away": -138.0,
+       "away": -133.0,
        "draw": null,
        "role": "primary"
       },
@@ -15206,8 +16622,8 @@
       },
       "draftkings": {
        "point": 9.5,
-       "home": -110.0,
-       "away": -110.0,
+       "home": -108.0,
+       "away": -112.0,
        "draw": null,
        "role": "primary"
       },
@@ -15248,14 +16664,20 @@
        "ev": 0.0142
       },
       "away": {
-       "book": "draftkings",
+       "book": "fanduel",
        "price": -110,
        "point": -9.5,
        "ev": -0.0741
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 9.5,
+       "to": 9.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -15331,7 +16753,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 168.5,
+       "to": 168.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -15342,14 +16770,14 @@
    "start": "2026-12-13T00:00:00Z",
    "home": "Dayton Flyers",
    "away": "South Florida Bulls",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
       "betonlineag": {
-       "point": -2.5,
-       "home": 100.0,
-       "away": -120.0,
+       "point": -2.0,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "reference"
       },
@@ -15439,7 +16867,17 @@
       "bookFair": -2.18,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -2.0,
+       "to": -2.0
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -15536,7 +16974,17 @@
       "bookFair": 153.99,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 154.0,
+       "to": 154.0
+      },
+      "draftkings": {
+       "from": 153.5,
+       "to": 153.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -15547,7 +16995,7 @@
    "start": "2026-12-13T00:00:00Z",
    "home": "Iona Gaels",
    "away": "Colgate Raiders",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -15630,7 +17078,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -15713,7 +17167,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 129.5,
+       "to": 129.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -15724,7 +17184,7 @@
    "start": "2026-12-13T00:00:00Z",
    "home": "Kent State Golden Flashes",
    "away": "Massachusetts Minutemen",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -15751,8 +17211,8 @@
       },
       "betonlineag": {
        "point": -5.5,
-       "home": -105.0,
-       "away": -115.0,
+       "home": -108.0,
+       "away": -112.0,
        "draw": null,
        "role": "reference"
       },
@@ -15821,7 +17281,17 @@
       "bookFair": -5.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -6.0,
+       "to": -6.0
+      },
+      "draftkings": {
+       "from": -5.5,
+       "to": -5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -15847,9 +17317,9 @@
        "role": "primary"
       },
       "betonlineag": {
-       "point": 147.0,
-       "home": 100.0,
-       "away": -120.0,
+       "point": 146.5,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "reference"
       },
@@ -15918,7 +17388,17 @@
       "bookFair": 146.01,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 145.0,
+       "to": 145.0
+      },
+      "draftkings": {
+       "from": 146.5,
+       "to": 146.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -15929,7 +17409,7 @@
    "start": "2026-12-13T00:00:00Z",
    "home": "Missouri Tigers",
    "away": "Nebraska Cornhuskers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -16026,7 +17506,17 @@
       "bookFair": 5.09,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "draftkings": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -16123,7 +17613,17 @@
       "bookFair": 149.8,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 149.5,
+       "to": 149.5
+      },
+      "draftkings": {
+       "from": 149.5,
+       "to": 149.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -16134,7 +17634,7 @@
    "start": "2026-12-13T00:00:00Z",
    "home": "Presbyterian Blue Hose",
    "away": "Samford Bulldogs",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -16210,7 +17710,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -16286,7 +17792,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 151.5,
+       "to": 151.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -16297,7 +17809,7 @@
    "start": "2026-12-13T00:00:00Z",
    "home": "Western Kentucky Hilltoppers",
    "away": "UAB Blazers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -16394,7 +17906,17 @@
       "bookFair": -7.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -8.0,
+       "to": -8.0
+      },
+      "draftkings": {
+       "from": -7.5,
+       "to": -7.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -16491,7 +18013,17 @@
       "bookFair": 157.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 157.0,
+       "to": 157.0
+      },
+      "draftkings": {
+       "from": 157.5,
+       "to": 157.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -16502,7 +18034,7 @@
    "start": "2026-12-13T00:10:00Z",
    "home": "Washington Wizards",
    "away": "Charlotte Hornets",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -16564,7 +18096,7 @@
       },
       "betmgm": {
        "point": null,
-       "home": -112.0,
+       "home": -115.0,
        "away": -105.0,
        "draw": null,
        "role": "primary"
@@ -16601,7 +18133,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -114,
+       "to": -114
+      },
+      "draftkings": {
+       "from": -117,
+       "to": -117
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
@@ -16621,8 +18163,8 @@
       },
       "draftkings": {
        "point": -1.5,
-       "home": -102.0,
-       "away": -118.0,
+       "home": -107.0,
+       "away": -113.0,
        "draw": null,
        "role": "primary"
       },
@@ -16649,8 +18191,8 @@
       },
       "espnbet": {
        "point": -1.5,
-       "home": 100.0,
-       "away": -120.0,
+       "home": -105.0,
+       "away": -115.0,
        "draw": null,
        "role": "other"
       },
@@ -16663,7 +18205,7 @@
       },
       "betmgm": {
        "point": -0.5,
-       "home": -112.0,
+       "home": -115.0,
        "away": -105.0,
        "draw": null,
        "role": "primary"
@@ -16679,26 +18221,36 @@
      "best": {
       "home": {
        "book": "betmgm",
-       "price": -112,
+       "price": -115,
        "point": -0.5,
-       "ev": -0.0093
+       "ev": -0.0215
       },
       "away": {
-       "book": "kalshi",
-       "price": -108,
+       "book": "draftkings",
+       "price": -113,
        "point": 1.5,
-       "ev": -0.0505
+       "ev": -0.0394
       }
      },
      "lean": {
-      "side": "home",
-      "size": 0.21,
+      "side": "away",
+      "size": 0.09,
       "units": "points",
       "pinFair": -1.21,
-      "bookFair": -1.0,
+      "bookFair": -1.3,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -1.0,
+       "to": -1.0
+      },
+      "draftkings": {
+       "from": -1.5,
+       "to": -1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -16709,7 +18261,7 @@
    "start": "2026-12-13T00:10:00Z",
    "home": "Buffalo Sabres",
    "away": "Anaheim Ducks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -16808,7 +18360,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -124,
+       "to": -124
+      },
+      "draftkings": {
+       "from": -135,
+       "to": -135
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -16905,7 +18467,17 @@
       "bookFair": 7.08,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 7.0,
+       "to": 7.0
+      },
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -16916,7 +18488,7 @@
    "start": "2026-12-13T00:10:00Z",
    "home": "Chicago Blackhawks",
    "away": "Utah Mammoth",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -17015,7 +18587,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 182,
+       "to": 182
+      },
+      "draftkings": {
+       "from": 170,
+       "to": 170
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -17112,7 +18694,17 @@
       "bookFair": 6.34,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -17123,7 +18715,7 @@
    "start": "2026-12-13T00:10:00Z",
    "home": "Detroit Red Wings",
    "away": "Florida Panthers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -17206,7 +18798,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 160,
+       "to": 160
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -17219,7 +18817,7 @@
       },
       "kalshi": {
        "point": 5.5,
-       "home": -122.0,
+       "home": -117.0,
        "away": 113.0,
        "draw": null,
        "role": "primary"
@@ -17289,7 +18887,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -17300,7 +18904,7 @@
    "start": "2026-12-13T00:10:00Z",
    "home": "Ottawa Senators",
    "away": "Edmonton Oilers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -17399,7 +19003,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -139,
+       "to": -139
+      },
+      "draftkings": {
+       "from": -135,
+       "to": -135
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -17496,7 +19110,17 @@
       "bookFair": 5.81,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.0,
+       "to": 6.0
+      },
+      "draftkings": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -17507,7 +19131,7 @@
    "start": "2026-12-13T00:10:00Z",
    "home": "Toronto Maple Leafs",
    "away": "Vegas Golden Knights",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -17606,7 +19230,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 133,
+       "to": 133
+      },
+      "draftkings": {
+       "from": 130,
+       "to": 130
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -17703,7 +19337,17 @@
       "bookFair": 6.13,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.0,
+       "to": 6.0
+      },
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -17714,7 +19358,7 @@
    "start": "2026-12-13T00:30:00Z",
    "home": "Duquesne Dukes",
    "away": "Canisius Golden Griffins",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -17734,7 +19378,7 @@
       },
       "espnbet": {
        "point": -21.5,
-       "home": -110.0,
+       "home": -115.0,
        "away": -110.0,
        "draw": null,
        "role": "other"
@@ -17811,7 +19455,17 @@
       "bookFair": -21.93,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -21.5,
+       "to": -21.5
+      },
+      "draftkings": {
+       "from": -21.5,
+       "to": -21.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -17838,15 +19492,15 @@
       },
       "betonlineag": {
        "point": 136.5,
-       "home": -105.0,
-       "away": -115.0,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
        "point": 136.5,
-       "home": -108.0,
-       "away": -112.0,
+       "home": -111.0,
+       "away": -108.0,
        "draw": null,
        "role": "primary"
       },
@@ -17888,10 +19542,10 @@
      },
      "best": {
       "over": {
-       "book": "draftkings",
-       "price": -108,
+       "book": "betmgm",
+       "price": -110,
        "point": 136.5,
-       "ev": -0.0287
+       "ev": -0.0372
       },
       "under": {
        "book": "fanduel",
@@ -17902,13 +19556,23 @@
      },
      "lean": {
       "side": "over",
-      "size": 0.4,
+      "size": 0.2,
       "units": "points",
       "pinFair": 136.7,
-      "bookFair": 136.3,
+      "bookFair": 136.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 136.5,
+       "to": 136.5
+      },
+      "draftkings": {
+       "from": 136.5,
+       "to": 136.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -17919,7 +19583,7 @@
    "start": "2026-12-13T00:40:00Z",
    "home": "Philadelphia 76ers",
    "away": "Orlando Magic",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -17981,7 +19645,7 @@
       },
       "betmgm": {
        "point": null,
-       "home": -150.0,
+       "home": -145.0,
        "away": 125.0,
        "draw": null,
        "role": "primary"
@@ -17996,10 +19660,10 @@
      },
      "best": {
       "home": {
-       "book": "fanduel",
-       "price": -146,
+       "book": "betmgm",
+       "price": -145,
        "point": null,
-       "ev": -0.0293
+       "ev": -0.0266
       },
       "away": {
        "book": "draftkings",
@@ -18018,7 +19682,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -146,
+       "to": -146
+      },
+      "draftkings": {
+       "from": -148,
+       "to": -148
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
@@ -18080,15 +19754,15 @@
       },
       "betmgm": {
        "point": -3.5,
-       "home": -105.0,
+       "home": -102.0,
        "away": -115.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
        "point": -3.5,
-       "home": -103.0,
-       "away": -109.0,
+       "home": -102.0,
+       "away": -110.0,
        "draw": null,
        "role": "reference"
       }
@@ -18098,24 +19772,34 @@
        "book": "kalshi",
        "price": 108,
        "point": -3.5,
-       "ev": -0.0103
+       "ev": -0.0149
       },
       "away": {
        "book": "fanduel",
        "price": -110,
        "point": 3.5,
-       "ev": -0.0323
+       "ev": -0.028
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.29,
+      "size": 0.22,
       "units": "points",
-      "pinFair": -3.29,
+      "pinFair": -3.22,
       "bookFair": -3.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -18126,7 +19810,7 @@
    "start": "2026-12-13T01:00:00Z",
    "home": "Arkansas-Little Rock Trojans",
    "away": "Southern Illinois Salukis",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -18223,7 +19907,17 @@
       "bookFair": 3.78,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 4.0,
+       "to": 4.0
+      },
+      "draftkings": {
+       "from": 3.5,
+       "to": 3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -18237,7 +19931,7 @@
       "kalshi": {
        "point": 153.5,
        "home": -108.0,
-       "away": 100.0,
+       "away": 104.0,
        "draw": null,
        "role": "primary"
       },
@@ -18250,8 +19944,8 @@
       },
       "espnbet": {
        "point": 153.5,
-       "home": -105.0,
-       "away": -115.0,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "other"
       },
@@ -18307,9 +20001,9 @@
       },
       "under": {
        "book": "kalshi",
-       "price": 100,
+       "price": 104,
        "point": 153.5,
-       "ev": -0.0425
+       "ev": -0.024
       }
      },
      "lean": {
@@ -18320,7 +20014,17 @@
       "bookFair": 153.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 154.0,
+       "to": 154.0
+      },
+      "draftkings": {
+       "from": 153.5,
+       "to": 153.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -18331,7 +20035,7 @@
    "start": "2026-12-13T01:00:00Z",
    "home": "Loyola (Chi) Ramblers",
    "away": "IUPUI Jaguars",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -18428,7 +20132,17 @@
       "bookFair": -13.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -13.5,
+       "to": -13.5
+      },
+      "draftkings": {
+       "from": -13.5,
+       "to": -13.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -18525,7 +20239,17 @@
       "bookFair": 152.01,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 152.0,
+       "to": 152.0
+      },
+      "draftkings": {
+       "from": 152.5,
+       "to": 152.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -18536,7 +20260,7 @@
    "start": "2026-12-13T01:00:00Z",
    "home": "UC Santa Barbara Gauchos",
    "away": "Yale Bulldogs",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -18550,7 +20274,7 @@
       "kalshi": {
        "point": -8.5,
        "home": 113.0,
-       "away": -122.0,
+       "away": -117.0,
        "draw": null,
        "role": "primary"
       },
@@ -18584,8 +20308,8 @@
       },
       "pinnacle": {
        "point": -7.5,
-       "home": -112.0,
-       "away": -105.0,
+       "home": -113.0,
+       "away": -104.0,
        "draw": null,
        "role": "reference"
       },
@@ -18616,24 +20340,34 @@
        "book": "kalshi",
        "price": 113,
        "point": -8.5,
-       "ev": -0.0189
+       "ev": -0.0143
       },
       "away": {
        "book": "fanduel",
        "price": -102,
        "point": 7.5,
-       "ev": -0.0251
+       "ev": -0.0295
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.26,
+      "size": 0.33,
       "units": "points",
-      "pinFair": -7.76,
+      "pinFair": -7.83,
       "bookFair": -7.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -7.5,
+       "to": -7.5
+      },
+      "draftkings": {
+       "from": -7.5,
+       "to": -7.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -18646,8 +20380,8 @@
       },
       "kalshi": {
        "point": 135.5,
-       "home": 104.0,
-       "away": -108.0,
+       "home": 100.0,
+       "away": -104.0,
        "draw": null,
        "role": "primary"
       },
@@ -18674,15 +20408,15 @@
       },
       "betmgm": {
        "point": 134.5,
-       "home": -110.0,
-       "away": -110.0,
+       "home": -115.0,
+       "away": -105.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
        "point": 135.0,
-       "home": -101.0,
-       "away": -120.0,
+       "home": -111.0,
+       "away": -109.0,
        "draw": null,
        "role": "reference"
       },
@@ -18713,24 +20447,34 @@
        "book": "draftkings",
        "price": -110,
        "point": 134.5,
-       "ev": -0.0636
+       "ev": -0.0203
       },
       "under": {
        "book": "kalshi",
-       "price": -108,
+       "price": -104,
        "point": 135.5,
-       "ev": -0.0097
+       "ev": -0.035
       }
      },
      "lean": {
-      "side": "under",
-      "size": 0.43,
+      "side": "over",
+      "size": 0.5,
       "units": "points",
-      "pinFair": 134.07,
+      "pinFair": 135.0,
       "bookFair": 134.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 135.0,
+       "to": 135.0
+      },
+      "draftkings": {
+       "from": 134.5,
+       "to": 134.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -18741,7 +20485,7 @@
    "start": "2026-12-13T01:00:00Z",
    "home": "UConn Huskies",
    "away": "Kansas Jayhawks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -18796,8 +20540,8 @@
       },
       "betonlineag": {
        "point": -4.0,
-       "home": -114.0,
-       "away": -106.0,
+       "home": -108.0,
+       "away": -112.0,
        "draw": null,
        "role": "reference"
       },
@@ -18838,7 +20582,17 @@
       "bookFair": -3.75,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "draftkings": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -18892,9 +20646,9 @@
        "role": "other"
       },
       "betonlineag": {
-       "point": 147.5,
-       "home": -115.0,
-       "away": -105.0,
+       "point": 148.0,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "reference"
       },
@@ -18935,7 +20689,17 @@
       "bookFair": 148.2,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 148.5,
+       "to": 148.5
+      },
+      "draftkings": {
+       "from": 148.5,
+       "to": 148.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -18946,7 +20710,7 @@
    "start": "2026-12-13T01:10:00Z",
    "home": "Cleveland Cavaliers",
    "away": "Golden State Warriors",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -19008,8 +20772,8 @@
       },
       "pinnacle": {
        "point": null,
-       "home": -142.0,
-       "away": 126.0,
+       "home": -143.0,
+       "away": 127.0,
        "draw": null,
        "role": "reference"
       },
@@ -19026,26 +20790,36 @@
        "book": "fanduel",
        "price": -142,
        "point": null,
-       "ev": -0.0284
+       "ev": -0.0254
       },
       "away": {
        "book": "betmgm",
        "price": 125,
        "point": null,
-       "ev": -0.0327
+       "ev": -0.0368
       }
      },
      "lean": {
-      "side": "away",
-      "size": 0.0013,
+      "side": "home",
+      "size": 0.0005,
       "units": "prob",
       "pinFair": [
-       0.5701,
-       0.4299
+       0.5719,
+       0.4281
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -142,
+       "to": -143
+      },
+      "draftkings": {
+       "from": -147,
+       "to": -147
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
@@ -19107,8 +20881,8 @@
       },
       "pinnacle": {
        "point": -3.0,
-       "home": -107.0,
-       "away": -105.0,
+       "home": -108.0,
+       "away": -104.0,
        "draw": null,
        "role": "reference"
       },
@@ -19125,24 +20899,34 @@
        "book": "fanduel",
        "price": -112,
        "point": -2.5,
-       "ev": -0.018
+       "ev": -0.0137
       },
       "away": {
        "book": "kalshi",
        "price": -108,
        "point": 3.5,
-       "ev": -0.0419
+       "ev": -0.0462
       }
      },
      "lean": {
-      "side": "away",
-      "size": 0.0,
+      "side": "home",
+      "size": 0.14,
       "units": "points",
-      "pinFair": -3.0,
+      "pinFair": -3.14,
       "bookFair": -3.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.0,
+       "to": -3.0
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -19153,7 +20937,7 @@
    "start": "2026-12-13T01:10:00Z",
    "home": "Dallas Stars",
    "away": "St Louis Blues",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -19252,7 +21036,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -179,
+       "to": -179
+      },
+      "draftkings": {
+       "from": -185,
+       "to": -185
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -19349,7 +21143,17 @@
       "bookFair": 5.66,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.0,
+       "to": 6.0
+      },
+      "draftkings": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -19360,7 +21164,7 @@
    "start": "2026-12-13T01:40:00Z",
    "home": "Miami Heat",
    "away": "New York Knicks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -19373,8 +21177,8 @@
       },
       "kalshi": {
        "point": null,
-       "home": -127.0,
-       "away": 122.0,
+       "home": -122.0,
+       "away": 117.0,
        "draw": null,
        "role": "primary"
       },
@@ -19437,10 +21241,10 @@
      },
      "best": {
       "home": {
-       "book": "draftkings",
-       "price": -136,
+       "book": "kalshi",
+       "price": -122,
        "point": null,
-       "ev": -0.0515
+       "ev": -0.0358
       },
       "away": {
        "book": "fanduel",
@@ -19459,7 +21263,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -129,
+       "to": -129
+      },
+      "draftkings": {
+       "from": -136,
+       "to": -136
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
@@ -19556,7 +21370,17 @@
       "bookFair": -2.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -19567,7 +21391,7 @@
    "start": "2026-12-13T02:00:00Z",
    "home": "Colorado Buffaloes",
    "away": "Central Arkansas Bears",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -19664,7 +21488,17 @@
       "bookFair": -11.03,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -11.0,
+       "to": -11.0
+      },
+      "draftkings": {
+       "from": -11.5,
+       "to": -11.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -19761,7 +21595,17 @@
       "bookFair": 147.11,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 147.0,
+       "to": 147.0
+      },
+      "draftkings": {
+       "from": 147.5,
+       "to": 147.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -19772,7 +21616,7 @@
    "start": "2026-12-13T02:00:00Z",
    "home": "San Jos\u00e9 St Spartans",
    "away": "Southern Utah Thunderbirds",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -19869,7 +21713,17 @@
       "bookFair": -13.77,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -14.5,
+       "to": -14.5
+      },
+      "draftkings": {
+       "from": -13.5,
+       "to": -13.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -19966,7 +21820,17 @@
       "bookFair": 150.7,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 150.5,
+       "to": 150.5
+      },
+      "draftkings": {
+       "from": 150.5,
+       "to": 150.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -19977,7 +21841,7 @@
    "start": "2026-12-13T02:10:00Z",
    "home": "Phoenix Suns",
    "away": "Minnesota Timberwolves",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -20076,7 +21940,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 102,
+       "to": 102
+      },
+      "draftkings": {
+       "from": 105,
+       "to": 105
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
@@ -20089,8 +21963,8 @@
       },
       "kalshi": {
        "point": 1.5,
-       "home": 100.0,
-       "away": -108.0,
+       "home": -104.0,
+       "away": -104.0,
        "draw": null,
        "role": "primary"
       },
@@ -20159,10 +22033,10 @@
        "ev": 0.0005
       },
       "away": {
-       "book": "draftkings",
-       "price": -112,
+       "book": "kalshi",
+       "price": -104,
        "point": -1.5,
-       "ev": -0.0536
+       "ev": -0.0518
       }
      },
      "lean": {
@@ -20173,7 +22047,17 @@
       "bookFair": 1.63,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "draftkings": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -20184,7 +22068,7 @@
    "start": "2026-12-13T02:10:00Z",
    "home": "Colorado Avalanche",
    "away": "Washington Capitals",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -20283,7 +22167,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -143,
+       "to": -143
+      },
+      "draftkings": {
+       "from": -148,
+       "to": -148
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -20380,7 +22274,17 @@
       "bookFair": 6.8,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -20391,7 +22295,7 @@
    "start": "2026-12-13T02:40:00Z",
    "home": "Utah Jazz",
    "away": "Denver Nuggets",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -20461,7 +22365,7 @@
       "pinnacle": {
        "point": null,
        "home": 186.0,
-       "away": -215.0,
+       "away": -216.0,
        "draw": null,
        "role": "reference"
       }
@@ -20471,26 +22375,36 @@
        "book": "draftkings",
        "price": 180,
        "point": null,
-       "ev": -0.0515
+       "ev": -0.0524
       },
       "away": {
        "book": "fanduel",
        "price": -215,
        "point": null,
-       "ev": -0.0312
+       "ev": -0.0307
       }
      },
      "lean": {
       "side": "away",
-      "size": 0.0041,
+      "size": 0.0044,
       "units": "prob",
       "pinFair": [
-       0.3387,
-       0.6613
+       0.3384,
+       0.6616
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 186,
+       "to": 186
+      },
+      "draftkings": {
+       "from": 180,
+       "to": 180
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
@@ -20552,8 +22466,8 @@
       },
       "pinnacle": {
        "point": 5.5,
-       "home": -106.0,
-       "away": -106.0,
+       "home": -105.0,
+       "away": -107.0,
        "draw": null,
        "role": "reference"
       }
@@ -20563,13 +22477,13 @@
        "book": "fanduel",
        "price": -106,
        "point": 5.5,
-       "ev": -0.0283
+       "ev": -0.0328
       },
       "away": {
        "book": "draftkings",
        "price": -110,
        "point": -5.5,
-       "ev": -0.0455
+       "ev": -0.0411
       }
      },
      "lean": {
@@ -20580,7 +22494,17 @@
       "bookFair": 5.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "draftkings": {
+       "from": 5.5,
+       "to": 5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -20591,7 +22515,7 @@
    "start": "2026-12-13T03:00:00Z",
    "home": "CSU Northridge Matadors",
    "away": "North Dakota Fighting Hawks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -20674,7 +22598,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -9.5,
+       "to": -9.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -20757,7 +22687,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 164.5,
+       "to": 164.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -20768,7 +22704,7 @@
    "start": "2026-12-13T03:00:00Z",
    "home": "Creighton Bluejays",
    "away": "Gonzaga Bulldogs",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -20787,9 +22723,9 @@
        "role": "primary"
       },
       "fanduel": {
-       "point": 0.5,
-       "home": -108.0,
-       "away": -112.0,
+       "point": 1.5,
+       "home": -114.0,
+       "away": -106.0,
        "draw": null,
        "role": "primary"
       },
@@ -20845,16 +22781,16 @@
      },
      "best": {
       "home": {
-       "book": "kalshi",
-       "price": -108,
+       "book": "fanduel",
+       "price": -114,
        "point": 1.5,
-       "ev": -0.0291
+       "ev": -0.0219
       },
       "away": {
-       "book": "fanduel",
-       "price": -112,
-       "point": -0.5,
-       "ev": -0.0291
+       "book": "draftkings",
+       "price": 102,
+       "point": -1.5,
+       "ev": -0.0326
       }
      },
      "lean": {
@@ -20865,7 +22801,17 @@
       "bookFair": 0.71,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "draftkings": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -20962,7 +22908,17 @@
       "bookFair": 159.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 159.0,
+       "to": 159.0
+      },
+      "draftkings": {
+       "from": 159.5,
+       "to": 159.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -20973,7 +22929,7 @@
    "start": "2026-12-13T03:00:00Z",
    "home": "Nevada Wolf Pack",
    "away": "Sam Houston St Bearkats",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -21056,7 +23012,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -13.5,
+       "to": -13.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -21139,7 +23101,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 152.5,
+       "to": 152.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -21150,7 +23118,7 @@
    "start": "2026-12-13T03:00:00Z",
    "home": "Utah State Aggies",
    "away": "Winthrop Eagles",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -21205,7 +23173,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -31.5,
+       "to": -31.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -21267,7 +23241,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 172.5,
+       "to": 172.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -21278,7 +23258,7 @@
    "start": "2026-12-13T03:10:00Z",
    "home": "Portland Trail Blazers",
    "away": "Atlanta Hawks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -21377,7 +23357,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -113,
+       "to": -113
+      },
+      "draftkings": {
+       "from": -117,
+       "to": -117
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
@@ -21474,7 +23464,17 @@
       "bookFair": -1.21,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -1.5,
+       "to": -1.5
+      },
+      "draftkings": {
+       "from": -1.5,
+       "to": -1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -21485,7 +23485,7 @@
    "start": "2026-12-13T03:10:00Z",
    "home": "Los Angeles Kings",
    "away": "Vancouver Canucks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -21568,7 +23568,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -265,
+       "to": -265
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -21651,7 +23657,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -21662,7 +23674,7 @@
    "start": "2026-12-13T03:10:00Z",
    "home": "Seattle Kraken",
    "away": "Nashville Predators",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -21761,7 +23773,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 143,
+       "to": 143
+      },
+      "draftkings": {
+       "from": 130,
+       "to": 130
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -21858,7 +23880,17 @@
       "bookFair": 6.54,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "draftkings": {
+       "from": 6.5,
+       "to": 6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -21869,7 +23901,7 @@
    "start": "2026-12-13T04:59:00Z",
    "home": "Hawai'i Rainbow Warriors",
    "away": "SE Louisiana Lions",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -21945,7 +23977,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -11.5,
+       "to": -11.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -22021,7 +24059,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 136.5,
+       "to": 136.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -22032,7 +24076,7 @@
    "start": "2026-12-13T04:59:00Z",
    "home": "Santa Clara Broncos",
    "away": "Murray St Racers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -22080,8 +24124,8 @@
       },
       "pinnacle": {
        "point": 3.5,
-       "home": -104.0,
-       "away": -112.0,
+       "home": -106.0,
+       "away": -110.0,
        "draw": null,
        "role": "reference"
       },
@@ -22112,24 +24156,34 @@
        "book": "kalshi",
        "price": 104,
        "point": 3.5,
-       "ev": -0.0327
+       "ev": -0.0239
       },
       "away": {
        "book": "draftkings",
        "price": -110,
        "point": -3.5,
-       "ev": -0.0284
+       "ev": -0.037
       }
      },
      "lean": {
       "side": "away",
-      "size": 0.26,
+      "size": 0.13,
       "units": "points",
-      "pinFair": 3.76,
+      "pinFair": 3.63,
       "bookFair": 3.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 3.5,
+       "to": 3.5
+      },
+      "draftkings": {
+       "from": 3.5,
+       "to": 3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -22178,7 +24232,7 @@
       "pinnacle": {
        "point": 166.0,
        "home": -116.0,
-       "away": -104.0,
+       "away": -105.0,
        "draw": null,
        "role": "reference"
       },
@@ -22209,13 +24263,13 @@
        "book": "betmgm",
        "price": -105,
        "point": 166.5,
-       "ev": -0.0199
+       "ev": -0.0222
       },
       "under": {
        "book": "kalshi",
        "price": 108,
        "point": 165.5,
-       "ev": -0.0447
+       "ev": -0.0423
       }
      },
      "lean": {
@@ -22226,7 +24280,17 @@
       "bookFair": 166.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 166.0,
+       "to": 166.0
+      },
+      "draftkings": {
+       "from": 166.5,
+       "to": 166.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -22237,7 +24301,7 @@
    "start": "2026-12-13T14:00:00Z",
    "home": "Arsenal",
    "away": "Bournemouth",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -22343,7 +24407,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -155,
+       "to": -155
+      },
+      "draftkings": {
+       "from": -160,
+       "to": -160
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -22354,7 +24428,7 @@
    "start": "2026-12-13T14:00:00Z",
    "home": "Brighton and Hove Albion",
    "away": "Everton",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -22460,7 +24534,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -141,
+       "to": -141
+      },
+      "draftkings": {
+       "from": -140,
+       "to": -140
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -22471,7 +24555,7 @@
    "start": "2026-12-13T14:00:00Z",
    "home": "Sunderland",
    "away": "Nottingham Forest",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -22570,7 +24654,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 281,
+       "to": 281
+      },
+      "draftkings": {
+       "from": 275,
+       "to": 275
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -22581,7 +24675,7 @@
    "start": "2026-12-13T16:30:00Z",
    "home": "Coventry City",
    "away": "Aston Villa",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -22687,7 +24781,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 303,
+       "to": 303
+      },
+      "draftkings": {
+       "from": 280,
+       "to": 280
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -22698,7 +24802,7 @@
    "start": "2026-12-13T18:00:00Z",
    "home": "Baltimore Ravens",
    "away": "Tampa Bay Buccaneers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -22718,8 +24822,8 @@
       },
       "fanduel": {
        "point": -2.5,
-       "home": -105.0,
-       "away": -115.0,
+       "home": -106.0,
+       "away": -114.0,
        "draw": null,
        "role": "primary"
       },
@@ -22776,9 +24880,9 @@
      "best": {
       "home": {
        "book": "fanduel",
-       "price": -105,
+       "price": -106,
        "point": -2.5,
-       "ev": -0.0283
+       "ev": -0.0328
       },
       "away": {
        "book": "draftkings",
@@ -22795,7 +24899,17 @@
       "bookFair": -2.57,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -22892,7 +25006,17 @@
       "bookFair": 43.34,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 43.5,
+       "to": 43.5
+      },
+      "draftkings": {
+       "from": 43.5,
+       "to": 43.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -22903,7 +25027,7 @@
    "start": "2026-12-13T18:00:00Z",
    "home": "Carolina Panthers",
    "away": "New Orleans Saints",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -23000,7 +25124,17 @@
       "bookFair": -5.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -5.5,
+       "to": -5.5
+      },
+      "draftkings": {
+       "from": -5.5,
+       "to": -5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -23020,8 +25154,8 @@
       },
       "fanduel": {
        "point": 45.5,
-       "home": -112.0,
-       "away": -108.0,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "primary"
       },
@@ -23084,9 +25218,9 @@
       },
       "under": {
        "book": "fanduel",
-       "price": -108,
+       "price": -110,
        "point": 45.5,
-       "ev": -0.0285
+       "ev": -0.037
       }
      },
      "lean": {
@@ -23097,7 +25231,17 @@
       "bookFair": 45.28,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 45.5,
+       "to": 45.5
+      },
+      "draftkings": {
+       "from": 45.5,
+       "to": 45.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -23108,7 +25252,7 @@
    "start": "2026-12-13T18:00:00Z",
    "home": "Cincinnati Bengals",
    "away": "Kansas City Chiefs",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -23205,7 +25349,17 @@
       "bookFair": 2.61,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "draftkings": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -23302,7 +25456,17 @@
       "bookFair": 48.19,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 48.5,
+       "to": 48.5
+      },
+      "draftkings": {
+       "from": 48.5,
+       "to": 48.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -23313,7 +25477,7 @@
    "start": "2026-12-13T18:00:00Z",
    "home": "Cleveland Browns",
    "away": "Atlanta Falcons",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -23410,7 +25574,17 @@
       "bookFair": -3.22,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.5,
+       "to": -3.5
+      },
+      "draftkings": {
+       "from": -3.0,
+       "to": -3.0
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -23507,7 +25681,17 @@
       "bookFair": 35.81,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 36.5,
+       "to": 36.5
+      },
+      "draftkings": {
+       "from": 35.5,
+       "to": 35.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -23518,7 +25702,7 @@
    "start": "2026-12-13T18:00:00Z",
    "home": "Detroit Lions",
    "away": "Tennessee Titans",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -23615,7 +25799,17 @@
       "bookFair": -9.75,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -10.5,
+       "to": -10.5
+      },
+      "draftkings": {
+       "from": -10.0,
+       "to": -10.0
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -23712,7 +25906,17 @@
       "bookFair": 53.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 53.0,
+       "to": 53.0
+      },
+      "draftkings": {
+       "from": 53.5,
+       "to": 53.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -23723,7 +25927,7 @@
    "start": "2026-12-13T18:00:00Z",
    "home": "Miami Dolphins",
    "away": "Chicago Bears",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -23820,7 +26024,17 @@
       "bookFair": 15.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 16.5,
+       "to": 16.5
+      },
+      "draftkings": {
+       "from": 15.5,
+       "to": 15.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -23917,7 +26131,17 @@
       "bookFair": 40.69,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 41.0,
+       "to": 41.0
+      },
+      "draftkings": {
+       "from": 40.5,
+       "to": 40.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -23928,7 +26152,7 @@
    "start": "2026-12-13T18:00:00Z",
    "home": "New York Jets",
    "away": "Denver Broncos",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -24025,7 +26249,17 @@
       "bookFair": 2.89,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "draftkings": {
+       "from": 3.0,
+       "to": 3.0
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -24122,7 +26356,17 @@
       "bookFair": 42.91,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 43.0,
+       "to": 43.0
+      },
+      "draftkings": {
+       "from": 42.5,
+       "to": 42.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -24133,7 +26377,7 @@
    "start": "2026-12-13T18:00:00Z",
    "home": "Philadelphia Eagles",
    "away": "Indianapolis Colts",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -24230,7 +26474,17 @@
       "bookFair": -2.81,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.0,
+       "to": -3.0
+      },
+      "draftkings": {
+       "from": -3.0,
+       "to": -3.0
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -24327,7 +26581,17 @@
       "bookFair": 42.19,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 42.0,
+       "to": 42.0
+      },
+      "draftkings": {
+       "from": 42.5,
+       "to": 42.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -24338,7 +26602,7 @@
    "start": "2026-12-13T18:00:00Z",
    "home": "Washington Commanders",
    "away": "Houston Texans",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -24435,7 +26699,17 @@
       "bookFair": 3.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 3.0,
+       "to": 3.0
+      },
+      "draftkings": {
+       "from": 3.0,
+       "to": 3.0
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -24532,7 +26806,17 @@
       "bookFair": 45.02,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 45.0,
+       "to": 45.0
+      },
+      "draftkings": {
+       "from": 45.5,
+       "to": 45.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -24543,7 +26827,7 @@
    "start": "2026-12-13T19:00:00Z",
    "home": "Crystal Palace",
    "away": "Manchester United",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -24649,7 +26933,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 212,
+       "to": 212
+      },
+      "draftkings": {
+       "from": 215,
+       "to": 215
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -24660,7 +26954,7 @@
    "start": "2026-12-13T21:05:00Z",
    "home": "Las Vegas Raiders",
    "away": "Los Angeles Chargers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -24750,7 +27044,17 @@
       "bookFair": -3.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.0,
+       "to": -3.0
+      },
+      "draftkings": {
+       "from": -3.0,
+       "to": -3.0
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -24840,7 +27144,17 @@
       "bookFair": 43.16,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 44.0,
+       "to": 44.0
+      },
+      "draftkings": {
+       "from": 43.5,
+       "to": 43.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -24851,7 +27165,7 @@
    "start": "2026-12-13T21:25:00Z",
    "home": "San Francisco 49ers",
    "away": "Los Angeles Rams",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -24948,7 +27262,17 @@
       "bookFair": -5.87,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -6.0,
+       "to": -6.0
+      },
+      "draftkings": {
+       "from": -5.5,
+       "to": -5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -24968,8 +27292,8 @@
       },
       "fanduel": {
        "point": 46.5,
-       "home": -108.0,
-       "away": -112.0,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "primary"
       },
@@ -25045,7 +27369,17 @@
       "bookFair": 46.8,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 46.5,
+       "to": 46.5
+      },
+      "draftkings": {
+       "from": 46.5,
+       "to": 46.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -25056,7 +27390,7 @@
    "start": "2026-12-13T21:25:00Z",
    "home": "Seattle Seahawks",
    "away": "New York Giants",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -25153,7 +27487,17 @@
       "bookFair": -9.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -10.0,
+       "to": -10.0
+      },
+      "draftkings": {
+       "from": -9.5,
+       "to": -9.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -25250,7 +27594,17 @@
       "bookFair": 39.68,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 39.5,
+       "to": 39.5
+      },
+      "draftkings": {
+       "from": 39.5,
+       "to": 39.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -25261,7 +27615,7 @@
    "start": "2026-12-14T01:20:00Z",
    "home": "Green Bay Packers",
    "away": "Buffalo Bills",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -25358,7 +27712,17 @@
       "bookFair": 2.61,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "draftkings": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -25455,7 +27819,17 @@
       "bookFair": 51.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 50.5,
+       "to": 50.5
+      },
+      "draftkings": {
+       "from": 50.5,
+       "to": 50.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -25466,7 +27840,7 @@
    "start": "2026-12-14T20:00:00Z",
    "home": "Hull City",
    "away": "Tottenham Hotspur",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -25572,7 +27946,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 355,
+       "to": 355
+      },
+      "draftkings": {
+       "from": 350,
+       "to": 350
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -25583,7 +27967,7 @@
    "start": "2026-12-15T01:15:00Z",
    "home": "Jacksonville Jaguars",
    "away": "Pittsburgh Steelers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -25680,7 +28064,17 @@
       "bookFair": -6.59,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -6.5,
+       "to": -6.5
+      },
+      "draftkings": {
+       "from": -6.5,
+       "to": -6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -25777,7 +28171,17 @@
       "bookFair": 38.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 38.0,
+       "to": 38.0
+      },
+      "draftkings": {
+       "from": 38.5,
+       "to": 38.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -25788,7 +28192,7 @@
    "start": "2026-12-18T01:15:00Z",
    "home": "Los Angeles Chargers",
    "away": "San Francisco 49ers",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -25843,7 +28247,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 13.5,
+       "to": 13.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -25898,7 +28308,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 46.5,
+       "to": 46.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -25909,7 +28325,7 @@
    "start": "2026-12-19T12:30:00Z",
    "home": "Brentford",
    "away": "Newcastle United",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -25994,7 +28410,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -122,
+       "to": -122
+      },
+      "draftkings": {
+       "from": -125,
+       "to": -125
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -26005,7 +28431,7 @@
    "start": "2026-12-19T15:00:00Z",
    "home": "Bournemouth",
    "away": "Coventry City",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -26090,7 +28516,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -225,
+       "to": -225
+      },
+      "draftkings": {
+       "from": -225,
+       "to": -225
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -26101,7 +28537,7 @@
    "start": "2026-12-19T15:00:00Z",
    "home": "Leeds United",
    "away": "Fulham",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -26186,7 +28622,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -118,
+       "to": -118
+      },
+      "draftkings": {
+       "from": -115,
+       "to": -115
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -26197,7 +28643,7 @@
    "start": "2026-12-19T15:00:00Z",
    "home": "Manchester City",
    "away": "Hull City",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -26282,7 +28728,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -586,
+       "to": -586
+      },
+      "draftkings": {
+       "from": -550,
+       "to": -550
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -26293,7 +28749,7 @@
    "start": "2026-12-19T17:30:00Z",
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -26378,7 +28834,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -128,
+       "to": -128
+      },
+      "draftkings": {
+       "from": -130,
+       "to": -130
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -26389,7 +28855,7 @@
    "start": "2026-12-19T22:00:00Z",
    "home": "Philadelphia Eagles",
    "away": "Seattle Seahawks",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -26444,7 +28910,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 7.5,
+       "to": 7.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -26499,7 +28971,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 40.5,
+       "to": 40.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -26510,7 +28988,7 @@
    "start": "2026-12-20T01:20:00Z",
    "home": "Buffalo Bills",
    "away": "Chicago Bears",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -26565,7 +29043,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -1.5,
+       "to": -1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -26620,7 +29104,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 52.5,
+       "to": 52.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -26631,7 +29121,7 @@
    "start": "2026-12-20T14:00:00Z",
    "home": "Brighton and Hove Albion",
    "away": "Ipswich Town",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -26716,7 +29206,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -273,
+       "to": -273
+      },
+      "draftkings": {
+       "from": -275,
+       "to": -275
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -26727,7 +29227,7 @@
    "start": "2026-12-20T14:00:00Z",
    "home": "Nottingham Forest",
    "away": "Everton",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -26812,7 +29312,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 104,
+       "to": 104
+      },
+      "draftkings": {
+       "from": 105,
+       "to": 105
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -26823,7 +29333,7 @@
    "start": "2026-12-20T14:00:00Z",
    "home": "Sunderland",
    "away": "Crystal Palace",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -26908,7 +29418,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 116,
+       "to": 116
+      },
+      "draftkings": {
+       "from": 110,
+       "to": 110
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -26919,7 +29439,7 @@
    "start": "2026-12-20T16:30:00Z",
    "home": "Arsenal",
    "away": "Manchester United",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -27004,7 +29524,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -219,
+       "to": -219
+      },
+      "draftkings": {
+       "from": -230,
+       "to": -230
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -27015,7 +29545,7 @@
    "start": "2026-12-20T18:00:00Z",
    "home": "Carolina Panthers",
    "away": "Cincinnati Bengals",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -27070,7 +29600,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 3.5,
+       "to": 3.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -27125,7 +29661,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 50.5,
+       "to": 50.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -27136,7 +29678,7 @@
    "start": "2026-12-20T18:00:00Z",
    "home": "Green Bay Packers",
    "away": "Miami Dolphins",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -27191,7 +29733,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -14.5,
+       "to": -14.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -27246,7 +29794,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 42.5,
+       "to": 42.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -27257,7 +29811,7 @@
    "start": "2026-12-20T18:00:00Z",
    "home": "Houston Texans",
    "away": "Jacksonville Jaguars",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -27312,7 +29866,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -27367,7 +29927,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 47.5,
+       "to": 47.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -27378,7 +29944,7 @@
    "start": "2026-12-20T18:00:00Z",
    "home": "New York Giants",
    "away": "Cleveland Browns",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -27433,7 +29999,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -3.0,
+       "to": -3.0
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -27488,7 +30060,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 40.5,
+       "to": 40.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -27499,7 +30077,7 @@
    "start": "2026-12-20T18:00:00Z",
    "home": "Pittsburgh Steelers",
    "away": "Baltimore Ravens",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -27554,7 +30132,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -27609,7 +30193,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 40.5,
+       "to": 40.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -27620,7 +30210,7 @@
    "start": "2026-12-20T18:00:00Z",
    "home": "Tampa Bay Buccaneers",
    "away": "New Orleans Saints",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -27675,7 +30265,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -6.0,
+       "to": -6.0
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -27730,7 +30326,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 42.5,
+       "to": 42.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -27741,7 +30343,7 @@
    "start": "2026-12-20T18:00:00Z",
    "home": "Tennessee Titans",
    "away": "Indianapolis Colts",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -27796,7 +30398,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -27851,7 +30459,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 46.5,
+       "to": 46.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -27862,7 +30476,7 @@
    "start": "2026-12-20T18:00:00Z",
    "home": "Washington Commanders",
    "away": "Atlanta Falcons",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -27917,7 +30531,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -5.5,
+       "to": -5.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -27972,7 +30592,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 42.5,
+       "to": 42.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -27983,7 +30609,7 @@
    "start": "2026-12-20T21:05:00Z",
    "home": "Arizona Cardinals",
    "away": "New York Jets",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -28038,7 +30664,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 3.0,
+       "to": 3.0
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -28093,7 +30725,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 45.5,
+       "to": 45.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -28104,7 +30742,7 @@
    "start": "2026-12-20T21:25:00Z",
    "home": "Las Vegas Raiders",
    "away": "Denver Broncos",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -28159,7 +30797,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 4.5,
+       "to": 4.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -28214,7 +30858,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 43.5,
+       "to": 43.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -28225,7 +30875,7 @@
    "start": "2026-12-20T21:25:00Z",
    "home": "Los Angeles Rams",
    "away": "Dallas Cowboys",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -28280,7 +30930,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -6.5,
+       "to": -6.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -28335,7 +30991,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 51.5,
+       "to": 51.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -28346,7 +31008,7 @@
    "start": "2026-12-21T01:20:00Z",
    "home": "Minnesota Vikings",
    "away": "Detroit Lions",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -28401,7 +31063,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -28456,7 +31124,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 45.5,
+       "to": 45.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -28467,7 +31141,7 @@
    "start": "2026-12-21T20:00:00Z",
    "home": "Chelsea",
    "away": "Aston Villa",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -28552,7 +31226,17 @@
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -102,
+       "to": -102
+      },
+      "draftkings": {
+       "from": -105,
+       "to": -105
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   },
@@ -28563,7 +31247,7 @@
    "start": "2026-12-22T01:15:00Z",
    "home": "Kansas City Chiefs",
    "away": "New England Patriots",
-   "snapshot": "2026-12-12T12:23+00:00",
+   "snapshot": "2026-12-12T12:28+00:00",
    "markets": {
     "spreads": {
      "books": {
@@ -28618,7 +31302,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -8.5,
+       "to": -8.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     },
     "totals": {
      "books": {
@@ -28673,7 +31363,13 @@
       }
      },
      "lean": null,
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": 41.5,
+       "to": 41.5
+      },
+      "since": "2026-12-12T12:23+00:00"
+     }
     }
    }
   }
