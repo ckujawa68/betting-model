@@ -3898,5 +3898,58 @@
    }
   },
   "checked": "2026-12-12"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "tot_high",
+   "weekend"
+  ],
+  "title": "Weekend high NHL totals go under",
+  "story": "Weekend slates draw the most recreational money, which leans to overs; when the posted total is already high, books can shade the over and the under may be underpriced.",
+  "id": "L049",
+  "source": "story",
+  "since": "2026-12-12",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "pub_low",
+   "weekday"
+  ],
+  "title": "Unpopular CBB underdogs on weekdays",
+  "story": "Weekday college games get thin sharp attention but heavy public action on name favorites; underdogs taking few bets may close at a number that still overrates the favorite. Companion to L048 (weekends).",
+  "id": "L050",
+  "source": "story",
+  "since": "2026-12-12",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "high_major",
+   "weekend",
+   "tot_high"
+  ],
+  "title": "High-major weekend CBB high totals go under",
+  "story": "Televised weekend high-major games with big totals attract public over bets; books may shade the total up, leaving value on the under.",
+  "id": "L051",
+  "source": "story",
+  "since": "2026-12-12",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
