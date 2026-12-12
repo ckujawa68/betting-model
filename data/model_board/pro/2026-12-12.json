@@ -1,0 +1,48 @@
+{
+ "builtAt": "2026-12-12T12:23+00:00",
+ "params": {
+  "nba": {
+   "model": "nba-ratings-v1",
+   "challenger": "nba-blend-v1",
+   "params": {
+    "half_life": 120,
+    "lam": 12,
+    "prior_keep": 0.8,
+    "hca0": 2.5,
+    "lam_hca": 50.0
+   },
+   "sigma": 12.901,
+   "weightEarly": 0.071,
+   "weightLate": 0.028,
+   "earlyMonths": [
+    10,
+    11,
+    12
+   ],
+   "fitSeasons": "2007-08 to 2025-26",
+   "games": 24407
+  },
+  "nhl": {
+   "model": "nhl-ratings-v1",
+   "challenger": "nhl-blend-v1",
+   "params": {
+    "half_life": 240,
+    "lam": 60,
+    "prior_keep": 1.0,
+    "hca0": 0.2,
+    "lam_hca": 500.0
+   },
+   "sigma": 2.3,
+   "weightEarly": 0.23,
+   "weightLate": 0.03,
+   "earlyMonths": [
+    10,
+    11,
+    12
+   ],
+   "fitSeasons": "2007-08 to 2022-23",
+   "games": 19261
+  }
+ },
+ "games": []
+}
