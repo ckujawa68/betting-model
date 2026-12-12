@@ -1,7 +1,7 @@
 {
  "weekStart": "2026-11-30",
  "weekEnd": "2026-12-06",
- "builtOn": "2026-12-11",
+ "builtOn": "2026-12-12",
  "real": {
   "week": {
    "w": 24,
@@ -34,13 +34,13 @@
    "pending": 0
   },
   "season": {
-   "w": 41,
-   "l": 42,
+   "w": 43,
+   "l": 45,
    "p": 2,
-   "units": -5.13,
-   "hit": 0.494,
-   "clv": 0.07,
-   "clvN": 67,
+   "units": -6.94,
+   "hit": 0.489,
+   "clv": 0.08,
+   "clvN": 68,
    "pending": 5
   },
   "bySport": {
@@ -108,14 +108,14 @@
    "pending": 0
   },
   "season": {
-   "w": 231,
-   "l": 251,
+   "w": 237,
+   "l": 256,
    "p": 2,
-   "units": -35.16,
-   "hit": 0.479,
+   "units": -34.74,
+   "hit": 0.481,
    "clv": -0.0,
-   "clvN": 235,
-   "pending": 14
+   "clvN": 246,
+   "pending": 28
   }
  },
  "scout": {
@@ -160,7 +160,7 @@
     "hit": 0.432,
     "clv": 0.03,
     "clvN": 111,
-    "pending": 0
+    "pending": 42
    }
   },
   "nba-ratings-v1": {
@@ -212,19 +212,19 @@
   {
    "id": "real",
    "label": "Real picks",
-   "scored": 83,
-   "logLoss": 0.6888,
-   "marketLogLoss": 0.6868,
+   "scored": 88,
+   "logLoss": 0.6822,
+   "marketLogLoss": 0.6801,
    "skill": -0.0021,
-   "clv": 0.07
+   "clv": 0.08
   },
   {
    "id": "practice",
    "label": "Practice picks",
-   "scored": 482,
+   "scored": 493,
    "logLoss": 0.6878,
-   "marketLogLoss": 0.6851,
-   "skill": -0.0026,
+   "marketLogLoss": 0.6853,
+   "skill": -0.0025,
    "clv": -0.0
   },
   {
@@ -344,7 +344,7 @@
  },
  "healthOk": true,
  "healthProblems": [
-  "Closing-line quality: 2026-12-09: median close confirmed 205 min before tip over 68 games (target 60 or less)"
+  "Closing-line quality: 2026-12-10: median close confirmed 748 min before tip over 80 games (target 60 or less)"
  ],
  "realPicks": [
   {

@@ -1,6 +1,6 @@
 # NHL market blend (`nhl-blend-v1`)
 
-*Challenger, NHL. Card rebuilt 2026-12-11.*
+*Challenger, NHL. Card rebuilt 2026-12-12.*
 
 ## What it does
 The NHL model's probability blended with the market's no-vig probability in log-odds.

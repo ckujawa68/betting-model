@@ -1,0 +1,111 @@
+{
+ "model": "nba-ratings-v1",
+ "asof": "2026-12-12",
+ "builtAt": "2026-12-12T12:26+00:00",
+ "fair": [
+  {
+   "gameId": "401910090",
+   "startUtc": "2026-12-12T22:00Z",
+   "homeName": "Memphis Grizzlies",
+   "awayName": "Milwaukee Bucks",
+   "date": "2026-12-12",
+   "home": "MEM",
+   "away": "MIL",
+   "fairHomeMargin": 10.11,
+   "fairHomeSpread": -10.1,
+   "homeWinProb": 0.7833,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910091",
+   "startUtc": "2026-12-13T00:00Z",
+   "homeName": "Washington Wizards",
+   "awayName": "Charlotte Hornets",
+   "date": "2026-12-12",
+   "home": "WAS",
+   "away": "CHA",
+   "fairHomeMargin": -0.94,
+   "fairHomeSpread": 0.9,
+   "homeWinProb": 0.4709,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910092",
+   "startUtc": "2026-12-13T00:30Z",
+   "homeName": "Philadelphia 76ers",
+   "awayName": "Orlando Magic",
+   "date": "2026-12-12",
+   "home": "PHI",
+   "away": "ORL",
+   "fairHomeMargin": 2.35,
+   "fairHomeSpread": -2.3,
+   "homeWinProb": 0.5722,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910093",
+   "startUtc": "2026-12-13T01:00Z",
+   "homeName": "Cleveland Cavaliers",
+   "awayName": "Golden State Warriors",
+   "date": "2026-12-12",
+   "home": "CLE",
+   "away": "GSW",
+   "fairHomeMargin": 0.2,
+   "fairHomeSpread": -0.2,
+   "homeWinProb": 0.5061,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910094",
+   "startUtc": "2026-12-13T01:30Z",
+   "homeName": "Miami Heat",
+   "awayName": "New York Knicks",
+   "date": "2026-12-12",
+   "home": "MIA",
+   "away": "NYK",
+   "fairHomeMargin": -0.13,
+   "fairHomeSpread": 0.1,
+   "homeWinProb": 0.496,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910095",
+   "startUtc": "2026-12-13T02:00Z",
+   "homeName": "Phoenix Suns",
+   "awayName": "Minnesota Timberwolves",
+   "date": "2026-12-12",
+   "home": "PHX",
+   "away": "MIN",
+   "fairHomeMargin": -5.34,
+   "fairHomeSpread": 5.3,
+   "homeWinProb": 0.3394,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910096",
+   "startUtc": "2026-12-13T02:30Z",
+   "homeName": "Utah Jazz",
+   "awayName": "Denver Nuggets",
+   "date": "2026-12-12",
+   "home": "UTA",
+   "away": "DEN",
+   "fairHomeMargin": -2.91,
+   "fairHomeSpread": 2.9,
+   "homeWinProb": 0.4109,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910097",
+   "startUtc": "2026-12-13T03:00Z",
+   "homeName": "Portland Trail Blazers",
+   "awayName": "Atlanta Hawks",
+   "date": "2026-12-12",
+   "home": "POR",
+   "away": "ATL",
+   "fairHomeMargin": 2.18,
+   "fairHomeSpread": -2.2,
+   "homeWinProb": 0.5671,
+   "sigma": 12.901
+  }
+ ]
+}

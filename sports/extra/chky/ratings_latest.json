@@ -1,17 +1,13 @@
 {
  "model": "chky-ratings-v0",
- "asof": "2026-12-11",
+ "asof": "2026-12-12",
  "season": "2026-27",
- "gamesUsed": 499,
- "hca": 0.368,
+ "gamesUsed": 516,
+ "hca": 0.382,
  "prior": "2025-26 (1148 games)",
  "ratings": [
   {
    "team": "Providence Friars",
-   "rating": 0.8
-  },
-  {
-   "team": "Wisconsin Badgers",
    "rating": 0.8
   },
   {
@@ -20,35 +16,39 @@
   },
   {
    "team": "Michigan Wolverines",
-   "rating": 0.76
+   "rating": 0.75
+  },
+  {
+   "team": "Wisconsin Badgers",
+   "rating": 0.73
   },
   {
    "team": "Dartmouth Big Green",
    "rating": 0.7
   },
   {
-   "team": "Western Michigan Broncos",
-   "rating": 0.63
-  },
-  {
    "team": "North Dakota Fighting Hawks",
-   "rating": 0.61
+   "rating": 0.6
   },
   {
    "team": "Minnesota Duluth Bulldogs",
-   "rating": 0.57
+   "rating": 0.58
+  },
+  {
+   "team": "Western Michigan Broncos",
+   "rating": 0.56
   },
   {
    "team": "Denver Pioneers",
-   "rating": 0.54
-  },
-  {
-   "team": "Augustana (SD) Vikings",
-   "rating": 0.46
+   "rating": 0.53
   },
   {
    "team": "Michigan State Spartans",
    "rating": 0.42
+  },
+  {
+   "team": "Augustana (SD) Vikings",
+   "rating": 0.39
   },
   {
    "team": "Boston College Eagles",
@@ -56,47 +56,47 @@
   },
   {
    "team": "Merrimack Warriors",
-   "rating": 0.31
+   "rating": 0.33
+  },
+  {
+   "team": "Northeastern Huskies",
+   "rating": 0.33
+  },
+  {
+   "team": "Colorado College Tigers",
+   "rating": 0.29
   },
   {
    "team": "Army Black Knights",
    "rating": 0.27
   },
   {
-   "team": "Northeastern Huskies",
-   "rating": 0.27
+   "team": "Miami (OH) RedHawks",
+   "rating": 0.23
   },
   {
    "team": "Michigan Tech Huskies",
-   "rating": 0.26
-  },
-  {
-   "team": "Colorado College Tigers",
-   "rating": 0.23
-  },
-  {
-   "team": "Miami (OH) RedHawks",
-   "rating": 0.23
+   "rating": 0.22
   },
   {
    "team": "Cornell Big Red",
    "rating": 0.21
   },
   {
-   "team": "Boston University Terriers",
-   "rating": 0.16
+   "team": "Omaha Mavericks",
+   "rating": 0.2
   },
   {
    "team": "Bentley Falcons",
    "rating": 0.15
   },
   {
-   "team": "Omaha Mavericks",
-   "rating": 0.14
-  },
-  {
    "team": "Augustana University (SD) Vikings",
    "rating": 0.12
+  },
+  {
+   "team": "Boston University Terriers",
+   "rating": 0.1
   },
   {
    "team": "St. Thomas - Minnesota Tommies",
@@ -111,23 +111,27 @@
    "rating": 0.05
   },
   {
-   "team": "Union Dutchmen",
-   "rating": 0.05
+   "team": "Sacred Heart Pioneers",
+   "rating": 0.04
+  },
+  {
+   "team": "Bowling Green Falcons",
+   "rating": -0.0
+  },
+  {
+   "team": "Minnesota State Mavericks",
+   "rating": 0.0
   },
   {
    "team": "Maine Black Bears",
-   "rating": 0.03
+   "rating": -0.01
   },
   {
-   "team": "Sacred Heart Pioneers",
-   "rating": 0.03
+   "team": "Union Dutchmen",
+   "rating": -0.02
   },
   {
    "team": "Assumption Falcons",
-   "rating": -0.03
-  },
-  {
-   "team": "Massachusetts Minutemen",
    "rating": -0.03
   },
   {
@@ -139,20 +143,16 @@
    "rating": -0.04
   },
   {
-   "team": "St. Thomas Tommies",
-   "rating": -0.04
-  },
-  {
-   "team": "Bowling Green Falcons",
-   "rating": -0.06
-  },
-  {
-   "team": "Minnesota State Mavericks",
-   "rating": -0.07
+   "team": "Massachusetts Minutemen",
+   "rating": -0.05
   },
   {
    "team": "Ohio State Buckeyes",
    "rating": -0.07
+  },
+  {
+   "team": "St. Thomas Tommies",
+   "rating": -0.1
   },
   {
    "team": "Vermont Catamounts",
@@ -171,6 +171,10 @@
    "rating": -0.13
   },
   {
+   "team": "Alaska Bulldogs",
+   "rating": -0.14
+  },
+  {
    "team": "New Hampshire Wildcats",
    "rating": -0.14
   },
@@ -187,24 +191,16 @@
    "rating": -0.18
   },
   {
-   "team": "Alaska Bulldogs",
-   "rating": -0.21
+   "team": "Arizona State Sun Devils",
+   "rating": -0.19
   },
   {
    "team": "St. Cloud State Huskies",
-   "rating": -0.21
-  },
-  {
-   "team": "Arizona State Sun Devils",
-   "rating": -0.25
-  },
-  {
-   "team": "Lake Superior State Lakers",
-   "rating": -0.25
+   "rating": -0.19
   },
   {
    "team": "Bemidji State Beavers",
-   "rating": -0.26
+   "rating": -0.23
   },
   {
    "team": "Air Force Falcons",
@@ -213,6 +209,10 @@
   {
    "team": "Mercyhurst Lakers",
    "rating": -0.27
+  },
+  {
+   "team": "Lake Superior State Lakers",
+   "rating": -0.32
   },
   {
    "team": "Notre Dame Fighting Irish",
@@ -240,39 +240,39 @@
   },
   {
    "team": "Lindenwood Lions",
-   "rating": -0.41
+   "rating": -0.4
+  },
+  {
+   "team": "Long Island University Long Island University",
+   "rating": -0.4
   },
   {
    "team": "Stonehill Stonehill",
    "rating": -0.41
   },
   {
-   "team": "Long Island University Long Island University",
-   "rating": -0.46
+   "team": "UMass Lowell  River Hawks",
+   "rating": -0.44
   },
   {
-   "team": "UMass Lowell  River Hawks",
-   "rating": -0.48
+   "team": "Northern Michigan Wildcats",
+   "rating": -0.5
   },
   {
    "team": "St. Lawrence Saints",
    "rating": -0.51
   },
   {
-   "team": "Ferris State Bulldogs",
-   "rating": -0.53
-  },
-  {
    "team": "Brown Bears",
    "rating": -0.54
   },
   {
-   "team": "Northern Michigan Wildcats",
-   "rating": -0.57
+   "team": "Ferris State Bulldogs",
+   "rating": -0.59
   },
   {
    "team": "Alaska Anchorage Seawolves",
-   "rating": -0.88
+   "rating": -0.93
   }
  ]
 }
