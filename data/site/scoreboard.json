@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:27+00:00",
+ "updated": "2026-12-13T12:37+00:00",
  "about": "Market scoreboard: every model and pick track scored against the market's no-vig line.\n\nFor each graded bet we know three things:\n  p  the track's own probability that its side wins (estCover for real and practice picks,\n     Phi(edge / sigma) for the college basketball models),\n  q  the market's no-vig probability for the same side at the price taken,\n  y  whether it won (pushes and voids are left out of the probability scores).\nScores per track:\n  logLoss vs marketLogLoss on the same bets; skill = marketLogLoss - logLoss (positive = the track's\n  probabilities beat the market's; negative = the market was the better forecaster),\n  brier, and closing-line value: points (spreads and totals), share that beat the close, and CLV as\n  probability (points x the cover-probability slope at the line, phi(0) / sigma for the sport).\n\nThe college basketball models are also scored on EVERY game on the morning board (data/model_board),\nnot only the games they bet, which is the fairest test of a fair line: the champion (cbb-ratings-v1)\nand the market-blended challenger (cbb-blend-v1) on the same games.\n\nMarket price: both sides from the odds snapshot when the pick has them (model picks and the board);\notherwise the price taken with a standard two-way margin removed (MARGIN), marked \"assumed\".",
  "reading": "skill > 0 means the track's probabilities beat the market's no-vig line on the same bets. A track that only says 50% scores the same as the market. Small samples swing a lot: about 400 scored bets are needed before a skill of +0.005 means much.",
  "tracks": [
@@ -7,45 +7,45 @@
    "id": "real",
    "label": "Real picks",
    "kind": "picks",
-   "graded": 95,
-   "w": 45,
-   "l": 48,
+   "graded": 100,
+   "w": 48,
+   "l": 50,
    "p": 2,
-   "hit": 0.484,
-   "units": -7.89,
+   "hit": 0.49,
+   "units": -4.39,
    "pending": 5,
-   "scored": 93,
-   "logLoss": 0.6792,
-   "marketLogLoss": 0.6767,
-   "skill": -0.0025,
-   "brier": 0.2434,
-   "marketBrier": 0.2421,
-   "avgSaid": 0.533,
-   "avgMarket": 0.498,
+   "scored": 98,
+   "logLoss": 0.6843,
+   "marketLogLoss": 0.6826,
+   "skill": -0.0017,
+   "brier": 0.2455,
+   "marketBrier": 0.2446,
+   "avgSaid": 0.526,
+   "avgMarket": 0.492,
    "marketFrom": {
-    "snapshot": 57,
-    "assumed": 36
+    "snapshot": 59,
+    "assumed": 39
    },
    "clv": {
-    "n": 71,
+    "n": 73,
     "avgPts": 0.1,
-    "beatClose": 0.268,
-    "avgProb": 0.0056,
-    "centsN": 8,
-    "avgCents": 9.4
+    "beatClose": 0.26,
+    "avgProb": 0.0055,
+    "centsN": 11,
+    "avgCents": 9.5
    },
    "calibration": [
     {
      "bin": "0%-50%",
-     "n": 9,
-     "said": 0.441,
-     "hit": 0.222
+     "n": 13,
+     "said": 0.418,
+     "hit": 0.308
     },
     {
      "bin": "50%-53%",
-     "n": 26,
+     "n": 27,
      "said": 0.521,
-     "hit": 0.5
+     "hit": 0.519
     },
     {
      "bin": "53%-56%",
@@ -72,57 +72,57 @@
    "id": "practice",
    "label": "Practice picks",
    "kind": "picks",
-   "graded": 507,
-   "w": 240,
-   "l": 265,
+   "graded": 572,
+   "w": 264,
+   "l": 306,
    "p": 2,
-   "hit": 0.475,
-   "units": -40.91,
-   "pending": 76,
-   "scored": 505,
+   "hit": 0.463,
+   "units": -60.7,
+   "pending": 11,
+   "scored": 570,
    "logLoss": 0.6883,
-   "marketLogLoss": 0.6857,
-   "skill": -0.0026,
+   "marketLogLoss": 0.6854,
+   "skill": -0.0029,
    "brier": 0.2474,
-   "marketBrier": 0.2461,
-   "avgSaid": 0.508,
-   "avgMarket": 0.497,
+   "marketBrier": 0.246,
+   "avgSaid": 0.507,
+   "avgMarket": 0.498,
    "marketFrom": {
-    "snapshot": 275,
-    "assumed": 230
+    "snapshot": 339,
+    "assumed": 231
    },
    "clv": {
-    "n": 258,
-    "avgPts": -0.01,
-    "beatClose": 0.163,
-    "avgProb": -0.0002,
-    "centsN": 21,
-    "avgCents": 1.8
+    "n": 322,
+    "avgPts": 0.01,
+    "beatClose": 0.137,
+    "avgProb": 0.0004,
+    "centsN": 22,
+    "avgCents": 2.6
    },
    "calibration": [
     {
      "bin": "0%-50%",
-     "n": 122,
-     "said": 0.433,
-     "hit": 0.402
+     "n": 138,
+     "said": 0.436,
+     "hit": 0.377
     },
     {
      "bin": "50%-53%",
-     "n": 274,
-     "said": 0.511,
-     "hit": 0.482
+     "n": 314,
+     "said": 0.512,
+     "hit": 0.481
     },
     {
      "bin": "53%-56%",
-     "n": 69,
-     "said": 0.538,
-     "hit": 0.464
+     "n": 73,
+     "said": 0.539,
+     "hit": 0.438
     },
     {
      "bin": "56%-60%",
-     "n": 18,
+     "n": 23,
      "said": 0.576,
-     "hit": 0.611
+     "hit": 0.565
     },
     {
      "bin": "60%-70%",
@@ -698,59 +698,59 @@
  "bySport": {
   "cbb": {
    "real": {
-    "graded": 62,
-    "w": 32,
+    "graded": 63,
+    "w": 33,
     "l": 30,
     "p": 0,
-    "hit": 0.516,
-    "units": -0.92,
-    "pending": 1,
-    "scored": 62,
-    "logLoss": 0.6838,
-    "marketLogLoss": 0.6878,
-    "skill": 0.004,
-    "brier": 0.2453,
-    "marketBrier": 0.2473,
+    "hit": 0.524,
+    "units": 0.04,
+    "pending": 0,
+    "scored": 63,
+    "logLoss": 0.6836,
+    "marketLogLoss": 0.6882,
+    "skill": 0.0047,
+    "brier": 0.2452,
+    "marketBrier": 0.2476,
     "avgSaid": 0.535,
     "avgMarket": 0.498,
     "marketFrom": {
-     "snapshot": 41,
+     "snapshot": 42,
      "assumed": 21
     },
     "clv": {
-     "n": 53,
+     "n": 54,
      "avgPts": 0.15,
-     "beatClose": 0.264,
-     "avgProb": 0.0055,
+     "beatClose": 0.259,
+     "avgProb": 0.0054,
      "centsN": 0,
      "avgCents": null
     }
    },
    "practice": {
-    "graded": 342,
-    "w": 162,
-    "l": 179,
+    "graded": 406,
+    "w": 186,
+    "l": 219,
     "p": 1,
-    "hit": 0.475,
-    "units": -31.87,
-    "pending": 64,
-    "scored": 341,
-    "logLoss": 0.6962,
-    "marketLogLoss": 0.6926,
-    "skill": -0.0035,
-    "brier": 0.2515,
-    "marketBrier": 0.2497,
+    "hit": 0.459,
+    "units": -50.66,
+    "pending": 0,
+    "scored": 405,
+    "logLoss": 0.6958,
+    "marketLogLoss": 0.692,
+    "skill": -0.0037,
+    "brier": 0.2513,
+    "marketBrier": 0.2494,
     "avgSaid": 0.509,
-    "avgMarket": 0.5,
+    "avgMarket": 0.501,
     "marketFrom": {
-     "snapshot": 230,
+     "snapshot": 294,
      "assumed": 111
     },
     "clv": {
-     "n": 230,
-     "avgPts": 0.01,
-     "beatClose": 0.165,
-     "avgProb": 0.0005,
+     "n": 294,
+     "avgPts": 0.03,
+     "beatClose": 0.136,
+     "avgProb": 0.001,
      "centsN": 0,
      "avgCents": null
     }
@@ -824,7 +824,7 @@
     "p": 0,
     "hit": 0.429,
     "units": -1.04,
-    "pending": 0,
+    "pending": 3,
     "scored": 7,
     "logLoss": 0.6675,
     "marketLogLoss": 0.6676,
@@ -884,7 +884,7 @@
     "p": 2,
     "hit": 0.25,
     "units": -2.09,
-    "pending": 0,
+    "pending": 1,
     "scored": 4,
     "logLoss": 0.7372,
     "marketLogLoss": 0.6999,
@@ -938,30 +938,30 @@
   },
   "nhl": {
    "real": {
-    "graded": 11,
+    "graded": 12,
     "w": 5,
-    "l": 6,
+    "l": 7,
     "p": 0,
-    "hit": 0.455,
-    "units": -2.22,
+    "hit": 0.417,
+    "units": -3.22,
     "pending": 1,
-    "scored": 11,
-    "logLoss": 0.6334,
-    "marketLogLoss": 0.6186,
-    "skill": -0.0148,
-    "brier": 0.2224,
-    "marketBrier": 0.215,
-    "avgSaid": 0.527,
-    "avgMarket": 0.501,
+    "scored": 12,
+    "logLoss": 0.6366,
+    "marketLogLoss": 0.6196,
+    "skill": -0.017,
+    "brier": 0.2237,
+    "marketBrier": 0.2153,
+    "avgSaid": 0.524,
+    "avgMarket": 0.498,
     "marketFrom": {
-     "snapshot": 8,
+     "snapshot": 9,
      "assumed": 3
     },
     "clv": {
-     "n": 6,
-     "avgPts": 0.17,
-     "beatClose": 0.333,
-     "avgProb": 0.0289,
+     "n": 7,
+     "avgPts": 0.14,
+     "beatClose": 0.286,
+     "avgProb": 0.0248,
      "centsN": 4,
      "avgCents": 15.5
     }
@@ -998,24 +998,53 @@
   },
   "soccer": {
    "real": {
-    "graded": 3,
-    "w": 1,
-    "l": 2,
+    "graded": 6,
+    "w": 3,
+    "l": 3,
     "p": 0,
-    "hit": 0.333,
-    "units": -1.43,
-    "pending": 3,
-    "scored": 3,
-    "logLoss": 0.6361,
-    "marketLogLoss": 0.6027,
-    "skill": -0.0334,
-    "brier": 0.2229,
-    "marketBrier": 0.2056,
-    "avgSaid": 0.573,
-    "avgMarket": 0.52,
+    "hit": 0.5,
+    "units": 2.12,
+    "pending": 0,
+    "scored": 6,
+    "logLoss": 0.7444,
+    "marketLogLoss": 0.7379,
+    "skill": -0.0066,
+    "brier": 0.2697,
+    "marketBrier": 0.2653,
+    "avgSaid": 0.45,
+    "avgMarket": 0.418,
     "marketFrom": {
      "snapshot": 0,
-     "assumed": 3
+     "assumed": 6
+    },
+    "clv": {
+     "n": 0,
+     "avgPts": null,
+     "beatClose": null,
+     "avgProb": null,
+     "centsN": 4,
+     "avgCents": 10.0
+    }
+   },
+   "practice": {
+    "graded": 37,
+    "w": 15,
+    "l": 21,
+    "p": 1,
+    "hit": 0.417,
+    "units": -4.92,
+    "pending": 2,
+    "scored": 36,
+    "logLoss": 0.6374,
+    "marketLogLoss": 0.627,
+    "skill": -0.0104,
+    "brier": 0.2206,
+    "marketBrier": 0.216,
+    "avgSaid": 0.474,
+    "avgMarket": 0.456,
+    "marketFrom": {
+     "snapshot": 0,
+     "assumed": 36
     },
     "clv": {
      "n": 0,
@@ -1023,36 +1052,7 @@
      "beatClose": null,
      "avgProb": null,
      "centsN": 1,
-     "avgCents": 10.0
-    }
-   },
-   "practice": {
-    "graded": 36,
-    "w": 15,
-    "l": 20,
-    "p": 1,
-    "hit": 0.429,
-    "units": -3.92,
-    "pending": 3,
-    "scored": 35,
-    "logLoss": 0.6466,
-    "marketLogLoss": 0.6365,
-    "skill": -0.0101,
-    "brier": 0.2248,
-    "marketBrier": 0.2204,
-    "avgSaid": 0.48,
-    "avgMarket": 0.462,
-    "marketFrom": {
-     "snapshot": 0,
-     "assumed": 35
-    },
-    "clv": {
-     "n": 0,
-     "avgPts": null,
-     "beatClose": null,
-     "avgProb": null,
-     "centsN": 0,
-     "avgCents": null
+     "avgCents": 20.0
     }
    }
   }

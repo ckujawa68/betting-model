@@ -4148,5 +4148,59 @@
    }
   },
   "checked": "2026-12-13"
+ },
+ {
+  "sport": "nba",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "either_b2b",
+   "tot_high",
+   "weekend"
+  ],
+  "title": "NBA weekend high totals under with a team on a back-to-back",
+  "story": "Recreational weekend money backs overs in high-total games, while a team on the second night of a back-to-back plays slower and shoots worse late; the total may not drop enough for fatigue.",
+  "id": "L052",
+  "source": "story",
+  "since": "2026-12-13",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nba",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "home",
+   "opp_b2b"
+  ],
+  "title": "NBA home dogs vs a team on a back-to-back",
+  "story": "Contenders often rest stars on one night of a back-to-back and the news comes late; the public leans on the favorite name while the tired or short-handed road favorite covers less often than the spread says.",
+  "id": "L053",
+  "source": "story",
+  "since": "2026-12-13",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nfl",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "line_0_3",
+   "pub_low"
+  ],
+  "title": "Unpopular short NFL dogs",
+  "story": "Public money piles onto favorites laying 3 or less; books shade those lines toward the popular side, so the dog that few tickets back gets an extra fraction of a point, worth most around the key number 3.",
+  "id": "L054",
+  "source": "story",
+  "since": "2026-12-13",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
