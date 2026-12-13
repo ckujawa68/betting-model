@@ -1,0 +1,59 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2026-12-13",
+ "builtAt": "2026-12-13T12:25+00:00",
+ "fair": [
+  {
+   "gameId": "401892922",
+   "startUtc": "2026-12-13T18:00Z",
+   "homeName": "Carolina Hurricanes",
+   "awayName": "Boston Bruins",
+   "date": "2026-12-13",
+   "home": "CAR",
+   "away": "BOS",
+   "fairHomeMargin": 1.05,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6758,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892923",
+   "startUtc": "2026-12-13T23:00Z",
+   "homeName": "New York Rangers",
+   "awayName": "Columbus Blue Jackets",
+   "date": "2026-12-13",
+   "home": "NYR",
+   "away": "CBJ",
+   "fairHomeMargin": 0.11,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5189,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892924",
+   "startUtc": "2026-12-14T00:00Z",
+   "homeName": "Toronto Maple Leafs",
+   "awayName": "Anaheim Ducks",
+   "date": "2026-12-13",
+   "home": "TOR",
+   "away": "ANA",
+   "fairHomeMargin": 0.12,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5207,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892925",
+   "startUtc": "2026-12-14T01:00Z",
+   "homeName": "St. Louis Blues",
+   "awayName": "Tampa Bay Lightning",
+   "date": "2026-12-13",
+   "home": "STL",
+   "away": "TBL",
+   "fairHomeMargin": -0.13,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.478,
+   "sigma": 2.3
+  }
+ ]
+}

@@ -1,9 +1,9 @@
 {
  "model": "nhl-ratings-v1",
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "season": "2026-27",
- "gamesUsed": 505,
- "hca": 0.173,
+ "gamesUsed": 518,
+ "hca": 0.161,
  "prior": "2025-26 (history, 1498 games)",
  "ratings": [
   {
@@ -12,79 +12,79 @@
   },
   {
    "team": "COL",
-   "rating": 0.81
-  },
-  {
-   "team": "MIN",
-   "rating": 0.4
+   "rating": 0.78
   },
   {
    "team": "DAL",
-   "rating": 0.38
+   "rating": 0.41
   },
   {
-   "team": "EDM",
-   "rating": 0.37
+   "team": "MIN",
+   "rating": 0.41
   },
   {
    "team": "NJD",
-   "rating": 0.37
+   "rating": 0.39
+  },
+  {
+   "team": "EDM",
+   "rating": 0.38
   },
   {
    "team": "TBL",
-   "rating": 0.37
+   "rating": 0.35
   },
   {
    "team": "OTT",
-   "rating": 0.34
-  },
-  {
-   "team": "VGK",
-   "rating": 0.31
+   "rating": 0.33
   },
   {
    "team": "WSH",
-   "rating": 0.27
+   "rating": 0.31
+  },
+  {
+   "team": "VGK",
+   "rating": 0.29
   },
   {
    "team": "FLA",
    "rating": 0.2
   },
   {
-   "team": "BOS",
+   "team": "BUF",
    "rating": 0.12
   },
   {
-   "team": "BUF",
-   "rating": 0.11
-  },
-  {
-   "team": "STL",
+   "team": "BOS",
    "rating": 0.1
   },
   {
    "team": "MTL",
+   "rating": 0.07
+  },
+  {
+   "team": "STL",
+   "rating": 0.06
+  },
+  {
+   "team": "UTA",
    "rating": 0.03
   },
   {
    "team": "WPG",
-   "rating": 0.0
-  },
-  {
-   "team": "UTA",
-   "rating": -0.03
-  },
-  {
-   "team": "CBJ",
-   "rating": -0.04
+   "rating": -0.02
   },
   {
    "team": "NSH",
-   "rating": -0.05
+   "rating": -0.04
+  },
+  {
+   "team": "CBJ",
+   "rating": -0.07
   },
   {
    "team": "LAK",
-   "rating": -0.06
+   "rating": -0.09
   },
   {
    "team": "NYR",
@@ -104,19 +104,19 @@
   },
   {
    "team": "PIT",
-   "rating": -0.23
+   "rating": -0.21
   },
   {
    "team": "TOR",
-   "rating": -0.26
+   "rating": -0.25
   },
   {
    "team": "SEA",
-   "rating": -0.34
+   "rating": -0.35
   },
   {
    "team": "DET",
-   "rating": -0.35
+   "rating": -0.36
   },
   {
    "team": "CGY",
@@ -128,11 +128,11 @@
   },
   {
    "team": "CHI",
-   "rating": -0.8
+   "rating": -0.86
   },
   {
    "team": "VAN",
-   "rating": -1.03
+   "rating": -1.0
   }
  ]
 }

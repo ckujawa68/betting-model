@@ -1,0 +1,85 @@
+{
+ "model": "nba-ratings-v1",
+ "asof": "2026-12-13",
+ "builtAt": "2026-12-13T12:25+00:00",
+ "fair": [
+  {
+   "gameId": "401910098",
+   "startUtc": "2026-12-13T20:00Z",
+   "homeName": "Brooklyn Nets",
+   "awayName": "Boston Celtics",
+   "date": "2026-12-13",
+   "home": "BKN",
+   "away": "BOS",
+   "fairHomeMargin": -12.12,
+   "fairHomeSpread": 12.1,
+   "homeWinProb": 0.1738,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910099",
+   "startUtc": "2026-12-13T20:30Z",
+   "homeName": "Oklahoma City Thunder",
+   "awayName": "Toronto Raptors",
+   "date": "2026-12-13",
+   "home": "OKC",
+   "away": "TOR",
+   "fairHomeMargin": 4.3,
+   "fairHomeSpread": -4.3,
+   "homeWinProb": 0.6306,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910100",
+   "startUtc": "2026-12-13T22:00Z",
+   "homeName": "Indiana Pacers",
+   "awayName": "Detroit Pistons",
+   "date": "2026-12-13",
+   "home": "IND",
+   "away": "DET",
+   "fairHomeMargin": -6.14,
+   "fairHomeSpread": 6.1,
+   "homeWinProb": 0.317,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910101",
+   "startUtc": "2026-12-13T23:00Z",
+   "homeName": "Chicago Bulls",
+   "awayName": "Houston Rockets",
+   "date": "2026-12-13",
+   "home": "CHI",
+   "away": "HOU",
+   "fairHomeMargin": -10.51,
+   "fairHomeSpread": 10.5,
+   "homeWinProb": 0.2077,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910102",
+   "startUtc": "2026-12-14T00:00Z",
+   "homeName": "San Antonio Spurs",
+   "awayName": "LA Clippers",
+   "date": "2026-12-13",
+   "home": "SAS",
+   "away": "LAC",
+   "fairHomeMargin": 12.13,
+   "fairHomeSpread": -12.1,
+   "homeWinProb": 0.8264,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910103",
+   "startUtc": "2026-12-14T02:00Z",
+   "homeName": "Sacramento Kings",
+   "awayName": "New Orleans Pelicans",
+   "date": "2026-12-13",
+   "home": "SAC",
+   "away": "NOP",
+   "fairHomeMargin": -1.51,
+   "fairHomeSpread": 1.5,
+   "homeWinProb": 0.4533,
+   "sigma": 12.901
+  }
+ ]
+}
