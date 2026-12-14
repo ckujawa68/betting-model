@@ -9691,9 +9691,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": 250.0,
+  "closeLine": 250,
   "closeMinutesBefore": 192,
-  "clv": 10.0,
+  "clv": 10,
   "condition": "",
   "confident": false,
   "date": "2026-12-12",
@@ -9739,7 +9739,6 @@
   "pinnacleFairProb": 0.2756,
   "postmortem": {
    "category": "good read, bad luck (variance)",
-   "whatHappened": "Brentford won 2-0 at Fulham. Draw shortened +260 to +250 (+10 cents, close 192 minutes before kickoff, not true).",
    "factorCheck": [
     {
      "factor": "soft-book-lag",
@@ -9747,7 +9746,8 @@
      "note": "price moved toward the draw"
     }
    ],
-   "lesson": "Draws at -0.2% edge are fill picks; positive CLV, losing result."
+   "lesson": "Draws at -0.2% edge are fill picks; positive CLV, losing result.",
+   "whatHappened": "Brentford won 2-0 at Fulham. Draw shortened +260 to +250 (+10 cents, close 192 minutes before kickoff, not true)."
   },
   "priorRate": null,
   "result": "loss",
@@ -9787,9 +9787,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": 330.0,
+  "closeLine": 330,
   "closeMinutesBefore": 342,
-  "clv": 20.0,
+  "clv": 20,
   "condition": "",
   "confident": false,
   "date": "2026-12-12",
@@ -9835,7 +9835,6 @@
   "pinnacleFairProb": 0.2212,
   "postmortem": {
    "category": "win",
-   "whatHappened": "Manchester City 3, Chelsea 3: draw paid. Draw price shortened from our number to +330 by 3:12 AM ET (+20 cents CLV, not a true close: 342 minutes before kickoff).",
    "factorCheck": [
     {
      "factor": "soft-book-lag",
@@ -9843,7 +9842,8 @@
      "note": "price moved toward the draw"
     }
    ],
-   "lesson": "Fill pick with positive early CLV; one result."
+   "lesson": "Fill pick with positive early CLV; one result.",
+   "whatHappened": "Manchester City 3, Chelsea 3: draw paid. Draw price shortened from our number to +330 by 3:12 AM ET (+20 cents CLV, not a true close: 342 minutes before kickoff)."
   },
   "priorRate": null,
   "result": "win",
@@ -9885,7 +9885,7 @@
   "checkAt": null,
   "closeLine": 2.5,
   "closeMinutesBefore": 662,
-  "clv": 0.0,
+  "clv": 0,
   "condition": "",
   "confident": false,
   "date": "2026-12-12",
@@ -9933,7 +9933,6 @@
   "pinnacleFairProb": 0.5111,
   "postmortem": {
    "category": "win",
-   "whatHappened": "Saint Louis 86, DePaul 84: DePaul +2.5 covered by half a point. Line held at 2.5 (close 11 hours before tip, not true).",
    "factorCheck": [
     {
      "factor": "underdog",
@@ -9941,7 +9940,8 @@
      "note": "close game as priced"
     }
    ],
-   "lesson": "Half-point cover; luck either way."
+   "lesson": "Half-point cover; luck either way.",
+   "whatHappened": "Saint Louis 86, DePaul 84: DePaul +2.5 covered by half a point. Line held at 2.5 (close 11 hours before tip, not true)."
   },
   "priorRate": null,
   "result": "win",
@@ -9981,9 +9981,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": 105.0,
+  "closeLine": 105,
   "closeMinutesBefore": 192,
-  "clv": 0.0,
+  "clv": 0,
   "condition": "",
   "confident": false,
   "date": "2026-12-12",
@@ -10029,7 +10029,6 @@
   "pinnacleFairProb": 0.4833,
   "postmortem": {
    "category": "win",
-   "whatHappened": "Newcastle won 3-0 at Ipswich. Price unchanged to the last pre-game check (192 minutes before, not a true close).",
    "factorCheck": [
     {
      "factor": "soft-book-lag",
@@ -10037,7 +10036,8 @@
      "note": "no move"
     }
    ],
-   "lesson": "Fill pick won; no information."
+   "lesson": "Fill pick won; no information.",
+   "whatHappened": "Newcastle won 3-0 at Ipswich. Price unchanged to the last pre-game check (192 minutes before, not a true close)."
   },
   "priorRate": null,
   "result": "win",
@@ -10079,7 +10079,7 @@
   "checkAt": null,
   "closeLine": 6.5,
   "closeMinutesBefore": 482,
-  "clv": 0.0,
+  "clv": 0,
   "condition": "",
   "confident": false,
   "date": "2026-12-12",
@@ -10125,7 +10125,6 @@
   "pinnacleFairProb": 0.4887,
   "postmortem": {
    "category": "good read, bad luck (variance)",
-   "whatHappened": "Minnesota won 3-1: four goals, 2.5 under the number. Price was Pinnacle's fair price (+0.1% edge); the line held at 6.5 +105 (close taken 8 hours before start, not a true close).",
    "factorCheck": [
     {
      "factor": "pace-total",
@@ -10133,7 +10132,8 @@
      "note": "low-event game; no shot surge"
     }
    ],
-   "lesson": "A near-fair NHL over is a coin flip; nothing to learn from one result."
+   "lesson": "A near-fair NHL over is a coin flip; nothing to learn from one result.",
+   "whatHappened": "Minnesota won 3-1: four goals, 2.5 under the number. Price was Pinnacle's fair price (+0.1% edge); the line held at 6.5 +105 (close taken 8 hours before start, not a true close)."
   },
   "priorRate": null,
   "result": "loss",
@@ -10173,14 +10173,25 @@
   "date": "2026-12-13",
   "pickDate": "2026-12-13",
   "src": "picks",
-  "result": "pending",
-  "final": "",
-  "margin": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
-  "postmortem": null,
-  "lossReason": "",
+  "result": "loss",
+  "final": "Los Angeles Chargers 41, Las Vegas Raiders 18",
+  "margin": -26,
+  "closeLine": -3,
+  "closeMinutesBefore": 183,
+  "clv": 0,
+  "postmortem": {
+   "category": "bad read (the factor we relied on did not show up)",
+   "factorCheck": [
+    {
+     "factor": "key-number",
+     "held": null,
+     "note": "irrelevant in a blowout"
+    }
+   ],
+   "lesson": "Fill pick at fair; the market (and we) badly overrated the Raiders on the day. One game.",
+   "whatHappened": "Chargers won 41-18 at Las Vegas, a 26-point miss against Raiders -3. Line held at -3 (ESPN close 183 minutes before kickoff, not a true close). Close source: espn 2026-12-13T18:02+00:00."
+  },
+  "lossReason": "model-wrong-on-team",
   "checkAt": null,
   "waitingOn": "",
   "condition": "",
@@ -10191,7 +10202,7 @@
   "priorRate": null,
   "blendedRate": null,
   "sportsDataHomeProb": null,
-  "ts": 1797165188549,
+  "ts": 1797251383287,
   "bestContractPrice": null,
   "sport": "nfl",
   "league": "NFL",
@@ -10200,22 +10211,22 @@
   "pick": "Las Vegas Raiders -3 -108",
   "betType": "spread",
   "side": "Las Vegas Raiders",
-  "line": -3.0,
+  "line": -3,
   "odds": -108,
   "oppOdds": -111,
   "espnId": "401873118",
   "oddsEventId": "484c491dc1dee090d740ba077b7d9709",
   "estCover": 0.5092,
   "estParts": {
-   "marketBase": 0.5092,
    "blended": 0,
-   "modelAdj": 0,
-   "outsideAdj": 0,
    "infoAdj": 0,
-   "similarAdj": 0,
-   "uncertaintyAdj": 0,
    "labAdj": 0,
-   "notes": "marketBase: Pinnacle Raiders -3 -110 / Chargers +3 -102 no-vig 50.9% at the same number. No adjustment: Chargers out LB Daiyan Henley and RB Kimani Vidal, WR Tre' Harris questionable; Raiders TE Brock Bowers questionable but expected to play (all before Pinnacle's price)."
+   "marketBase": 0.5092,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle Raiders -3 -110 / Chargers +3 -102 no-vig 50.9% at the same number. No adjustment: Chargers out LB Daiyan Henley and RB Kimani Vidal, WR Tre' Harris questionable; Raiders TE Brock Bowers questionable but expected to play (all before Pinnacle's price).",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
   },
   "edge": -0.01,
   "edgeTier": "fill",
@@ -10227,19 +10238,19 @@
   "stakeRec": 0.25,
   "confident": false,
   "bestBook": "draftkings",
-  "bestLine": -3.0,
+  "bestLine": -3,
   "bestOdds": -108,
   "openLine": -3.5,
-  "linePick": -3.0,
+  "linePick": -3,
   "factors": [
    "key-number",
    "injury-condition"
   ],
   "situation": {
-   "role": "favorite",
    "band": "0-3",
-   "venue": "home",
-   "timing": "late-season"
+   "role": "favorite",
+   "timing": "late-season",
+   "venue": "home"
   },
   "similar": [
    {
@@ -10259,13 +10270,24 @@
   "date": "2026-12-13",
   "pickDate": "2026-12-13",
   "src": "picks",
-  "result": "pending",
-  "final": "",
-  "margin": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
-  "postmortem": null,
+  "result": "win",
+  "final": "Houston Rockets 107, Chicago Bulls 115",
+  "margin": 8,
+  "closeLine": 343,
+  "closeMinutesBefore": 298,
+  "clv": 5,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "underdog",
+     "held": true,
+     "note": "won outright"
+    }
+   ],
+   "lesson": "Fill pick at fair price won; luck, not signal.",
+   "whatHappened": "Chicago won 115-107 outright as a +348 underdog. DraftKings closed +343 (5 cents toward us; close 298 minutes before tip, not a true close). Close source: paid:draftkings 2026-12-13T18:02+00:00."
+  },
   "lossReason": "",
   "checkAt": null,
   "waitingOn": "",
@@ -10277,7 +10299,7 @@
   "priorRate": null,
   "blendedRate": null,
   "sportsDataHomeProb": null,
-  "ts": 1797165188549,
+  "ts": 1797251383287,
   "bestContractPrice": null,
   "sport": "nba",
   "league": "NBA",
@@ -10293,15 +10315,15 @@
   "oddsEventId": "668bd6ef9185b18eeb7e2c05a9e32f55",
   "estCover": 0.2205,
   "estParts": {
-   "marketBase": 0.2205,
    "blended": 0,
-   "modelAdj": 0,
-   "outsideAdj": 0,
    "infoAdj": 0,
-   "similarAdj": 0,
-   "uncertaintyAdj": 0,
    "labAdj": 0,
-   "notes": "marketBase: Pinnacle Bulls +337 / Rockets -423 no-vig 22.0%. No adjustment."
+   "marketBase": 0.2205,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle Bulls +337 / Rockets -423 no-vig 22.0%. No adjustment.",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
   },
   "edge": -0.0027,
   "edgeTier": "fill",
@@ -10321,10 +10343,10 @@
    "underdog"
   ],
   "situation": {
-   "role": "underdog",
    "band": "dog +150+",
-   "venue": "home",
-   "timing": "midseason"
+   "role": "underdog",
+   "timing": "midseason",
+   "venue": "home"
   },
   "similar": [
    {
@@ -10344,13 +10366,24 @@
   "date": "2026-12-13",
   "pickDate": "2026-12-13",
   "src": "picks",
-  "result": "pending",
-  "final": "",
-  "margin": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
-  "postmortem": null,
+  "result": "win",
+  "final": "Toronto Raptors 110, Oklahoma City Thunder 116",
+  "margin": 6,
+  "closeLine": -197,
+  "closeMinutesBefore": 148,
+  "clv": 6,
+  "postmortem": {
+   "category": "win",
+   "factorCheck": [
+    {
+     "factor": "injury-condition",
+     "held": true,
+     "note": "short-handed OKC still won"
+    }
+   ],
+   "lesson": "Fill pick at Pinnacle fair with mild positive CLV.",
+   "whatHappened": "OKC beat Toronto 116-110. DraftKings closed -197 from -191 at pick time (+6 cents for us; 148 minutes before tip, not a true close). Close source: paid:draftkings 2026-12-13T18:02+00:00."
+  },
   "lossReason": "",
   "checkAt": null,
   "waitingOn": "",
@@ -10362,7 +10395,7 @@
   "priorRate": null,
   "blendedRate": null,
   "sportsDataHomeProb": null,
-  "ts": 1797165188549,
+  "ts": 1797251383287,
   "bestContractPrice": null,
   "sport": "nba",
   "league": "NBA",
@@ -10378,15 +10411,15 @@
   "oddsEventId": "61b7d7b7751ca34c201d398804342eea",
   "estCover": 0.6396,
   "estParts": {
-   "marketBase": 0.6396,
    "blended": 0,
-   "modelAdj": 0,
-   "outsideAdj": 0,
    "infoAdj": 0,
-   "similarAdj": 0,
-   "uncertaintyAdj": 0,
    "labAdj": 0,
-   "notes": "marketBase: Pinnacle OKC -194 / TOR +169 no-vig 64.0%. No adjustment: both teams' absences (OKC without Holmgren, Jalen Williams, Wallace; Toronto without Kawhi Leonard) were on reports before Pinnacle's price."
+   "marketBase": 0.6396,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle OKC -194 / TOR +169 no-vig 64.0%. No adjustment: both teams' absences (OKC without Holmgren, Jalen Williams, Wallace; Toronto without Kawhi Leonard) were on reports before Pinnacle's price.",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
   },
   "edge": -0.0007,
   "edgeTier": "fill",
@@ -10406,10 +10439,10 @@
    "injury-condition"
   ],
   "situation": {
-   "role": "favorite",
    "band": "fav -150+",
-   "venue": "home",
-   "timing": "midseason"
+   "role": "favorite",
+   "timing": "midseason",
+   "venue": "home"
   },
   "similar": [
    {
@@ -10429,14 +10462,25 @@
   "date": "2026-12-13",
   "pickDate": "2026-12-13",
   "src": "picks",
-  "result": "pending",
-  "final": "",
-  "margin": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
-  "postmortem": null,
-  "lossReason": "",
+  "result": "loss",
+  "final": "Boston Bruins 1, Carolina Hurricanes 4",
+  "margin": -1.5,
+  "closeLine": 6.5,
+  "closeMinutesBefore": 465,
+  "clv": 0,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "factorCheck": [
+    {
+     "factor": "goalie-edge",
+     "held": null,
+     "note": "backup-goalie spot did not produce goals"
+    }
+   ],
+   "lesson": "Near-fair NHL totals are coin flips; no lesson from one game.",
+   "whatHappened": "Carolina won 4-1: five goals, 1.5 under 6.5. Fill pick at near Pinnacle fair; line held at 6.5 (close 465 minutes before start, not a true close). Close source: paid:draftkings 2026-12-13T10:15+00:00."
+  },
+  "lossReason": "variance-close",
   "checkAt": null,
   "waitingOn": "",
   "condition": "",
@@ -10447,7 +10491,7 @@
   "priorRate": null,
   "blendedRate": null,
   "sportsDataHomeProb": null,
-  "ts": 1797165188549,
+  "ts": 1797251383287,
   "bestContractPrice": null,
   "sport": "nhl",
   "league": "NHL",
@@ -10463,15 +10507,15 @@
   "oddsEventId": "6074c2820bced8cf7d8d9bc4e218cbdc",
   "estCover": 0.4877,
   "estParts": {
-   "marketBase": 0.4877,
    "blended": 0,
-   "modelAdj": 0,
-   "outsideAdj": 0,
    "infoAdj": 0,
-   "similarAdj": 0,
-   "uncertaintyAdj": 0,
    "labAdj": 0,
-   "notes": "marketBase: Pinnacle Over 6.5 -102 / Under -113 no-vig 48.8% at the same number. No adjustment: goalies unconfirmed (DiPietro likely for Boston on a back-to-back, Kochetkov likely for Carolina); Pastrnak day-to-day."
+   "marketBase": 0.4877,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle Over 6.5 -102 / Under -113 no-vig 48.8% at the same number. No adjustment: goalies unconfirmed (DiPietro likely for Boston on a back-to-back, Kochetkov likely for Carolina); Pastrnak day-to-day.",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
   },
   "edge": -0.0073,
   "edgeTier": "fill",
@@ -10493,10 +10537,10 @@
    "rest-spot"
   ],
   "situation": {
-   "role": "over",
    "band": "mid",
-   "venue": "home",
-   "timing": "midseason"
+   "role": "over",
+   "timing": "midseason",
+   "venue": "home"
   },
   "similar": [
    {
@@ -10526,14 +10570,25 @@
   "date": "2026-12-13",
   "pickDate": "2026-12-13",
   "src": "picks",
-  "result": "pending",
-  "final": "",
-  "margin": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
-  "postmortem": null,
-  "lossReason": "",
+  "result": "loss",
+  "final": "Boston Celtics 115, Brooklyn Nets 105",
+  "margin": -10,
+  "closeLine": 261,
+  "closeMinutesBefore": 118,
+  "clv": -10,
+  "postmortem": {
+   "category": "line value lost (closing line moved against us)",
+   "factorCheck": [
+    {
+     "factor": "injury-condition",
+     "held": false,
+     "note": "the market moved back toward Boston after the rest reports"
+    }
+   ],
+   "lesson": "A small ML edge built on rest reports that differ by source is fragile; the move reversed by tip.",
+   "whatHappened": "Boston won 115-105 at Brooklyn. The Nets drifted from DraftKings +251 at pick time to +261 (close taken 118 minutes before tip, not a true close): the rest-news move we bet on reversed. Close source: paid:draftkings 2026-12-13T18:02+00:00."
+  },
+  "lossReason": "line-moved-against",
   "checkAt": null,
   "waitingOn": "",
   "condition": "",
@@ -10544,7 +10599,7 @@
   "priorRate": null,
   "blendedRate": null,
   "sportsDataHomeProb": null,
-  "ts": 1797165188549,
+  "ts": 1797251383287,
   "bestContractPrice": null,
   "sport": "nba",
   "league": "NBA",
@@ -10560,15 +10615,15 @@
   "oddsEventId": "e7d2881a1bd0c61f732933569147c0e1",
   "estCover": 0.2834,
   "estParts": {
-   "marketBase": 0.2834,
    "blended": 0,
-   "modelAdj": 0,
-   "outsideAdj": 0,
    "infoAdj": 0,
-   "similarAdj": 0,
-   "uncertaintyAdj": 0,
    "labAdj": 0,
-   "notes": "marketBase: Pinnacle Nets +241 / Celtics -287 no-vig 28.3% (same moment, 5:15 AM ET). No adjustment: Celtics' rest list (Paul George, Neemias Queta) is reported questionable/out by different outlets and Pinnacle had already moved to +241; no NBA fair line for today yet."
+   "marketBase": 0.2834,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle Nets +241 / Celtics -287 no-vig 28.3% (same moment, 5:15 AM ET). No adjustment: Celtics' rest list (Paul George, Neemias Queta) is reported questionable/out by different outlets and Pinnacle had already moved to +241; no NBA fair line for today yet.",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
   },
   "edge": 0.0056,
   "edgeTier": "edge",
@@ -10591,10 +10646,10 @@
    "line-move"
   ],
   "situation": {
-   "role": "underdog",
    "band": "dog +150+",
-   "venue": "home",
-   "timing": "midseason"
+   "role": "underdog",
+   "timing": "midseason",
+   "venue": "home"
   },
   "similar": [
    {
@@ -10614,5 +10669,458 @@
   "sheetRow": 117,
   "id": "2026-12-13-bos-bkn-ml",
   "gameKey": "nba|401910098"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 6.5,
+  "bestOdds": -130,
+  "betTiming": "wait",
+  "betType": "total",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-14",
+  "decision": "",
+  "decisionNote": "",
+  "edge": -0.0022,
+  "edgeTier": "fill",
+  "espnId": "401892928",
+  "estCover": 0.563,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.563,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle total 6.0 (over -110 / under -104) moved to 6.5 with the repo's goal-distribution math: under 6.5 = 56.3%. No adjustment: Edmonton without goalie Frederik Andersen and Zach Hyman; goalies unconfirmed this early.",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "pace-total",
+   "injury-condition"
+  ],
+  "final": "",
+  "game": "Edmonton Oilers at Montreal Canadiens",
+  "labMatches": [],
+  "league": "NHL",
+  "leanSide": "none",
+  "leanSize": 0.14,
+  "line": 6.5,
+  "linePick": 6.5,
+  "linePickTime": "2026-12-14T04:58[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "noVigHomeProb": 0.4873,
+  "number1": false,
+  "odds": -130,
+  "oddsEventId": "c7ed9111",
+  "openLine": 6.5,
+  "oppOdds": 110,
+  "pick": "Under 6.5 -130",
+  "pickDate": "2026-12-14",
+  "pinnacleFairProb": 0.563,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 124,
+  "side": "Under",
+  "similar": [
+   {
+    "id": "2026-12-13-bos-car-o65",
+    "result": "loss",
+    "why": "NHL fill total at fair (variance-close)"
+   },
+   {
+    "id": "2026-12-12-wpg-min-o65",
+    "result": "loss",
+    "why": "NHL total near fair (variance-close)"
+   }
+  ],
+  "situation": {
+   "band": "mid",
+   "role": "under",
+   "timing": "midseason",
+   "venue": "away"
+  },
+  "sport": "nhl",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.25,
+  "start": "2026-12-14T18:30[America/Chicago]",
+  "top3": true,
+  "ts": 1797251844360,
+  "waitingOn": "",
+  "why": "BEST AVAILABLE, NO EDGE. Stake 0.25u. DraftKings Under 6.5 -130 vs Pinnacle's fair 56.3% at 6.5 (needs 56.5%): edge -0.2%. Edmonton (7-game win streak) is without goalie Frederik Andersen and Zach Hyman; Montreal 2-6-2 in its last 10. Goalies unconfirmed. DraftKings via snapshot 5:58 AM ET. Best number: Under 6.5 -130; still playable at -135; skip at -140 or Under 6. Fine to wait for the pre-game update. Best price: DraftKings Under 6.5 -130.",
+  "id": "2026-12-14-edm-mtl-u65",
+  "gameKey": "nhl|401892928"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 5.5,
+  "bestOdds": -125,
+  "betTiming": "wait",
+  "betType": "total",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-14",
+  "decision": "",
+  "decisionNote": "",
+  "edge": -0.0039,
+  "edgeTier": "fill",
+  "espnId": "401892927",
+  "estCover": 0.5517,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5517,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle total 6.0 (over +101 / under -115) moved to 5.5: over 55.2%. No adjustment: Flyers' Dan Vladar on IR (Joseph Woll in goal) and Matthew Tkachuk day-to-day were reported before Pinnacle's price; Markstrom projected, not confirmed.",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "pace-total",
+   "goalie-edge"
+  ],
+  "final": "",
+  "game": "Florida Panthers at Philadelphia Flyers",
+  "labMatches": [],
+  "league": "NHL",
+  "leanSide": "none",
+  "leanSize": 0.14,
+  "line": 5.5,
+  "linePick": 5.5,
+  "linePickTime": "2026-12-14T04:58[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "noVigHomeProb": 0.4433,
+  "number1": false,
+  "odds": -125,
+  "oddsEventId": "c4649c4e",
+  "openLine": 5.5,
+  "oppOdds": 105,
+  "pick": "Over 5.5 -125",
+  "pickDate": "2026-12-14",
+  "pinnacleFairProb": 0.5517,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 125,
+  "side": "Over",
+  "similar": [
+   {
+    "id": "2026-12-13-bos-car-o65",
+    "result": "loss",
+    "why": "NHL over fill at fair (variance-close)"
+   },
+   {
+    "id": "2026-12-08-bos-fla-o55",
+    "result": "win",
+    "why": "NHL over 5.5 in a Florida game"
+   }
+  ],
+  "situation": {
+   "band": "low",
+   "role": "over",
+   "timing": "midseason",
+   "venue": "away"
+  },
+  "sport": "nhl",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.25,
+  "start": "2026-12-14T18:00[America/Chicago]",
+  "top3": false,
+  "ts": 1797251844360,
+  "waitingOn": "",
+  "why": "BEST AVAILABLE, NO EDGE. Stake 0.25u. DraftKings Over 5.5 -125 vs Pinnacle's fair 55.2% at 5.5 (needs 55.6%): edge -0.4%. Flyers' starter Dan Vladar is on IR, so Joseph Woll carries the net; Florida's Matthew Tkachuk is day-to-day (if he sits, slightly fewer goals). DraftKings via snapshot 5:58 AM ET. Best number: Over 5.5 -125; still playable at -130; skip at -135 or Over 6. Fine to wait for the pre-game update. Best price: DraftKings Over 5.5 -125.",
+  "id": "2026-12-14-fla-phi-o55",
+  "gameKey": "nhl|401892927"
+ },
+ {
+  "bestBook": "betmgm",
+  "bestContractPrice": null,
+  "bestLine": null,
+  "bestOdds": 180,
+  "betTiming": "now",
+  "betType": "moneyline",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-14",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0075,
+  "edgeTier": "edge",
+  "espnId": "401910113",
+  "estCover": 0.3646,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.3646,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle UTA +166 / MIN -190 no-vig 36.5% (5:58 AM ET snapshot). No adjustment: Minnesota without Anthony Edwards and DiVincenzo, LaMelo Ball questionable; Utah's Jaren Jackson Jr. questionable (trending to return) - all on reports before Pinnacle's price. Our NBA ratings model (injury-blind, unproven) has Utah only 24.9%: not used.",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "underdog",
+   "injury-condition"
+  ],
+  "final": "",
+  "game": "Minnesota Timberwolves at Utah Jazz",
+  "labMatches": [],
+  "league": "NBA",
+  "leanSide": "none",
+  "leanSize": 0.0077,
+  "line": null,
+  "linePick": 169,
+  "linePickTime": "2026-12-14T04:58[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "noVigHomeProb": 0.3646,
+  "number1": true,
+  "odds": 180,
+  "oddsEventId": "522e0962",
+  "openLine": 169,
+  "oppOdds": -203,
+  "pick": "Utah Jazz ML +180",
+  "pickDate": "2026-12-14",
+  "pinnacleFairProb": 0.3646,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 122,
+  "side": "Utah Jazz",
+  "similar": [
+   {
+    "id": "2026-12-13-bos-bkn-ml",
+    "result": "loss",
+    "why": "NBA dog ML soft-book-lag edge on injury/rest news (line-moved-against)"
+   },
+   {
+    "id": "2026-12-13-hou-chi-ml",
+    "result": "win",
+    "why": "NBA dog ML at fair price"
+   }
+  ],
+  "situation": {
+   "band": "dog +150+",
+   "role": "underdog",
+   "timing": "midseason",
+   "venue": "home"
+  },
+  "sport": "nba",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-14T20:00[America/Chicago]",
+  "top3": true,
+  "ts": 1797251844360,
+  "waitingOn": "",
+  "why": "EDGE +0.8%. Stake 0.5u. BetMGM Jazz +180 beats Pinnacle's no-vig 36.5% (needs 35.7%; +2.1% expected return). DraftKings only +169 (no edge there). Minnesota is without Anthony Edwards and Donte DiVincenzo, LaMelo Ball questionable; Utah's Jaren Jackson Jr. questionable but trending toward a return (reports conflict). Our NBA ratings model (injury-blind, unproven) disagrees strongly (Utah 25%). BetMGM via snapshot 5:58 AM ET, not re-confirmed. Best number: +180; still playable at +175; skip at +170 or shorter. Bet now (soft-book gaps close fast). Best price: BetMGM Jazz +180.",
+  "id": "2026-12-14-min-uta-ml",
+  "gameKey": "nba|401910113"
+ },
+ {
+  "bestBook": "kalshi",
+  "bestContractPrice": 49,
+  "bestLine": -4.5,
+  "bestOdds": -103,
+  "betTiming": "wait",
+  "betType": "spread",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-14",
+  "decision": "",
+  "decisionNote": "",
+  "edge": -0.0037,
+  "edgeTier": "fill",
+  "espnId": "401917573",
+  "estCover": 0.5038,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.508,
+   "modelAdj": 0.0008,
+   "notes": "marketBase: no Pinnacle line. Consensus fair 51.6% at -4.5 (other books at -4) averaged with DraftKings no-vig 50.0% at -4.5 = 50.8%. modelAdj +0.1: our fair line Santa Clara -4.7 (agrees by 0.2). uncertaintyAdj -0.5: one preview mentions recent Santa Clara absences (unconfirmed). Neutral site (Jack Jones Classic, Henderson NV) confirmed by McNeese athletics.",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": -0.005
+  },
+  "factors": [
+   "neutral-site"
+  ],
+  "final": "",
+  "game": "Santa Clara Broncos vs. McNeese Cowboys",
+  "labMatches": [],
+  "league": "NCAAB",
+  "leanSide": "none",
+  "leanSize": null,
+  "line": -4.5,
+  "linePick": -4.5,
+  "linePickTime": "2026-12-14T04:58[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": -0.2,
+  "modelFairSpread": -4.7,
+  "noVigHomeProb": null,
+  "number1": false,
+  "odds": -103,
+  "oddsEventId": "8967de45",
+  "openLine": -4.5,
+  "oppOdds": -110,
+  "pick": "Santa Clara Broncos -4.5",
+  "pickDate": "2026-12-14",
+  "pinnacleFairProb": null,
+  "postmortem": null,
+  "priorRate": 0.465,
+  "result": "pending",
+  "sheetRow": 126,
+  "side": "Santa Clara Broncos",
+  "similar": [
+   {
+    "id": "cbb-neutral-favorites",
+    "result": "prior",
+    "why": "Nov-Dec neutral underdogs covered 53.5% (n=611) but did not hold in both seasons, so no adjustment"
+   }
+  ],
+  "situation": {
+   "band": "3.5-7",
+   "role": "favorite",
+   "timing": "early-season",
+   "venue": "neutral"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.25,
+  "start": "2026-12-14T20:00[America/Chicago]",
+  "top3": false,
+  "ts": 1797251844360,
+  "waitingOn": "",
+  "why": "BEST AVAILABLE, NO EDGE. Stake 0.25u. Kalshi Santa Clara -4.5 YES 49c (about -103 after its fee, needs 50.75%) vs our estimate 50.4%: edge -0.4%. DraftKings -4.5 -110 is 7 cents worse. Neutral site in Henderson, NV (Jack Jones Classic); McNeese has won five straight. Our ratings model's fair line is Santa Clara -4.7 (essentially the posted number). No Pinnacle line on this game. Kalshi via snapshot 5:58 AM ET. Best number: -4.5 at 49c; still playable at 50c; skip at -5 or 51c. Fine to wait for the pre-game update. Best price: Kalshi Santa Clara -4.5 YES 49c.",
+  "id": "2026-12-14-scu-mcn-m45",
+  "gameKey": "cbb|401917573"
+ },
+ {
+  "bestBook": "fanduel",
+  "bestContractPrice": null,
+  "bestLine": null,
+  "bestOdds": 360,
+  "betTiming": "now",
+  "betType": "moneyline",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-14",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0011,
+  "edgeTier": "edge",
+  "espnId": "401910107",
+  "estCover": 0.2185,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.2185,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle BOS -429 / WAS +341 no-vig 21.85% (5:58 AM ET). No adjustment: Boston without Payton Pritchard; Paul George and Neemias Queta listed day-to-day for rest (sources differ). Our NBA ratings model (unproven) has Washington 11%: not used.",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "underdog",
+   "rest-spot"
+  ],
+  "final": "",
+  "game": "Washington Wizards at Boston Celtics",
+  "labMatches": [],
+  "league": "NBA",
+  "leanSide": "none",
+  "leanSize": 0.0044,
+  "line": null,
+  "linePick": 331,
+  "linePickTime": "2026-12-14T04:58[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "noVigHomeProb": 0.7815,
+  "number1": false,
+  "odds": 360,
+  "oddsEventId": "d046e964",
+  "openLine": 331,
+  "oppOdds": -423,
+  "pick": "Washington Wizards ML +360",
+  "pickDate": "2026-12-14",
+  "pinnacleFairProb": 0.2185,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 123,
+  "side": "Washington Wizards",
+  "similar": [
+   {
+    "id": "2026-12-13-bos-bkn-ml",
+    "result": "loss",
+    "why": "dog ML vs Boston on Boston rest reports (same team, same story)"
+   },
+   {
+    "id": "2026-12-13-hou-chi-ml",
+    "result": "win",
+    "why": "NBA big dog ML"
+   }
+  ],
+  "situation": {
+   "band": "dog +150+",
+   "role": "underdog",
+   "timing": "midseason",
+   "venue": "away"
+  },
+  "sport": "nba",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-14T18:30[America/Chicago]",
+  "top3": true,
+  "ts": 1797251844360,
+  "waitingOn": "",
+  "why": "EDGE +0.1%. Stake 0.5u. FanDuel Wizards +360 is just above Pinnacle's no-vig 21.85% (needs 21.7%). Boston without Pritchard; Paul George and Queta listed day-to-day for rest (reports differ). Thin edge, and yesterday's similar Boston-rest bet (Nets +260) lost when the move reversed. DraftKings +331 has no edge. Our NBA model (unproven) disagrees. FanDuel via snapshot 5:58 AM ET, not re-confirmed. Best number: +360; still playable at +360 only; skip at +355 or shorter. Bet now (soft-book gap). Best price: FanDuel Wizards +360.",
+  "id": "2026-12-14-was-bos-ml",
+  "gameKey": "nba|401910107"
  }
 ]
