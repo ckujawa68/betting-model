@@ -4399,5 +4399,58 @@
    }
   },
   "checked": "2026-12-14"
+ },
+ {
+  "sport": "nhl",
+  "market": "ml",
+  "bet": "team",
+  "when": [
+   "dog",
+   "home",
+   "opp_b2b"
+  ],
+  "title": "NHL home underdogs vs a team on a back-to-back",
+  "story": "The tired road team usually starts its backup goalie on the second night; moneyline markets set early in the day may not fully price the goalie downgrade and travel fatigue, so the rested home dog could be underpriced until lineups confirm.",
+  "id": "L055",
+  "source": "story",
+  "since": "2026-12-14",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "low_major",
+   "dog",
+   "steam_against"
+  ],
+  "title": "Buy back low-major CBB underdogs after steam against them",
+  "story": "Low-major lines are thin: one sharp group can move them 2+ points. If books over-adjust to a single bet, the underdog that was steamed against may close too far, a timing edge in a weak market.",
+  "id": "L056",
+  "source": "story",
+  "since": "2026-12-14",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nba",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "both_prev_under",
+   "tot_low"
+  ],
+  "title": "NBA overs on low totals after both teams went under",
+  "story": "When both teams just played unders, recency pulls the total down and public bettors avoid the over; on games already priced low, the number may undershoot the teams real pace and shooting, a public-money overcorrection.",
+  "id": "L057",
+  "source": "story",
+  "since": "2026-12-14",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
