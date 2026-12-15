@@ -831,3 +831,21 @@ def test_backfill_parse_and_run(tmp_path, monkeypatch):
     assert h["teams"] == ["Alabama Crimson Tide", "Auburn Tigers"] and h["cols"]["hs"] == [85.0]
     cov = _json.loads((root / "data" / "history" / "backfill" / "cbb_coverage.json").read_text())
     assert cov["byMonth"]["2025-02"] == {"games": 1, "withLines": 1, "withOpen": 1}
+
+
+def test_model_league_cards_and_walk_forward():
+    import model_league as ML
+    day = lambda i: (dt.date(2026, 12, 1) + dt.timedelta(days=i)).isoformat()  # noqa: E731
+    rows = []
+    for i in range(20):                                   # model a wins every bet, model b loses every bet
+        rows.append(ML.row("a", day(i), 1.0, 0.9, 0.5))
+        rows.append(ML.row("b", day(i), 0.0, -1.0, -0.5))
+    c = ML.card("a", [r for r in rows if r["model"] == "a"], dt.date(2026, 12, 20))
+    assert (c["all"]["w"], c["all"]["l"], c["streak"], c["last10"]) == (20.0, 0.0, "W10", "W" * 10)
+    assert c["last7"]["n"] == 7 and c["clv"]["n"] == 20 and c["status"] == "unproven"   # 20 bets never earn a status
+    meta, picks = ML.meta_rows(rows)
+    hot = [r for r in meta if r["model"] == "meta-hot"]
+    assert picks["meta-hot"][0]["date"] == day(10)       # needs 10 earlier bets: no look-ahead
+    assert all(r["won"] == 1.0 for r in hot) and len(hot) == 10
+    assert ML.status_of({"n": 250, "units": 5.0, "roi": 0.02}, {"n": 120, "t": 2.4}) == "proven"
+    assert ML.status_of({"n": 150, "units": -20.0, "roi": -0.13}, {"n": 5, "t": None}) == "failing"

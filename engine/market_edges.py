@@ -255,6 +255,9 @@ def scan(now=None):
 
 
 # ---------------------------------------------------------------- grading
+LAST_GRADED = []
+
+
 def finals():
     out = {}
     for f in glob.glob(path("data", "results", "2*.csv")):
@@ -370,7 +373,10 @@ def grade(now=None):
                        "market": c["market"], "side": c["side"], "point": num(c["point"]), "book": c["book"], "role": c["role"], "price": int(price),
                        "ev": float(c["ev"]), "won": won, "wt": wt, "profit": round(profit, 4),
                        "clv": clv_of(c, cl.get((lg, f["espn_id"])), fee) if not swapped else None,
+                       "closeMin": num((cl.get((lg, f["espn_id"])) or {}).get("minutes_before_start")),
                        "final": f"{f['away']} {f['away_score']}, {f['home']} {f['home_score']}"})
+    global LAST_GRADED
+    LAST_GRADED = graded                                 # every graded bet, for engine/model_league.py
     band = lambda e: "3%+" if e >= 0.03 else "1-3%" if e >= 0.01 else "0-1%"  # noqa: E731
     main = [g for g in graded if g["role"] == "primary"]
     rec = {"builtAt": now.isoformat(timespec="minutes"), "all": summarize(main),

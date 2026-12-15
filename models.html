@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model League</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1c1d1f;--muted:#666a70;--line:#e2e0d8;--win:#1a7f4e;--loss:#b3372f;--warn:#9a6700;--accent:#2f5d9b}
+@media (prefers-color-scheme:dark){:root{--bg:#141517;--card:#1d1f22;--ink:#e9e9e6;--muted:#9a9ea5;--line:#2e3136;--win:#4cc38a;--loss:#f07a70;--warn:#e0b050;--accent:#8fb4ea}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:20px 16px 48px}a{color:var(--accent)}h1{font-size:1.7rem;margin:.4em 0 .2em}h2{font-size:1.15rem;margin:1.6em 0 .5em}
+.muted{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}.card b{display:block;font-size:1.25rem}
+.scroll{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal;min-width:190px}th{color:var(--muted);font-weight:600;font-size:.8rem}
+.pos{color:var(--win)}.neg{color:var(--loss)}.tag{font-size:.75rem;padding:2px 8px;border-radius:99px;border:1px solid var(--line)}
+.proven{color:var(--win);border-color:var(--win)}.promising{color:var(--accent);border-color:var(--accent)}.failing{color:var(--loss);border-color:var(--loss)}.unproven{color:var(--muted)}
+.dots span{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:2px}.dots .W{background:var(--win)}.dots .L{background:var(--loss)}
+</style></head><body><div class="wrap">
+<p><a href="index.html">← Today's picks</a></p>
+<h1>Model League</h1>
+<p class="muted" id="about">Loading…</p>
+<div class="cards" id="cards"></div>
+<h2>Every model, same scoreboard</h2>
+<div class="scroll"><table id="t"></table></div>
+<h2>How do we choose which model to follow?</h2>
+<p class="muted">Three rules, each tested walk-forward (a rule only sees results from earlier days).</p>
+<div class="scroll"><table id="r"></table></div>
+<p class="muted" id="rule"></p>
+</div>
+<script>
+const f=(x,d=2)=>x==null?'–':(x>0?'+':'')+x.toFixed(d), cls=x=>x==null?'':x>0?'pos':x<0?'neg':'';
+const rec=a=>`${a.w}-${a.l}`+(a.p?`-${a.p}`:'');
+function rows(ms){return '<tr><th>Model</th><th>Status</th><th>Record</th><th>Units</th><th>Return</th><th>Last 14 days</th><th>Last 7</th><th>Last 10</th><th>Streak</th><th>Closing value (pts)</th><th>True closes</th></tr>'+
+ ms.map(m=>`<tr><td>${m.label}</td><td><span class="tag ${m.status}">${m.status}</span></td><td>${rec(m.all)}</td><td class="${cls(m.all.units)}">${f(m.all.units)}</td><td class="${cls(m.all.roi)}">${m.all.roi==null?'–':f(m.all.roi*100,1)+'%'}</td><td>${rec(m.last14)} <span class="${cls(m.last14.units)}">${f(m.last14.units,1)}</span></td><td>${rec(m.last7)}</td><td class="dots">${[...m.last10].map(c=>`<span class="${c}" title="${c}"></span>`).join('')}</td><td>${m.streak}</td><td class="${cls(m.clv.avg)}">${f(m.clv.avg)}</td><td>${m.clv.n}</td></tr>`).join('');}
+fetch('data/site/league.json?'+Date.now()).then(r=>r.json()).then(d=>{
+ const by=Object.fromEntries(d.models.map(m=>[m.id,m])), tc=d.trueCloses||{};
+ about.textContent=d.about+' Updated '+d.updated.replace('T',' ').slice(0,16)+' UTC.';
+ cards.innerHTML=[['Hot right now (best last 14 days)',by[d.hotNow]?.label||'–',by[d.hotNow]?rec(by[d.hotNow].last14):''],
+  ['Best closing value so far',by[d.bestClvNow]?.label||'not enough true closes yet',''],
+  ['Games with a real closing line',tc.share==null?'–':Math.round(tc.share*100)+'%',`${tc.withTrueClose} of ${tc.games} games. Below about 80% we cannot tell skill from luck.`]]
+  .map(c=>`<div class="card"><span class="muted">${c[0]}</span><b>${c[1]}</b><span class="muted">${c[2]}</span></div>`).join('');
+ t.innerHTML=rows(d.models.filter(m=>m.kind!='rule')); r.innerHTML=rows(d.models.filter(m=>m.kind=='rule')); rule.textContent='Status rule: '+d.rule;
+}).catch(e=>{about.textContent='Could not load the league file: '+e});
+</script></body></html>

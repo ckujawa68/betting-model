@@ -309,6 +309,11 @@ def main():
     for t in sb["tracks"]:
         print(f"{t['label']:32s} graded {t['graded']:4d} scored {t['scored']:4d} logLoss {t['logLoss']} market {t['marketLogLoss']} "
               f"skill {t['skill']} clv {t['clv']['avgPts']} ({t['clv']['n']})")
+    try:                                                 # the model league reads the same graded files
+        import model_league
+        model_league.run()
+    except Exception as e:  # noqa: BLE001
+        print("model league failed:", e)
 
 
 if __name__ == "__main__":
