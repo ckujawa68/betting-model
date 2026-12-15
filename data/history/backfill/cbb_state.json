@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-12T03:02+00:00",
  "range": [
-  "2024-11-04",
+  "2022-11-07",
   "2026-12-02"
  ],
  "datesDone": [
@@ -357,14 +357,15 @@
   "20261201",
   "20261202"
  ],
- "datesLeft": 0,
+ "datesLeft": null,
  "games": 14373,
  "withLines": 12929,
  "noLines": 1444,
  "pending": 0,
- "complete": true,
+ "complete": false,
  "lastRun": {
   "requests": 1224,
   "errors": 0
- }
+ },
+ "note": "Range extended back to 2022-23 on 2026-12-15; the next run fetches the new dates."
 }
