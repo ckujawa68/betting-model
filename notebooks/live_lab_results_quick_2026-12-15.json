@@ -1,0 +1,550 @@
+{
+ "ranAt": "2026-12-15T19:10Z",
+ "device": "cpu",
+ "quick": true,
+ "seasons": {
+  "nba": [
+   2025,
+   2026
+  ],
+  "cbb": [
+   2025,
+   2026
+  ],
+  "nfl": [
+   2023,
+   2024
+  ],
+  "nhl": [
+   2025,
+   2026
+  ]
+ },
+ "features": [
+  "t_frac",
+  "sec_left",
+  "ot",
+  "diff",
+  "pts",
+  "pre_margin",
+  "pre_total",
+  "exp_final",
+  "z",
+  "poss_home",
+  "extra1",
+  "extra2",
+  "extra3"
+ ],
+ "results": {
+  "nba": {
+   "trainSeasons": [
+    2025
+   ],
+   "testSeason": 2026,
+   "trees": 6,
+   "testGames": 1234,
+   "testStates": 470214,
+   "win": {
+    "textbook_logloss": 0.4356,
+    "xgboost_logloss": 0.4338,
+    "textbook_brier": 0.1453,
+    "xgboost_brier": 0.1446
+   },
+   "winByStage": [
+    {
+     "stage": "1st quarter of game",
+     "states": 115222,
+     "textbook": 0.5667,
+     "xgboost": 0.5645
+    },
+    {
+     "stage": "2nd quarter",
+     "states": 118017,
+     "textbook": 0.5105,
+     "xgboost": 0.508
+    },
+    {
+     "stage": "3rd quarter",
+     "states": 117095,
+     "textbook": 0.4155,
+     "xgboost": 0.4135
+    },
+    {
+     "stage": "4th quarter",
+     "states": 115971,
+     "textbook": 0.2503,
+     "xgboost": 0.2497
+    },
+    {
+     "stage": "overtime / final second",
+     "states": 3909,
+     "textbook": 0.4134,
+     "xgboost": 0.4114
+    }
+   ],
+   "calibration": [
+    {
+     "b": 0,
+     "predicted": 0.032999999821186066,
+     "actual": 0.032,
+     "n": 64065
+    },
+    {
+     "b": 1,
+     "predicted": 0.15000000596046448,
+     "actual": 0.181,
+     "n": 35273
+    },
+    {
+     "b": 2,
+     "predicted": 0.25099998712539673,
+     "actual": 0.285,
+     "n": 35972
+    },
+    {
+     "b": 3,
+     "predicted": 0.3490000069141388,
+     "actual": 0.395,
+     "n": 37323
+    },
+    {
+     "b": 4,
+     "predicted": 0.44999998807907104,
+     "actual": 0.494,
+     "n": 36884
+    },
+    {
+     "b": 5,
+     "predicted": 0.5490000247955322,
+     "actual": 0.569,
+     "n": 38514
+    },
+    {
+     "b": 6,
+     "predicted": 0.6510000228881836,
+     "actual": 0.66,
+     "n": 42706
+    },
+    {
+     "b": 7,
+     "predicted": 0.7509999871253967,
+     "actual": 0.754,
+     "n": 45429
+    },
+    {
+     "b": 8,
+     "predicted": 0.8500000238418579,
+     "actual": 0.854,
+     "n": 47870
+    },
+    {
+     "b": 9,
+     "predicted": 0.9670000076293945,
+     "actual": 0.976,
+     "n": 86178
+    }
+   ],
+   "spreadPricing": {
+    "margin_mae": 7.86,
+    "inside50": 0.515,
+    "inside80": 0.805
+   },
+   "totalPricing": {
+    "points_left_mae": 10.92,
+    "inside50": 0.537,
+    "inside80": 0.819
+   },
+   "topFeatures": {
+    "pre_margin": 0.3569999933242798,
+    "diff": 0.24699999392032623,
+    "z": 0.18199999630451202,
+    "exp_final": 0.15000000596046448,
+    "pts": 0.04100000113248825,
+    "t_frac": 0.023000000044703484
+   }
+  },
+  "cbb": {
+   "trainSeasons": [
+    2025
+   ],
+   "testSeason": 2026,
+   "trees": 203,
+   "testGames": 6170,
+   "testStates": 1702400,
+   "win": {
+    "textbook_logloss": 0.3739,
+    "xgboost_logloss": 0.3732,
+    "textbook_brier": 0.1224,
+    "xgboost_brier": 0.1223
+   },
+   "winByStage": [
+    {
+     "stage": "1st quarter of game",
+     "states": 396364,
+     "textbook": 0.5115,
+     "xgboost": 0.5147
+    },
+    {
+     "stage": "2nd quarter",
+     "states": 413552,
+     "textbook": 0.4316,
+     "xgboost": 0.432
+    },
+    {
+     "stage": "3rd quarter",
+     "states": 416938,
+     "textbook": 0.3558,
+     "xgboost": 0.3535
+    },
+    {
+     "stage": "4th quarter",
+     "states": 454028,
+     "textbook": 0.2161,
+     "xgboost": 0.2136
+    },
+    {
+     "stage": "overtime / final second",
+     "states": 21518,
+     "textbook": 0.414,
+     "xgboost": 0.3884
+    }
+   ],
+   "calibration": [
+    {
+     "b": 0,
+     "predicted": 0.029999999329447746,
+     "actual": 0.03,
+     "n": 136863
+    },
+    {
+     "b": 1,
+     "predicted": 0.15000000596046448,
+     "actual": 0.137,
+     "n": 65783
+    },
+    {
+     "b": 2,
+     "predicted": 0.2529999911785126,
+     "actual": 0.226,
+     "n": 62302
+    },
+    {
+     "b": 3,
+     "predicted": 0.35100001096725464,
+     "actual": 0.307,
+     "n": 75587
+    },
+    {
+     "b": 4,
+     "predicted": 0.45100000500679016,
+     "actual": 0.393,
+     "n": 83194
+    },
+    {
+     "b": 5,
+     "predicted": 0.5519999861717224,
+     "actual": 0.498,
+     "n": 102878
+    },
+    {
+     "b": 6,
+     "predicted": 0.6510000228881836,
+     "actual": 0.612,
+     "n": 141503
+    },
+    {
+     "b": 7,
+     "predicted": 0.7519999742507935,
+     "actual": 0.705,
+     "n": 176973
+    },
+    {
+     "b": 8,
+     "predicted": 0.8519999980926514,
+     "actual": 0.809,
+     "n": 218034
+    },
+    {
+     "b": 9,
+     "predicted": 0.9729999899864197,
+     "actual": 0.968,
+     "n": 639283
+    }
+   ],
+   "spreadPricing": {
+    "margin_mae": 8.09,
+    "inside50": 0.519,
+    "inside80": 0.807
+   },
+   "totalPricing": {
+    "points_left_mae": 9.84,
+    "inside50": 0.528,
+    "inside80": 0.813
+   },
+   "topFeatures": {
+    "t_frac": 0.30000001192092896,
+    "z": 0.13199999928474426,
+    "pts": 0.12200000137090683,
+    "sec_left": 0.11999999731779099,
+    "diff": 0.11599999666213989,
+    "exp_final": 0.0949999988079071
+   }
+  },
+  "nfl": {
+   "trainSeasons": [
+    2023
+   ],
+   "testSeason": 2024,
+   "trees": 135,
+   "testGames": 272,
+   "testStates": 44300,
+   "win": {
+    "textbook_logloss": 0.4537,
+    "xgboost_logloss": 0.4355,
+    "textbook_brier": 0.1493,
+    "xgboost_brier": 0.1418,
+    "market_logloss": 0.4132,
+    "xgboost_logloss_same_plays": 0.4355
+   },
+   "winByStage": [
+    {
+     "stage": "1st quarter of game",
+     "states": 9548,
+     "textbook": 0.6045,
+     "xgboost": 0.5858
+    },
+    {
+     "stage": "2nd quarter",
+     "states": 12312,
+     "textbook": 0.5225,
+     "xgboost": 0.4991
+    },
+    {
+     "stage": "3rd quarter",
+     "states": 9792,
+     "textbook": 0.4274,
+     "xgboost": 0.4091
+    },
+    {
+     "stage": "4th quarter",
+     "states": 12134,
+     "textbook": 0.2922,
+     "xgboost": 0.2807
+    },
+    {
+     "stage": "overtime / final second",
+     "states": 514,
+     "textbook": 0.3202,
+     "xgboost": 0.2736
+    }
+   ],
+   "calibration": [
+    {
+     "b": 0,
+     "predicted": 0.039000000804662704,
+     "actual": 0.006,
+     "n": 3516
+    },
+    {
+     "b": 1,
+     "predicted": 0.1509999930858612,
+     "actual": 0.066,
+     "n": 2880
+    },
+    {
+     "b": 2,
+     "predicted": 0.2529999911785126,
+     "actual": 0.114,
+     "n": 3539
+    },
+    {
+     "b": 3,
+     "predicted": 0.35199999809265137,
+     "actual": 0.205,
+     "n": 4101
+    },
+    {
+     "b": 4,
+     "predicted": 0.44999998807907104,
+     "actual": 0.41,
+     "n": 4970
+    },
+    {
+     "b": 5,
+     "predicted": 0.5519999861717224,
+     "actual": 0.578,
+     "n": 4718
+    },
+    {
+     "b": 6,
+     "predicted": 0.6520000100135803,
+     "actual": 0.712,
+     "n": 6168
+    },
+    {
+     "b": 7,
+     "predicted": 0.7459999918937683,
+     "actual": 0.782,
+     "n": 5350
+    },
+    {
+     "b": 8,
+     "predicted": 0.847000002861023,
+     "actual": 0.923,
+     "n": 3900
+    },
+    {
+     "b": 9,
+     "predicted": 0.9610000252723694,
+     "actual": 0.994,
+     "n": 5158
+    }
+   ],
+   "spreadPricing": {
+    "margin_mae": 7.03,
+    "inside50": 0.475,
+    "inside80": 0.771
+   },
+   "totalPricing": {
+    "points_left_mae": 7.13,
+    "inside50": 0.551,
+    "inside80": 0.846
+   },
+   "topFeatures": {
+    "pre_margin": 0.6209999918937683,
+    "poss_home": 0.14300000667572021,
+    "pre_total": 0.10400000214576721,
+    "extra1": 0.0820000022649765,
+    "pts": 0.05000000074505806,
+    "diff": 0.0
+   }
+  },
+  "nhl": {
+   "trainSeasons": [
+    2025
+   ],
+   "testSeason": 2026,
+   "trees": 4,
+   "testGames": 1260,
+   "testStates": 313332,
+   "win": {
+    "textbook_logloss": 0.4902,
+    "xgboost_logloss": 0.4904,
+    "textbook_brier": 0.1662,
+    "xgboost_brier": 0.1663
+   },
+   "winByStage": [
+    {
+     "stage": "1st quarter of game",
+     "states": 72208,
+     "textbook": 0.6602,
+     "xgboost": 0.6605
+    },
+    {
+     "stage": "2nd quarter",
+     "states": 71768,
+     "textbook": 0.5674,
+     "xgboost": 0.5677
+    },
+    {
+     "stage": "3rd quarter",
+     "states": 70463,
+     "textbook": 0.4394,
+     "xgboost": 0.4396
+    },
+    {
+     "stage": "4th quarter",
+     "states": 66423,
+     "textbook": 0.2799,
+     "xgboost": 0.28
+    },
+    {
+     "stage": "overtime / final second",
+     "states": 2598,
+     "textbook": 0.3867,
+     "xgboost": 0.3863
+    }
+   ],
+   "calibration": [
+    {
+     "b": 0,
+     "predicted": 0.032999999821186066,
+     "actual": 0.041,
+     "n": 29122
+    },
+    {
+     "b": 1,
+     "predicted": 0.15000000596046448,
+     "actual": 0.132,
+     "n": 16383
+    },
+    {
+     "b": 2,
+     "predicted": 0.25200000405311584,
+     "actual": 0.242,
+     "n": 17066
+    },
+    {
+     "b": 3,
+     "predicted": 0.3479999899864197,
+     "actual": 0.31,
+     "n": 19958
+    },
+    {
+     "b": 4,
+     "predicted": 0.4560000002384186,
+     "actual": 0.458,
+     "n": 21243
+    },
+    {
+     "b": 5,
+     "predicted": 0.550000011920929,
+     "actual": 0.511,
+     "n": 58205
+    },
+    {
+     "b": 6,
+     "predicted": 0.6439999938011169,
+     "actual": 0.569,
+     "n": 25233
+    },
+    {
+     "b": 7,
+     "predicted": 0.7519999742507935,
+     "actual": 0.731,
+     "n": 28557
+    },
+    {
+     "b": 8,
+     "predicted": 0.8519999980926514,
+     "actual": 0.823,
+     "n": 25152
+    },
+    {
+     "b": 9,
+     "predicted": 0.9649999737739563,
+     "actual": 0.968,
+     "n": 42541
+    }
+   ],
+   "spreadPricing": {
+    "margin_mae": 1.46,
+    "inside50": 0.488,
+    "inside80": 0.805
+   },
+   "totalPricing": {
+    "points_left_mae": 1.28,
+    "inside50": 0.478,
+    "inside80": 0.794
+   },
+   "topFeatures": {
+    "pre_margin": 0.22300000488758087,
+    "diff": 0.1599999964237213,
+    "extra2": 0.14399999380111694,
+    "pts": 0.11900000274181366,
+    "exp_final": 0.10599999874830246,
+    "t_frac": 0.10000000149011612
+   }
+  }
+ }
+}
