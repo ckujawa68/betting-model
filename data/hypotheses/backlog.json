@@ -4649,5 +4649,57 @@
    }
   },
   "checked": "2026-12-15"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "tot_steam_down"
+  ],
+  "title": "Follow NHL total steam down",
+  "story": "NHL totals mostly move on goalie news; when a total drops, the market often moves only the juice on 5.5/6.5 rather than the number, so the under can stay underpriced into the close.",
+  "id": "L058",
+  "source": "story",
+  "since": "2026-12-15",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "fav",
+   "low_major",
+   "opp_b2b"
+  ],
+  "title": "Low-major CBB favorites vs a team on a back-to-back",
+  "story": "Low-major teams play consecutive days in December tournaments with short benches; the market adjusts little for fatigue in thin low-major markets.",
+  "id": "L059",
+  "source": "story",
+  "since": "2026-12-15",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "line_12p",
+   "sharp_money",
+   "weekday"
+  ],
+  "title": "Big weekday CBB spreads: follow the sharp side",
+  "story": "Big December guarantee-game spreads are set loosely and bet mostly by the public on the favorite; when sharp money shows on a 12+ point weekday line, the soft books are slow to move (Kalshi and FanDuel lagged Pinnacle on Mercer and Cal Poly today).",
+  "id": "L060",
+  "source": "story",
+  "since": "2026-12-15",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
