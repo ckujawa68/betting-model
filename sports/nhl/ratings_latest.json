@@ -1,9 +1,9 @@
 {
  "model": "nhl-ratings-v1",
- "asof": "2026-12-14",
+ "asof": "2026-12-15",
  "season": "2026-27",
- "gamesUsed": 522,
- "hca": 0.158,
+ "gamesUsed": 527,
+ "hca": 0.161,
  "prior": "2025-26 (history, 1498 games)",
  "ratings": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "team": "COL",
-   "rating": 0.78
+   "rating": 0.76
   },
   {
    "team": "DAL",
@@ -28,15 +28,15 @@
   },
   {
    "team": "NJD",
-   "rating": 0.39
-  },
-  {
-   "team": "EDM",
    "rating": 0.38
   },
   {
+   "team": "EDM",
+   "rating": 0.35
+  },
+  {
    "team": "OTT",
-   "rating": 0.33
+   "rating": 0.32
   },
   {
    "team": "WSH",
@@ -48,23 +48,23 @@
   },
   {
    "team": "FLA",
-   "rating": 0.2
+   "rating": 0.19
   },
   {
    "team": "BUF",
-   "rating": 0.12
+   "rating": 0.14
+  },
+  {
+   "team": "MTL",
+   "rating": 0.1
   },
   {
    "team": "BOS",
    "rating": 0.08
   },
   {
-   "team": "MTL",
-   "rating": 0.07
-  },
-  {
    "team": "UTA",
-   "rating": 0.02
+   "rating": 0.05
   },
   {
    "team": "STL",
@@ -84,7 +84,7 @@
   },
   {
    "team": "LAK",
-   "rating": -0.09
+   "rating": -0.08
   },
   {
    "team": "NYR",
@@ -95,11 +95,11 @@
    "rating": -0.13
   },
   {
-   "team": "ANA",
-   "rating": -0.19
+   "team": "PHI",
+   "rating": -0.17
   },
   {
-   "team": "PHI",
+   "team": "ANA",
    "rating": -0.19
   },
   {
@@ -124,7 +124,7 @@
   },
   {
    "team": "SJS",
-   "rating": -0.75
+   "rating": -0.72
   },
   {
    "team": "CHI",
@@ -132,7 +132,7 @@
   },
   {
    "team": "VAN",
-   "rating": -1.0
+   "rating": -1.03
   }
  ]
 }

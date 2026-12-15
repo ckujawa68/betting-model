@@ -1,6 +1,6 @@
 # NBA ratings model (`nba-ratings-v1`)
 
-*Champion, NBA. Card rebuilt 2026-12-14.*
+*Champion, NBA. Card rebuilt 2026-12-15.*
 
 ## What it does
 One margin rating per team plus home advantage, turned into a fair spread and a cover probability.

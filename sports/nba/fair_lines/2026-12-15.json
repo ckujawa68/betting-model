@@ -1,0 +1,33 @@
+{
+ "model": "nba-ratings-v1",
+ "asof": "2026-12-15",
+ "builtAt": "2026-12-15T07:07+00:00",
+ "fair": [
+  {
+   "gameId": "401910115",
+   "startUtc": "2026-12-16T01:00Z",
+   "homeName": "Cleveland Cavaliers",
+   "awayName": "San Antonio Spurs",
+   "date": "2026-12-15",
+   "home": "CLE",
+   "away": "SAS",
+   "fairHomeMargin": -7.93,
+   "fairHomeSpread": 7.9,
+   "homeWinProb": 0.2693,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910116",
+   "startUtc": "2026-12-16T04:00Z",
+   "homeName": "Portland Trail Blazers",
+   "awayName": "Denver Nuggets",
+   "date": "2026-12-15",
+   "home": "POR",
+   "away": "DEN",
+   "fairHomeMargin": 3.44,
+   "fairHomeSpread": -3.4,
+   "homeWinProb": 0.6053,
+   "sigma": 12.901
+  }
+ ]
+}

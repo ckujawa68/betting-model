@@ -1,6 +1,21 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "matches": [
+  {
+   "id": "L007",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nfl",
+   "market": "teaser6",
+   "bet": "team",
+   "date": "2026-12-20",
+   "espnId": "401873128",
+   "start": "2026-12-20T18:00+00:00",
+   "team": "Baltimore Ravens",
+   "opponent": "Pittsburgh Steelers",
+   "line": 2.5,
+   "total": 38.5
+  },
   {
    "id": "L007",
    "stage": "forward-testing",
@@ -14,7 +29,7 @@
    "team": "Chicago Bears",
    "opponent": "Buffalo Bills",
    "line": 2.5,
-   "total": 53.5
+   "total": 56.5
   },
   {
    "id": "L007",
@@ -29,7 +44,22 @@
    "team": "Cleveland Browns",
    "opponent": "New York Giants",
    "line": 2.5,
-   "total": 38.5
+   "total": 39.5
+  },
+  {
+   "id": "L007",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nfl",
+   "market": "teaser6",
+   "bet": "team",
+   "date": "2026-12-20",
+   "espnId": "401873132",
+   "start": "2026-12-20T18:00+00:00",
+   "team": "Houston Texans",
+   "opponent": "Jacksonville Jaguars",
+   "line": 2.5,
+   "total": 47.5
   },
   {
    "id": "L007",
@@ -44,7 +74,7 @@
    "team": "Indianapolis Colts",
    "opponent": "Tennessee Titans",
    "line": 1.5,
-   "total": 47.5
+   "total": 48.5
   },
   {
    "id": "L032",
@@ -59,7 +89,37 @@
    "team": "Buffalo Bills",
    "opponent": "Chicago Bears",
    "line": -2.5,
-   "total": 53.5
+   "total": 56.5
+  },
+  {
+   "id": "L032",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nfl",
+   "market": "spread",
+   "bet": "team",
+   "date": "2026-12-20",
+   "espnId": "401873136",
+   "start": "2026-12-20T21:25+00:00",
+   "team": "Dallas Cowboys",
+   "opponent": "Los Angeles Rams",
+   "line": 3.5,
+   "total": 51.5
+  },
+  {
+   "id": "L032",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nfl",
+   "market": "spread",
+   "bet": "team",
+   "date": "2026-12-20",
+   "espnId": "401873137",
+   "start": "2026-12-20T21:25+00:00",
+   "team": "Denver Broncos",
+   "opponent": "Las Vegas Raiders",
+   "line": -6.5,
+   "total": 45.5
   },
   {
    "id": "L032",
@@ -73,8 +133,8 @@
    "start": "2026-12-18T01:15+00:00",
    "team": "Los Angeles Chargers",
    "opponent": "San Francisco 49ers",
-   "line": 12.5,
-   "total": 47.5
+   "line": 11.5,
+   "total": 49.5
   },
   {
    "id": "L032",
@@ -88,8 +148,8 @@
    "start": "2026-12-19T22:00+00:00",
    "team": "Seattle Seahawks",
    "opponent": "Philadelphia Eagles",
-   "line": -10.0,
-   "total": 38.5
+   "line": -11.5,
+   "total": 39.5
   },
   {
    "id": "L033",
@@ -128,13 +188,43 @@
    "sport": "cfb",
    "market": "spread",
    "bet": "team",
+   "date": "2026-12-18",
+   "espnId": "401874405",
+   "start": "2026-12-18T16:00Z",
+   "team": "Florida Atlantic Owls",
+   "opponent": "UConn Huskies",
+   "line": 2.5,
+   "total": 65.5
+  },
+  {
+   "id": "L033",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "cfb",
+   "market": "spread",
+   "bet": "team",
    "date": "2026-12-15",
    "espnId": "401874403",
    "start": "2026-12-15T22:30Z",
    "team": "Kennesaw State Owls",
    "opponent": "Tulsa Golden Hurricane",
-   "line": 6.0,
+   "line": 4.0,
    "total": 53.5
+  },
+  {
+   "id": "L033",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "cfb",
+   "market": "spread",
+   "bet": "team",
+   "date": "2026-12-15",
+   "espnId": "401874404",
+   "start": "2026-12-16T02:00Z",
+   "team": "North Texas Mean Green",
+   "opponent": "Buffalo Bulls",
+   "line": -12.5,
+   "total": 57.5
   },
   {
    "id": "L033",
@@ -148,23 +238,8 @@
    "start": "2026-12-17T00:30Z",
    "team": "South Alabama Jaguars",
    "opponent": "Fresno State Bulldogs",
-   "line": 4.0,
+   "line": 4.5,
    "total": 55.5
-  },
-  {
-   "id": "L039",
-   "stage": "forward-testing",
-   "betAt": "close",
-   "sport": "cbb",
-   "market": "total",
-   "bet": "under",
-   "date": "2026-12-14",
-   "espnId": "401925945",
-   "start": "2026-12-15T02:00+00:00",
-   "team": null,
-   "opponent": null,
-   "line": -2.5,
-   "total": 145.5
   }
  ]
 }
