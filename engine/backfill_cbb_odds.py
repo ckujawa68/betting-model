@@ -158,7 +158,28 @@ def parse_odds(doc):
            "close_under_price": price(ic.get("under")) or price(it.get("underOdds")),
            "close_home_ml": price(hc.get("moneyLine")) or price(ho.get("moneyLine")),
            "close_away_ml": price(ac.get("moneyLine")) or price(ao.get("moneyLine"))}
-    return out
+    return sane(out)
+
+
+def sane(o):
+    """Drop impossible numbers. Some 2022-23 entries (games against non-Division I schools) carry placeholder lines
+    such as -110 in the spread and total fields; a spread beyond 60 points, a total outside 90-250, or only one side
+    of a moneyline is not a real line."""
+    def ok(v, lo, hi):
+        v = num(v)
+        return v if v is not None and lo <= v <= hi else None
+    for k in ("open_home_spread", "close_home_spread"):
+        o[k] = ok(o.get(k), -60, 60)
+    for k in ("open_total", "close_total"):
+        o[k] = ok(o.get(k), 90, 250)
+    for a, b in (("open_home_ml", "open_away_ml"), ("close_home_ml", "close_away_ml")):
+        if num(o.get(a)) is None or num(o.get(b)) is None:
+            o[a] = o[b] = None
+    if o.get("close_home_spread") is None:
+        o["close_home_spread_price"] = o["close_away_spread_price"] = None
+    if o.get("close_total") is None:
+        o["close_over_price"] = o["close_under_price"] = None
+    return o
 
 
 def load_games():
@@ -230,7 +251,7 @@ def run(budget=BUDGET, fetch=get_json, pause=PAUSE):
                 break
             continue
         used += 1
-        if o:
+        if o and (o["close_home_spread"] is not None or o["close_total"] is not None or o["close_home_ml"] is not None):
             g.update({k: ("" if v is None else v) for k, v in o.items()})
             g["status"] = "ok" if o["close_home_spread"] is not None or o["close_total"] is not None or o["close_home_ml"] is not None else "nolines"
         else:
@@ -271,6 +292,13 @@ def build(games=None):
         c = cov.setdefault(m, {"games": 0, "withLines": 0, "withOpen": 0})
         c["games"] += 1
         hs, as_ = num(g.get("home_score")), num(g.get("away_score"))
+        if g.get("status") == "ok":
+            fixed = sane({k: g.get(k) for k in ("open_home_spread", "open_total", "open_home_ml", "open_away_ml", "close_home_spread",
+                                                "close_home_spread_price", "close_away_spread_price", "close_total", "close_over_price",
+                                                "close_under_price", "close_home_ml", "close_away_ml")})
+            g.update({k: ("" if v is None else v) for k, v in fixed.items()})
+            if fixed["close_home_spread"] is None and fixed["close_total"] is None and fixed["close_home_ml"] is None:
+                g["status"] = "nolines"
         if g.get("status") != "ok" or hs is None or as_ is None:
             continue
         c["withLines"] += 1

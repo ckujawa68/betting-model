@@ -892,3 +892,15 @@ def test_history_prefers_the_fuller_season(tmp_path, monkeypatch):
     n = g.season.value_counts().to_dict()
     assert n == {"2022-23": 10, "2023-24": 9, "2024-25": 4}            # fuller main 2022-23; fuller backfill 2023-24
     assert g[g.season == "2023-24"].ospr.notna().all() and g[g.season == "2022-23"].ospr.isna().all()
+
+
+def test_backfill_drops_placeholder_lines():
+    import backfill_cbb_odds as BF
+    junk = {"items": [{"provider": {"name": "ESPN BET"}, "spread": -110, "overUnder": -110,
+                       "homeTeamOdds": {"spreadOdds": -110}, "awayTeamOdds": {"moneyLine": 2200, "spreadOdds": -110}}]}
+    o = BF.parse_odds(junk)
+    assert o["close_home_spread"] is None and o["close_total"] is None and o["close_home_ml"] is None and o["close_away_ml"] is None
+    good = BF.sane({"close_home_spread": -44.5, "close_total": 145, "close_home_ml": -10000, "close_away_ml": 2500,
+                    "open_home_spread": None, "open_total": None, "open_home_ml": None, "open_away_ml": None,
+                    "close_home_spread_price": -110, "close_away_spread_price": -110, "close_over_price": -110, "close_under_price": -110})
+    assert good["close_home_spread"] == -44.5 and good["close_total"] == 145 and good["close_home_ml"] == -10000
