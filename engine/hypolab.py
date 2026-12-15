@@ -124,8 +124,12 @@ def load_history(sport):
     bf = read_json(path(*BACKFILL[sport])) if sport in BACKFILL else None
     if bf and bf.get("n"):
         b = history_frame(bf, sport)
-        b = b[~b.season.isin(set(g.season))]          # only seasons the main history lacks
-        g = pd.concat([g, b], ignore_index=True).sort_values("date", kind="stable").reset_index(drop=True)
+        # a season in both files comes from whichever has more games with a closing spread: the backfill also has
+        # opening lines and moneylines, the main history (Covers) is complete for older seasons
+        nb, ng = b[b.spr.notna()].season.value_counts(), g[g.spr.notna()].season.value_counts()
+        use_b = {se for se in nb.index if nb[se] >= ng.get(se, 0)}
+        g = pd.concat([g[~g.season.isin(use_b)], b[b.season.isin(use_b)]], ignore_index=True)
+        g = g.sort_values("date", kind="stable").reset_index(drop=True)
     return g
 
 

@@ -849,3 +849,46 @@ def test_model_league_cards_and_walk_forward():
     assert all(r["won"] == 1.0 for r in hot) and len(hot) == 10
     assert ML.status_of({"n": 250, "units": 5.0, "roi": 0.02}, {"n": 120, "t": 2.4}) == "proven"
     assert ML.status_of({"n": 150, "units": -20.0, "roi": -0.13}, {"n": 5, "t": None}) == "failing"
+
+
+def test_backfill_gives_up_on_a_season_without_odds(tmp_path, monkeypatch):
+    import backfill_cbb_odds as BF
+    monkeypatch.setattr(BF, "path", lambda *a: str(tmp_path.joinpath(*a)))
+    monkeypatch.setattr(BF, "PROBE", 3)
+    monkeypatch.setattr(BF, "season_dates", lambda: [BF.dt.date(2023, 1, 15)])
+    events = [{"id": str(i), "date": f"2023-01-15T{10 + i}:00Z", "season": {"type": 2},
+               "competitions": [{"neutralSite": False, "status": {"type": {"completed": True}}, "competitors": [
+                   {"homeAway": "home", "score": "70", "team": {"displayName": f"Home {i}"}},
+                   {"homeAway": "away", "score": "60", "team": {"displayName": f"Away {i}"}}]}]} for i in range(8)]
+    calls = []
+
+    def fake(url):
+        calls.append(url)
+        return {"events": events} if "scoreboard" in url else {"items": []}
+    st = BF.run(budget=100, fetch=fake, pause=0)
+    assert len(calls) == 1 + 3                       # one scoreboard, then three empty odds answers, then it stops
+    assert st["skipped"] == 5 and st["noLines"] == 3 and st["pending"] == 0 and st["complete"]
+
+
+def test_history_prefers_the_fuller_season(tmp_path, monkeypatch):
+    import hypolab as HL
+
+    def hist(seasons, n_by_season, opener):
+        rows = [(se, k) for se in seasons for k in range(n_by_season[se])]
+        cols = {c: [] for c in ("day", "se", "h", "a", "hs", "as", "neu", "po", "spr", "sph", "spa", "tot", "op", "up", "mlh", "mla", "mld")}
+        for i, (se, k) in enumerate(rows):
+            for c, v in (("day", i), ("se", seasons.index(se)), ("h", 0), ("a", 1), ("hs", 70), ("as", 60), ("neu", 0), ("po", 0),
+                         ("spr", -3.0), ("sph", -110), ("spa", -110), ("tot", 140), ("op", -110), ("up", -110),
+                         ("mlh", None), ("mla", None), ("mld", None)):
+                cols[c].append(v)
+        if opener:
+            cols["ospr"] = [-2.5] * len(rows)
+        return {"t0": "2022-11-07", "teams": ["A", "B"], "seasons": seasons, "n": len(rows), "cols": cols}
+    main = hist(["2022-23", "2023-24"], {"2022-23": 10, "2023-24": 5}, False)
+    back = hist(["2022-23", "2023-24", "2024-25"], {"2022-23": 8, "2023-24": 9, "2024-25": 4}, True)
+    files = {"cbb.json": main, "backfill": back}
+    monkeypatch.setattr(HL, "read_json", lambda p, *a: files["backfill"] if "backfill" in p else files["cbb.json"])
+    g = HL.load_history("cbb")
+    n = g.season.value_counts().to_dict()
+    assert n == {"2022-23": 10, "2023-24": 9, "2024-25": 4}            # fuller main 2022-23; fuller backfill 2023-24
+    assert g[g.season == "2023-24"].ospr.notna().all() and g[g.season == "2022-23"].ospr.isna().all()

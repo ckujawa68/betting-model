@@ -1,6 +1,7 @@
-"""Backfill college basketball lines for the seasons our history lacks (2024-25 to Dec 2, 2026) from ESPN.
+"""Backfill college basketball lines from ESPN, 2022-23 to Dec 2, 2026.
 
-The history file (data/history/cbb.json) ends with 2023-24, and our own feed starts on 2026-12-03. ESPN's odds feed
+The history file (data/history/cbb.json) ends with 2023-24 and has no opening lines or moneylines, and its 2023-24
+is only about half the season; our own feed starts on 2026-12-03. (Extended back to 2022-23 on 2026-12-15.) ESPN's odds feed
 keeps the opening and closing spread, total and moneyline (with prices) for past games, so this job fills the gap,
 gently, over several runs:
 
@@ -32,7 +33,8 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import path, read_json, write_json, now_utc  # noqa: E402
 
-START, END = dt.date(2024, 11, 4), dt.date(2026, 12, 2)      # 2024-25 opening night to the day before our feed began
+START, END = dt.date(2022, 11, 7), dt.date(2026, 12, 2)      # 2022-23 opening night to the day before our feed began
+PROBE = 200                                                  # games priced in a season before giving up on it
 SEASON_MONTHS = {11, 12, 1, 2, 3, 4}
 BUDGET = 1500                                                # requests per run
 PAUSE = 0.35                                                 # seconds between requests
@@ -202,10 +204,20 @@ def run(budget=BUDGET, fetch=get_json, pause=PAUSE):
                 games[g["espn_id"]] = g
         done_dates.add(k)
         time.sleep(pause)
+    # ESPN may not keep odds for older seasons: once PROBE games of a season are priced and none had a line, the rest
+    # of that season is marked 'skipped' instead of spending thousands of requests on empty answers
+    tried, found = {}, {}
+    for g in games.values():
+        if g.get("status") in ("ok", "nolines"):
+            tried[g["season"]] = tried.get(g["season"], 0) + 1
+            found[g["season"]] = found.get(g["season"], 0) + (g["status"] == "ok")
     for eid, g in sorted(games.items(), key=lambda kv: kv[1]["start_utc"]):   # 2. lines per game
         if used >= budget:
             break
         if g.get("status") != "pending":
+            continue
+        if tried.get(g["season"], 0) >= PROBE and found.get(g["season"], 0) == 0:
+            g["status"] = "skipped"
             continue
         try:
             o = parse_odds(fetch(ODDS.format(e=eid)))
@@ -223,6 +235,8 @@ def run(budget=BUDGET, fetch=get_json, pause=PAUSE):
             g["status"] = "ok" if o["close_home_spread"] is not None or o["close_total"] is not None or o["close_home_ml"] is not None else "nolines"
         else:
             g["status"] = "nolines"
+        tried[g["season"]] = tried.get(g["season"], 0) + 1
+        found[g["season"]] = found.get(g["season"], 0) + (g["status"] == "ok")
         time.sleep(pause)
     save_games(games)
     pending = sum(1 for g in games.values() if g.get("status") == "pending")
@@ -231,6 +245,7 @@ def run(budget=BUDGET, fetch=get_json, pause=PAUSE):
           "datesDone": sorted(done_dates), "datesLeft": len(all_dates - done_dates), "games": len(games),
           "withLines": sum(1 for g in games.values() if g.get("status") == "ok"),
           "noLines": sum(1 for g in games.values() if g.get("status") == "nolines"), "pending": pending,
+          "skipped": sum(1 for g in games.values() if g.get("status") == "skipped"),
           "complete": not (all_dates - done_dates) and pending == 0, "lastRun": {"requests": used, "errors": errors}}
     write_json(path(*DIR, "cbb_state.json"), st)
     build(games)
@@ -284,11 +299,11 @@ def build(games=None):
             out.append(min((x["d"] - p).days, 10) if p else None)
             last[team] = x["d"]
     col = lambda k: [x[k] for x in rows]  # noqa: E731
-    data = {"sport": "cbb", "label": "College basketball 2024-26 (ESPN lines)", "source": "backfill",
+    data = {"sport": "cbb", "label": "College basketball 2022-26 (ESPN lines)", "source": "backfill",
             "about": f"Division I men's college basketball from {t0} to {rows[-1]['d']}: ESPN finals with the opening and closing "
                      "line of ESPN's main sportsbook (ESPN BET, or DraftKings), as recorded by ESPN's odds feed. 'Close' is the last "
                      "line before tip-off ESPN kept, usually the true close. Fills the gap between the Covers history (to 2023-24) "
-                     "and our own feed (from 2026-12-03).",
+                     "and our own feed (from 2026-12-03); for seasons in both, the lab uses whichever has more games with lines.",
             "t0": str(t0), "n": len(rows), "teams": teams, "leagues": ["College basketball"], "seasons": seasons,
             "cols": {"day": [(x["d"] - t0).days for x in rows], "se": [si[x["season"]] for x in rows], "lg": [0] * len(rows),
                      "h": [ti[x["h"]] for x in rows], "a": [ti[x["a"]] for x in rows], "hs": col("hs"), "as": col("as_"),
