@@ -14,14 +14,13 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: repo-writes
-  cancel-in-progress: false
-
 jobs:
   lines:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    concurrency:
+      group: repo-writes
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -66,3 +65,41 @@ jobs:
           git commit -q -m "Hourly lines $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -q || true
           git push
+
+  # GitHub skipped about 95% of this workflow's scheduled runs on 2026-12-14/15 (3 runs in 36 hours instead of
+  # 70+), so almost no game had a real closing line and the pre-game re-price never fired. This job keeps the
+  # lines coming without the scheduler: about 13 minutes after each run it starts the workflow again. A newer
+  # run cancels an older waiting one (the lines-chain group), so only one chain exists; the cron lines above
+  # restart it if it ever breaks. All repo-writing workflows share one queue in which a newly queued run
+  # cancels the one already waiting, so the restart waits until no other run is queued (up to 30 minutes)
+  # and never pushes the nightly engine or an odds snapshot out of the queue. To stop the chain, delete this job.
+  again:
+    needs: lines
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions:
+      actions: write
+    concurrency:
+      group: lines-chain
+      cancel-in-progress: true
+    steps:
+      - name: Wait about 13 minutes, then start the next run when the queue is clear
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 780
+          for i in $(seq 1 30); do
+            busy=0
+            for st in queued pending waiting requested; do
+              n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?status=$st&per_page=1" --jq '.total_count' || echo 1)
+              busy=$((busy + n))
+            done
+            if [ "$busy" -eq 0 ]; then
+              gh workflow run espn-lines.yml --repo "$GITHUB_REPOSITORY" --ref main
+              exit 0
+            fi
+            echo "another run is waiting in the queue; checking again in a minute"
+            sleep 60
+          done
+          echo "queue stayed busy for 30 minutes; the cron schedule will restart the chain"
