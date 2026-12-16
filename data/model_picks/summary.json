@@ -1,6 +1,6 @@
 {
  "model": "cbb-ratings-v1",
- "updated": "2026-12-15T12:23+00:00",
+ "updated": "2026-12-16T05:01+00:00",
  "all": {
   "w": 75,
   "l": 89,
@@ -10,7 +10,7 @@
   "hit": 0.457,
   "avgClv": 0.09,
   "clvN": 164,
-  "pending": 13
+  "pending": 31
  },
  "byHorizon": {
   "same-day": {
@@ -33,7 +33,7 @@
    "hit": 0.545,
    "avgClv": -0.05,
    "clvN": 22,
-   "pending": 0
+   "pending": 18
   }
  },
  "byEdge": {
@@ -46,7 +46,7 @@
    "hit": 0.424,
    "avgClv": 0.06,
    "clvN": 85,
-   "pending": 5
+   "pending": 16
   },
   "5-7": {
    "w": 19,
@@ -57,7 +57,7 @@
    "hit": 0.413,
    "avgClv": 0.11,
    "clvN": 46,
-   "pending": 3
+   "pending": 9
   },
   "7+": {
    "w": 20,
@@ -68,7 +68,7 @@
    "hit": 0.606,
    "avgClv": 0.12,
    "clvN": 33,
-   "pending": 5
+   "pending": 6
   }
  },
  "note": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
@@ -83,7 +83,7 @@
     "hit": 0.457,
     "avgClv": 0.09,
     "clvN": 164,
-    "pending": 13
+    "pending": 31
    },
    "byHorizon": {
     "same-day": {
@@ -106,7 +106,7 @@
      "hit": 0.545,
      "avgClv": -0.05,
      "clvN": 22,
-     "pending": 0
+     "pending": 18
     }
    },
    "byEdge": {
@@ -119,7 +119,7 @@
      "hit": 0.424,
      "avgClv": 0.06,
      "clvN": 85,
-     "pending": 5
+     "pending": 16
     },
     "5-7": {
      "w": 19,
@@ -130,7 +130,7 @@
      "hit": 0.413,
      "avgClv": 0.11,
      "clvN": 46,
-     "pending": 3
+     "pending": 9
     },
     "7+": {
      "w": 20,
@@ -141,7 +141,7 @@
      "hit": 0.606,
      "avgClv": 0.12,
      "clvN": 33,
-     "pending": 5
+     "pending": 6
     }
    },
    "note": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
