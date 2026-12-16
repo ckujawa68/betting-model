@@ -12,3 +12,8 @@ odds/espn/fallback.txt
 
 # licensed data from the private data repo (checked out by the nightly workflow)
 private/
+
+# local-only files (fantasy-breakouts setup)
+.env
+.venv/
+data/raw/
