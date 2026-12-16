@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-15T07:09+00:00",
+ "builtAt": "2026-12-16T12:27+00:00",
  "gates": {
   "min_disc": 300,
   "min_disc_teaser": 200,
@@ -14,15 +14,15 @@
   "open_clv_t": 2.5
  },
  "counts": {
-  "rejected": 45,
-  "forward-testing": 12
+  "rejected": 46,
+  "forward-testing": 14
  },
  "scan": {
   "tried": 3994,
   "passed": 0
  },
  "modelGap": {
-  "graded": 482,
+  "graded": 490,
   "needed": 200,
   "tracks": {
    "arg1-ratings-v0": {
@@ -31,7 +31,7 @@
     "market": "ml3"
    },
    "aus1-ratings-v0": {
-    "graded": 8,
+    "graded": 9,
     "needed": 200,
     "market": "ml3"
    },
@@ -50,7 +50,7 @@
     "needed": 200,
     "market": "spread",
     "closeMove": {
-     "n": 19,
+     "n": 12,
      "mean": 0.0,
      "t": 0.0,
      "towardShare": 0.5
@@ -67,12 +67,12 @@
     "market": "ml3"
    },
    "eng3-ratings-v0": {
-    "graded": 12,
+    "graded": 15,
     "needed": 200,
     "market": "ml3"
    },
    "eng4-ratings-v0": {
-    "graded": 12,
+    "graded": 13,
     "needed": 200,
     "market": "ml3"
    },
@@ -82,7 +82,7 @@
     "market": "ml3"
    },
    "englc-ratings-v0": {
-    "graded": 0,
+    "graded": 1,
     "needed": 200,
     "market": "ml3"
    },
@@ -117,7 +117,7 @@
     "market": "ml3"
    },
    "ksa1-ratings-v0": {
-    "graded": 10,
+    "graded": 12,
     "needed": 200,
     "market": "ml3"
    },
@@ -166,8 +166,8 @@
     "needed": 200,
     "market": "spread",
     "closeMove": {
-     "n": 2,
-     "mean": 0.0,
+     "n": 0,
+     "mean": null,
      "t": null,
      "towardShare": null
     }
@@ -206,13 +206,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 18,
-    "wins": 12,
-    "rate": 0.6667,
-    "breakeven": 0.5209,
-    "roi": 0.2799,
-    "z": 1.238,
-    "p": 0.10777674173067658
+    "n": 20,
+    "wins": 13,
+    "rate": 0.65,
+    "breakeven": 0.52,
+    "roi": 0.2491,
+    "z": 1.164,
+    "p": 0.12223612006688636
    },
    "discovery": {
     "n": 0,
@@ -297,13 +297,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 7,
-    "wins": 2,
-    "rate": 0.2857,
-    "breakeven": 0.5244,
-    "roi": -0.4567,
-    "z": -1.264,
-    "p": 0.89696324508451
+    "n": 8,
+    "wins": 3,
+    "rate": 0.375,
+    "breakeven": 0.5249,
+    "roi": -0.288,
+    "z": -0.849,
+    "p": 0.8020149517139461
    },
    "discovery": {
     "n": 0,
@@ -373,6 +373,51 @@
    "historyOpen": null
   },
   {
+   "id": "L033",
+   "title": "Follow college football steam (bet at the close)",
+   "sport": "cfb",
+   "market": "spread",
+   "bet": "team",
+   "when": [
+    "steam_for"
+   ],
+   "source": "seed",
+   "since": "2026-12-05",
+   "stage": "forward-testing",
+   "q": null,
+   "betAt": "close",
+   "forward": {
+    "n": 2,
+    "wins": 0,
+    "rate": 0.0,
+    "breakeven": 0.5238,
+    "roi": -1.0,
+    "z": -1.483,
+    "p": 0.9309856984111691
+   },
+   "discovery": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "vault": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "forwardOpen": null,
+   "clv": null,
+   "historyOpen": null
+  },
+  {
    "id": "L038",
    "title": "NHL overs after upward total steam on weekdays",
    "sport": "nhl",
@@ -388,13 +433,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 1,
+    "n": 2,
     "wins": 0,
     "rate": 0.0,
     "breakeven": 0.4673,
     "roi": -1.0,
-    "z": -0.937,
-    "p": 0.825514173425129
+    "z": -1.325,
+    "p": 0.9073368479007101
    },
    "discovery": {
     "n": 0,
@@ -419,27 +464,29 @@
    "historyOpen": null
   },
   {
-   "id": "L033",
-   "title": "Follow college football steam (bet at the close)",
-   "sport": "cfb",
-   "market": "spread",
+   "id": "L055",
+   "title": "NHL home underdogs vs a team on a back-to-back",
+   "sport": "nhl",
+   "market": "ml",
    "bet": "team",
    "when": [
-    "steam_for"
+    "dog",
+    "home",
+    "opp_b2b"
    ],
-   "source": "seed",
-   "since": "2026-12-05",
+   "source": "story",
+   "since": "2026-12-14",
    "stage": "forward-testing",
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
+    "n": 1,
+    "wins": 1,
+    "rate": 1.0,
+    "breakeven": 0.5,
+    "roi": 1.0,
+    "z": 1.0,
+    "p": 0.15865525393145707
    },
    "discovery": {
     "n": 0,
@@ -459,9 +506,29 @@
     "z": null,
     "p": null
    },
-   "forwardOpen": null,
-   "clv": null,
-   "historyOpen": null
+   "forwardOpen": {
+    "n": 1,
+    "wins": 1,
+    "rate": 1.0,
+    "breakeven": 0.5349,
+    "roi": 0.8696,
+    "z": 0.933,
+    "p": 0.17553785147775133
+   },
+   "clv": {
+    "n": 1,
+    "mean": -3.257,
+    "t": null
+   },
+   "historyOpen": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
   },
   {
    "id": "L036",
@@ -697,18 +764,63 @@
    "historyOpen": null
   },
   {
-   "id": "L055",
-   "title": "NHL home underdogs vs a team on a back-to-back",
+   "id": "L058",
+   "title": "Follow NHL total steam down",
    "sport": "nhl",
-   "market": "ml",
-   "bet": "team",
+   "market": "total",
+   "bet": "under",
    "when": [
-    "dog",
-    "home",
-    "opp_b2b"
+    "tot_steam_down"
    ],
    "source": "story",
-   "since": "2026-12-14",
+   "since": "2026-12-15",
+   "stage": "forward-testing",
+   "q": null,
+   "betAt": "close",
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "discovery": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "vault": {
+    "n": 19,
+    "wins": 9,
+    "rate": 0.4737,
+    "breakeven": 0.5238,
+    "roi": -0.0957,
+    "z": -0.437,
+    "p": 0.6691178679643006
+   },
+   "forwardOpen": null,
+   "clv": null,
+   "historyOpen": null
+  },
+  {
+   "id": "L060",
+   "title": "Big weekday CBB spreads: follow the sharp side",
+   "sport": "cbb",
+   "market": "spread",
+   "bet": "team",
+   "when": [
+    "line_12p",
+    "sharp_money",
+    "weekday"
+   ],
+   "source": "story",
+   "since": "2026-12-15",
    "stage": "forward-testing",
    "q": null,
    "betAt": "close",
@@ -739,32 +851,12 @@
     "z": null,
     "p": null
    },
-   "forwardOpen": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
-   },
-   "clv": {
-    "n": 0,
-    "mean": null,
-    "t": null
-   },
-   "historyOpen": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
-   }
+   "forwardOpen": null,
+   "clv": null,
+   "historyOpen": null
   }
  ],
- "rejected": 45,
+ "rejected": 46,
  "openLeaders": [
   {
    "id": "L028",
@@ -782,13 +874,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 36,
+    "n": 37,
     "wins": 13,
-    "rate": 0.3611,
-    "breakeven": 0.5204,
-    "roi": -0.301,
-    "z": -1.914,
-    "p": 0.9721780707997747
+    "rate": 0.3514,
+    "breakeven": 0.5209,
+    "roi": -0.3199,
+    "z": -2.065,
+    "p": 0.9805217303814991
    },
    "discovery": {
     "n": 5535,
@@ -809,18 +901,18 @@
     "p": 0.9996509421055714
    },
    "forwardOpen": {
-    "n": 36,
+    "n": 37,
     "wins": 13,
-    "rate": 0.3611,
+    "rate": 0.3514,
     "breakeven": 0.5238,
-    "roi": -0.3106,
-    "z": -1.955,
-    "p": 0.9746847493999063
+    "roi": -0.3292,
+    "z": -2.1,
+    "p": 0.9821543523223762
    },
    "clv": {
-    "n": 4,
-    "mean": 0.5,
-    "t": 1.73
+    "n": 5,
+    "mean": 0.4,
+    "t": 1.63
    },
    "historyOpen": {
     "n": 1148,
@@ -830,71 +922,6 @@
     "roi": -0.0837,
     "z": -2.974,
     "p": 0.998532462242212
-   }
-  },
-  {
-   "id": "L005",
-   "title": "CBB underdogs (H2)",
-   "sport": "cbb",
-   "market": "spread",
-   "bet": "team",
-   "when": [
-    "dog"
-   ],
-   "source": "seed",
-   "since": "2026-12-05",
-   "stage": "rejected",
-   "q": null,
-   "betAt": "close",
-   "forward": {
-    "n": 288,
-    "wins": 145,
-    "rate": 0.5035,
-    "breakeven": 0.5255,
-    "roi": -0.0431,
-    "z": -0.75,
-    "p": 0.7734036142589736
-   },
-   "discovery": {
-    "n": 41097,
-    "wins": 20533,
-    "rate": 0.4996,
-    "breakeven": 0.5238,
-    "roi": -0.0462,
-    "z": -9.824,
-    "p": 1.0
-   },
-   "vault": {
-    "n": 7123,
-    "wins": 3710,
-    "rate": 0.5208,
-    "breakeven": 0.5247,
-    "roi": -0.0071,
-    "z": -0.645,
-    "p": 0.7405092864045425
-   },
-   "forwardOpen": {
-    "n": 288,
-    "wins": 147,
-    "rate": 0.5104,
-    "breakeven": 0.5238,
-    "roi": -0.0256,
-    "z": -0.455,
-    "p": 0.6754759221336925
-   },
-   "clv": {
-    "n": 20,
-    "mean": -0.2,
-    "t": -0.7
-   },
-   "historyOpen": {
-    "n": 12886,
-    "wins": 6472,
-    "rate": 0.5023,
-    "breakeven": 0.5238,
-    "roi": -0.0412,
-    "z": -4.9,
-    "p": 0.9999995212276429
    }
   },
   {
@@ -913,13 +940,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 65,
-    "wins": 20,
-    "rate": 0.3077,
-    "breakeven": 0.5199,
-    "roi": -0.4107,
-    "z": -3.426,
-    "p": 0.9996934367010785
+    "n": 68,
+    "wins": 22,
+    "rate": 0.3235,
+    "breakeven": 0.5195,
+    "roi": -0.3794,
+    "z": -3.235,
+    "p": 0.999391584698522
    },
    "discovery": {
     "n": 8238,
@@ -940,18 +967,18 @@
     "p": 0.9891513724439015
    },
    "forwardOpen": {
-    "n": 65,
-    "wins": 22,
-    "rate": 0.3385,
+    "n": 68,
+    "wins": 23,
+    "rate": 0.3382,
     "breakeven": 0.5238,
-    "roi": -0.3538,
-    "z": -2.992,
-    "p": 0.9986144035325575
+    "roi": -0.3543,
+    "z": -3.064,
+    "p": 0.9989081680405153
    },
    "clv": {
-    "n": 3,
-    "mean": 0.0,
-    "t": null
+    "n": 6,
+    "mean": 0.5,
+    "t": 1.46
    },
    "historyOpen": {
     "n": 2101,
@@ -961,6 +988,136 @@
     "roi": -0.0314,
     "z": -1.508,
     "p": 0.9342348649627028
+   }
+  },
+  {
+   "id": "L005",
+   "title": "CBB underdogs (H2)",
+   "sport": "cbb",
+   "market": "spread",
+   "bet": "team",
+   "when": [
+    "dog"
+   ],
+   "source": "seed",
+   "since": "2026-12-05",
+   "stage": "rejected",
+   "q": null,
+   "betAt": "close",
+   "forward": {
+    "n": 323,
+    "wins": 160,
+    "rate": 0.4954,
+    "breakeven": 0.5256,
+    "roi": -0.059,
+    "z": -1.088,
+    "p": 0.8616111262930793
+   },
+   "discovery": {
+    "n": 41097,
+    "wins": 20533,
+    "rate": 0.4996,
+    "breakeven": 0.5238,
+    "roi": -0.0462,
+    "z": -9.824,
+    "p": 1.0
+   },
+   "vault": {
+    "n": 7123,
+    "wins": 3710,
+    "rate": 0.5208,
+    "breakeven": 0.5247,
+    "roi": -0.0071,
+    "z": -0.645,
+    "p": 0.7405092864045425
+   },
+   "forwardOpen": {
+    "n": 323,
+    "wins": 164,
+    "rate": 0.5077,
+    "breakeven": 0.5238,
+    "roi": -0.0307,
+    "z": -0.578,
+    "p": 0.7184582827916145
+   },
+   "clv": {
+    "n": 55,
+    "mean": -0.055,
+    "t": -0.34
+   },
+   "historyOpen": {
+    "n": 12886,
+    "wins": 6472,
+    "rate": 0.5023,
+    "breakeven": 0.5238,
+    "roi": -0.0412,
+    "z": -4.9,
+    "p": 0.9999995212276429
+   }
+  },
+  {
+   "id": "L027",
+   "title": "Low-major college basketball unders",
+   "sport": "cbb",
+   "market": "total",
+   "bet": "under",
+   "when": [
+    "low_major"
+   ],
+   "source": "seed",
+   "since": "2026-12-05",
+   "stage": "rejected",
+   "q": null,
+   "betAt": "close",
+   "forward": {
+    "n": 68,
+    "wins": 34,
+    "rate": 0.5,
+    "breakeven": 0.524,
+    "roi": -0.047,
+    "z": -0.396,
+    "p": 0.6538408746098527
+   },
+   "discovery": {
+    "n": 8370,
+    "wins": 4182,
+    "rate": 0.4996,
+    "breakeven": 0.5238,
+    "roi": -0.0461,
+    "z": -4.427,
+    "p": 0.9999952259539008
+   },
+   "vault": {
+    "n": 2107,
+    "wins": 1109,
+    "rate": 0.5263,
+    "breakeven": 0.5236,
+    "roi": 0.0056,
+    "z": 0.254,
+    "p": 0.3997758453588875
+   },
+   "forwardOpen": {
+    "n": 68,
+    "wins": 34,
+    "rate": 0.5,
+    "breakeven": 0.5238,
+    "roi": -0.0455,
+    "z": -0.393,
+    "p": 0.6528855692778105
+   },
+   "clv": {
+    "n": 6,
+    "mean": -0.833,
+    "t": -0.82
+   },
+   "historyOpen": {
+    "n": 2107,
+    "wins": 1115,
+    "rate": 0.5292,
+    "breakeven": 0.5238,
+    "roi": 0.0103,
+    "z": 0.494,
+    "p": 0.3105239603049362
    }
   },
   {
@@ -979,13 +1136,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 65,
-    "wins": 45,
-    "rate": 0.6923,
-    "breakeven": 0.5274,
-    "roi": 0.3106,
-    "z": 2.664,
-    "p": 0.003858042424700106
+    "n": 68,
+    "wins": 46,
+    "rate": 0.6765,
+    "breakeven": 0.5278,
+    "roi": 0.2797,
+    "z": 2.456,
+    "p": 0.007025901476747658
    },
    "discovery": {
     "n": 8238,
@@ -1006,18 +1163,18 @@
     "p": 0.9782926392263516
    },
    "forwardOpen": {
-    "n": 65,
-    "wins": 43,
-    "rate": 0.6615,
+    "n": 68,
+    "wins": 45,
+    "rate": 0.6618,
     "breakeven": 0.5238,
-    "roi": 0.2629,
-    "z": 2.223,
-    "p": 0.013096622735578567
+    "roi": 0.2634,
+    "z": 2.278,
+    "p": 0.011369273395470081
    },
    "clv": {
-    "n": 3,
-    "mean": 0.0,
-    "t": null
+    "n": 6,
+    "mean": -0.5,
+    "t": -1.46
    },
    "historyOpen": {
     "n": 2101,
@@ -1046,13 +1203,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 26,
-    "wins": 14,
-    "rate": 0.5385,
-    "breakeven": 0.5285,
-    "roi": 0.02,
-    "z": 0.101,
-    "p": 0.4596612016607875
+    "n": 28,
+    "wins": 15,
+    "rate": 0.5357,
+    "breakeven": 0.5295,
+    "roi": 0.0126,
+    "z": 0.065,
+    "p": 0.4738986111533513
    },
    "discovery": {
     "n": 3903,
@@ -1073,18 +1230,18 @@
     "p": 0.9431549915048126
    },
    "forwardOpen": {
-    "n": 26,
-    "wins": 14,
-    "rate": 0.5385,
+    "n": 28,
+    "wins": 15,
+    "rate": 0.5357,
     "breakeven": 0.5238,
-    "roi": 0.028,
-    "z": 0.15,
-    "p": 0.4405434501097288
+    "roi": 0.0227,
+    "z": 0.126,
+    "p": 0.44981401760780404
    },
    "clv": {
-    "n": 2,
-    "mean": 0.0,
-    "t": null
+    "n": 5,
+    "mean": -0.6,
+    "t": -1.5
    },
    "historyOpen": {
     "n": 1011,
@@ -1097,135 +1254,137 @@
    }
   },
   {
-   "id": "L027",
-   "title": "Low-major college basketball unders",
+   "id": "L041",
+   "title": "Weekday CBB big favorites (12+)",
    "sport": "cbb",
-   "market": "total",
-   "bet": "under",
+   "market": "spread",
+   "bet": "team",
    "when": [
-    "low_major"
+    "fav",
+    "line_12p",
+    "weekday"
    ],
-   "source": "seed",
-   "since": "2026-12-05",
+   "source": "story",
+   "since": "2026-12-09",
    "stage": "rejected",
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 65,
-    "wins": 33,
-    "rate": 0.5077,
-    "breakeven": 0.5237,
-    "roi": -0.0321,
-    "z": -0.258,
-    "p": 0.6019408344739283
+    "n": 30,
+    "wins": 16,
+    "rate": 0.5333,
+    "breakeven": 0.5217,
+    "roi": 0.0186,
+    "z": 0.128,
+    "p": 0.44918919765458515
    },
    "discovery": {
-    "n": 8370,
-    "wins": 4182,
-    "rate": 0.4996,
-    "breakeven": 0.5238,
-    "roi": -0.0461,
-    "z": -4.427,
-    "p": 0.9999952259539008
+    "n": 4380,
+    "wins": 2167,
+    "rate": 0.4947,
+    "breakeven": 0.5237,
+    "roi": -0.0551,
+    "z": -3.832,
+    "p": 0.9999363955840035
    },
    "vault": {
-    "n": 2107,
-    "wins": 1109,
-    "rate": 0.5263,
-    "breakeven": 0.5236,
-    "roi": 0.0056,
-    "z": 0.254,
-    "p": 0.3997758453588875
+    "n": 1074,
+    "wins": 522,
+    "rate": 0.486,
+    "breakeven": 0.5232,
+    "roi": -0.0713,
+    "z": -2.44,
+    "p": 0.9926553873111774
    },
    "forwardOpen": {
-    "n": 65,
-    "wins": 34,
-    "rate": 0.5231,
+    "n": 30,
+    "wins": 14,
+    "rate": 0.4667,
     "breakeven": 0.5238,
-    "roi": -0.0014,
-    "z": -0.012,
-    "p": 0.5047178803395534
+    "roi": -0.1091,
+    "z": -0.627,
+    "p": 0.7345653480157459
    },
    "clv": {
-    "n": 3,
-    "mean": 0.0,
-    "t": 0.0
+    "n": 23,
+    "mean": -0.478,
+    "t": -2.42
    },
    "historyOpen": {
-    "n": 2107,
-    "wins": 1115,
-    "rate": 0.5292,
+    "n": 1757,
+    "wins": 894,
+    "rate": 0.5088,
     "breakeven": 0.5238,
-    "roi": 0.0103,
-    "z": 0.494,
-    "p": 0.3105239603049362
+    "roi": -0.0286,
+    "z": -1.258,
+    "p": 0.8957843571485581
    }
   },
   {
-   "id": "L035",
-   "title": "Short CBB home underdogs (0-3 points)",
+   "id": "L043",
+   "title": "Home teams cold against the spread vs opponents hot against it",
    "sport": "cbb",
    "market": "spread",
    "bet": "team",
    "when": [
     "home",
-    "dog",
-    "line_0_3"
+    "cold_ats",
+    "opp_hot_ats"
    ],
    "source": "story",
-   "since": "2026-12-07",
+   "since": "2026-12-10",
    "stage": "rejected",
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 27,
-    "wins": 19,
-    "rate": 0.7037,
-    "breakeven": 0.5371,
-    "roi": 0.309,
-    "z": 1.737,
-    "p": 0.04117395785607615
+    "n": 5,
+    "wins": 3,
+    "rate": 0.6,
+    "breakeven": 0.5204,
+    "roi": 0.147,
+    "z": 0.357,
+    "p": 0.3607156727963835
    },
    "discovery": {
-    "n": 3484,
-    "wins": 1746,
-    "rate": 0.5011,
-    "breakeven": 0.524,
-    "roi": -0.0435,
-    "z": -2.695,
-    "p": 0.9964849139554507
+    "n": 303,
+    "wins": 156,
+    "rate": 0.5149,
+    "breakeven": 0.5238,
+    "roi": -0.0168,
+    "z": -0.313,
+    "p": 0.6227421586126993
    },
    "vault": {
-    "n": 650,
-    "wins": 343,
-    "rate": 0.5277,
-    "breakeven": 0.5283,
-    "roi": -0.0015,
-    "z": -0.03,
-    "p": 0.5119108349770095
+    "n": 31,
+    "wins": 26,
+    "rate": 0.8387,
+    "breakeven": 0.5253,
+    "roi": 0.5948,
+    "z": 3.495,
+    "p": 0.00023714558182474278
    },
    "forwardOpen": {
-    "n": 27,
-    "wins": 19,
-    "rate": 0.7037,
+    "n": 5,
+    "wins": 3,
+    "rate": 0.6,
     "breakeven": 0.5238,
-    "roi": 0.3434,
-    "z": 1.872,
-    "p": 0.030628323483982964
+    "roi": 0.1455,
+    "z": 0.341,
+    "p": 0.36650619130592094
    },
    "clv": {
-    "n": 1,
-    "mean": 0.0,
-    "t": null
+    "n": 2,
+    "mean": -2.5,
+    "t": -5.0
    },
    "historyOpen": {
-    "n": 1103,
-    "wins": 563,
-    "rate": 0.5104,
+    "n": 66,
+    "wins": 45,
+    "rate": 0.6818,
     "breakeven": 0.5238,
-    "roi": -0.0256,
-    "z": -0.89,
-    "p": 0.8132602282278731
+    "roi": 0.3017,
+    "z": 2.57,
+    "p": 0.005081219456818849
    }
   }
  ]

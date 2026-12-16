@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:16+00:00",
+ "updated": "2026-12-16T12:27+00:00",
  "about": "Market scoreboard: every model and pick track scored against the market's no-vig line.\n\nFor each graded bet we know three things:\n  p  the track's own probability that its side wins (estCover for real and practice picks,\n     Phi(edge / sigma) for the college basketball models),\n  q  the market's no-vig probability for the same side at the price taken,\n  y  whether it won (pushes and voids are left out of the probability scores).\nScores per track:\n  logLoss vs marketLogLoss on the same bets; skill = marketLogLoss - logLoss (positive = the track's\n  probabilities beat the market's; negative = the market was the better forecaster),\n  brier, and closing-line value: points (spreads and totals), share that beat the close, and CLV as\n  probability (points x the cover-probability slope at the line, phi(0) / sigma for the sport).\n\nThe college basketball models are also scored on EVERY game on the morning board (data/model_board),\nnot only the games they bet, which is the fairest test of a fair line: the champion (cbb-ratings-v1)\nand the market-blended challenger (cbb-blend-v1) on the same games.\n\nMarket price: both sides from the odds snapshot when the pick has them (model picks and the board);\notherwise the price taken with a standard two-way margin removed (MARGIN), marked \"assumed\".",
  "reading": "skill > 0 means the track's probabilities beat the market's no-vig line on the same bets. A track that only says 50% scores the same as the market. Small samples swing a lot: about 400 scored bets are needed before a skill of +0.005 means much.",
  "tracks": [
@@ -249,45 +249,45 @@
    "id": "model-picks-raw",
    "label": "CBB ratings model, its bets",
    "kind": "picks",
-   "graded": 164,
-   "w": 75,
-   "l": 89,
+   "graded": 177,
+   "w": 81,
+   "l": 96,
    "p": 0,
-   "hit": 0.457,
-   "units": -21.28,
-   "pending": 31,
-   "scored": 148,
-   "logLoss": 0.7822,
-   "marketLogLoss": 0.6939,
-   "skill": -0.0883,
-   "brier": 0.2917,
-   "marketBrier": 0.2504,
+   "hit": 0.458,
+   "units": -22.87,
+   "pending": 18,
+   "scored": 161,
+   "logLoss": 0.7842,
+   "marketLogLoss": 0.6938,
+   "skill": -0.0904,
+   "brier": 0.2926,
+   "marketBrier": 0.2503,
    "avgSaid": 0.676,
    "avgMarket": 0.502,
    "marketFrom": {
-    "snapshot": 148,
+    "snapshot": 161,
     "assumed": 0
    },
    "clv": {
-    "n": 164,
-    "avgPts": 0.09,
-    "beatClose": 0.11,
-    "avgProb": 0.0031,
+    "n": 177,
+    "avgPts": 0.11,
+    "beatClose": 0.136,
+    "avgProb": 0.0041,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "60%-70%",
-     "n": 109,
-     "said": 0.651,
-     "hit": 0.404
+     "n": 117,
+     "said": 0.65,
+     "hit": 0.41
     },
     {
      "bin": "70%-100%",
-     "n": 39,
-     "said": 0.745,
-     "hit": 0.59
+     "n": 44,
+     "said": 0.744,
+     "hit": 0.568
     }
    ],
    "note": "Model-only picks at |edge| >= 3."
@@ -422,30 +422,30 @@
    "id": "nba-picks-raw",
    "label": "NBA ratings model, its bets",
    "kind": "picks",
-   "graded": 5,
+   "graded": 7,
    "w": 1,
-   "l": 4,
+   "l": 6,
    "p": 0,
-   "hit": 0.2,
-   "units": -3.09,
-   "pending": 2,
-   "scored": 5,
-   "logLoss": 0.8927,
-   "marketLogLoss": 0.7067,
-   "skill": -0.186,
-   "brier": 0.3466,
-   "marketBrier": 0.2568,
-   "avgSaid": 0.618,
-   "avgMarket": 0.507,
+   "hit": 0.143,
+   "units": -5.09,
+   "pending": 0,
+   "scored": 7,
+   "logLoss": 0.9191,
+   "marketLogLoss": 0.7047,
+   "skill": -0.2143,
+   "brier": 0.3597,
+   "marketBrier": 0.2558,
+   "avgSaid": 0.62,
+   "avgMarket": 0.506,
    "marketFrom": {
-    "snapshot": 5,
+    "snapshot": 7,
     "assumed": 0
    },
    "clv": {
-    "n": 5,
-    "avgPts": 0.6,
-    "beatClose": 0.2,
-    "avgProb": 0.0199,
+    "n": 7,
+    "avgPts": 0.14,
+    "beatClose": 0.143,
+    "avgProb": 0.0047,
     "centsN": 0,
     "avgCents": null
    },
@@ -458,8 +458,8 @@
     },
     {
      "bin": "60%-70%",
-     "n": 2,
-     "said": 0.655,
+     "n": 4,
+     "said": 0.64,
      "hit": 0.0
     }
    ],
@@ -619,23 +619,23 @@
    "id": "nhl-picks-raw",
    "label": "NHL ratings model, its bets",
    "kind": "picks",
-   "graded": 6,
-   "w": 1,
+   "graded": 9,
+   "w": 4,
    "l": 5,
    "p": 0,
-   "hit": 0.167,
-   "units": -4.26,
-   "pending": 3,
-   "scored": 6,
-   "logLoss": 0.5617,
-   "marketLogLoss": 0.4614,
-   "skill": -0.1002,
-   "brier": 0.1861,
-   "marketBrier": 0.139,
-   "avgSaid": 0.464,
-   "avgMarket": 0.383,
+   "hit": 0.444,
+   "units": 0.01,
+   "pending": 0,
+   "scored": 9,
+   "logLoss": 0.6242,
+   "marketLogLoss": 0.6057,
+   "skill": -0.0185,
+   "brier": 0.2168,
+   "marketBrier": 0.208,
+   "avgSaid": 0.471,
+   "avgMarket": 0.396,
    "marketFrom": {
-    "snapshot": 6,
+    "snapshot": 9,
     "assumed": 0
    },
    "clv": {
@@ -643,15 +643,15 @@
     "avgPts": null,
     "beatClose": null,
     "avgProb": null,
-    "centsN": 6,
-    "avgCents": -1.0
+    "centsN": 9,
+    "avgCents": -5.1
    },
    "calibration": [
     {
      "bin": "0%-50%",
-     "n": 3,
-     "said": 0.382,
-     "hit": 0.0
+     "n": 5,
+     "said": 0.391,
+     "hit": 0.4
     },
     {
      "bin": "50%-53%",
@@ -661,8 +661,8 @@
     },
     {
      "bin": "60%-70%",
-     "n": 1,
-     "said": 0.618,
+     "n": 2,
+     "said": 0.634,
      "hit": 1.0
     }
    ],

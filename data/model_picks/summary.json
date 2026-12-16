@@ -1,28 +1,28 @@
 {
  "model": "cbb-ratings-v1",
- "updated": "2026-12-16T05:16+00:00",
+ "updated": "2026-12-16T12:27+00:00",
  "all": {
-  "w": 75,
-  "l": 89,
+  "w": 81,
+  "l": 96,
   "p": 0,
-  "n": 164,
-  "units": -21.28,
-  "hit": 0.457,
-  "avgClv": 0.09,
-  "clvN": 164,
-  "pending": 31
+  "n": 177,
+  "units": -22.87,
+  "hit": 0.458,
+  "avgClv": 0.11,
+  "clvN": 177,
+  "pending": 18
  },
  "byHorizon": {
   "same-day": {
-   "w": 63,
-   "l": 79,
+   "w": 69,
+   "l": 86,
    "p": 0,
-   "n": 142,
-   "units": -22.26,
-   "hit": 0.444,
-   "avgClv": 0.11,
-   "clvN": 142,
-   "pending": 13
+   "n": 155,
+   "units": -23.84,
+   "hit": 0.445,
+   "avgClv": 0.14,
+   "clvN": 155,
+   "pending": 0
   },
   "early-line": {
    "w": 12,
@@ -38,64 +38,64 @@
  },
  "byEdge": {
   "3-5": {
-   "w": 36,
-   "l": 49,
+   "w": 39,
+   "l": 51,
    "p": 0,
-   "n": 85,
-   "units": -16.36,
-   "hit": 0.424,
-   "avgClv": 0.06,
-   "clvN": 85,
-   "pending": 16
+   "n": 90,
+   "units": -15.59,
+   "hit": 0.433,
+   "avgClv": 0.04,
+   "clvN": 90,
+   "pending": 11
   },
   "5-7": {
-   "w": 19,
-   "l": 27,
+   "w": 20,
+   "l": 29,
    "p": 0,
-   "n": 46,
-   "units": -9.88,
-   "hit": 0.413,
-   "avgClv": 0.11,
-   "clvN": 46,
-   "pending": 9
+   "n": 49,
+   "units": -10.96,
+   "hit": 0.408,
+   "avgClv": 0.14,
+   "clvN": 49,
+   "pending": 6
   },
   "7+": {
-   "w": 20,
-   "l": 13,
+   "w": 22,
+   "l": 16,
    "p": 0,
-   "n": 33,
-   "units": 4.95,
-   "hit": 0.606,
-   "avgClv": 0.12,
-   "clvN": 33,
-   "pending": 6
+   "n": 38,
+   "units": 3.69,
+   "hit": 0.579,
+   "avgClv": 0.24,
+   "clvN": 38,
+   "pending": 1
   }
  },
  "note": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
  "models": {
   "cbb-ratings-v1": {
    "all": {
-    "w": 75,
-    "l": 89,
+    "w": 81,
+    "l": 96,
     "p": 0,
-    "n": 164,
-    "units": -21.28,
-    "hit": 0.457,
-    "avgClv": 0.09,
-    "clvN": 164,
-    "pending": 31
+    "n": 177,
+    "units": -22.87,
+    "hit": 0.458,
+    "avgClv": 0.11,
+    "clvN": 177,
+    "pending": 18
    },
    "byHorizon": {
     "same-day": {
-     "w": 63,
-     "l": 79,
+     "w": 69,
+     "l": 86,
      "p": 0,
-     "n": 142,
-     "units": -22.26,
-     "hit": 0.444,
-     "avgClv": 0.11,
-     "clvN": 142,
-     "pending": 13
+     "n": 155,
+     "units": -23.84,
+     "hit": 0.445,
+     "avgClv": 0.14,
+     "clvN": 155,
+     "pending": 0
     },
     "early-line": {
      "w": 12,
@@ -111,37 +111,37 @@
    },
    "byEdge": {
     "3-5": {
-     "w": 36,
-     "l": 49,
+     "w": 39,
+     "l": 51,
      "p": 0,
-     "n": 85,
-     "units": -16.36,
-     "hit": 0.424,
-     "avgClv": 0.06,
-     "clvN": 85,
-     "pending": 16
+     "n": 90,
+     "units": -15.59,
+     "hit": 0.433,
+     "avgClv": 0.04,
+     "clvN": 90,
+     "pending": 11
     },
     "5-7": {
-     "w": 19,
-     "l": 27,
+     "w": 20,
+     "l": 29,
      "p": 0,
-     "n": 46,
-     "units": -9.88,
-     "hit": 0.413,
-     "avgClv": 0.11,
-     "clvN": 46,
-     "pending": 9
+     "n": 49,
+     "units": -10.96,
+     "hit": 0.408,
+     "avgClv": 0.14,
+     "clvN": 49,
+     "pending": 6
     },
     "7+": {
-     "w": 20,
-     "l": 13,
+     "w": 22,
+     "l": 16,
      "p": 0,
-     "n": 33,
-     "units": 4.95,
-     "hit": 0.606,
-     "avgClv": 0.12,
-     "clvN": 33,
-     "pending": 6
+     "n": 38,
+     "units": 3.69,
+     "hit": 0.579,
+     "avgClv": 0.24,
+     "clvN": 38,
+     "pending": 1
     }
    },
    "note": "Champion: every pick the ratings model makes at |edge| >= 3 points, no human or AI judgment.",
@@ -226,26 +226,26 @@
   "nba-ratings-v1": {
    "all": {
     "w": 1,
-    "l": 4,
+    "l": 6,
     "p": 0,
-    "n": 5,
-    "units": -3.09,
-    "hit": 0.2,
-    "avgClv": 0.6,
-    "clvN": 5,
-    "pending": 2
+    "n": 7,
+    "units": -5.09,
+    "hit": 0.143,
+    "avgClv": 0.14,
+    "clvN": 7,
+    "pending": 0
    },
    "byHorizon": {
     "same-day": {
      "w": 0,
-     "l": 1,
+     "l": 3,
      "p": 0,
-     "n": 1,
-     "units": -1.0,
+     "n": 3,
+     "units": -3.0,
      "hit": 0.0,
-     "avgClv": 0.0,
-     "clvN": 1,
-     "pending": 2
+     "avgClv": -0.67,
+     "clvN": 3,
+     "pending": 0
     },
     "early-line": {
      "w": 1,
@@ -262,14 +262,14 @@
    "byEdge": {
     "3-5": {
      "w": 1,
-     "l": 3,
+     "l": 5,
      "p": 0,
-     "n": 4,
-     "units": -2.09,
-     "hit": 0.25,
-     "avgClv": 0.75,
-     "clvN": 4,
-     "pending": 2
+     "n": 6,
+     "units": -4.09,
+     "hit": 0.167,
+     "avgClv": 0.17,
+     "clvN": 6,
+     "pending": 0
     },
     "5-7": {
      "w": 0,
@@ -375,27 +375,27 @@
   },
   "nhl-ratings-v1": {
    "all": {
-    "w": 1,
+    "w": 4,
     "l": 5,
     "p": 0,
-    "n": 6,
-    "units": -4.26,
-    "hit": 0.167,
-    "avgClv": -1.0,
-    "clvN": 6,
-    "pending": 3
+    "n": 9,
+    "units": 0.01,
+    "hit": 0.444,
+    "avgClv": -5.11,
+    "clvN": 9,
+    "pending": 0
    },
    "byHorizon": {
     "same-day": {
-     "w": 1,
+     "w": 4,
      "l": 5,
      "p": 0,
-     "n": 6,
-     "units": -4.26,
-     "hit": 0.167,
-     "avgClv": -1.0,
-     "clvN": 6,
-     "pending": 3
+     "n": 9,
+     "units": 0.01,
+     "hit": 0.444,
+     "avgClv": -5.11,
+     "clvN": 9,
+     "pending": 0
     },
     "early-line": {
      "w": 0,
@@ -422,26 +422,26 @@
      "pending": 0
     },
     "3-5%": {
-     "w": 1,
+     "w": 3,
      "l": 0,
      "p": 0,
-     "n": 1,
-     "units": 0.74,
+     "n": 3,
+     "units": 3.21,
      "hit": 1.0,
-     "avgClv": 0.0,
-     "clvN": 1,
-     "pending": 2
+     "avgClv": -13.33,
+     "clvN": 3,
+     "pending": 0
     },
     "5%+": {
-     "w": 0,
+     "w": 1,
      "l": 5,
      "p": 0,
-     "n": 5,
-     "units": -5.0,
-     "hit": 0.0,
-     "avgClv": -1.2,
-     "clvN": 5,
-     "pending": 1
+     "n": 6,
+     "units": -3.2,
+     "hit": 0.167,
+     "avgClv": -1.0,
+     "clvN": 6,
+     "pending": 0
     }
    },
    "note": "NHL champion: margin ratings, moneyline bets when the model beats the break-even by 3+ points.",

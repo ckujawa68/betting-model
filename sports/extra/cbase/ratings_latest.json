@@ -1,9 +1,9 @@
 {
  "model": "cbase-ratings-v0",
- "asof": "2026-12-15",
+ "asof": "2026-12-16",
  "season": "2026",
  "gamesUsed": 5363,
- "hca": 0.718,
+ "hca": 0.717,
  "prior": null,
  "ratings": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "team": "Georgia Bulldogs",
-   "rating": 0.54
+   "rating": 0.53
   },
   {
    "team": "North Carolina Tar Heels",
@@ -23,15 +23,15 @@
    "rating": 0.49
   },
   {
+   "team": "Texas Longhorns",
+   "rating": 0.46
+  },
+  {
    "team": "UCLA Bruins",
-   "rating": 0.47
+   "rating": 0.46
   },
   {
    "team": "USC Trojans",
-   "rating": 0.47
-  },
-  {
-   "team": "Texas Longhorns",
    "rating": 0.46
   },
   {
@@ -40,7 +40,7 @@
   },
   {
    "team": "Auburn Tigers",
-   "rating": 0.4
+   "rating": 0.39
   },
   {
    "team": "Jacksonville State Gamecocks",
@@ -64,7 +64,7 @@
   },
   {
    "team": "UTSA Roadrunners",
-   "rating": 0.34
+   "rating": 0.33
   },
   {
    "team": "East Carolina Pirates",
@@ -75,15 +75,15 @@
    "rating": 0.31
   },
   {
-   "team": "Oregon Ducks",
-   "rating": 0.3
-  },
-  {
    "team": "Florida State Seminoles",
    "rating": 0.29
   },
   {
    "team": "Northeastern Huskies",
+   "rating": 0.29
+  },
+  {
+   "team": "Oregon Ducks",
    "rating": 0.29
   },
   {
@@ -151,12 +151,12 @@
    "rating": 0.22
   },
   {
-   "team": "Iowa Hawkeyes",
+   "team": "Ole Miss Rebels",
    "rating": 0.21
   },
   {
-   "team": "Ole Miss Rebels",
-   "rating": 0.21
+   "team": "Iowa Hawkeyes",
+   "rating": 0.2
   },
   {
    "team": "Troy Trojans",
@@ -176,7 +176,7 @@
   },
   {
    "team": "Arkansas State Red Wolves",
-   "rating": 0.18
+   "rating": 0.17
   },
   {
    "team": "Coastal Carolina Chanticleers",
@@ -663,11 +663,19 @@
    "rating": -0.03
   },
   {
+   "team": "Central Arkansas Bears",
+   "rating": -0.04
+  },
+  {
    "team": "Central Connecticut Blue Devils",
    "rating": -0.04
   },
   {
    "team": "Charleston Cougars",
+   "rating": -0.04
+  },
+  {
+   "team": "Fordham Rams",
    "rating": -0.04
   },
   {
@@ -683,6 +691,10 @@
    "rating": -0.04
   },
   {
+   "team": "UC Davis Aggies",
+   "rating": -0.04
+  },
+  {
    "team": "Western Carolina Catamounts",
    "rating": -0.04
   },
@@ -695,11 +707,7 @@
    "rating": -0.05
   },
   {
-   "team": "Central Arkansas Bears",
-   "rating": -0.05
-  },
-  {
-   "team": "Fordham Rams",
+   "team": "Columbia Lions",
    "rating": -0.05
   },
   {
@@ -759,10 +767,6 @@
    "rating": -0.05
   },
   {
-   "team": "UC Davis Aggies",
-   "rating": -0.05
-  },
-  {
    "team": "UT Rio Grande Valley Vaqueros",
    "rating": -0.05
   },
@@ -776,10 +780,6 @@
   },
   {
    "team": "Bryant Bulldogs",
-   "rating": -0.06
-  },
-  {
-   "team": "Columbia Lions",
    "rating": -0.06
   },
   {
@@ -887,8 +887,16 @@
    "rating": -0.07
   },
   {
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "rating": -0.07
+  },
+  {
    "team": "Valparaiso Beacons",
    "rating": -0.07
+  },
+  {
+   "team": "Alabama A&M Bulldogs",
+   "rating": -0.08
   },
   {
    "team": "Binghamton Bearcats",
@@ -896,6 +904,10 @@
   },
   {
    "team": "Holy Cross Crusaders",
+   "rating": -0.08
+  },
+  {
+   "team": "Indiana State Sycamores",
    "rating": -0.08
   },
   {
@@ -919,10 +931,6 @@
    "rating": -0.08
   },
   {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "rating": -0.08
-  },
-  {
    "team": "UIC Flames",
    "rating": -0.08
   },
@@ -937,10 +945,6 @@
   {
    "team": "Xavier Musketeers",
    "rating": -0.08
-  },
-  {
-   "team": "Alabama A&M Bulldogs",
-   "rating": -0.09
   },
   {
    "team": "Alabama State Hornets",
@@ -972,10 +976,6 @@
   },
   {
    "team": "Illinois State Redbirds",
-   "rating": -0.09
-  },
-  {
-   "team": "Indiana State Sycamores",
    "rating": -0.09
   },
   {
@@ -1179,6 +1179,10 @@
    "rating": -0.15
   },
   {
+   "team": "Tennessee Tech Golden Eagles",
+   "rating": -0.15
+  },
+  {
    "team": "Duke Blue Devils",
    "rating": -0.16
   },
@@ -1196,10 +1200,6 @@
   },
   {
    "team": "Seattle U Redhawks",
-   "rating": -0.16
-  },
-  {
-   "team": "Tennessee Tech Golden Eagles",
    "rating": -0.16
   },
   {
@@ -1279,15 +1279,15 @@
    "rating": -0.37
   },
   {
+   "team": "UC Riverside Highlanders",
+   "rating": -0.39
+  },
+  {
    "team": "North Carolina A&T Aggies",
    "rating": -0.4
   },
   {
    "team": "Queens University Royals",
-   "rating": -0.4
-  },
-  {
-   "team": "UC Riverside Highlanders",
    "rating": -0.4
   },
   {

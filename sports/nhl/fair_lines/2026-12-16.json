@@ -1,0 +1,59 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2026-12-16",
+ "builtAt": "2026-12-16T12:26+00:00",
+ "fair": [
+  {
+   "gameId": "401892942",
+   "startUtc": "2026-12-17T00:30Z",
+   "homeName": "Philadelphia Flyers",
+   "awayName": "New York Rangers",
+   "date": "2026-12-16",
+   "home": "PHI",
+   "away": "NYR",
+   "fairHomeMargin": 0.07,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5123,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892943",
+   "startUtc": "2026-12-17T02:00Z",
+   "homeName": "Colorado Avalanche",
+   "awayName": "New York Islanders",
+   "date": "2026-12-16",
+   "home": "COL",
+   "away": "NYI",
+   "fairHomeMargin": 1.03,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6727,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892944",
+   "startUtc": "2026-12-17T02:00Z",
+   "homeName": "Anaheim Ducks",
+   "awayName": "Vancouver Canucks",
+   "date": "2026-12-16",
+   "home": "ANA",
+   "away": "VAN",
+   "fairHomeMargin": 0.98,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6657,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892945",
+   "startUtc": "2026-12-17T03:00Z",
+   "homeName": "Vegas Golden Knights",
+   "awayName": "San Jose Sharks",
+   "date": "2026-12-16",
+   "home": "VGK",
+   "away": "SJS",
+   "fairHomeMargin": 1.17,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6939,
+   "sigma": 2.3
+  }
+ ]
+}

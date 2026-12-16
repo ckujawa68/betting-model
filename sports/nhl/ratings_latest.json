@@ -1,46 +1,46 @@
 {
  "model": "nhl-ratings-v1",
- "asof": "2026-12-15",
+ "asof": "2026-12-16",
  "season": "2026-27",
- "gamesUsed": 527,
- "hca": 0.161,
+ "gamesUsed": 538,
+ "hca": 0.152,
  "prior": "2025-26 (history, 1498 games)",
  "ratings": [
   {
    "team": "CAR",
-   "rating": 1.01
+   "rating": 1.06
   },
   {
    "team": "COL",
    "rating": 0.76
   },
   {
-   "team": "DAL",
-   "rating": 0.41
-  },
-  {
    "team": "MIN",
    "rating": 0.41
   },
   {
-   "team": "TBL",
-   "rating": 0.4
+   "team": "DAL",
+   "rating": 0.39
   },
   {
    "team": "NJD",
-   "rating": 0.38
+   "rating": 0.37
   },
   {
    "team": "EDM",
    "rating": 0.35
   },
   {
-   "team": "OTT",
-   "rating": 0.32
+   "team": "TBL",
+   "rating": 0.35
   },
   {
    "team": "WSH",
-   "rating": 0.31
+   "rating": 0.33
+  },
+  {
+   "team": "OTT",
+   "rating": 0.32
   },
   {
    "team": "VGK",
@@ -48,7 +48,7 @@
   },
   {
    "team": "FLA",
-   "rating": 0.19
+   "rating": 0.18
   },
   {
    "team": "BUF",
@@ -60,38 +60,38 @@
   },
   {
    "team": "BOS",
-   "rating": 0.08
+   "rating": 0.09
   },
   {
    "team": "UTA",
-   "rating": 0.05
-  },
-  {
-   "team": "STL",
-   "rating": 0.01
+   "rating": 0.03
   },
   {
    "team": "WPG",
+   "rating": -0.0
+  },
+  {
+   "team": "STL",
    "rating": -0.01
   },
   {
-   "team": "NSH",
-   "rating": -0.04
-  },
-  {
-   "team": "CBJ",
-   "rating": -0.08
-  },
-  {
-   "team": "LAK",
-   "rating": -0.08
-  },
-  {
    "team": "NYR",
+   "rating": -0.09
+  },
+  {
+   "team": "NSH",
    "rating": -0.11
   },
   {
+   "team": "LAK",
+   "rating": -0.12
+  },
+  {
    "team": "NYI",
+   "rating": -0.12
+  },
+  {
+   "team": "CBJ",
    "rating": -0.13
   },
   {
@@ -99,12 +99,12 @@
    "rating": -0.17
   },
   {
-   "team": "ANA",
-   "rating": -0.19
+   "team": "PIT",
+   "rating": -0.17
   },
   {
-   "team": "PIT",
-   "rating": -0.21
+   "team": "ANA",
+   "rating": -0.19
   },
   {
    "team": "TOR",
@@ -112,11 +112,11 @@
   },
   {
    "team": "SEA",
-   "rating": -0.35
+   "rating": -0.28
   },
   {
    "team": "DET",
-   "rating": -0.36
+   "rating": -0.32
   },
   {
    "team": "CGY",
