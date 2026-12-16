@@ -4876,5 +4876,59 @@
    }
   },
   "checked": "2026-12-16"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "low_major",
+   "weekday",
+   "tot_steam_down"
+  ],
+  "title": "Follow total steam down in low-major weekday CBB",
+  "story": "Low-major weekday totals are the thinnest college market: a sharp move down usually reflects lineup news or pace data few books track, and books copy the move slowly, so the under keeps value after the first move.",
+  "id": "L061",
+  "source": "story",
+  "since": "2026-12-16",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nhl",
+  "market": "ml",
+  "bet": "team",
+  "when": [
+   "dog",
+   "steam_for",
+   "opp_b2b"
+  ],
+  "title": "NHL dogs the market steams toward against a tired favorite",
+  "story": "When a favorite is on the second night of a back-to-back the backup-goalie news often lands late in the morning; sharp books move first and soft books lag, so the underdog the market moves toward should still be underpriced at the close.",
+  "id": "L062",
+  "source": "story",
+  "since": "2026-12-16",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nba",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "line_12p",
+   "steam_for"
+  ],
+  "title": "Big NBA underdogs the market steams toward",
+  "story": "Late rest news on heavy favorites (a starter listed doubtful for rest) moves sharp books first; big spreads are where soft books and the public are slowest to follow, so the steamed big dog keeps value.",
+  "id": "L063",
+  "source": "story",
+  "since": "2026-12-16",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
