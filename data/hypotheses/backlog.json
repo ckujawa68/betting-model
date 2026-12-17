@@ -5082,5 +5082,58 @@
    }
   },
   "checked": "2026-12-17"
+ },
+ {
+  "sport": "nfl",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "line_7_12",
+   "steam_for"
+  ],
+  "title": "NFL 7-12 point dogs steamed toward",
+  "story": "When a 7-12 point NFL underdog is bet toward (line shrinks) while the public piles on the favorite, the move is usually sharp money; books that hang late numbers on big favorites may still not have moved far enough by the close.",
+  "id": "L064",
+  "source": "story",
+  "since": "2026-12-17",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nba",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "pub_low",
+   "steam_for"
+  ],
+  "title": "NBA unpopular dogs with steam (reverse line move)",
+  "story": "NBA underdogs with a low share of public bets whose line still moves their way: the classic reverse line move. Recreational money on favorites keeps the closing number shaded toward the favorite.",
+  "id": "L065",
+  "source": "story",
+  "since": "2026-12-17",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "both_prev_under",
+   "tot_low"
+  ],
+  "title": "NHL low totals after both teams went under",
+  "story": "Recency bias: after both teams last games stayed under, books and bettors shade the next total low; with a low total already posted, the over may be underpriced in a thin totals market.",
+  "id": "L066",
+  "source": "story",
+  "since": "2026-12-17",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
