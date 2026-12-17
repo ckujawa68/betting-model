@@ -1,17 +1,17 @@
 {
- "builtAt": "2026-12-16T12:27+00:00",
- "picks": 5,
+ "builtAt": "2026-12-17T12:27+00:00",
+ "picks": 12,
  "betAllAtMorning": {
-  "n": 5,
-  "units": 0.75
+  "n": 12,
+  "units": -1.75
  },
  "followVerdicts": {
-  "n": 3,
-  "units": 1.01
+  "n": 5,
+  "units": 1.29
  },
  "skippedWouldHave": {
-  "n": 2,
-  "units": -0.06
+  "n": 7,
+  "units": -3.0
  },
  "byVerdict": {
   "BET NOW": {
@@ -20,9 +20,9 @@
    "pregameUnits": 0.95
   },
   "STILL GOOD": {
-   "n": 2,
-   "morningUnits": -0.02,
-   "pregameUnits": 0.05
+   "n": 4,
+   "morningUnits": 0.34,
+   "pregameUnits": 0.34
   },
   "SMALLER STAKE": {
    "n": 0,
@@ -30,9 +30,9 @@
    "pregameUnits": 0
   },
   "SKIP": {
-   "n": 2,
-   "morningUnits": -0.09,
-   "pregameUnits": -0.06
+   "n": 7,
+   "morningUnits": -2.95,
+   "pregameUnits": -3.0
   }
  },
  "note": "Does waiting for the pre-game check help? followVerdicts = skip SKIP picks and bet the rest at the pre-game best price; betAllAtMorning = every pick at the morning best price. Needs 100+ picks before it means much."

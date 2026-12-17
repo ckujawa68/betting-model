@@ -1,0 +1,111 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2026-12-17",
+ "builtAt": "2026-12-17T12:26+00:00",
+ "fair": [
+  {
+   "gameId": "401892946",
+   "startUtc": "2026-12-18T00:00Z",
+   "homeName": "Boston Bruins",
+   "awayName": "St. Louis Blues",
+   "date": "2026-12-17",
+   "home": "BOS",
+   "away": "STL",
+   "fairHomeMargin": 0.25,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5431,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892947",
+   "startUtc": "2026-12-18T00:00Z",
+   "homeName": "Tampa Bay Lightning",
+   "awayName": "Calgary Flames",
+   "date": "2026-12-17",
+   "home": "TBL",
+   "away": "CGY",
+   "fairHomeMargin": 1.09,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6815,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892949",
+   "startUtc": "2026-12-18T00:00Z",
+   "homeName": "Pittsburgh Penguins",
+   "awayName": "Los Angeles Kings",
+   "date": "2026-12-17",
+   "home": "PIT",
+   "away": "LAK",
+   "fairHomeMargin": 0.11,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5187,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892950",
+   "startUtc": "2026-12-18T00:00Z",
+   "homeName": "Washington Capitals",
+   "awayName": "Detroit Red Wings",
+   "date": "2026-12-17",
+   "home": "WSH",
+   "away": "DET",
+   "fairHomeMargin": 0.81,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6373,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892951",
+   "startUtc": "2026-12-18T00:00Z",
+   "homeName": "Columbus Blue Jackets",
+   "awayName": "Seattle Kraken",
+   "date": "2026-12-17",
+   "home": "CBJ",
+   "away": "SEA",
+   "fairHomeMargin": 0.3,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5511,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892948",
+   "startUtc": "2026-12-18T00:30Z",
+   "homeName": "New Jersey Devils",
+   "awayName": "Toronto Maple Leafs",
+   "date": "2026-12-17",
+   "home": "NJD",
+   "away": "TOR",
+   "fairHomeMargin": 0.78,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6324,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892952",
+   "startUtc": "2026-12-18T01:00Z",
+   "homeName": "Edmonton Oilers",
+   "awayName": "Dallas Stars",
+   "date": "2026-12-17",
+   "home": "EDM",
+   "away": "DAL",
+   "fairHomeMargin": 0.12,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5201,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401892953",
+   "startUtc": "2026-12-18T02:00Z",
+   "homeName": "Utah Mammoth",
+   "awayName": "Carolina Hurricanes",
+   "date": "2026-12-17",
+   "home": "UTA",
+   "away": "CAR",
+   "fairHomeMargin": -0.88,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.3515,
+   "sigma": 2.3
+  }
+ ]
+}

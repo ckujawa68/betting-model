@@ -1,9 +1,9 @@
 {
  "model": "nhl-ratings-v1",
- "asof": "2026-12-16",
+ "asof": "2026-12-17",
  "season": "2026-27",
- "gamesUsed": 538,
- "hca": 0.152,
+ "gamesUsed": 542,
+ "hca": 0.154,
  "prior": "2025-26 (history, 1498 games)",
  "ratings": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "team": "COL",
-   "rating": 0.76
+   "rating": 0.77
   },
   {
    "team": "MIN",
@@ -24,7 +24,7 @@
   },
   {
    "team": "NJD",
-   "rating": 0.37
+   "rating": 0.36
   },
   {
    "team": "EDM",
@@ -44,7 +44,7 @@
   },
   {
    "team": "VGK",
-   "rating": 0.29
+   "rating": 0.27
   },
   {
    "team": "FLA",
@@ -75,11 +75,11 @@
    "rating": -0.01
   },
   {
-   "team": "NYR",
-   "rating": -0.09
+   "team": "NSH",
+   "rating": -0.11
   },
   {
-   "team": "NSH",
+   "team": "NYR",
    "rating": -0.11
   },
   {
@@ -87,24 +87,24 @@
    "rating": -0.12
   },
   {
-   "team": "NYI",
-   "rating": -0.12
-  },
-  {
    "team": "CBJ",
    "rating": -0.13
   },
   {
+   "team": "NYI",
+   "rating": -0.13
+  },
+  {
    "team": "PHI",
-   "rating": -0.17
+   "rating": -0.15
   },
   {
    "team": "PIT",
-   "rating": -0.17
+   "rating": -0.16
   },
   {
    "team": "ANA",
-   "rating": -0.19
+   "rating": -0.18
   },
   {
    "team": "TOR",
@@ -124,7 +124,7 @@
   },
   {
    "team": "SJS",
-   "rating": -0.72
+   "rating": -0.7
   },
   {
    "team": "CHI",
@@ -132,7 +132,7 @@
   },
   {
    "team": "VAN",
-   "rating": -1.03
+   "rating": -1.04
   }
  ]
 }

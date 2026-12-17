@@ -1,54 +1,54 @@
 {
- "checkedAt": "2026-12-16T12:27+00:00",
+ "checkedAt": "2026-12-17T12:27+00:00",
  "ok": true,
  "checks": [
   {
    "name": "Odds snapshot",
    "ok": true,
    "critical": true,
-   "detail": "latest 2026-12-16T10:17+00:00 (2.2 h old); games per sport {'basketball_ncaab': 44, 'basketball_nba': 13, 'icehockey_nhl': 4}"
+   "detail": "latest 2026-12-17T12:23+00:00 (0.1 h old); games per sport {'basketball_ncaab': 14, 'basketball_nba': 3, 'icehockey_nhl': 8, 'americanfootball_nfl': 32}"
   },
   {
    "name": "Final scores",
    "ok": true,
    "critical": true,
-   "detail": "latest results file 2026-12-15; errors last run: 0"
+   "detail": "latest results file 2026-12-16; errors last run: 0"
   },
   {
    "name": "Hourly ESPN lines",
    "ok": true,
    "critical": true,
-   "detail": "last run 2026-12-16T12:17+00:00 (0.2 h ago), 278 games with lines, 0 fetch errors"
+   "detail": "last run 2026-12-17T12:11+00:00 (0.3 h ago), 244 games with lines, 0 fetch errors"
   },
   {
    "name": "Closing-line quality",
    "ok": true,
    "critical": false,
-   "detail": "2026-12-15: median close confirmed 6 min before tip over 58 games (target 60 or less)"
+   "detail": "2026-12-16: median close confirmed 6 min before tip over 82 games (target 60 or less)"
   },
   {
    "name": "College basketball model",
    "ok": true,
    "critical": true,
-   "detail": "asof 2026-12-16, games used 1851, fair lines 89"
+   "detail": "asof 2026-12-17, games used 1886, fair lines 128"
   },
   {
    "name": "NBA model",
    "ok": true,
    "critical": false,
-   "detail": "asof 2026-12-16, season 2026-27, games used 383, prior 2025-26 (history, 1322 games), fair lines 13"
+   "detail": "asof 2026-12-17, season 2026-27, games used 396, prior 2025-26 (history, 1322 games), fair lines 3"
   },
   {
    "name": "NHL model",
    "ok": true,
    "critical": false,
-   "detail": "asof 2026-12-16, season 2026-27, games used 538, prior 2025-26 (history, 1498 games), fair lines 4"
+   "detail": "asof 2026-12-17, season 2026-27, games used 542, prior 2025-26 (history, 1498 games), fair lines 8"
   },
   {
    "name": "Model-only picks",
    "ok": true,
    "critical": false,
-   "detail": "record 81-96-0, units -22.87, avg CLV 0.11, pending 18"
+   "detail": "record 88-107-0, units -27.51, avg CLV 0.09, pending 8"
   },
   {
    "name": "Scouting inbox",
