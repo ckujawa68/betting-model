@@ -1,191 +1,186 @@
 {
- "builtAt": "2026-12-17T22:43+00:00",
- "date": "2026-12-17",
- "target": "2026-12-18T00:00+00:00",
+ "builtAt": "2026-12-18T21:10+00:00",
+ "date": "2026-12-18",
+ "target": "2026-12-18T22:30+00:00",
  "picks": [
   {
-   "id": "2026-12-17-sf-lac-p105",
-   "league": "nfl",
-   "espnId": "401873124",
-   "pick": "Los Angeles Chargers +10.5 -108 (FanDuel)",
-   "game": "San Francisco 49ers at Los Angeles Chargers",
-   "start": "2026-12-18T01:15+00:00",
+   "id": "2026-12-18-sou-pac-o1435",
+   "league": "cbb",
+   "espnId": "401917578",
+   "pick": "Over 143.5 -110 (FanDuel)",
+   "game": "Southern Jaguars at Pacific Tigers",
+   "start": "2026-12-19T04:00+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": 143.5,
+    "price": -110
+   },
+   "side": "over",
+   "market": "totals",
+   "home": "Pacific Tigers",
+   "away": "Southern Jaguars",
+   "now": {
+    "book": "fanduel",
+    "line": 144.5,
+    "price": -110,
+    "at": "2026-12-18T21:10+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": null,
+   "edgeMorning": 0.0052,
+   "edgeNow": 0.0095,
+   "verdict": "STILL GOOD",
+   "why": "edge still there; market steady",
+   "snapshots": {
+    "morning": "2026-12-18T12:23+00:00",
+    "latest": "2026-12-18T21:10+00:00"
+   }
+  },
+  {
+   "id": "2026-12-18-miz-ind-p95",
+   "league": "cbb",
+   "espnId": "401916294",
+   "pick": "Missouri Tigers +9.5 (Kalshi 49c, about -103 after fee)",
+   "game": "Missouri Tigers at Indiana Hoosiers",
+   "start": "2026-12-18T22:30+00:00",
+   "edgeTier": "fill",
+   "top3": false,
+   "number1": false,
+   "morning": {
+    "book": "kalshi",
+    "line": 9.5,
+    "price": -103
+   },
+   "side": "away",
+   "market": "spreads",
+   "home": "Indiana Hoosiers",
+   "away": "Missouri Tigers",
+   "now": {
+    "book": "fanduel",
+    "line": 8.5,
+    "price": -102,
+    "at": "2026-12-18T21:10+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": 0.0173,
+   "edgeMorning": -0.0015,
+   "edgeNow": -0.0116,
+   "verdict": "SKIP",
+   "why": "still no edge (fill pick)",
+   "snapshots": {
+    "morning": "2026-12-18T12:23+00:00",
+    "latest": "2026-12-18T21:10+00:00"
+   }
+  },
+  {
+   "id": "2026-12-18-nyk-was-ml",
+   "league": "nba",
+   "espnId": "401910135",
+   "pick": "Washington Wizards ML +240 (FanDuel)",
+   "game": "New York Knicks at Washington Wizards",
+   "start": "2026-12-19T00:00+00:00",
    "edgeTier": "edge",
    "top3": true,
    "number1": true,
    "morning": {
     "book": "fanduel",
-    "line": 10.5,
-    "price": -108
+    "line": null,
+    "price": 240
    },
    "side": "home",
-   "market": "spreads",
-   "home": "Los Angeles Chargers",
-   "away": "San Francisco 49ers",
+   "market": "h2h",
+   "home": "Washington Wizards",
+   "away": "New York Knicks",
    "now": {
     "book": "fanduel",
-    "line": 10.5,
-    "price": -108,
-    "at": "2026-12-17T12:23+00:00"
+    "line": null,
+    "price": 215,
+    "at": "2026-12-18T21:10+00:00"
    },
-   "draftkingsNow": {
-    "book": "draftkings",
-    "line": 10.0,
-    "price": -113,
-    "at": "2026-12-17T22:43+00:00"
-   },
-   "pinnacleMove": 0.0,
-   "edgeMorning": 0.0068,
-   "edgeNow": 0.0068,
-   "verdict": "STILL GOOD",
-   "why": "edge still there; market steady",
+   "draftkingsNow": null,
+   "pinnacleMove": -0.0103,
+   "edgeMorning": 0.019,
+   "edgeNow": -0.0147,
+   "verdict": "SKIP",
+   "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-17T12:23+00:00",
-    "latest": "2026-12-17T12:23+00:00"
+    "morning": "2026-12-18T12:23+00:00",
+    "latest": "2026-12-18T21:10+00:00"
    }
   },
   {
-   "id": "2026-12-17-det-wsh-o6",
-   "league": "nhl",
-   "espnId": "401892950",
-   "pick": "Over 6 -118 (BetMGM)",
-   "game": "Detroit Red Wings at Washington Capitals",
-   "start": "2026-12-18T00:00+00:00",
+   "id": "2026-12-18-uta-bos-ml",
+   "league": "nba",
+   "espnId": "401910136",
+   "pick": "Utah Jazz ML (Kalshi 16c, about +490 after fee)",
+   "game": "Utah Jazz at Boston Celtics",
+   "start": "2026-12-19T00:30+00:00",
    "edgeTier": "edge",
    "top3": false,
    "number1": false,
    "morning": {
-    "book": "betmgm",
-    "line": 6,
-    "price": -118
+    "book": "kalshi",
+    "line": null,
+    "price": 490
    },
-   "side": "over",
-   "market": "totals",
-   "home": "Washington Capitals",
-   "away": "Detroit Red Wings",
+   "side": "away",
+   "market": "h2h",
+   "home": "Boston Celtics",
+   "away": "Utah Jazz",
    "now": {
     "book": "betmgm",
-    "line": 6.0,
-    "price": -118,
-    "at": "2026-12-17T22:43+00:00"
+    "line": null,
+    "price": 450,
+    "at": "2026-12-18T21:10+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": -0.0351,
-   "edgeMorning": 0.003,
-   "edgeNow": -0.0321,
+   "pinnacleMove": 0.0064,
+   "edgeMorning": 0.0047,
+   "edgeNow": -0.0014,
    "verdict": "SKIP",
    "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-17T12:23+00:00",
-    "latest": "2026-12-17T22:43+00:00"
+    "morning": "2026-12-18T12:23+00:00",
+    "latest": "2026-12-18T21:10+00:00"
    }
   },
   {
-   "id": "2026-12-17-lak-pit-o6",
-   "league": "nhl",
-   "espnId": "401892949",
-   "pick": "Over 6 -118 (BetMGM)",
-   "game": "Los Angeles Kings at Pittsburgh Penguins",
-   "start": "2026-12-18T00:00+00:00",
+   "id": "2026-12-18-lac-mia-ml",
+   "league": "nba",
+   "espnId": "401910134",
+   "pick": "LA Clippers ML (Kalshi 19c, about +398 after fee)",
+   "game": "LA Clippers at Miami Heat",
+   "start": "2026-12-19T01:00+00:00",
    "edgeTier": "edge",
    "top3": true,
    "number1": false,
    "morning": {
+    "book": "kalshi",
+    "line": null,
+    "price": 398
+   },
+   "side": "away",
+   "market": "h2h",
+   "home": "Miami Heat",
+   "away": "Los Angeles Clippers",
+   "now": {
     "book": "betmgm",
-    "line": 6,
-    "price": -118
-   },
-   "side": "over",
-   "market": "totals",
-   "home": "Pittsburgh Penguins",
-   "away": "Los Angeles Kings",
-   "now": {
-    "book": "kalshi",
-    "line": 6.5,
-    "price": 108,
-    "at": "2026-12-17T22:43+00:00"
+    "line": null,
+    "price": 333,
+    "at": "2026-12-18T21:10+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": 0.0052,
-   "edgeMorning": 0.003,
-   "edgeNow": -0.0188,
+   "pinnacleMove": 0.0174,
+   "edgeMorning": 0.0096,
+   "edgeNow": -0.0032,
    "verdict": "SKIP",
    "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-17T12:23+00:00",
-    "latest": "2026-12-17T22:43+00:00"
-   }
-  },
-  {
-   "id": "2026-12-17-tor-njd-o65",
-   "league": "nhl",
-   "espnId": "401892948",
-   "pick": "Over 6.5 +104 (FanDuel)",
-   "game": "Toronto Maple Leafs at New Jersey Devils",
-   "start": "2026-12-18T00:30+00:00",
-   "edgeTier": "fill",
-   "top3": false,
-   "number1": false,
-   "morning": {
-    "book": "fanduel",
-    "line": 6.5,
-    "price": 104
-   },
-   "side": "over",
-   "market": "totals",
-   "home": "New Jersey Devils",
-   "away": "Toronto Maple Leafs",
-   "now": {
-    "book": "fanduel",
-    "line": 6.5,
-    "price": 106,
-    "at": "2026-12-17T22:43+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0361,
-   "edgeMorning": -0.0048,
-   "edgeNow": -0.0361,
-   "verdict": "SKIP",
-   "why": "still no edge (fill pick)",
-   "snapshots": {
-    "morning": "2026-12-17T12:23+00:00",
-    "latest": "2026-12-17T22:43+00:00"
-   }
-  },
-  {
-   "id": "2026-12-17-gb-und-u1485",
-   "league": "cbb",
-   "espnId": "401928809",
-   "pick": "Under 148.5 -105 (FanDuel)",
-   "game": "Green Bay Phoenix at North Dakota Fighting Hawks",
-   "start": "2026-12-18T01:00+00:00",
-   "edgeTier": "edge",
-   "top3": true,
-   "number1": false,
-   "morning": {
-    "book": "fanduel",
-    "line": 148.5,
-    "price": -105
-   },
-   "side": "under",
-   "market": "totals",
-   "home": "North Dakota Fighting Hawks",
-   "away": "Green Bay Phoenix",
-   "now": {
-    "book": "kalshi",
-    "line": 148.5,
-    "price": 108,
-    "at": "2026-12-17T22:43+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.033,
-   "edgeMorning": 0.0053,
-   "edgeNow": -0.0137,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-17T12:23+00:00",
-    "latest": "2026-12-17T22:43+00:00"
+    "morning": "2026-12-18T12:23+00:00",
+    "latest": "2026-12-18T21:10+00:00"
    }
   }
  ],
