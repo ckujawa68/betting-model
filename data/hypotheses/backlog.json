@@ -5310,5 +5310,59 @@
    }
   },
   "checked": "2026-12-18"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "low_major",
+   "weekend",
+   "tot_steam_up"
+  ],
+  "title": "Follow total steam up in low-major weekend CBB",
+  "story": "On crowded weekend slates books spend little attention on low-major totals; an upward move there is more often one informed bettor than public money, and the books that have not moved yet lag. Mirror of L061 (weekday, steam down).",
+  "id": "L067",
+  "source": "story",
+  "since": "2026-12-18",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cfb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "playoff",
+   "steam_for"
+  ],
+  "title": "Postseason CFB dogs the market steams toward",
+  "story": "Bowl and playoff lines move on opt-out and coaching news that breaks unevenly (Alabama 10-12 starters not travelling, FAU coach leaving). When the market steams toward the underdog, the news is usually real and slow books are still on the old number.",
+  "id": "L068",
+  "source": "story",
+  "since": "2026-12-18",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "neutral",
+   "steam_for"
+  ],
+  "title": "Neutral-site CBB dogs steamed toward",
+  "story": "Holiday neutral-site events (Frisco, Kansas City classics) are thin markets with fewer bettors and soft openers; steam toward the underdog there is more likely informed (injury or eligibility news like the Dec 15 Kentucky appeals ruling) than public.",
+  "id": "L069",
+  "source": "story",
+  "since": "2026-12-18",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
