@@ -1,14 +1,14 @@
 {
  "model": "nhl-ratings-v1",
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "season": "2026-27",
- "gamesUsed": 542,
+ "gamesUsed": 550,
  "hca": 0.154,
  "prior": "2025-26 (history, 1498 games)",
  "ratings": [
   {
    "team": "CAR",
-   "rating": 1.06
+   "rating": 1.04
   },
   {
    "team": "COL",
@@ -19,28 +19,28 @@
    "rating": 0.41
   },
   {
-   "team": "DAL",
+   "team": "EDM",
    "rating": 0.39
   },
   {
    "team": "NJD",
-   "rating": 0.36
-  },
-  {
-   "team": "EDM",
-   "rating": 0.35
+   "rating": 0.37
   },
   {
    "team": "TBL",
    "rating": 0.35
   },
   {
-   "team": "WSH",
-   "rating": 0.33
+   "team": "DAL",
+   "rating": 0.34
   },
   {
    "team": "OTT",
    "rating": 0.32
+  },
+  {
+   "team": "WSH",
+   "rating": 0.29
   },
   {
    "team": "VGK",
@@ -60,19 +60,23 @@
   },
   {
    "team": "BOS",
-   "rating": 0.09
+   "rating": 0.06
   },
   {
    "team": "UTA",
-   "rating": 0.03
+   "rating": 0.05
+  },
+  {
+   "team": "STL",
+   "rating": 0.01
   },
   {
    "team": "WPG",
    "rating": -0.0
   },
   {
-   "team": "STL",
-   "rating": -0.01
+   "team": "LAK",
+   "rating": -0.11
   },
   {
    "team": "NSH",
@@ -81,10 +85,6 @@
   {
    "team": "NYR",
    "rating": -0.11
-  },
-  {
-   "team": "LAK",
-   "rating": -0.12
   },
   {
    "team": "CBJ",
@@ -99,11 +99,11 @@
    "rating": -0.15
   },
   {
-   "team": "PIT",
-   "rating": -0.16
+   "team": "ANA",
+   "rating": -0.18
   },
   {
-   "team": "ANA",
+   "team": "PIT",
    "rating": -0.18
   },
   {
@@ -111,12 +111,12 @@
    "rating": -0.26
   },
   {
-   "team": "SEA",
+   "team": "DET",
    "rating": -0.28
   },
   {
-   "team": "DET",
-   "rating": -0.32
+   "team": "SEA",
+   "rating": -0.28
   },
   {
    "team": "CGY",
@@ -132,7 +132,7 @@
   },
   {
    "team": "VAN",
-   "rating": -1.04
+   "rating": -1.03
   }
  ]
 }
