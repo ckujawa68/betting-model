@@ -1,0 +1,59 @@
+{
+ "model": "nba-ratings-v1",
+ "asof": "2026-12-19",
+ "builtAt": "2026-12-19T12:26+00:00",
+ "fair": [
+  {
+   "gameId": "401910145",
+   "startUtc": "2026-12-19T23:00Z",
+   "homeName": "Charlotte Hornets",
+   "awayName": "Portland Trail Blazers",
+   "date": "2026-12-19",
+   "home": "CHA",
+   "away": "POR",
+   "fairHomeMargin": -2.6,
+   "fairHomeSpread": 2.6,
+   "homeWinProb": 0.4203,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910146",
+   "startUtc": "2026-12-20T00:00Z",
+   "homeName": "Atlanta Hawks",
+   "awayName": "Orlando Magic",
+   "date": "2026-12-19",
+   "home": "ATL",
+   "away": "ORL",
+   "fairHomeMargin": 3.59,
+   "fairHomeSpread": -3.6,
+   "homeWinProb": 0.6095,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910147",
+   "startUtc": "2026-12-20T01:00Z",
+   "homeName": "Dallas Mavericks",
+   "awayName": "Chicago Bulls",
+   "date": "2026-12-19",
+   "home": "DAL",
+   "away": "CHI",
+   "fairHomeMargin": 4.47,
+   "fairHomeSpread": -4.5,
+   "homeWinProb": 0.6354,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910148",
+   "startUtc": "2026-12-20T02:00Z",
+   "homeName": "Denver Nuggets",
+   "awayName": "Los Angeles Lakers",
+   "date": "2026-12-19",
+   "home": "DEN",
+   "away": "LAL",
+   "fairHomeMargin": -1.46,
+   "fairHomeSpread": 1.5,
+   "homeWinProb": 0.4549,
+   "sigma": 12.901
+  }
+ ]
+}
