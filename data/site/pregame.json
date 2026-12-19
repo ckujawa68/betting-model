@@ -1,15 +1,51 @@
 {
- "builtAt": "2026-12-18T21:10+00:00",
- "date": "2026-12-18",
- "target": "2026-12-18T22:30+00:00",
+ "builtAt": "2026-12-19T19:51+00:00",
+ "date": "2026-12-19",
+ "target": "2026-12-19T21:00+00:00",
  "picks": [
   {
-   "id": "2026-12-18-sou-pac-o1435",
+   "id": "2026-12-19-app-latech-o1295",
    "league": "cbb",
-   "espnId": "401917578",
-   "pick": "Over 143.5 -110 (FanDuel)",
-   "game": "Southern Jaguars at Pacific Tigers",
-   "start": "2026-12-19T04:00+00:00",
+   "espnId": "401911951",
+   "pick": "Over 129.5 -110 (FanDuel)",
+   "game": "App State Mountaineers at Louisiana Tech Bulldogs",
+   "start": "2026-12-19T21:00+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": 129.5,
+    "price": -110
+   },
+   "side": "over",
+   "market": "totals",
+   "home": "Louisiana Tech Bulldogs",
+   "away": "Appalachian St Mountaineers",
+   "now": {
+    "book": "draftkings",
+    "line": 130.5,
+    "price": -112,
+    "at": "2026-12-19T19:51+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": 0.0002,
+   "edgeMorning": 0.0092,
+   "edgeNow": -0.0171,
+   "verdict": "SKIP",
+   "why": "edge gone at the best current price",
+   "snapshots": {
+    "morning": "2026-12-19T12:23+00:00",
+    "latest": "2026-12-19T19:51+00:00"
+   }
+  },
+  {
+   "id": "2026-12-19-uncg-etsu-u1435",
+   "league": "cbb",
+   "espnId": "401911826",
+   "pick": "Under 143.5 -110 (FanDuel)",
+   "game": "UNC Greensboro Spartans at East Tennessee State Buccaneers",
+   "start": "2026-12-19T21:00+00:00",
    "edgeTier": "edge",
    "top3": true,
    "number1": false,
@@ -18,170 +54,121 @@
     "line": 143.5,
     "price": -110
    },
-   "side": "over",
+   "side": "under",
    "market": "totals",
-   "home": "Pacific Tigers",
-   "away": "Southern Jaguars",
+   "home": "East Tennessee St Buccaneers",
+   "away": "UNC Greensboro Spartans",
    "now": {
-    "book": "fanduel",
-    "line": 144.5,
-    "price": -110,
-    "at": "2026-12-18T21:10+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": null,
-   "edgeMorning": 0.0052,
-   "edgeNow": 0.0095,
-   "verdict": "STILL GOOD",
-   "why": "edge still there; market steady",
-   "snapshots": {
-    "morning": "2026-12-18T12:23+00:00",
-    "latest": "2026-12-18T21:10+00:00"
-   }
-  },
-  {
-   "id": "2026-12-18-miz-ind-p95",
-   "league": "cbb",
-   "espnId": "401916294",
-   "pick": "Missouri Tigers +9.5 (Kalshi 49c, about -103 after fee)",
-   "game": "Missouri Tigers at Indiana Hoosiers",
-   "start": "2026-12-18T22:30+00:00",
-   "edgeTier": "fill",
-   "top3": false,
-   "number1": false,
-   "morning": {
     "book": "kalshi",
-    "line": 9.5,
-    "price": -103
-   },
-   "side": "away",
-   "market": "spreads",
-   "home": "Indiana Hoosiers",
-   "away": "Missouri Tigers",
-   "now": {
-    "book": "fanduel",
-    "line": 8.5,
-    "price": -102,
-    "at": "2026-12-18T21:10+00:00"
+    "line": 144.5,
+    "price": -113,
+    "at": "2026-12-19T19:51+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": 0.0173,
-   "edgeMorning": -0.0015,
-   "edgeNow": -0.0116,
+   "pinnacleMove": -0.0328,
+   "edgeMorning": 0.0092,
+   "edgeNow": -0.0258,
    "verdict": "SKIP",
-   "why": "still no edge (fill pick)",
+   "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-18T12:23+00:00",
-    "latest": "2026-12-18T21:10+00:00"
+    "morning": "2026-12-19T12:23+00:00",
+    "latest": "2026-12-19T19:51+00:00"
    }
   },
   {
-   "id": "2026-12-18-nyk-was-ml",
-   "league": "nba",
-   "espnId": "401910135",
-   "pick": "Washington Wizards ML +240 (FanDuel)",
-   "game": "New York Knicks at Washington Wizards",
-   "start": "2026-12-19T00:00+00:00",
+   "id": "2026-12-19-lak-cbj-u6",
+   "league": "nhl",
+   "espnId": "401892966",
+   "pick": "Under 6 -110 (BetMGM)",
+   "game": "Los Angeles Kings at Columbus Blue Jackets",
+   "start": "2026-12-20T00:00+00:00",
    "edgeTier": "edge",
    "top3": true,
    "number1": true,
    "morning": {
-    "book": "fanduel",
-    "line": null,
-    "price": 240
+    "book": "betmgm",
+    "line": 6,
+    "price": -110
    },
-   "side": "home",
-   "market": "h2h",
-   "home": "Washington Wizards",
-   "away": "New York Knicks",
+   "side": "under",
+   "market": "totals",
+   "home": "Columbus Blue Jackets",
+   "away": "Los Angeles Kings",
    "now": {
-    "book": "fanduel",
-    "line": null,
-    "price": 215,
-    "at": "2026-12-18T21:10+00:00"
+    "book": "betmgm",
+    "line": 6.0,
+    "price": -115,
+    "at": "2026-12-19T19:51+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": -0.0103,
-   "edgeMorning": 0.019,
-   "edgeNow": -0.0147,
+   "pinnacleMove": -0.0317,
+   "edgeMorning": 0.0127,
+   "edgeNow": -0.0251,
    "verdict": "SKIP",
    "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-18T12:23+00:00",
-    "latest": "2026-12-18T21:10+00:00"
+    "morning": "2026-12-19T12:23+00:00",
+    "latest": "2026-12-19T19:51+00:00"
    }
   },
   {
-   "id": "2026-12-18-uta-bos-ml",
-   "league": "nba",
-   "espnId": "401910136",
-   "pick": "Utah Jazz ML (Kalshi 16c, about +490 after fee)",
-   "game": "Utah Jazz at Boston Celtics",
-   "start": "2026-12-19T00:30+00:00",
+   "id": "2026-12-19-chi-buf-m3",
+   "league": "nfl",
+   "espnId": "401873126",
+   "pick": "Buffalo Bills -3 -115 (DraftKings)",
+   "game": "Chicago Bears at Buffalo Bills",
+   "start": "2026-12-20T01:20+00:00",
    "edgeTier": "edge",
    "top3": false,
    "number1": false,
    "morning": {
-    "book": "kalshi",
-    "line": null,
-    "price": 490
+    "book": "draftkings",
+    "line": -3,
+    "price": -115
    },
-   "side": "away",
-   "market": "h2h",
-   "home": "Boston Celtics",
-   "away": "Utah Jazz",
+   "side": "home",
+   "market": "spreads",
+   "home": "Buffalo Bills",
+   "away": "Chicago Bears",
    "now": {
-    "book": "betmgm",
-    "line": null,
-    "price": 450,
-    "at": "2026-12-18T21:10+00:00"
+    "book": "draftkings",
+    "line": -3.0,
+    "price": -119,
+    "at": "2026-12-19T19:51+00:00"
    },
-   "draftkingsNow": null,
-   "pinnacleMove": 0.0064,
-   "edgeMorning": 0.0047,
-   "edgeNow": -0.0014,
+   "draftkingsNow": {
+    "book": "draftkings",
+    "line": -3.0,
+    "price": -119,
+    "at": "2026-12-19T19:51+00:00"
+   },
+   "pinnacleMove": 0.0,
+   "edgeMorning": 0.0068,
+   "edgeNow": -0.0017,
    "verdict": "SKIP",
    "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-18T12:23+00:00",
-    "latest": "2026-12-18T21:10+00:00"
+    "morning": "2026-12-19T12:23+00:00",
+    "latest": "2026-12-19T12:23+00:00"
    }
   },
   {
-   "id": "2026-12-18-lac-mia-ml",
-   "league": "nba",
-   "espnId": "401910134",
-   "pick": "LA Clippers ML (Kalshi 19c, about +398 after fee)",
-   "game": "LA Clippers at Miami Heat",
-   "start": "2026-12-19T01:00+00:00",
+   "id": "2026-12-19-cov-bou-draw",
+   "league": "soccer",
+   "espnId": "401878740",
+   "pick": "Draw +425 (BetMGM)",
+   "game": "Coventry City at AFC Bournemouth",
+   "start": "2026-12-19T15:00+00:00",
    "edgeTier": "edge",
-   "top3": true,
+   "top3": false,
    "number1": false,
    "morning": {
-    "book": "kalshi",
-    "line": null,
-    "price": 398
-   },
-   "side": "away",
-   "market": "h2h",
-   "home": "Miami Heat",
-   "away": "Los Angeles Clippers",
-   "now": {
     "book": "betmgm",
     "line": null,
-    "price": 333,
-    "at": "2026-12-18T21:10+00:00"
+    "price": 425
    },
-   "draftkingsNow": null,
-   "pinnacleMove": 0.0174,
-   "edgeMorning": 0.0096,
-   "edgeNow": -0.0032,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-18T12:23+00:00",
-    "latest": "2026-12-18T21:10+00:00"
-   }
+   "verdict": "STARTED",
+   "why": "game already started"
   }
  ],
  "about": "Pre-game check of today's picks. Picks stay recorded and graded at the morning line; the verdict is advice for your own bet. pinnacleMove = change in Pinnacle's fair probability for our side since the morning (+ = toward us)."
