@@ -5744,5 +5744,38 @@
    }
   },
   "checked": "2026-12-20"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "both_b2b"
+  ],
+  "title": "NHL overs when both teams are on a back-to-back",
+  "story": "Tired skaters and backup goalies on both sides; starting goalies are often named late, after totals are set, and the market adjusts totals for backups less than it adjusts sides (today Dallas-Winnipeg is a back-to-back rematch with Winnipeg goalie unclear).",
+  "id": "L073",
+  "source": "story",
+  "since": "2026-12-20",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "neutral",
+   "tot_high"
+  ],
+  "title": "Neutral-site CBB unders on high totals",
+  "story": "December neutral-site showcases are played in NBA or football-sized arenas with unfamiliar sightlines; totals are built from home and road scoring rates and the public bets overs on big-name matchups, so high neutral totals may be set too high.",
+  "id": "L074",
+  "source": "story",
+  "since": "2026-12-20",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
