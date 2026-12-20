@@ -1,9 +1,9 @@
 {
  "model": "cbase-ratings-v0",
- "asof": "2026-12-19",
+ "asof": "2026-12-20",
  "season": "2026",
  "gamesUsed": 5363,
- "hca": 0.711,
+ "hca": 0.709,
  "prior": null,
  "ratings": [
   {
@@ -15,16 +15,12 @@
    "rating": 0.52
   },
   {
-   "team": "North Carolina Tar Heels",
-   "rating": 0.49
-  },
-  {
    "team": "Mississippi State Bulldogs",
    "rating": 0.48
   },
   {
-   "team": "Texas Longhorns",
-   "rating": 0.45
+   "team": "North Carolina Tar Heels",
+   "rating": 0.48
   },
   {
    "team": "UCLA Bruins",
@@ -33,6 +29,10 @@
   {
    "team": "USC Trojans",
    "rating": 0.45
+  },
+  {
+   "team": "Texas Longhorns",
+   "rating": 0.44
   },
   {
    "team": "West Virginia Mountaineers",
@@ -48,7 +48,7 @@
   },
   {
    "team": "Oregon State Beavers",
-   "rating": 0.36
+   "rating": 0.35
   },
   {
    "team": "Wake Forest Demon Deacons",
@@ -64,7 +64,7 @@
   },
   {
    "team": "UTSA Roadrunners",
-   "rating": 0.33
+   "rating": 0.32
   },
   {
    "team": "East Carolina Pirates",
@@ -111,12 +111,12 @@
    "rating": 0.26
   },
   {
-   "team": "Nebraska Cornhuskers",
+   "team": "UC Santa Barbara Gauchos",
    "rating": 0.26
   },
   {
-   "team": "UC Santa Barbara Gauchos",
-   "rating": 0.26
+   "team": "Nebraska Cornhuskers",
+   "rating": 0.25
   },
   {
    "team": "Oklahoma State Cowboys",
@@ -131,12 +131,12 @@
    "rating": 0.23
   },
   {
-   "team": "Cincinnati Bearcats",
+   "team": "Tennessee Volunteers",
    "rating": 0.23
   },
   {
-   "team": "Tennessee Volunteers",
-   "rating": 0.23
+   "team": "Cincinnati Bearcats",
+   "rating": 0.22
   },
   {
    "team": "Kansas Jayhawks",
@@ -167,12 +167,12 @@
    "rating": 0.2
   },
   {
-   "team": "App State Mountaineers",
+   "team": "Troy Trojans",
    "rating": 0.19
   },
   {
-   "team": "Troy Trojans",
-   "rating": 0.19
+   "team": "App State Mountaineers",
+   "rating": 0.18
   },
   {
    "team": "Arkansas State Red Wolves",
@@ -180,14 +180,6 @@
   },
   {
    "team": "Coastal Carolina Chanticleers",
-   "rating": 0.17
-  },
-  {
-   "team": "Notre Dame Fighting Irish",
-   "rating": 0.17
-  },
-  {
-   "team": "Pittsburgh Panthers",
    "rating": 0.17
   },
   {
@@ -199,12 +191,20 @@
    "rating": 0.16
   },
   {
-   "team": "Missouri State Bears",
+   "team": "Notre Dame Fighting Irish",
+   "rating": 0.16
+  },
+  {
+   "team": "Pittsburgh Panthers",
    "rating": 0.16
   },
   {
    "team": "Virginia Cavaliers",
    "rating": 0.16
+  },
+  {
+   "team": "Missouri State Bears",
+   "rating": 0.15
   },
   {
    "team": "TCU Horned Frogs",
@@ -252,7 +252,7 @@
   },
   {
    "team": "South Alabama Jaguars",
-   "rating": 0.12
+   "rating": 0.11
   },
   {
    "team": "UNC Wilmington Seahawks",
@@ -271,12 +271,12 @@
    "rating": 0.09
   },
   {
-   "team": "Creighton Bluejays",
+   "team": "LSU Tigers",
    "rating": 0.09
   },
   {
-   "team": "LSU Tigers",
-   "rating": 0.09
+   "team": "Creighton Bluejays",
+   "rating": 0.08
   },
   {
    "team": "Illinois Fighting Illini",
@@ -287,12 +287,12 @@
    "rating": 0.08
   },
   {
-   "team": "Maryland Terrapins",
+   "team": "Morehead State Eagles",
    "rating": 0.08
   },
   {
-   "team": "Morehead State Eagles",
-   "rating": 0.08
+   "team": "Maryland Terrapins",
+   "rating": 0.07
   },
   {
    "team": "South Florida Bulls",
@@ -515,6 +515,10 @@
    "rating": -0.01
   },
   {
+   "team": "Texas State Bobcats",
+   "rating": -0.01
+  },
+  {
    "team": "UC Irvine Anteaters",
    "rating": -0.01
   },
@@ -576,10 +580,6 @@
   },
   {
    "team": "Stanford Cardinal",
-   "rating": -0.02
-  },
-  {
-   "team": "Texas State Bobcats",
    "rating": -0.02
   },
   {
@@ -683,7 +683,15 @@
    "rating": -0.04
   },
   {
+   "team": "Georgia State Panthers",
+   "rating": -0.04
+  },
+  {
    "team": "Navy Midshipmen",
+   "rating": -0.04
+  },
+  {
+   "team": "Southern Illinois Salukis",
    "rating": -0.04
   },
   {
@@ -731,10 +739,6 @@
    "rating": -0.05
   },
   {
-   "team": "Georgia State Panthers",
-   "rating": -0.05
-  },
-  {
    "team": "Harvard Crimson",
    "rating": -0.05
   },
@@ -779,10 +783,6 @@
    "rating": -0.05
   },
   {
-   "team": "Southern Illinois Salukis",
-   "rating": -0.05
-  },
-  {
    "team": "UAB Blazers",
    "rating": -0.05
   },
@@ -823,6 +823,10 @@
    "rating": -0.06
   },
   {
+   "team": "Rhode Island Rams",
+   "rating": -0.06
+  },
+  {
    "team": "Stetson Hatters",
    "rating": -0.06
   },
@@ -859,6 +863,10 @@
    "rating": -0.07
   },
   {
+   "team": "Mount St. Mary's Mountaineers",
+   "rating": -0.07
+  },
+  {
    "team": "Northern Colorado Bears",
    "rating": -0.07
   },
@@ -868,10 +876,6 @@
   },
   {
    "team": "Pacific Tigers",
-   "rating": -0.07
-  },
-  {
-   "team": "Rhode Island Rams",
    "rating": -0.07
   },
   {
@@ -911,6 +915,10 @@
    "rating": -0.08
   },
   {
+   "team": "Arkansas-Pine Bluff Golden Lions",
+   "rating": -0.08
+  },
+  {
    "team": "Binghamton Bearcats",
    "rating": -0.08
   },
@@ -939,7 +947,11 @@
    "rating": -0.08
   },
   {
-   "team": "Mount St. Mary's Mountaineers",
+   "team": "Ohio Bobcats",
+   "rating": -0.08
+  },
+  {
+   "team": "Siena Saints",
    "rating": -0.08
   },
   {
@@ -967,10 +979,6 @@
    "rating": -0.08
   },
   {
-   "team": "Arkansas-Pine Bluff Golden Lions",
-   "rating": -0.09
-  },
-  {
    "team": "Bethune-Cookman Wildcats",
    "rating": -0.09
   },
@@ -980,6 +988,10 @@
   },
   {
    "team": "Canisius Golden Griffins",
+   "rating": -0.09
+  },
+  {
+   "team": "Davidson Wildcats",
    "rating": -0.09
   },
   {
@@ -1011,10 +1023,6 @@
    "rating": -0.09
   },
   {
-   "team": "Ohio Bobcats",
-   "rating": -0.09
-  },
-  {
    "team": "Oral Roberts Golden Eagles",
    "rating": -0.09
   },
@@ -1027,10 +1035,6 @@
    "rating": -0.09
   },
   {
-   "team": "Siena Saints",
-   "rating": -0.09
-  },
-  {
    "team": "UAlbany Great Danes",
    "rating": -0.09
   },
@@ -1040,10 +1044,6 @@
   },
   {
    "team": "Belmont Bruins",
-   "rating": -0.1
-  },
-  {
-   "team": "Davidson Wildcats",
    "rating": -0.1
   },
   {
@@ -1067,6 +1067,10 @@
    "rating": -0.1
   },
   {
+   "team": "UT Arlington Mavericks",
+   "rating": -0.1
+  },
+  {
    "team": "Utah Valley Wolverines",
    "rating": -0.1
   },
@@ -1087,16 +1091,12 @@
    "rating": -0.11
   },
   {
+   "team": "Nevada Wolf Pack",
+   "rating": -0.11
+  },
+  {
    "team": "UNC Greensboro Spartans",
    "rating": -0.11
-  },
-  {
-   "team": "UT Arlington Mavericks",
-   "rating": -0.11
-  },
-  {
-   "team": "Nevada Wolf Pack",
-   "rating": -0.12
   },
   {
    "team": "South Carolina Gamecocks",
@@ -1171,6 +1171,10 @@
    "rating": -0.14
   },
   {
+   "team": "Le Moyne Dolphins",
+   "rating": -0.15
+  },
+  {
    "team": "New Haven Chargers",
    "rating": -0.15
   },
@@ -1207,15 +1211,11 @@
    "rating": -0.16
   },
   {
-   "team": "Le Moyne Dolphins",
+   "team": "Pepperdine Waves",
    "rating": -0.16
   },
   {
    "team": "Northern Kentucky Norse",
-   "rating": -0.17
-  },
-  {
-   "team": "Pepperdine Waves",
    "rating": -0.17
   },
   {
@@ -1232,10 +1232,14 @@
   },
   {
    "team": "Presbyterian Blue Hose",
-   "rating": -0.19
+   "rating": -0.18
   },
   {
    "team": "Delaware Blue Hens",
+   "rating": -0.2
+  },
+  {
+   "team": "Eastern Kentucky Colonels",
    "rating": -0.2
   },
   {
@@ -1245,10 +1249,6 @@
   {
    "team": "San Francisco Dons",
    "rating": -0.2
-  },
-  {
-   "team": "Eastern Kentucky Colonels",
-   "rating": -0.21
   },
   {
    "team": "Butler Bulldogs",
@@ -1268,7 +1268,7 @@
   },
   {
    "team": "Seton Hall Pirates",
-   "rating": -0.27
+   "rating": -0.26
   },
   {
    "team": "West Georgia Wolves",
@@ -1279,20 +1279,20 @@
    "rating": -0.36
   },
   {
+   "team": "Queens University Royals",
+   "rating": -0.38
+  },
+  {
+   "team": "UC Riverside Highlanders",
+   "rating": -0.38
+  },
+  {
    "team": "North Carolina A&T Aggies",
    "rating": -0.39
   },
   {
-   "team": "Queens University Royals",
-   "rating": -0.39
-  },
-  {
-   "team": "UC Riverside Highlanders",
-   "rating": -0.39
-  },
-  {
    "team": "Loyola Marymount Lions",
-   "rating": -0.45
+   "rating": -0.44
   }
  ]
 }

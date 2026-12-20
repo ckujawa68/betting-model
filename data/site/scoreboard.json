@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:23+00:00",
+ "updated": "2026-12-20T12:28+00:00",
  "about": "Market scoreboard: every model and pick track scored against the market's no-vig line.\n\nFor each graded bet we know three things:\n  p  the track's own probability that its side wins (estCover for real and practice picks,\n     Phi(edge / sigma) for the college basketball models),\n  q  the market's no-vig probability for the same side at the price taken,\n  y  whether it won (pushes and voids are left out of the probability scores).\nScores per track:\n  logLoss vs marketLogLoss on the same bets; skill = marketLogLoss - logLoss (positive = the track's\n  probabilities beat the market's; negative = the market was the better forecaster),\n  brier, and closing-line value: points (spreads and totals), share that beat the close, and CLV as\n  probability (points x the cover-probability slope at the line, phi(0) / sigma for the sport).\n\nThe college basketball models are also scored on EVERY game on the morning board (data/model_board),\nnot only the games they bet, which is the fairest test of a fair line: the champion (cbb-ratings-v1)\nand the market-blended challenger (cbb-blend-v1) on the same games.\n\nMarket price: both sides from the odds snapshot when the pick has them (model picks and the board);\notherwise the price taken with a standard two-way margin removed (MARGIN), marked \"assumed\".",
  "reading": "skill > 0 means the track's probabilities beat the market's no-vig line on the same bets. A track that only says 50% scores the same as the market. Small samples swing a lot: about 400 scored bets are needed before a skill of +0.005 means much.",
  "tracks": [
@@ -143,63 +143,63 @@
    "id": "model-board-raw",
    "label": "CBB ratings model, every game",
    "kind": "board",
-   "graded": 286,
-   "w": 138,
-   "l": 148,
+   "graded": 366,
+   "w": 183,
+   "l": 183,
    "p": 0,
-   "hit": 0.483,
-   "units": -22.61,
+   "hit": 0.5,
+   "units": -16.58,
    "pending": 0,
-   "scored": 286,
-   "logLoss": 0.7366,
-   "marketLogLoss": 0.6928,
-   "skill": -0.0438,
-   "brier": 0.2704,
-   "marketBrier": 0.2498,
-   "avgSaid": 0.611,
+   "scored": 366,
+   "logLoss": 0.7262,
+   "marketLogLoss": 0.6935,
+   "skill": -0.0327,
+   "brier": 0.2653,
+   "marketBrier": 0.2502,
+   "avgSaid": 0.608,
    "avgMarket": 0.5,
    "marketFrom": {
-    "snapshot": 255,
+    "snapshot": 335,
     "assumed": 31
    },
    "clv": {
-    "n": 191,
-    "avgPts": 0.27,
-    "beatClose": 0.204,
-    "avgProb": 0.0097,
+    "n": 271,
+    "avgPts": 0.15,
+    "beatClose": 0.214,
+    "avgProb": 0.0054,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "50%-53%",
-     "n": 49,
-     "said": 0.515,
-     "hit": 0.551
+     "n": 61,
+     "said": 0.514,
+     "hit": 0.525
     },
     {
      "bin": "53%-56%",
-     "n": 43,
-     "said": 0.548,
-     "hit": 0.395
+     "n": 58,
+     "said": 0.547,
+     "hit": 0.397
     },
     {
      "bin": "56%-60%",
-     "n": 59,
-     "said": 0.582,
-     "hit": 0.458
+     "n": 77,
+     "said": 0.58,
+     "hit": 0.519
     },
     {
      "bin": "60%-70%",
-     "n": 97,
-     "said": 0.651,
-     "hit": 0.474
+     "n": 126,
+     "said": 0.65,
+     "hit": 0.516
     },
     {
      "bin": "70%-100%",
-     "n": 38,
+     "n": 44,
      "said": 0.747,
-     "hit": 0.553
+     "hit": 0.523
     }
    ],
    "note": "Champion cbb-ratings-v1 on every game on the morning board, its side of each. Probability = Phi(edge / sigma)."
@@ -208,39 +208,39 @@
    "id": "model-board-blend",
    "label": "CBB market blend, every game",
    "kind": "board",
-   "graded": 255,
-   "w": 123,
-   "l": 132,
+   "graded": 335,
+   "w": 168,
+   "l": 167,
    "p": 0,
-   "hit": 0.482,
-   "units": -20.24,
+   "hit": 0.501,
+   "units": -14.22,
    "pending": 0,
-   "scored": 255,
-   "logLoss": 0.6938,
-   "marketLogLoss": 0.6928,
-   "skill": -0.0011,
-   "brier": 0.2503,
-   "marketBrier": 0.2498,
+   "scored": 335,
+   "logLoss": 0.693,
+   "marketLogLoss": 0.6935,
+   "skill": 0.0005,
+   "brier": 0.2499,
+   "marketBrier": 0.2502,
    "avgSaid": 0.509,
    "avgMarket": 0.5,
    "marketFrom": {
-    "snapshot": 255,
+    "snapshot": 335,
     "assumed": 0
    },
    "clv": {
-    "n": 160,
-    "avgPts": 0.34,
-    "beatClose": 0.225,
-    "avgProb": 0.0122,
+    "n": 240,
+    "avgPts": 0.18,
+    "beatClose": 0.229,
+    "avgProb": 0.0065,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "50%-53%",
-     "n": 255,
+     "n": 335,
      "said": 0.509,
-     "hit": 0.482
+     "hit": 0.501
     }
    ],
    "note": "Challenger cbb-blend-v1 on the same games: w x model + (1 - w) x posted line."
@@ -249,45 +249,45 @@
    "id": "model-picks-raw",
    "label": "CBB ratings model, its bets",
    "kind": "picks",
-   "graded": 211,
-   "w": 99,
-   "l": 112,
+   "graded": 246,
+   "w": 120,
+   "l": 126,
    "p": 0,
-   "hit": 0.469,
-   "units": -22.67,
-   "pending": 47,
-   "scored": 195,
-   "logLoss": 0.7782,
-   "marketLogLoss": 0.6929,
-   "skill": -0.0853,
-   "brier": 0.2896,
-   "marketBrier": 0.2499,
-   "avgSaid": 0.673,
+   "hit": 0.488,
+   "units": -17.57,
+   "pending": 12,
+   "scored": 230,
+   "logLoss": 0.7663,
+   "marketLogLoss": 0.6937,
+   "skill": -0.0726,
+   "brier": 0.2839,
+   "marketBrier": 0.2503,
+   "avgSaid": 0.671,
    "avgMarket": 0.502,
    "marketFrom": {
-    "snapshot": 195,
+    "snapshot": 230,
     "assumed": 0
    },
    "clv": {
-    "n": 211,
-    "avgPts": 0.41,
-    "beatClose": 0.166,
-    "avgProb": 0.0148,
+    "n": 246,
+    "avgPts": 0.33,
+    "beatClose": 0.183,
+    "avgProb": 0.0121,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "60%-70%",
-     "n": 146,
-     "said": 0.65,
-     "hit": 0.438
+     "n": 175,
+     "said": 0.649,
+     "hit": 0.474
     },
     {
      "bin": "70%-100%",
-     "n": 49,
-     "said": 0.742,
-     "hit": 0.551
+     "n": 55,
+     "said": 0.743,
+     "hit": 0.527
     }
    ],
    "note": "Model-only picks at |edge| >= 3."
