@@ -1,174 +1,192 @@
 {
- "builtAt": "2026-12-19T19:51+00:00",
- "date": "2026-12-19",
- "target": "2026-12-19T21:00+00:00",
+ "builtAt": "2026-12-20T16:41+00:00",
+ "date": "2026-12-20",
+ "target": "2026-12-20T18:00+00:00",
  "picks": [
   {
-   "id": "2026-12-19-app-latech-o1295",
-   "league": "cbb",
-   "espnId": "401911951",
-   "pick": "Over 129.5 -110 (FanDuel)",
-   "game": "App State Mountaineers at Louisiana Tech Bulldogs",
-   "start": "2026-12-19T21:00+00:00",
+   "id": "2026-12-20-no-tb-o425",
+   "league": "nfl",
+   "espnId": "401873134",
+   "pick": "Over 42.5 -115 (FanDuel)",
+   "game": "New Orleans Saints at Tampa Bay Buccaneers",
+   "start": "2026-12-20T18:00+00:00",
    "edgeTier": "edge",
-   "top3": true,
+   "top3": false,
    "number1": false,
    "morning": {
     "book": "fanduel",
-    "line": 129.5,
-    "price": -110
+    "line": 42.5,
+    "price": -115
    },
    "side": "over",
    "market": "totals",
-   "home": "Louisiana Tech Bulldogs",
-   "away": "Appalachian St Mountaineers",
+   "home": "Tampa Bay Buccaneers",
+   "away": "New Orleans Saints",
    "now": {
-    "book": "draftkings",
-    "line": 130.5,
-    "price": -112,
-    "at": "2026-12-19T19:51+00:00"
+    "book": "fanduel",
+    "line": 42.5,
+    "price": -115,
+    "at": "2026-12-20T12:23+00:00"
    },
-   "draftkingsNow": null,
-   "pinnacleMove": 0.0002,
-   "edgeMorning": 0.0092,
-   "edgeNow": -0.0171,
+   "draftkingsNow": {
+    "book": "draftkings",
+    "line": 43.5,
+    "price": -102,
+    "at": "2026-12-20T16:41+00:00"
+   },
+   "pinnacleMove": 0.0,
+   "edgeMorning": 0.0001,
+   "edgeNow": 0.0001,
    "verdict": "SKIP",
    "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-19T12:23+00:00",
-    "latest": "2026-12-19T19:51+00:00"
+    "morning": "2026-12-20T12:23+00:00",
+    "latest": "2026-12-20T12:23+00:00"
    }
   },
   {
-   "id": "2026-12-19-uncg-etsu-u1435",
-   "league": "cbb",
-   "espnId": "401911826",
-   "pick": "Under 143.5 -110 (FanDuel)",
-   "game": "UNC Greensboro Spartans at East Tennessee State Buccaneers",
-   "start": "2026-12-19T21:00+00:00",
-   "edgeTier": "edge",
-   "top3": true,
+   "id": "2026-12-20-was-bkn-p35",
+   "league": "nba",
+   "espnId": "401910149",
+   "pick": "Washington Wizards +3.5 -108 (BetMGM)",
+   "game": "Washington Wizards at Brooklyn Nets",
+   "start": "2026-12-20T20:00+00:00",
+   "edgeTier": "fill",
+   "top3": false,
    "number1": false,
    "morning": {
-    "book": "fanduel",
-    "line": 143.5,
-    "price": -110
+    "book": "betmgm",
+    "line": 3.5,
+    "price": -108
    },
-   "side": "under",
-   "market": "totals",
-   "home": "East Tennessee St Buccaneers",
-   "away": "UNC Greensboro Spartans",
+   "side": "away",
+   "market": "spreads",
+   "home": "Brooklyn Nets",
+   "away": "Washington Wizards",
    "now": {
-    "book": "kalshi",
-    "line": 144.5,
-    "price": -113,
-    "at": "2026-12-19T19:51+00:00"
+    "book": "betmgm",
+    "line": 3.5,
+    "price": -112,
+    "at": "2026-12-20T16:41+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": -0.0328,
-   "edgeMorning": 0.0092,
-   "edgeNow": -0.0258,
+   "pinnacleMove": 0.0045,
+   "edgeMorning": -0.0009,
+   "edgeNow": -0.0055,
    "verdict": "SKIP",
-   "why": "edge gone at the best current price",
+   "why": "still no edge (fill pick)",
    "snapshots": {
-    "morning": "2026-12-19T12:23+00:00",
-    "latest": "2026-12-19T19:51+00:00"
+    "morning": "2026-12-20T12:23+00:00",
+    "latest": "2026-12-20T16:41+00:00"
    }
   },
   {
-   "id": "2026-12-19-lak-cbj-u6",
-   "league": "nhl",
-   "espnId": "401892966",
-   "pick": "Under 6 -110 (BetMGM)",
-   "game": "Los Angeles Kings at Columbus Blue Jackets",
-   "start": "2026-12-20T00:00+00:00",
+   "id": "2026-12-20-sac-mia-ml",
+   "league": "nba",
+   "espnId": "401910153",
+   "pick": "Sacramento Kings ML +600 (BetMGM)",
+   "game": "Sacramento Kings at Miami Heat",
+   "start": "2026-12-20T23:00+00:00",
    "edgeTier": "edge",
    "top3": true,
    "number1": true,
    "morning": {
     "book": "betmgm",
-    "line": 6,
-    "price": -110
+    "line": null,
+    "price": 600
    },
-   "side": "under",
-   "market": "totals",
-   "home": "Columbus Blue Jackets",
-   "away": "Los Angeles Kings",
+   "side": "away",
+   "market": "h2h",
+   "home": "Miami Heat",
+   "away": "Sacramento Kings",
    "now": {
-    "book": "betmgm",
-    "line": 6.0,
-    "price": -115,
-    "at": "2026-12-19T19:51+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0317,
-   "edgeMorning": 0.0127,
-   "edgeNow": -0.0251,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-19T12:23+00:00",
-    "latest": "2026-12-19T19:51+00:00"
-   }
-  },
-  {
-   "id": "2026-12-19-chi-buf-m3",
-   "league": "nfl",
-   "espnId": "401873126",
-   "pick": "Buffalo Bills -3 -115 (DraftKings)",
-   "game": "Chicago Bears at Buffalo Bills",
-   "start": "2026-12-20T01:20+00:00",
-   "edgeTier": "edge",
-   "top3": false,
-   "number1": false,
-   "morning": {
-    "book": "draftkings",
-    "line": -3,
-    "price": -115
-   },
-   "side": "home",
-   "market": "spreads",
-   "home": "Buffalo Bills",
-   "away": "Chicago Bears",
-   "now": {
-    "book": "draftkings",
-    "line": -3.0,
-    "price": -119,
-    "at": "2026-12-19T19:51+00:00"
-   },
-   "draftkingsNow": {
-    "book": "draftkings",
-    "line": -3.0,
-    "price": -119,
-    "at": "2026-12-19T19:51+00:00"
-   },
-   "pinnacleMove": 0.0,
-   "edgeMorning": 0.0068,
-   "edgeNow": -0.0017,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-19T12:23+00:00",
-    "latest": "2026-12-19T12:23+00:00"
-   }
-  },
-  {
-   "id": "2026-12-19-cov-bou-draw",
-   "league": "soccer",
-   "espnId": "401878740",
-   "pick": "Draw +425 (BetMGM)",
-   "game": "Coventry City at AFC Bournemouth",
-   "start": "2026-12-19T15:00+00:00",
-   "edgeTier": "edge",
-   "top3": false,
-   "number1": false,
-   "morning": {
     "book": "betmgm",
     "line": null,
-    "price": 425
+    "price": 500,
+    "at": "2026-12-20T16:41+00:00"
    },
-   "verdict": "STARTED",
-   "why": "game already started"
+   "draftkingsNow": null,
+   "pinnacleMove": -0.005,
+   "edgeMorning": 0.0222,
+   "edgeNow": -0.0065,
+   "verdict": "SKIP",
+   "why": "edge gone at the best current price",
+   "snapshots": {
+    "morning": "2026-12-20T12:23+00:00",
+    "latest": "2026-12-20T16:41+00:00"
+   }
+  },
+  {
+   "id": "2026-12-20-sas-nop-ml",
+   "league": "nba",
+   "espnId": "401910155",
+   "pick": "New Orleans Pelicans ML +350 (FanDuel)",
+   "game": "San Antonio Spurs at New Orleans Pelicans",
+   "start": "2026-12-21T00:00+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": null,
+    "price": 350
+   },
+   "side": "home",
+   "market": "h2h",
+   "home": "New Orleans Pelicans",
+   "away": "San Antonio Spurs",
+   "now": {
+    "book": "fanduel",
+    "line": null,
+    "price": 340,
+    "at": "2026-12-20T16:41+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": -0.0165,
+   "edgeMorning": 0.0177,
+   "edgeNow": -0.0038,
+   "verdict": "SKIP",
+   "why": "edge gone at the best current price",
+   "snapshots": {
+    "morning": "2026-12-20T12:23+00:00",
+    "latest": "2026-12-20T16:41+00:00"
+   }
+  },
+  {
+   "id": "2026-12-20-uci-haw-o1425",
+   "league": "cbb",
+   "espnId": "401929008",
+   "pick": "Over 142.5 (Kalshi 48c, about +101 after fee)",
+   "game": "UC Irvine Anteaters at Hawai'i Rainbow Warriors",
+   "start": "2026-12-21T03:00+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "kalshi",
+    "line": 142.5,
+    "price": 101
+   },
+   "side": "over",
+   "market": "totals",
+   "home": "Hawai'i Rainbow Warriors",
+   "away": "UC Irvine Anteaters",
+   "now": {
+    "book": "draftkings",
+    "line": 141.5,
+    "price": -111,
+    "at": "2026-12-20T16:41+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": -0.0085,
+   "edgeMorning": 0.0089,
+   "edgeNow": -0.0062,
+   "verdict": "SKIP",
+   "why": "edge gone at the best current price",
+   "snapshots": {
+    "morning": "2026-12-20T12:23+00:00",
+    "latest": "2026-12-20T16:41+00:00"
+   }
   }
  ],
  "about": "Pre-game check of today's picks. Picks stay recorded and graded at the morning line; the verdict is advice for your own bet. pinnacleMove = change in Pinnacle's fair probability for our side since the morning (+ = toward us)."
