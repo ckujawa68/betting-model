@@ -1,15 +1,15 @@
 {
- "ranAt": "2026-12-21T04:40+00:00",
+ "ranAt": "2026-12-21T04:54+00:00",
  "games": 99,
- "changed": 10,
- "newGames": 1,
+ "changed": 13,
+ "newGames": 0,
  "errors": [],
  "errorCount": 0,
  "leagues": {
   "aus1": {
    "gamesNext24h": 1,
    "changedLast4h": 1,
-   "hoursSinceAnyChange": 1.2,
+   "hoursSinceAnyChange": 1.4,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -18,27 +18,11 @@
    "gamesNext24h": 46,
    "changedLast4h": 46,
    "hoursSinceAnyChange": 0.2,
-   "paidAgree": 39,
-   "paidDisagree": 7,
+   "paidAgree": 38,
+   "paidDisagree": 8,
    "stuck": false
   },
   "cfb": {
-   "gamesNext24h": 2,
-   "changedLast4h": 2,
-   "hoursSinceAnyChange": 0.7,
-   "paidAgree": 0,
-   "paidDisagree": 0,
-   "stuck": false
-  },
-  "epl": {
-   "gamesNext24h": 1,
-   "changedLast4h": 0,
-   "hoursSinceAnyChange": 9.4,
-   "paidAgree": 0,
-   "paidDisagree": 0,
-   "stuck": false
-  },
-  "ksa1": {
    "gamesNext24h": 2,
    "changedLast4h": 2,
    "hoursSinceAnyChange": 0.2,
@@ -46,17 +30,33 @@
    "paidDisagree": 0,
    "stuck": false
   },
+  "epl": {
+   "gamesNext24h": 1,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": 9.7,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "ksa1": {
+   "gamesNext24h": 2,
+   "changedLast4h": 2,
+   "hoursSinceAnyChange": 0.5,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
   "laliga": {
    "gamesNext24h": 1,
    "changedLast4h": 0,
-   "hoursSinceAnyChange": 10.8,
+   "hoursSinceAnyChange": 11.1,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
   },
   "nba": {
    "gamesNext24h": 9,
-   "changedLast4h": 8,
+   "changedLast4h": 9,
    "hoursSinceAnyChange": 0.2,
    "paidAgree": 2,
    "paidDisagree": 1,
@@ -65,7 +65,7 @@
   "nfl": {
    "gamesNext24h": 1,
    "changedLast4h": 1,
-   "hoursSinceAnyChange": 0.7,
+   "hoursSinceAnyChange": 0.9,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -73,7 +73,7 @@
   "nhl": {
    "gamesNext24h": 5,
    "changedLast4h": 5,
-   "hoursSinceAnyChange": 0.2,
+   "hoursSinceAnyChange": 0.5,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -81,7 +81,7 @@
   "por1": {
    "gamesNext24h": 2,
    "changedLast4h": 1,
-   "hoursSinceAnyChange": 0.5,
+   "hoursSinceAnyChange": 0.7,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -89,7 +89,7 @@
   "tur1": {
    "gamesNext24h": 1,
    "changedLast4h": 0,
-   "hoursSinceAnyChange": 6.4,
+   "hoursSinceAnyChange": 6.6,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
