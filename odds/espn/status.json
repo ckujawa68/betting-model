@@ -1,14 +1,30 @@
 {
- "ranAt": "2026-12-21T17:55+00:00",
- "games": 121,
- "changed": 103,
- "newGames": 5,
+ "ranAt": "2026-12-21T18:09+00:00",
+ "games": 185,
+ "changed": 106,
+ "newGames": 1,
  "errors": [],
  "errorCount": 0,
  "leagues": {
+  "aus1": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "bel1": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
   "cbb": {
-   "gamesNext24h": 45,
-   "changedLast4h": 45,
+   "gamesNext24h": 44,
+   "changedLast4h": 44,
    "hoursSinceAnyChange": 0.2,
    "paidAgree": 0,
    "paidDisagree": 0,
@@ -17,7 +33,15 @@
   "cfb": {
    "gamesNext24h": 1,
    "changedLast4h": 1,
-   "hoursSinceAnyChange": 0.5,
+   "hoursSinceAnyChange": 0.2,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "eng2": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -30,10 +54,34 @@
    "paidDisagree": 0,
    "stuck": false
   },
+  "eng4": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
   "epl": {
    "gamesNext24h": 1,
    "changedLast4h": 1,
-   "hoursSinceAnyChange": 2.4,
+   "hoursSinceAnyChange": 2.6,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "gre1": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "ita2": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -49,7 +97,7 @@
   "laliga": {
    "gamesNext24h": 1,
    "changedLast4h": 1,
-   "hoursSinceAnyChange": 0.2,
+   "hoursSinceAnyChange": 0.5,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -73,7 +121,7 @@
   "nhl": {
    "gamesNext24h": 5,
    "changedLast4h": 5,
-   "hoursSinceAnyChange": 0.5,
+   "hoursSinceAnyChange": 0.2,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -81,7 +129,15 @@
   "por1": {
    "gamesNext24h": 2,
    "changedLast4h": 2,
-   "hoursSinceAnyChange": 0.5,
+   "hoursSinceAnyChange": 0.2,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "sco1": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
