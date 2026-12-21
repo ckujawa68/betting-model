@@ -1,26 +1,30 @@
 {
  "model": "bel1-ratings-v0",
- "asof": "2026-12-20",
+ "asof": "2026-12-21",
  "season": "2026-27",
- "gamesUsed": 131,
- "hca": 0.342,
+ "gamesUsed": 135,
+ "hca": 0.346,
  "prior": "2025-26 (305 games)",
  "ratings": [
   {
    "team": "Union St.-Gilloise",
-   "rating": 1.03
+   "rating": 1.01
   },
   {
    "team": "Club Brugge",
-   "rating": 0.85
-  },
-  {
-   "team": "KAA Gent",
-   "rating": 0.27
+   "rating": 0.87
   },
   {
    "team": "Anderlecht",
-   "rating": 0.21
+   "rating": 0.29
+  },
+  {
+   "team": "KAA Gent",
+   "rating": 0.23
+  },
+  {
+   "team": "Sint-Truidense",
+   "rating": 0.22
   },
   {
    "team": "Racing Genk",
@@ -28,19 +32,15 @@
   },
   {
    "team": "Royal Charleroi SC",
-   "rating": 0.17
-  },
-  {
-   "team": "Sint-Truidense",
-   "rating": 0.11
+   "rating": 0.18
   },
   {
    "team": "Standard Liege",
-   "rating": 0.07
+   "rating": -0.01
   },
   {
    "team": "Lommel SK",
-   "rating": -0.03
+   "rating": -0.04
   },
   {
    "team": "Zulte-Waregem",
@@ -59,12 +59,12 @@
    "rating": -0.2
   },
   {
-   "team": "Cercle Brugge KSV",
-   "rating": -0.25
+   "team": "KVC Westerlo",
+   "rating": -0.22
   },
   {
-   "team": "KVC Westerlo",
-   "rating": -0.27
+   "team": "Cercle Brugge KSV",
+   "rating": -0.24
   },
   {
    "team": "Dender",
@@ -75,12 +75,12 @@
    "rating": -0.41
   },
   {
-   "team": "KV Kortrijk",
-   "rating": -0.51
-  },
-  {
    "team": "KV Mechelen",
    "rating": -0.55
+  },
+  {
+   "team": "KV Kortrijk",
+   "rating": -0.62
   }
  ]
 }

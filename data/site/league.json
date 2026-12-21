@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:23+00:00",
+ "updated": "2026-12-21T12:28+00:00",
  "rule": "proven: 200+ graded bets, units above 0 and closing-line value t of 2 or more on 100+ closes. promising: 50+ graded and closing-line value t of 1.5 or more on 30+ closes. failing: 100+ graded and return below -8%, or closing-line value t of -1.5 or less on 30+ closes. Everything else: unproven. A hot streak never changes a status.",
  "about": "Every mechanical model with its own graded record. Closing-line value (CLV) is points better than DraftKings' closing line , counted only when the close was confirmed 60 minutes or less before the start. The three RULE rows are walk-forward tests of how to choose a model each day.",
  "trueCloses": {
@@ -11,10 +11,6 @@
  "bestClvNow": "cbb-ratings",
  "followed": {
   "meta-hot": [
-   {
-    "date": "2026-12-07",
-    "model": "cbb-ratings-7"
-   },
    {
     "date": "2026-12-08",
     "model": "fade-claude-edge"
@@ -66,6 +62,10 @@
    {
     "date": "2026-12-20",
     "model": "fade-claude-edge"
+   },
+   {
+    "date": "2026-12-21",
+    "model": "fade-claude-edge"
    }
   ],
   "meta-clv": [
@@ -88,6 +88,10 @@
    {
     "date": "2026-12-20",
     "model": "cbb-ratings"
+   },
+   {
+    "date": "2026-12-21",
+    "model": "cbb-ratings"
    }
   ]
  },
@@ -97,85 +101,128 @@
    "label": "Soft-app lag: other Indiana apps",
    "kind": "model",
    "all": {
-    "n": 349,
-    "w": 174.0,
-    "l": 175.0,
+    "n": 401,
+    "w": 193.0,
+    "l": 208.0,
     "p": 0,
-    "units": 1.47,
-    "roi": 0.0042,
-    "rate": 0.4986
+    "units": -10.55,
+    "roi": -0.0263,
+    "rate": 0.4813
    },
    "last14": {
-    "n": 340,
-    "w": 170.0,
-    "l": 170.0,
+    "n": 392,
+    "w": 189.0,
+    "l": 203.0,
     "p": 0,
-    "units": 2.93,
-    "roi": 0.0086,
-    "rate": 0.5
+    "units": -9.09,
+    "roi": -0.0232,
+    "rate": 0.4821
    },
    "last7": {
-    "n": 199,
-    "w": 96.0,
-    "l": 103.0,
+    "n": 251,
+    "w": 115.0,
+    "l": 136.0,
     "p": 0,
-    "units": -1.02,
-    "roi": -0.0051,
-    "rate": 0.4824
+    "units": -13.04,
+    "roi": -0.052,
+    "rate": 0.4582
    },
-   "last10": "WWWWLLWWLW",
-   "streak": "W1",
+   "last10": "LLLLLWWLWL",
+   "streak": "L1",
    "clv": {
-    "n": 158,
-    "avg": 0.563,
-    "t": 4.14
+    "n": 197,
+    "avg": 0.576,
+    "t": 4.61
    },
-   "unitsT": 0.07,
-   "status": "proven",
+   "unitsT": -0.49,
+   "status": "promising",
    "first": "2026-12-06",
-   "lastBet": "2026-12-20"
+   "lastBet": "2026-12-21"
   },
   {
    "id": "lag-totals",
    "label": "Soft-app lag: totals (your 4 apps)",
    "kind": "model",
    "all": {
-    "n": 146,
-    "w": 76.0,
-    "l": 70.0,
+    "n": 162,
+    "w": 84.0,
+    "l": 78.0,
     "p": 2,
-    "units": -1.87,
-    "roi": -0.0127,
-    "rate": 0.5205
+    "units": -2.54,
+    "roi": -0.0155,
+    "rate": 0.5185
    },
    "last14": {
-    "n": 143,
-    "w": 74.0,
-    "l": 69.0,
+    "n": 159,
+    "w": 82.0,
+    "l": 77.0,
     "p": 1,
-    "units": -2.49,
-    "roi": -0.0173,
-    "rate": 0.5175
+    "units": -3.16,
+    "roi": -0.0198,
+    "rate": 0.5157
    },
    "last7": {
-    "n": 81,
-    "w": 40.0,
-    "l": 41.0,
+    "n": 97,
+    "w": 48.0,
+    "l": 49.0,
     "p": 1,
-    "units": -4.58,
-    "roi": -0.0558,
-    "rate": 0.4938
+    "units": -5.25,
+    "roi": -0.0536,
+    "rate": 0.4948
    },
-   "last10": "WLWWLWWLWL",
-   "streak": "L1",
+   "last10": "WWLLLLWLLL",
+   "streak": "L3",
    "clv": {
-    "n": 79,
-    "avg": 0.335,
-    "t": 1.53
+    "n": 95,
+    "avg": 0.542,
+    "t": 2.57
    },
-   "unitsT": -0.16,
+   "unitsT": -0.21,
    "status": "promising",
    "first": "2026-12-07",
+   "lastBet": "2026-12-21"
+  },
+  {
+   "id": "cbb-ratings-7",
+   "label": "CBB ratings model (7+ point gaps)",
+   "kind": "model",
+   "all": {
+    "n": 48,
+    "w": 26.0,
+    "l": 22.0,
+    "p": 0,
+    "units": 1.39,
+    "roi": 0.029,
+    "rate": 0.5417
+   },
+   "last14": {
+    "n": 30,
+    "w": 16.0,
+    "l": 14.0,
+    "p": 0,
+    "units": 0.34,
+    "roi": 0.0112,
+    "rate": 0.5333
+   },
+   "last7": {
+    "n": 15,
+    "w": 6.0,
+    "l": 9.0,
+    "p": 0,
+    "units": -3.56,
+    "roi": -0.2374,
+    "rate": 0.4
+   },
+   "last10": "LWLLWWLLWL",
+   "streak": "L1",
+   "clv": {
+    "n": 15,
+    "avg": 0.6,
+    "t": 1.72
+   },
+   "unitsT": 0.21,
+   "status": "unproven",
+   "first": "2026-12-03",
    "lastBet": "2026-12-20"
   },
   {
@@ -222,216 +269,130 @@
    "lastBet": "2026-12-19"
   },
   {
-   "id": "cbb-ratings-7",
-   "label": "CBB ratings model (7+ point gaps)",
-   "kind": "model",
-   "all": {
-    "n": 45,
-    "w": 25.0,
-    "l": 20.0,
-    "p": 0,
-    "units": 2.42,
-    "roi": 0.0538,
-    "rate": 0.5556
-   },
-   "last14": {
-    "n": 27,
-    "w": 15.0,
-    "l": 12.0,
-    "p": 0,
-    "units": 1.37,
-    "roi": 0.0506,
-    "rate": 0.5556
-   },
-   "last7": {
-    "n": 12,
-    "w": 5.0,
-    "l": 7.0,
-    "p": 0,
-    "units": -2.53,
-    "roi": -0.211,
-    "rate": 0.4167
-   },
-   "last10": "LLLLWLLWWL",
-   "streak": "L1",
-   "clv": {
-    "n": 12,
-    "avg": 0.583,
-    "t": 1.47
-   },
-   "unitsT": 0.38,
-   "status": "unproven",
-   "first": "2026-12-03",
-   "lastBet": "2026-12-19"
-  },
-  {
    "id": "cbb-ratings",
    "label": "CBB ratings model (3+ point gaps)",
    "kind": "model",
    "all": {
-    "n": 246,
-    "w": 120.0,
-    "l": 126.0,
+    "n": 258,
+    "w": 126.0,
+    "l": 132.0,
     "p": 0,
-    "units": -17.57,
-    "roi": -0.0714,
-    "rate": 0.4878
+    "units": -17.99,
+    "roi": -0.0697,
+    "rate": 0.4884
    },
    "last14": {
-    "n": 174,
-    "w": 89.0,
-    "l": 85.0,
+    "n": 186,
+    "w": 95.0,
+    "l": 91.0,
     "p": 0,
-    "units": -4.65,
-    "roi": -0.0267,
-    "rate": 0.5115
+    "units": -5.06,
+    "roi": -0.0272,
+    "rate": 0.5108
    },
    "last7": {
-    "n": 82,
-    "w": 45.0,
-    "l": 37.0,
+    "n": 94,
+    "w": 51.0,
+    "l": 43.0,
     "p": 0,
-    "units": 3.71,
-    "roi": 0.0452,
-    "rate": 0.5488
+    "units": 3.29,
+    "roi": 0.0351,
+    "rate": 0.5426
    },
-   "last10": "LWWLWWWLLW",
-   "streak": "W1",
+   "last10": "LWWWLWLLWL",
+   "streak": "L1",
    "clv": {
-    "n": 84,
-    "avg": 0.798,
-    "t": 1.04
+    "n": 96,
+    "avg": 0.938,
+    "t": 1.34
    },
    "unitsT": -1.17,
    "status": "unproven",
    "first": "2026-12-03",
-   "lastBet": "2026-12-19"
-  },
-  {
-   "id": "sharp-lean",
-   "label": "Sharp lean (Pinnacle vs DraftKings)",
-   "kind": "model",
-   "all": {
-    "n": 120,
-    "w": 58.0,
-    "l": 62.0,
-    "p": 0,
-    "units": -9.1,
-    "roi": -0.0758,
-    "rate": 0.4833
-   },
-   "last14": {
-    "n": 120,
-    "w": 58.0,
-    "l": 62.0,
-    "p": 0,
-    "units": -9.1,
-    "roi": -0.0758,
-    "rate": 0.4833
-   },
-   "last7": {
-    "n": 61,
-    "w": 35.0,
-    "l": 26.0,
-    "p": 0,
-    "units": 5.81,
-    "roi": 0.0953,
-    "rate": 0.5738
-   },
-   "last10": "LWWWLLWWLW",
-   "streak": "W1",
-   "clv": {
-    "n": 58,
-    "avg": 0.207,
-    "t": 1.0
-   },
-   "unitsT": -0.87,
-   "status": "unproven",
-   "first": "2026-12-08",
-   "lastBet": "2026-12-19"
-  },
-  {
-   "id": "lean-agree",
-   "label": "Sharp lean + our model agrees",
-   "kind": "model",
-   "all": {
-    "n": 55,
-    "w": 25.0,
-    "l": 30.0,
-    "p": 0,
-    "units": -7.44,
-    "roi": -0.1352,
-    "rate": 0.4545
-   },
-   "last14": {
-    "n": 55,
-    "w": 25.0,
-    "l": 30.0,
-    "p": 0,
-    "units": -7.44,
-    "roi": -0.1352,
-    "rate": 0.4545
-   },
-   "last7": {
-    "n": 27,
-    "w": 14.0,
-    "l": 13.0,
-    "p": 0,
-    "units": -0.48,
-    "roi": -0.0177,
-    "rate": 0.5185
-   },
-   "last10": "LWLLLLLWWL",
-   "streak": "L1",
-   "clv": {
-    "n": 26,
-    "avg": 0.115,
-    "t": 0.38
-   },
-   "unitsT": -1.05,
-   "status": "unproven",
-   "first": "2026-12-08",
-   "lastBet": "2026-12-19"
+   "lastBet": "2026-12-20"
   },
   {
    "id": "lag-spreads",
    "label": "Soft-app lag: spreads (your 4 apps)",
    "kind": "model",
    "all": {
-    "n": 136,
-    "w": 72.0,
-    "l": 64.0,
+    "n": 150,
+    "w": 77.0,
+    "l": 73.0,
     "p": 0,
-    "units": 6.74,
-    "roi": 0.0495,
-    "rate": 0.5294
+    "units": 2.52,
+    "roi": 0.0168,
+    "rate": 0.5133
    },
    "last14": {
-    "n": 136,
-    "w": 72.0,
-    "l": 64.0,
+    "n": 150,
+    "w": 77.0,
+    "l": 73.0,
     "p": 0,
-    "units": 6.74,
-    "roi": 0.0495,
-    "rate": 0.5294
+    "units": 2.52,
+    "roi": 0.0168,
+    "rate": 0.5133
    },
    "last7": {
-    "n": 84,
-    "w": 44.0,
-    "l": 40.0,
+    "n": 98,
+    "w": 49.0,
+    "l": 49.0,
     "p": 0,
-    "units": 3.18,
-    "roi": 0.0378,
-    "rate": 0.5238
+    "units": -1.04,
+    "roi": -0.0106,
+    "rate": 0.5
    },
-   "last10": "LWWLLWWWWW",
-   "streak": "W5",
+   "last10": "WLWWLWLLLL",
+   "streak": "L4",
    "clv": {
-    "n": 76,
-    "avg": 0.02,
-    "t": 0.11
+    "n": 90,
+    "avg": 0.128,
+    "t": 0.75
    },
-   "unitsT": 0.58,
+   "unitsT": 0.21,
+   "status": "unproven",
+   "first": "2026-12-08",
+   "lastBet": "2026-12-21"
+  },
+  {
+   "id": "lean-agree",
+   "label": "Sharp lean + our model agrees",
+   "kind": "model",
+   "all": {
+    "n": 63,
+    "w": 28.0,
+    "l": 35.0,
+    "p": 0,
+    "units": -9.78,
+    "roi": -0.1553,
+    "rate": 0.4444
+   },
+   "last14": {
+    "n": 63,
+    "w": 28.0,
+    "l": 35.0,
+    "p": 0,
+    "units": -9.78,
+    "roi": -0.1553,
+    "rate": 0.4444
+   },
+   "last7": {
+    "n": 35,
+    "w": 17.0,
+    "l": 18.0,
+    "p": 0,
+    "units": -2.82,
+    "roi": -0.0807,
+    "rate": 0.4857
+   },
+   "last10": "WLLWLLWWLL",
+   "streak": "L2",
+   "clv": {
+    "n": 34,
+    "avg": 0.118,
+    "t": 0.49
+   },
+   "unitsT": -1.29,
    "status": "unproven",
    "first": "2026-12-08",
    "lastBet": "2026-12-20"
@@ -484,43 +445,43 @@
    "label": "FADE the CBB ratings model",
    "kind": "fade",
    "all": {
-    "n": 246,
-    "w": 126.0,
-    "l": 120.0,
+    "n": 258,
+    "w": 132.0,
+    "l": 126.0,
     "p": 0,
-    "units": -5.45,
-    "roi": -0.0222,
-    "rate": 0.5122
+    "units": -6.0,
+    "roi": -0.0233,
+    "rate": 0.5116
    },
    "last14": {
-    "n": 174,
-    "w": 85.0,
-    "l": 89.0,
+    "n": 186,
+    "w": 91.0,
+    "l": 95.0,
     "p": 0,
-    "units": -11.73,
-    "roi": -0.0674,
-    "rate": 0.4885
+    "units": -12.27,
+    "roi": -0.066,
+    "rate": 0.4892
    },
    "last7": {
-    "n": 82,
-    "w": 37.0,
-    "l": 45.0,
+    "n": 94,
+    "w": 43.0,
+    "l": 51.0,
     "p": 0,
-    "units": -11.36,
-    "roi": -0.1386,
-    "rate": 0.4512
+    "units": -11.91,
+    "roi": -0.1267,
+    "rate": 0.4574
    },
-   "last10": "WLLWLLLWWL",
-   "streak": "L1",
+   "last10": "WLLLWLWWLW",
+   "streak": "W1",
    "clv": {
-    "n": 84,
-    "avg": -0.798,
-    "t": -1.04
+    "n": 96,
+    "avg": -0.938,
+    "t": -1.34
    },
-   "unitsT": -0.36,
+   "unitsT": -0.39,
    "status": "unproven",
    "first": "2026-12-03",
-   "lastBet": "2026-12-19"
+   "lastBet": "2026-12-20"
   },
   {
    "id": "fade-claude-edge",
@@ -564,49 +525,6 @@
    "status": "unproven",
    "first": "2026-12-05",
    "lastBet": "2026-12-19"
-  },
-  {
-   "id": "lag-ml",
-   "label": "Soft-app lag: moneylines (your 4 apps)",
-   "kind": "model",
-   "all": {
-    "n": 41,
-    "w": 14.0,
-    "l": 27.0,
-    "p": 0,
-    "units": 1.19,
-    "roi": 0.0291,
-    "rate": 0.3415
-   },
-   "last14": {
-    "n": 41,
-    "w": 14.0,
-    "l": 27.0,
-    "p": 0,
-    "units": 1.19,
-    "roi": 0.0291,
-    "rate": 0.3415
-   },
-   "last7": {
-    "n": 23,
-    "w": 8.0,
-    "l": 15.0,
-    "p": 0,
-    "units": 3.5,
-    "roi": 0.1521,
-    "rate": 0.3478
-   },
-   "last10": "LLWLWWWWLW",
-   "streak": "W1",
-   "clv": {
-    "n": 0,
-    "avg": null,
-    "t": null
-   },
-   "unitsT": 0.11,
-   "status": "unproven",
-   "first": "2026-12-08",
-   "lastBet": "2026-12-20"
   },
   {
    "id": "claude-early",
@@ -695,6 +613,49 @@
    "lastBet": "2026-12-15"
   },
   {
+   "id": "lag-ml",
+   "label": "Soft-app lag: moneylines (your 4 apps)",
+   "kind": "model",
+   "all": {
+    "n": 52,
+    "w": 16.0,
+    "l": 36.0,
+    "p": 0,
+    "units": -2.82,
+    "roi": -0.0542,
+    "rate": 0.3077
+   },
+   "last14": {
+    "n": 52,
+    "w": 16.0,
+    "l": 36.0,
+    "p": 0,
+    "units": -2.82,
+    "roi": -0.0542,
+    "rate": 0.3077
+   },
+   "last7": {
+    "n": 34,
+    "w": 10.0,
+    "l": 24.0,
+    "p": 0,
+    "units": -0.51,
+    "roi": -0.0151,
+    "rate": 0.2941
+   },
+   "last10": "LLWWLWLLLL",
+   "streak": "L4",
+   "clv": {
+    "n": 0,
+    "avg": null,
+    "t": null
+   },
+   "unitsT": -0.24,
+   "status": "unproven",
+   "first": "2026-12-08",
+   "lastBet": "2026-12-21"
+  },
+  {
    "id": "nba-ratings",
    "label": "NBA ratings model",
    "kind": "model",
@@ -738,90 +699,133 @@
    "lastBet": "2026-12-15"
   },
   {
+   "id": "sharp-lean",
+   "label": "Sharp lean (Pinnacle vs DraftKings)",
+   "kind": "model",
+   "all": {
+    "n": 140,
+    "w": 66.0,
+    "l": 74.0,
+    "p": 0,
+    "units": -13.92,
+    "roi": -0.0995,
+    "rate": 0.4714
+   },
+   "last14": {
+    "n": 140,
+    "w": 66.0,
+    "l": 74.0,
+    "p": 0,
+    "units": -13.92,
+    "roi": -0.0995,
+    "rate": 0.4714
+   },
+   "last7": {
+    "n": 81,
+    "w": 43.0,
+    "l": 38.0,
+    "p": 0,
+    "units": 0.99,
+    "roi": 0.0122,
+    "rate": 0.5309
+   },
+   "last10": "LWWWWLLLWL",
+   "streak": "L1",
+   "clv": {
+    "n": 78,
+    "avg": 0.115,
+    "t": 0.72
+   },
+   "unitsT": -1.23,
+   "status": "failing",
+   "first": "2026-12-08",
+   "lastBet": "2026-12-20"
+  },
+  {
    "id": "meta-all",
    "label": "RULE: every model's bets (baseline)",
    "kind": "rule",
    "all": {
-    "n": 1608,
-    "w": 802.0,
-    "l": 806.0,
+    "n": 1756,
+    "w": 860.0,
+    "l": 896.0,
     "p": 4,
-    "units": -35.54,
-    "roi": -0.022,
-    "rate": 0.4988
+    "units": -65.62,
+    "roi": -0.0373,
+    "rate": 0.4897
    },
    "last14": {
-    "n": 1327,
-    "w": 662.0,
-    "l": 665.0,
+    "n": 1475,
+    "w": 720.0,
+    "l": 755.0,
     "p": 1,
-    "units": -21.54,
-    "roi": -0.0162,
-    "rate": 0.4989
+    "units": -51.62,
+    "roi": -0.035,
+    "rate": 0.4881
    },
    "last7": {
-    "n": 706,
-    "w": 351.0,
-    "l": 355.0,
+    "n": 854,
+    "w": 409.0,
+    "l": 445.0,
     "p": 1,
-    "units": -3.99,
-    "roi": -0.0056,
-    "rate": 0.4972
+    "units": -34.07,
+    "roi": -0.0399,
+    "rate": 0.4789
    },
-   "last10": "WLWLWWLWLW",
-   "streak": "W1",
+   "last10": "LLWWLLWLLL",
+   "streak": "L3",
    "clv": {
-    "n": 616,
-    "avg": 0.222,
-    "t": 1.38
+    "n": 740,
+    "avg": 0.266,
+    "t": 1.88
    },
-   "unitsT": -0.87,
-   "status": "unproven",
+   "unitsT": -1.53,
+   "status": "promising",
    "first": "2026-11-24",
-   "lastBet": "2026-12-20"
+   "lastBet": "2026-12-21"
   },
   {
    "id": "meta-clv",
    "label": "RULE: follow the best closing-line value",
    "kind": "rule",
    "all": {
-    "n": 50,
-    "w": 30.0,
-    "l": 20.0,
+    "n": 62,
+    "w": 36.0,
+    "l": 26.0,
     "p": 0,
-    "units": 7.13,
-    "roi": 0.1427,
-    "rate": 0.6
+    "units": 6.72,
+    "roi": 0.1084,
+    "rate": 0.5806
    },
    "last14": {
-    "n": 50,
-    "w": 30.0,
-    "l": 20.0,
+    "n": 62,
+    "w": 36.0,
+    "l": 26.0,
     "p": 0,
-    "units": 7.13,
-    "roi": 0.1427,
-    "rate": 0.6
+    "units": 6.72,
+    "roi": 0.1084,
+    "rate": 0.5806
    },
    "last7": {
-    "n": 50,
-    "w": 30.0,
-    "l": 20.0,
+    "n": 62,
+    "w": 36.0,
+    "l": 26.0,
     "p": 0,
-    "units": 7.13,
-    "roi": 0.1427,
-    "rate": 0.6
+    "units": 6.72,
+    "roi": 0.1084,
+    "rate": 0.5806
    },
-   "last10": "LWWLWWWLLW",
-   "streak": "W1",
+   "last10": "LWWWLWLLWL",
+   "streak": "L1",
    "clv": {
-    "n": 49,
-    "avg": 0.061,
-    "t": 0.15
+    "n": 61,
+    "avg": 0.426,
+    "t": 0.93
    },
-   "unitsT": 1.07,
+   "unitsT": 0.9,
    "status": "unproven",
    "first": "2026-12-16",
-   "lastBet": "2026-12-19"
+   "lastBet": "2026-12-20"
   },
   {
    "id": "meta-hot",

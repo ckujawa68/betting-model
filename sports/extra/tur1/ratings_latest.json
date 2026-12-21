@@ -1,14 +1,18 @@
 {
  "model": "tur1-ratings-v0",
- "asof": "2026-12-20",
+ "asof": "2026-12-21",
  "season": "2026-27",
- "gamesUsed": 140,
- "hca": 0.296,
+ "gamesUsed": 143,
+ "hca": 0.303,
  "prior": "2025-26 (306 games)",
  "ratings": [
   {
    "team": "Fenerbahce",
    "rating": 0.9
+  },
+  {
+   "team": "Besiktas",
+   "rating": 0.75
   },
   {
    "team": "Galatasaray",
@@ -17,10 +21,6 @@
   {
    "team": "Trabzonspor",
    "rating": 0.72
-  },
-  {
-   "team": "Besiktas",
-   "rating": 0.68
   },
   {
    "team": "Amed SFK",
@@ -36,7 +36,7 @@
   },
   {
    "team": "Goztepe",
-   "rating": 0.12
+   "rating": 0.11
   },
   {
    "team": "Kocaelispor",
@@ -44,7 +44,7 @@
   },
   {
    "team": "Caykur Rizespor",
-   "rating": 0.06
+   "rating": -0.02
   },
   {
    "team": "Fatih Karag\u00fcmr\u00fck",
@@ -59,15 +59,19 @@
    "rating": -0.24
   },
   {
-   "team": "\u00c7orum FK",
-   "rating": -0.3
-  },
-  {
    "team": "Erzurum BB",
    "rating": -0.31
   },
   {
+   "team": "Genclerbirligi",
+   "rating": -0.32
+  },
+  {
    "team": "Alanyaspor",
+   "rating": -0.33
+  },
+  {
+   "team": "\u00c7orum FK",
    "rating": -0.33
   },
   {
@@ -75,16 +79,12 @@
    "rating": -0.34
   },
   {
-   "team": "Genclerbirligi",
-   "rating": -0.35
-  },
-  {
    "team": "Samsunspor",
-   "rating": -0.39
+   "rating": -0.4
   },
   {
    "team": "Gaziantep FK",
-   "rating": -0.58
+   "rating": -0.56
   },
   {
    "team": "Eyupspor",
