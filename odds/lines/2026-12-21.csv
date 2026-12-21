@@ -1274,3 +1274,631 @@ snapshot_utc,sport,event_id,commence_utc,home,away,book,market,outcome,point,pri
 2026-12-21T12:23+00:00,soccer_epl,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,fanduel,h2h,Hull City,,290,2026-12-21T12:23:22Z
 2026-12-21T12:23+00:00,soccer_epl,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,fanduel,h2h,Sunderland,,-105,2026-12-21T12:23:22Z
 2026-12-21T12:23+00:00,soccer_epl,ffc65ae8ead9100f9beb4b2f1733b70f,2027-01-02T15:00:00Z,Sunderland,Hull City,fanduel,h2h,Draw,,230,2026-12-21T12:23:22Z
+2026-12-21T22:45+00:00,basketball_ncaab,df94ab97c6a78e8605b0e588804acb56,2026-12-21T21:00:00Z,Michigan Wolverines,Detroit Mercy Titans,draftkings,spreads,Detroit Mercy Titans,39.5,-120,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,df94ab97c6a78e8605b0e588804acb56,2026-12-21T21:00:00Z,Michigan Wolverines,Detroit Mercy Titans,draftkings,spreads,Michigan Wolverines,-39.5,-110,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,df94ab97c6a78e8605b0e588804acb56,2026-12-21T21:00:00Z,Michigan Wolverines,Detroit Mercy Titans,draftkings,totals,Over,176.5,-120,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,df94ab97c6a78e8605b0e588804acb56,2026-12-21T21:00:00Z,Michigan Wolverines,Detroit Mercy Titans,draftkings,totals,Under,176.5,-110,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,df94ab97c6a78e8605b0e588804acb56,2026-12-21T21:00:00Z,Michigan Wolverines,Detroit Mercy Titans,fanduel,spreads,Detroit Mercy Titans,39.5,-125,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,df94ab97c6a78e8605b0e588804acb56,2026-12-21T21:00:00Z,Michigan Wolverines,Detroit Mercy Titans,fanduel,spreads,Michigan Wolverines,-39.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,df94ab97c6a78e8605b0e588804acb56,2026-12-21T21:00:00Z,Michigan Wolverines,Detroit Mercy Titans,fanduel,totals,Over,176.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,df94ab97c6a78e8605b0e588804acb56,2026-12-21T21:00:00Z,Michigan Wolverines,Detroit Mercy Titans,fanduel,totals,Under,176.5,-130,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,d0b5a707047e2ef7bcce00dced8fc3cc,2026-12-21T21:00:00Z,San Francisco Dons,Tulsa Golden Hurricane,draftkings,spreads,San Francisco Dons,18.5,-116,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,d0b5a707047e2ef7bcce00dced8fc3cc,2026-12-21T21:00:00Z,San Francisco Dons,Tulsa Golden Hurricane,draftkings,spreads,Tulsa Golden Hurricane,-18.5,-112,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,d0b5a707047e2ef7bcce00dced8fc3cc,2026-12-21T21:00:00Z,San Francisco Dons,Tulsa Golden Hurricane,draftkings,totals,Over,128.5,-115,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,d0b5a707047e2ef7bcce00dced8fc3cc,2026-12-21T21:00:00Z,San Francisco Dons,Tulsa Golden Hurricane,draftkings,totals,Under,128.5,-112,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,d0b5a707047e2ef7bcce00dced8fc3cc,2026-12-21T21:00:00Z,San Francisco Dons,Tulsa Golden Hurricane,fanduel,spreads,San Francisco Dons,15.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,d0b5a707047e2ef7bcce00dced8fc3cc,2026-12-21T21:00:00Z,San Francisco Dons,Tulsa Golden Hurricane,fanduel,spreads,Tulsa Golden Hurricane,-15.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,d0b5a707047e2ef7bcce00dced8fc3cc,2026-12-21T21:00:00Z,San Francisco Dons,Tulsa Golden Hurricane,fanduel,totals,Over,129.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,d0b5a707047e2ef7bcce00dced8fc3cc,2026-12-21T21:00:00Z,San Francisco Dons,Tulsa Golden Hurricane,fanduel,totals,Under,129.5,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,42d00afd08ec89349126d5dd99ab4f1c,2026-12-21T22:04:25Z,Vanderbilt Commodores,Milwaukee Panthers,draftkings,spreads,Milwaukee Panthers,31.5,-120,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,42d00afd08ec89349126d5dd99ab4f1c,2026-12-21T22:04:25Z,Vanderbilt Commodores,Milwaukee Panthers,draftkings,spreads,Vanderbilt Commodores,-31.5,-110,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,42d00afd08ec89349126d5dd99ab4f1c,2026-12-21T22:04:25Z,Vanderbilt Commodores,Milwaukee Panthers,draftkings,totals,Over,155.5,-120,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,42d00afd08ec89349126d5dd99ab4f1c,2026-12-21T22:04:25Z,Vanderbilt Commodores,Milwaukee Panthers,draftkings,totals,Under,155.5,-110,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,42d00afd08ec89349126d5dd99ab4f1c,2026-12-21T22:04:25Z,Vanderbilt Commodores,Milwaukee Panthers,fanduel,spreads,Milwaukee Panthers,31.5,-125,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,42d00afd08ec89349126d5dd99ab4f1c,2026-12-21T22:04:25Z,Vanderbilt Commodores,Milwaukee Panthers,fanduel,spreads,Vanderbilt Commodores,-31.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,42d00afd08ec89349126d5dd99ab4f1c,2026-12-21T22:04:25Z,Vanderbilt Commodores,Milwaukee Panthers,fanduel,totals,Over,157.5,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,42d00afd08ec89349126d5dd99ab4f1c,2026-12-21T22:04:25Z,Vanderbilt Commodores,Milwaukee Panthers,fanduel,totals,Under,157.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,b061824a6248d7b8fd42d605ad0a625c,2026-12-21T22:30:00Z,Boise State Broncos,Santa Clara Broncos,draftkings,spreads,Boise State Broncos,-3.5,-109,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,b061824a6248d7b8fd42d605ad0a625c,2026-12-21T22:30:00Z,Boise State Broncos,Santa Clara Broncos,draftkings,spreads,Santa Clara Broncos,3.5,-118,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,b061824a6248d7b8fd42d605ad0a625c,2026-12-21T22:30:00Z,Boise State Broncos,Santa Clara Broncos,draftkings,totals,Over,159.5,-119,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,b061824a6248d7b8fd42d605ad0a625c,2026-12-21T22:30:00Z,Boise State Broncos,Santa Clara Broncos,draftkings,totals,Under,159.5,-109,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,b061824a6248d7b8fd42d605ad0a625c,2026-12-21T22:30:00Z,Boise State Broncos,Santa Clara Broncos,fanduel,spreads,Boise State Broncos,-3.5,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,b061824a6248d7b8fd42d605ad0a625c,2026-12-21T22:30:00Z,Boise State Broncos,Santa Clara Broncos,fanduel,spreads,Santa Clara Broncos,3.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,b061824a6248d7b8fd42d605ad0a625c,2026-12-21T22:30:00Z,Boise State Broncos,Santa Clara Broncos,fanduel,totals,Over,161.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,b061824a6248d7b8fd42d605ad0a625c,2026-12-21T22:30:00Z,Boise State Broncos,Santa Clara Broncos,fanduel,totals,Under,161.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a916181cac8ca1d981a86903d0852918,2026-12-21T23:00:00Z,Purdue Boilermakers,Cal Baptist Lancers,draftkings,spreads,Cal Baptist Lancers,22.5,-104,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,a916181cac8ca1d981a86903d0852918,2026-12-21T23:00:00Z,Purdue Boilermakers,Cal Baptist Lancers,draftkings,spreads,Purdue Boilermakers,-22.5,-117,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,a916181cac8ca1d981a86903d0852918,2026-12-21T23:00:00Z,Purdue Boilermakers,Cal Baptist Lancers,draftkings,totals,Over,137.5,-112,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,a916181cac8ca1d981a86903d0852918,2026-12-21T23:00:00Z,Purdue Boilermakers,Cal Baptist Lancers,draftkings,totals,Under,137.5,-108,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,a916181cac8ca1d981a86903d0852918,2026-12-21T23:00:00Z,Purdue Boilermakers,Cal Baptist Lancers,fanduel,spreads,Cal Baptist Lancers,22.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a916181cac8ca1d981a86903d0852918,2026-12-21T23:00:00Z,Purdue Boilermakers,Cal Baptist Lancers,fanduel,spreads,Purdue Boilermakers,-22.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a916181cac8ca1d981a86903d0852918,2026-12-21T23:00:00Z,Purdue Boilermakers,Cal Baptist Lancers,fanduel,totals,Over,137.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a916181cac8ca1d981a86903d0852918,2026-12-21T23:00:00Z,Purdue Boilermakers,Cal Baptist Lancers,fanduel,totals,Under,137.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,3d7b30b849379a226c2e2d6f4194bd28,2026-12-21T23:00:00Z,Iowa State Cyclones,Northern Arizona Lumberjacks,draftkings,spreads,Iowa State Cyclones,-27.5,-113,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,3d7b30b849379a226c2e2d6f4194bd28,2026-12-21T23:00:00Z,Iowa State Cyclones,Northern Arizona Lumberjacks,draftkings,spreads,Northern Arizona Lumberjacks,27.5,-107,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,3d7b30b849379a226c2e2d6f4194bd28,2026-12-21T23:00:00Z,Iowa State Cyclones,Northern Arizona Lumberjacks,draftkings,totals,Over,137.5,-108,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,3d7b30b849379a226c2e2d6f4194bd28,2026-12-21T23:00:00Z,Iowa State Cyclones,Northern Arizona Lumberjacks,draftkings,totals,Under,137.5,-112,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,3d7b30b849379a226c2e2d6f4194bd28,2026-12-21T23:00:00Z,Iowa State Cyclones,Northern Arizona Lumberjacks,fanduel,spreads,Iowa State Cyclones,-27.5,-108,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,3d7b30b849379a226c2e2d6f4194bd28,2026-12-21T23:00:00Z,Iowa State Cyclones,Northern Arizona Lumberjacks,fanduel,spreads,Northern Arizona Lumberjacks,27.5,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,3d7b30b849379a226c2e2d6f4194bd28,2026-12-21T23:00:00Z,Iowa State Cyclones,Northern Arizona Lumberjacks,fanduel,totals,Over,137.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,3d7b30b849379a226c2e2d6f4194bd28,2026-12-21T23:00:00Z,Iowa State Cyclones,Northern Arizona Lumberjacks,fanduel,totals,Under,137.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,6d98a0b108d056f2c16f8dff09a61030,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,fanduel,spreads,Virginia Tech Hokies,-26.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,6d98a0b108d056f2c16f8dff09a61030,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,fanduel,spreads,VMI Keydets,26.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,6d98a0b108d056f2c16f8dff09a61030,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,fanduel,totals,Over,147.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,6d98a0b108d056f2c16f8dff09a61030,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,fanduel,totals,Under,147.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,6d98a0b108d056f2c16f8dff09a61030,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,draftkings,spreads,Virginia Tech Hokies,-26.5,-116,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,6d98a0b108d056f2c16f8dff09a61030,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,draftkings,spreads,VMI Keydets,26.5,-104,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,6d98a0b108d056f2c16f8dff09a61030,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,draftkings,totals,Over,148.5,-108,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,6d98a0b108d056f2c16f8dff09a61030,2026-12-21T23:00:00Z,Virginia Tech Hokies,VMI Keydets,draftkings,totals,Under,148.5,-112,2026-12-21T22:45:27Z
+2026-12-21T22:45+00:00,basketball_ncaab,77b43da36cd0aebfd7c0596d30e314a9,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,fanduel,spreads,GW Revolutionaries,9.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,77b43da36cd0aebfd7c0596d30e314a9,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,fanduel,spreads,Utah State Aggies,-9.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,77b43da36cd0aebfd7c0596d30e314a9,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,fanduel,totals,Over,155.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,77b43da36cd0aebfd7c0596d30e314a9,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,fanduel,totals,Under,155.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,77b43da36cd0aebfd7c0596d30e314a9,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,draftkings,spreads,GW Revolutionaries,9.5,-106,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,77b43da36cd0aebfd7c0596d30e314a9,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,draftkings,spreads,Utah State Aggies,-9.5,-114,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,77b43da36cd0aebfd7c0596d30e314a9,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,draftkings,totals,Over,155.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,77b43da36cd0aebfd7c0596d30e314a9,2026-12-21T23:30:00Z,Utah State Aggies,GW Revolutionaries,draftkings,totals,Under,155.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7a419e42dc7bc06fcfac0a999208779e,2026-12-22T00:00:00Z,Florida Gulf Coast Eagles,Abilene Christian Wildcats,draftkings,spreads,Abilene Christian Wildcats,4.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7a419e42dc7bc06fcfac0a999208779e,2026-12-22T00:00:00Z,Florida Gulf Coast Eagles,Abilene Christian Wildcats,draftkings,spreads,Florida Gulf Coast Eagles,-4.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7a419e42dc7bc06fcfac0a999208779e,2026-12-22T00:00:00Z,Florida Gulf Coast Eagles,Abilene Christian Wildcats,draftkings,totals,Over,149.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7a419e42dc7bc06fcfac0a999208779e,2026-12-22T00:00:00Z,Florida Gulf Coast Eagles,Abilene Christian Wildcats,draftkings,totals,Under,149.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7a419e42dc7bc06fcfac0a999208779e,2026-12-22T00:00:00Z,Florida Gulf Coast Eagles,Abilene Christian Wildcats,fanduel,spreads,Abilene Christian Wildcats,4.5,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7a419e42dc7bc06fcfac0a999208779e,2026-12-22T00:00:00Z,Florida Gulf Coast Eagles,Abilene Christian Wildcats,fanduel,spreads,Florida Gulf Coast Eagles,-4.5,-108,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7a419e42dc7bc06fcfac0a999208779e,2026-12-22T00:00:00Z,Florida Gulf Coast Eagles,Abilene Christian Wildcats,fanduel,totals,Over,149.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7a419e42dc7bc06fcfac0a999208779e,2026-12-22T00:00:00Z,Florida Gulf Coast Eagles,Abilene Christian Wildcats,fanduel,totals,Under,149.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b885e3935cc0c95c3bef4e948526e90,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,draftkings,spreads,Alabama Crimson Tide,-1.5,-117,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b885e3935cc0c95c3bef4e948526e90,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,draftkings,spreads,Iowa Hawkeyes,1.5,-104,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b885e3935cc0c95c3bef4e948526e90,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,draftkings,totals,Over,154.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b885e3935cc0c95c3bef4e948526e90,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,draftkings,totals,Under,154.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b885e3935cc0c95c3bef4e948526e90,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,fanduel,spreads,Alabama Crimson Tide,-1.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b885e3935cc0c95c3bef4e948526e90,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,fanduel,spreads,Iowa Hawkeyes,1.5,-104,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b885e3935cc0c95c3bef4e948526e90,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,fanduel,totals,Over,154.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b885e3935cc0c95c3bef4e948526e90,2026-12-22T00:00:00Z,Iowa Hawkeyes,Alabama Crimson Tide,fanduel,totals,Under,154.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f64326ab2b93d5404720166b03d1e117,2026-12-22T00:00:00Z,Northern Iowa Panthers,Bradley Braves,draftkings,spreads,Bradley Braves,3.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f64326ab2b93d5404720166b03d1e117,2026-12-22T00:00:00Z,Northern Iowa Panthers,Bradley Braves,draftkings,spreads,Northern Iowa Panthers,-3.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f64326ab2b93d5404720166b03d1e117,2026-12-22T00:00:00Z,Northern Iowa Panthers,Bradley Braves,draftkings,totals,Over,138.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f64326ab2b93d5404720166b03d1e117,2026-12-22T00:00:00Z,Northern Iowa Panthers,Bradley Braves,draftkings,totals,Under,138.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f64326ab2b93d5404720166b03d1e117,2026-12-22T00:00:00Z,Northern Iowa Panthers,Bradley Braves,fanduel,spreads,Bradley Braves,3.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f64326ab2b93d5404720166b03d1e117,2026-12-22T00:00:00Z,Northern Iowa Panthers,Bradley Braves,fanduel,spreads,Northern Iowa Panthers,-3.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f64326ab2b93d5404720166b03d1e117,2026-12-22T00:00:00Z,Northern Iowa Panthers,Bradley Braves,fanduel,totals,Over,138.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f64326ab2b93d5404720166b03d1e117,2026-12-22T00:00:00Z,Northern Iowa Panthers,Bradley Braves,fanduel,totals,Under,138.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8a2e0d350244f7edb9fe1c082392d5df,2026-12-22T00:00:00Z,Hofstra Pride,Bucknell Bison,draftkings,spreads,Bucknell Bison,6.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,8a2e0d350244f7edb9fe1c082392d5df,2026-12-22T00:00:00Z,Hofstra Pride,Bucknell Bison,draftkings,spreads,Hofstra Pride,-6.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,8a2e0d350244f7edb9fe1c082392d5df,2026-12-22T00:00:00Z,Hofstra Pride,Bucknell Bison,draftkings,totals,Over,130.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,8a2e0d350244f7edb9fe1c082392d5df,2026-12-22T00:00:00Z,Hofstra Pride,Bucknell Bison,draftkings,totals,Under,130.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,8a2e0d350244f7edb9fe1c082392d5df,2026-12-22T00:00:00Z,Hofstra Pride,Bucknell Bison,fanduel,spreads,Bucknell Bison,6.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8a2e0d350244f7edb9fe1c082392d5df,2026-12-22T00:00:00Z,Hofstra Pride,Bucknell Bison,fanduel,spreads,Hofstra Pride,-6.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8a2e0d350244f7edb9fe1c082392d5df,2026-12-22T00:00:00Z,Hofstra Pride,Bucknell Bison,fanduel,totals,Over,129.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8a2e0d350244f7edb9fe1c082392d5df,2026-12-22T00:00:00Z,Hofstra Pride,Bucknell Bison,fanduel,totals,Under,129.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f19ec0de03432a43792dce9340cf33cf,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,draftkings,spreads,Cleveland St Vikings,25.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f19ec0de03432a43792dce9340cf33cf,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,draftkings,spreads,Pittsburgh Panthers,-25.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f19ec0de03432a43792dce9340cf33cf,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,draftkings,totals,Over,149.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f19ec0de03432a43792dce9340cf33cf,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,draftkings,totals,Under,149.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f19ec0de03432a43792dce9340cf33cf,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,fanduel,spreads,Cleveland St Vikings,25.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f19ec0de03432a43792dce9340cf33cf,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,fanduel,spreads,Pittsburgh Panthers,-25.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f19ec0de03432a43792dce9340cf33cf,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,fanduel,totals,Over,148.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f19ec0de03432a43792dce9340cf33cf,2026-12-22T00:00:00Z,Pittsburgh Panthers,Cleveland St Vikings,fanduel,totals,Under,148.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,28488d16b1674ab19c39bfce6065db83,2026-12-22T00:00:00Z,Monmouth Hawks,Cornell Big Red,draftkings,spreads,Cornell Big Red,1.5,-123,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,28488d16b1674ab19c39bfce6065db83,2026-12-22T00:00:00Z,Monmouth Hawks,Cornell Big Red,draftkings,spreads,Monmouth Hawks,-1.5,101,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,28488d16b1674ab19c39bfce6065db83,2026-12-22T00:00:00Z,Monmouth Hawks,Cornell Big Red,draftkings,totals,Over,156.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,28488d16b1674ab19c39bfce6065db83,2026-12-22T00:00:00Z,Monmouth Hawks,Cornell Big Red,draftkings,totals,Under,156.5,-113,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,28488d16b1674ab19c39bfce6065db83,2026-12-22T00:00:00Z,Monmouth Hawks,Cornell Big Red,fanduel,spreads,Cornell Big Red,-1.5,-104,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,28488d16b1674ab19c39bfce6065db83,2026-12-22T00:00:00Z,Monmouth Hawks,Cornell Big Red,fanduel,spreads,Monmouth Hawks,1.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,28488d16b1674ab19c39bfce6065db83,2026-12-22T00:00:00Z,Monmouth Hawks,Cornell Big Red,fanduel,totals,Over,155.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,28488d16b1674ab19c39bfce6065db83,2026-12-22T00:00:00Z,Monmouth Hawks,Cornell Big Red,fanduel,totals,Under,155.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,95cd14895fb91be87f374291c358dd6d,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,draftkings,spreads,Duke Blue Devils,-3.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,95cd14895fb91be87f374291c358dd6d,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,draftkings,spreads,Texas Tech Red Raiders,3.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,95cd14895fb91be87f374291c358dd6d,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,draftkings,totals,Over,140.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,95cd14895fb91be87f374291c358dd6d,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,draftkings,totals,Under,140.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,95cd14895fb91be87f374291c358dd6d,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,fanduel,spreads,Duke Blue Devils,-2.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,95cd14895fb91be87f374291c358dd6d,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,fanduel,spreads,Texas Tech Red Raiders,2.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,95cd14895fb91be87f374291c358dd6d,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,fanduel,totals,Over,140.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,95cd14895fb91be87f374291c358dd6d,2026-12-22T00:00:00Z,Texas Tech Red Raiders,Duke Blue Devils,fanduel,totals,Under,140.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a137f026d39febc9fc608fcc12b9d884,2026-12-22T00:00:00Z,Florida Gators,Florida A&M Rattlers,draftkings,spreads,Florida A&M Rattlers,47.5,-105,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,a137f026d39febc9fc608fcc12b9d884,2026-12-22T00:00:00Z,Florida Gators,Florida A&M Rattlers,draftkings,spreads,Florida Gators,-47.5,-115,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,a137f026d39febc9fc608fcc12b9d884,2026-12-22T00:00:00Z,Florida Gators,Florida A&M Rattlers,draftkings,totals,Over,147.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,a137f026d39febc9fc608fcc12b9d884,2026-12-22T00:00:00Z,Florida Gators,Florida A&M Rattlers,draftkings,totals,Under,147.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,a137f026d39febc9fc608fcc12b9d884,2026-12-22T00:00:00Z,Florida Gators,Florida A&M Rattlers,fanduel,spreads,Florida A&M Rattlers,47.5,-104,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a137f026d39febc9fc608fcc12b9d884,2026-12-22T00:00:00Z,Florida Gators,Florida A&M Rattlers,fanduel,spreads,Florida Gators,-47.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a137f026d39febc9fc608fcc12b9d884,2026-12-22T00:00:00Z,Florida Gators,Florida A&M Rattlers,fanduel,totals,Over,147.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a137f026d39febc9fc608fcc12b9d884,2026-12-22T00:00:00Z,Florida Gators,Florida A&M Rattlers,fanduel,totals,Under,147.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,6797caf6d15f169ea61a5dcc10a1f652,2026-12-22T00:00:00Z,High Point Panthers,Loyola (MD) Greyhounds,draftkings,spreads,High Point Panthers,-29.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,6797caf6d15f169ea61a5dcc10a1f652,2026-12-22T00:00:00Z,High Point Panthers,Loyola (MD) Greyhounds,draftkings,spreads,Loyola (MD) Greyhounds,29.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,6797caf6d15f169ea61a5dcc10a1f652,2026-12-22T00:00:00Z,High Point Panthers,Loyola (MD) Greyhounds,draftkings,totals,Over,148.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,6797caf6d15f169ea61a5dcc10a1f652,2026-12-22T00:00:00Z,High Point Panthers,Loyola (MD) Greyhounds,draftkings,totals,Under,148.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,6797caf6d15f169ea61a5dcc10a1f652,2026-12-22T00:00:00Z,High Point Panthers,Loyola (MD) Greyhounds,fanduel,spreads,High Point Panthers,-29.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,6797caf6d15f169ea61a5dcc10a1f652,2026-12-22T00:00:00Z,High Point Panthers,Loyola (MD) Greyhounds,fanduel,spreads,Loyola (MD) Greyhounds,29.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,6797caf6d15f169ea61a5dcc10a1f652,2026-12-22T00:00:00Z,High Point Panthers,Loyola (MD) Greyhounds,fanduel,totals,Over,147.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,6797caf6d15f169ea61a5dcc10a1f652,2026-12-22T00:00:00Z,High Point Panthers,Loyola (MD) Greyhounds,fanduel,totals,Under,147.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,cd54bed56ce36ac611f64ce8f19fa11e,2026-12-22T00:00:00Z,Howard Bison,Omaha Mavericks,fanduel,spreads,Howard Bison,-3.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,cd54bed56ce36ac611f64ce8f19fa11e,2026-12-22T00:00:00Z,Howard Bison,Omaha Mavericks,fanduel,spreads,Omaha Mavericks,3.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,cd54bed56ce36ac611f64ce8f19fa11e,2026-12-22T00:00:00Z,Howard Bison,Omaha Mavericks,fanduel,totals,Over,142.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,cd54bed56ce36ac611f64ce8f19fa11e,2026-12-22T00:00:00Z,Howard Bison,Omaha Mavericks,fanduel,totals,Under,142.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,cd54bed56ce36ac611f64ce8f19fa11e,2026-12-22T00:00:00Z,Howard Bison,Omaha Mavericks,draftkings,spreads,Howard Bison,-3.5,-113,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,cd54bed56ce36ac611f64ce8f19fa11e,2026-12-22T00:00:00Z,Howard Bison,Omaha Mavericks,draftkings,spreads,Omaha Mavericks,3.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,cd54bed56ce36ac611f64ce8f19fa11e,2026-12-22T00:00:00Z,Howard Bison,Omaha Mavericks,draftkings,totals,Over,142.5,-106,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,cd54bed56ce36ac611f64ce8f19fa11e,2026-12-22T00:00:00Z,Howard Bison,Omaha Mavericks,draftkings,totals,Under,142.5,-114,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,8386cb3e16e16e4eb02d7538f7b4f499,2026-12-22T00:00:00Z,Wichita St Shockers,Jacksonville St Gamecocks,draftkings,spreads,Jacksonville St Gamecocks,14.5,-103,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,8386cb3e16e16e4eb02d7538f7b4f499,2026-12-22T00:00:00Z,Wichita St Shockers,Jacksonville St Gamecocks,draftkings,spreads,Wichita St Shockers,-14.5,-118,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,8386cb3e16e16e4eb02d7538f7b4f499,2026-12-22T00:00:00Z,Wichita St Shockers,Jacksonville St Gamecocks,draftkings,totals,Over,144.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,8386cb3e16e16e4eb02d7538f7b4f499,2026-12-22T00:00:00Z,Wichita St Shockers,Jacksonville St Gamecocks,draftkings,totals,Under,144.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,8386cb3e16e16e4eb02d7538f7b4f499,2026-12-22T00:00:00Z,Wichita St Shockers,Jacksonville St Gamecocks,fanduel,spreads,Jacksonville St Gamecocks,15.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8386cb3e16e16e4eb02d7538f7b4f499,2026-12-22T00:00:00Z,Wichita St Shockers,Jacksonville St Gamecocks,fanduel,spreads,Wichita St Shockers,-15.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8386cb3e16e16e4eb02d7538f7b4f499,2026-12-22T00:00:00Z,Wichita St Shockers,Jacksonville St Gamecocks,fanduel,totals,Over,144.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8386cb3e16e16e4eb02d7538f7b4f499,2026-12-22T00:00:00Z,Wichita St Shockers,Jacksonville St Gamecocks,fanduel,totals,Under,144.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,409063543765398c8f1909f69503c4fe,2026-12-22T00:00:00Z,Richmond Spiders,Lafayette Leopards,draftkings,spreads,Lafayette Leopards,13.5,-117,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,409063543765398c8f1909f69503c4fe,2026-12-22T00:00:00Z,Richmond Spiders,Lafayette Leopards,draftkings,spreads,Richmond Spiders,-13.5,-104,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,409063543765398c8f1909f69503c4fe,2026-12-22T00:00:00Z,Richmond Spiders,Lafayette Leopards,draftkings,totals,Over,146.5,-114,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,409063543765398c8f1909f69503c4fe,2026-12-22T00:00:00Z,Richmond Spiders,Lafayette Leopards,draftkings,totals,Under,146.5,-106,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,409063543765398c8f1909f69503c4fe,2026-12-22T00:00:00Z,Richmond Spiders,Lafayette Leopards,fanduel,spreads,Lafayette Leopards,13.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,409063543765398c8f1909f69503c4fe,2026-12-22T00:00:00Z,Richmond Spiders,Lafayette Leopards,fanduel,spreads,Richmond Spiders,-13.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,409063543765398c8f1909f69503c4fe,2026-12-22T00:00:00Z,Richmond Spiders,Lafayette Leopards,fanduel,totals,Over,146.5,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,409063543765398c8f1909f69503c4fe,2026-12-22T00:00:00Z,Richmond Spiders,Lafayette Leopards,fanduel,totals,Under,146.5,-108,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ee1c8f9dd1665d656d39bfee07894393,2026-12-22T00:00:00Z,North Alabama Lions,West Florida Argonauts,draftkings,spreads,North Alabama Lions,-3.5,-104,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,ee1c8f9dd1665d656d39bfee07894393,2026-12-22T00:00:00Z,North Alabama Lions,West Florida Argonauts,draftkings,spreads,West Florida Argonauts,3.5,-116,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,ee1c8f9dd1665d656d39bfee07894393,2026-12-22T00:00:00Z,North Alabama Lions,West Florida Argonauts,draftkings,totals,Over,144.5,-113,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,ee1c8f9dd1665d656d39bfee07894393,2026-12-22T00:00:00Z,North Alabama Lions,West Florida Argonauts,draftkings,totals,Under,144.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,ee1c8f9dd1665d656d39bfee07894393,2026-12-22T00:00:00Z,North Alabama Lions,West Florida Argonauts,fanduel,spreads,North Alabama Lions,-3.5,-104,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ee1c8f9dd1665d656d39bfee07894393,2026-12-22T00:00:00Z,North Alabama Lions,West Florida Argonauts,fanduel,spreads,West Florida Argonauts,3.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ee1c8f9dd1665d656d39bfee07894393,2026-12-22T00:00:00Z,North Alabama Lions,West Florida Argonauts,fanduel,totals,Over,145.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ee1c8f9dd1665d656d39bfee07894393,2026-12-22T00:00:00Z,North Alabama Lions,West Florida Argonauts,fanduel,totals,Under,145.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f05fe87da9ad31c24d662a696c147236,2026-12-22T00:00:00Z,Pepperdine Waves,Quinnipiac Bobcats,draftkings,spreads,Pepperdine Waves,-14.5,-104,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f05fe87da9ad31c24d662a696c147236,2026-12-22T00:00:00Z,Pepperdine Waves,Quinnipiac Bobcats,draftkings,spreads,Quinnipiac Bobcats,14.5,-116,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f05fe87da9ad31c24d662a696c147236,2026-12-22T00:00:00Z,Pepperdine Waves,Quinnipiac Bobcats,draftkings,totals,Over,147.5,-105,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f05fe87da9ad31c24d662a696c147236,2026-12-22T00:00:00Z,Pepperdine Waves,Quinnipiac Bobcats,draftkings,totals,Under,147.5,-116,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f05fe87da9ad31c24d662a696c147236,2026-12-22T00:00:00Z,Pepperdine Waves,Quinnipiac Bobcats,fanduel,spreads,Pepperdine Waves,-14.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f05fe87da9ad31c24d662a696c147236,2026-12-22T00:00:00Z,Pepperdine Waves,Quinnipiac Bobcats,fanduel,spreads,Quinnipiac Bobcats,14.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f05fe87da9ad31c24d662a696c147236,2026-12-22T00:00:00Z,Pepperdine Waves,Quinnipiac Bobcats,fanduel,totals,Over,146.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f05fe87da9ad31c24d662a696c147236,2026-12-22T00:00:00Z,Pepperdine Waves,Quinnipiac Bobcats,fanduel,totals,Under,146.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b6a78cbebc92d324066817f437a120d,2026-12-22T00:00:00Z,West Georgia Wolves,Queens University Royals,draftkings,spreads,Queens University Royals,-6.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b6a78cbebc92d324066817f437a120d,2026-12-22T00:00:00Z,West Georgia Wolves,Queens University Royals,draftkings,spreads,West Georgia Wolves,6.5,-114,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b6a78cbebc92d324066817f437a120d,2026-12-22T00:00:00Z,West Georgia Wolves,Queens University Royals,draftkings,totals,Over,163.5,-105,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b6a78cbebc92d324066817f437a120d,2026-12-22T00:00:00Z,West Georgia Wolves,Queens University Royals,draftkings,totals,Under,163.5,-115,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b6a78cbebc92d324066817f437a120d,2026-12-22T00:00:00Z,West Georgia Wolves,Queens University Royals,fanduel,spreads,Queens University Royals,-6.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b6a78cbebc92d324066817f437a120d,2026-12-22T00:00:00Z,West Georgia Wolves,Queens University Royals,fanduel,spreads,West Georgia Wolves,6.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b6a78cbebc92d324066817f437a120d,2026-12-22T00:00:00Z,West Georgia Wolves,Queens University Royals,fanduel,totals,Over,163.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9b6a78cbebc92d324066817f437a120d,2026-12-22T00:00:00Z,West Georgia Wolves,Queens University Royals,fanduel,totals,Under,163.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9be3f0375e82b40c252b9d02fe3b275f,2026-12-22T00:00:00Z,West Virginia Mountaineers,South Carolina St Bulldogs,draftkings,spreads,South Carolina St Bulldogs,34.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9be3f0375e82b40c252b9d02fe3b275f,2026-12-22T00:00:00Z,West Virginia Mountaineers,South Carolina St Bulldogs,draftkings,spreads,West Virginia Mountaineers,-34.5,-113,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9be3f0375e82b40c252b9d02fe3b275f,2026-12-22T00:00:00Z,West Virginia Mountaineers,South Carolina St Bulldogs,draftkings,totals,Over,137.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9be3f0375e82b40c252b9d02fe3b275f,2026-12-22T00:00:00Z,West Virginia Mountaineers,South Carolina St Bulldogs,draftkings,totals,Under,137.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,9be3f0375e82b40c252b9d02fe3b275f,2026-12-22T00:00:00Z,West Virginia Mountaineers,South Carolina St Bulldogs,fanduel,spreads,South Carolina St Bulldogs,34.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9be3f0375e82b40c252b9d02fe3b275f,2026-12-22T00:00:00Z,West Virginia Mountaineers,South Carolina St Bulldogs,fanduel,spreads,West Virginia Mountaineers,-34.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9be3f0375e82b40c252b9d02fe3b275f,2026-12-22T00:00:00Z,West Virginia Mountaineers,South Carolina St Bulldogs,fanduel,totals,Over,137.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,9be3f0375e82b40c252b9d02fe3b275f,2026-12-22T00:00:00Z,West Virginia Mountaineers,South Carolina St Bulldogs,fanduel,totals,Under,137.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,139d27e962f46f1bc909d00e4a4649f1,2026-12-22T00:00:00Z,Stetson Hatters,Tarleton State Texans,draftkings,spreads,Stetson Hatters,-1.5,-102,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,139d27e962f46f1bc909d00e4a4649f1,2026-12-22T00:00:00Z,Stetson Hatters,Tarleton State Texans,draftkings,spreads,Tarleton State Texans,1.5,-118,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,139d27e962f46f1bc909d00e4a4649f1,2026-12-22T00:00:00Z,Stetson Hatters,Tarleton State Texans,draftkings,totals,Over,147.5,-105,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,139d27e962f46f1bc909d00e4a4649f1,2026-12-22T00:00:00Z,Stetson Hatters,Tarleton State Texans,draftkings,totals,Under,147.5,-115,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,139d27e962f46f1bc909d00e4a4649f1,2026-12-22T00:00:00Z,Stetson Hatters,Tarleton State Texans,fanduel,spreads,Stetson Hatters,-1.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,139d27e962f46f1bc909d00e4a4649f1,2026-12-22T00:00:00Z,Stetson Hatters,Tarleton State Texans,fanduel,spreads,Tarleton State Texans,1.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,139d27e962f46f1bc909d00e4a4649f1,2026-12-22T00:00:00Z,Stetson Hatters,Tarleton State Texans,fanduel,totals,Over,148.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,139d27e962f46f1bc909d00e4a4649f1,2026-12-22T00:00:00Z,Stetson Hatters,Tarleton State Texans,fanduel,totals,Under,148.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,54cb60b92a5804d863119d56d0448c86,2026-12-22T00:30:00Z,East Texas A&M Lions,McNeese Cowboys,draftkings,spreads,East Texas A&M Lions,11.5,-113,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,54cb60b92a5804d863119d56d0448c86,2026-12-22T00:30:00Z,East Texas A&M Lions,McNeese Cowboys,draftkings,spreads,McNeese Cowboys,-11.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,54cb60b92a5804d863119d56d0448c86,2026-12-22T00:30:00Z,East Texas A&M Lions,McNeese Cowboys,draftkings,totals,Over,149.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,54cb60b92a5804d863119d56d0448c86,2026-12-22T00:30:00Z,East Texas A&M Lions,McNeese Cowboys,draftkings,totals,Under,149.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,54cb60b92a5804d863119d56d0448c86,2026-12-22T00:30:00Z,East Texas A&M Lions,McNeese Cowboys,fanduel,spreads,East Texas A&M Lions,11.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,54cb60b92a5804d863119d56d0448c86,2026-12-22T00:30:00Z,East Texas A&M Lions,McNeese Cowboys,fanduel,spreads,McNeese Cowboys,-11.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,54cb60b92a5804d863119d56d0448c86,2026-12-22T00:30:00Z,East Texas A&M Lions,McNeese Cowboys,fanduel,totals,Over,148.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,54cb60b92a5804d863119d56d0448c86,2026-12-22T00:30:00Z,East Texas A&M Lions,McNeese Cowboys,fanduel,totals,Under,148.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,99573523e1ac8946e9c9d04c403fd737,2026-12-22T00:30:00Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,draftkings,spreads,Lamar Cardinals,1.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,99573523e1ac8946e9c9d04c403fd737,2026-12-22T00:30:00Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,draftkings,spreads,UT Rio Grande Valley Vaqueros,-1.5,-113,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,99573523e1ac8946e9c9d04c403fd737,2026-12-22T00:30:00Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,draftkings,totals,Over,154.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,99573523e1ac8946e9c9d04c403fd737,2026-12-22T00:30:00Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,draftkings,totals,Under,154.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,99573523e1ac8946e9c9d04c403fd737,2026-12-22T00:30:00Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,fanduel,spreads,Lamar Cardinals,1.5,-108,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,99573523e1ac8946e9c9d04c403fd737,2026-12-22T00:30:00Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,fanduel,spreads,UT Rio Grande Valley Vaqueros,-1.5,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,99573523e1ac8946e9c9d04c403fd737,2026-12-22T00:30:00Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,fanduel,totals,Over,154.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,99573523e1ac8946e9c9d04c403fd737,2026-12-22T00:30:00Z,UT Rio Grande Valley Vaqueros,Lamar Cardinals,fanduel,totals,Under,154.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,096070747b78378f1da8da17a9d44d0f,2026-12-22T00:30:00Z,Northwestern St Demons,SE Louisiana Lions,draftkings,spreads,Northwestern St Demons,-3.5,-103,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,096070747b78378f1da8da17a9d44d0f,2026-12-22T00:30:00Z,Northwestern St Demons,SE Louisiana Lions,draftkings,spreads,SE Louisiana Lions,3.5,-117,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,096070747b78378f1da8da17a9d44d0f,2026-12-22T00:30:00Z,Northwestern St Demons,SE Louisiana Lions,draftkings,totals,Over,133.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,096070747b78378f1da8da17a9d44d0f,2026-12-22T00:30:00Z,Northwestern St Demons,SE Louisiana Lions,draftkings,totals,Under,133.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,096070747b78378f1da8da17a9d44d0f,2026-12-22T00:30:00Z,Northwestern St Demons,SE Louisiana Lions,fanduel,spreads,Northwestern St Demons,-3.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,096070747b78378f1da8da17a9d44d0f,2026-12-22T00:30:00Z,Northwestern St Demons,SE Louisiana Lions,fanduel,spreads,SE Louisiana Lions,3.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,096070747b78378f1da8da17a9d44d0f,2026-12-22T00:30:00Z,Northwestern St Demons,SE Louisiana Lions,fanduel,totals,Over,133.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,096070747b78378f1da8da17a9d44d0f,2026-12-22T00:30:00Z,Northwestern St Demons,SE Louisiana Lions,fanduel,totals,Under,133.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f23c9654969395ea9821d4ac9252ed1d,2026-12-22T01:00:00Z,Austin Peay Governors,Lipscomb Bisons,draftkings,spreads,Austin Peay Governors,-4.5,-106,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f23c9654969395ea9821d4ac9252ed1d,2026-12-22T01:00:00Z,Austin Peay Governors,Lipscomb Bisons,draftkings,spreads,Lipscomb Bisons,4.5,-114,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f23c9654969395ea9821d4ac9252ed1d,2026-12-22T01:00:00Z,Austin Peay Governors,Lipscomb Bisons,draftkings,totals,Over,160.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f23c9654969395ea9821d4ac9252ed1d,2026-12-22T01:00:00Z,Austin Peay Governors,Lipscomb Bisons,draftkings,totals,Under,160.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f23c9654969395ea9821d4ac9252ed1d,2026-12-22T01:00:00Z,Austin Peay Governors,Lipscomb Bisons,fanduel,spreads,Austin Peay Governors,-4.5,-108,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f23c9654969395ea9821d4ac9252ed1d,2026-12-22T01:00:00Z,Austin Peay Governors,Lipscomb Bisons,fanduel,spreads,Lipscomb Bisons,4.5,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f23c9654969395ea9821d4ac9252ed1d,2026-12-22T01:00:00Z,Austin Peay Governors,Lipscomb Bisons,fanduel,totals,Over,159.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f23c9654969395ea9821d4ac9252ed1d,2026-12-22T01:00:00Z,Austin Peay Governors,Lipscomb Bisons,fanduel,totals,Under,159.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f290dd1d90896d25e7700c5440891d87,2026-12-22T01:00:00Z,South Dakota St Jackrabbits,Green Bay Phoenix,draftkings,spreads,Green Bay Phoenix,4.5,-102,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f290dd1d90896d25e7700c5440891d87,2026-12-22T01:00:00Z,South Dakota St Jackrabbits,Green Bay Phoenix,draftkings,spreads,South Dakota St Jackrabbits,-4.5,-118,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f290dd1d90896d25e7700c5440891d87,2026-12-22T01:00:00Z,South Dakota St Jackrabbits,Green Bay Phoenix,draftkings,totals,Over,144.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f290dd1d90896d25e7700c5440891d87,2026-12-22T01:00:00Z,South Dakota St Jackrabbits,Green Bay Phoenix,draftkings,totals,Under,144.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,f290dd1d90896d25e7700c5440891d87,2026-12-22T01:00:00Z,South Dakota St Jackrabbits,Green Bay Phoenix,fanduel,spreads,Green Bay Phoenix,5.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f290dd1d90896d25e7700c5440891d87,2026-12-22T01:00:00Z,South Dakota St Jackrabbits,Green Bay Phoenix,fanduel,spreads,South Dakota St Jackrabbits,-5.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f290dd1d90896d25e7700c5440891d87,2026-12-22T01:00:00Z,South Dakota St Jackrabbits,Green Bay Phoenix,fanduel,totals,Over,144.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f290dd1d90896d25e7700c5440891d87,2026-12-22T01:00:00Z,South Dakota St Jackrabbits,Green Bay Phoenix,fanduel,totals,Under,144.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,e3a5bae98bdfc4ed9424ce67044f515e,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,draftkings,spreads,Kansas St Wildcats,-18.5,-103,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,e3a5bae98bdfc4ed9424ce67044f515e,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,draftkings,spreads,Lindenwood Lions,18.5,-117,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,e3a5bae98bdfc4ed9424ce67044f515e,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,draftkings,totals,Over,152.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,e3a5bae98bdfc4ed9424ce67044f515e,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,draftkings,totals,Under,152.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,e3a5bae98bdfc4ed9424ce67044f515e,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,fanduel,spreads,Kansas St Wildcats,-18.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,e3a5bae98bdfc4ed9424ce67044f515e,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,fanduel,spreads,Lindenwood Lions,18.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,e3a5bae98bdfc4ed9424ce67044f515e,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,fanduel,totals,Over,152.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,e3a5bae98bdfc4ed9424ce67044f515e,2026-12-22T01:00:00Z,Kansas St Wildcats,Lindenwood Lions,fanduel,totals,Under,152.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0470c3ebf82eda785761a3d43ebc6fc3,2026-12-22T01:00:00Z,Oregon St Beavers,New Mexico Lobos,fanduel,spreads,New Mexico Lobos,-1.5,-108,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0470c3ebf82eda785761a3d43ebc6fc3,2026-12-22T01:00:00Z,Oregon St Beavers,New Mexico Lobos,fanduel,spreads,Oregon St Beavers,1.5,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0470c3ebf82eda785761a3d43ebc6fc3,2026-12-22T01:00:00Z,Oregon St Beavers,New Mexico Lobos,fanduel,totals,Over,165.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0470c3ebf82eda785761a3d43ebc6fc3,2026-12-22T01:00:00Z,Oregon St Beavers,New Mexico Lobos,fanduel,totals,Under,165.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0470c3ebf82eda785761a3d43ebc6fc3,2026-12-22T01:00:00Z,Oregon St Beavers,New Mexico Lobos,draftkings,spreads,New Mexico Lobos,-1.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,0470c3ebf82eda785761a3d43ebc6fc3,2026-12-22T01:00:00Z,Oregon St Beavers,New Mexico Lobos,draftkings,spreads,Oregon St Beavers,1.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,0470c3ebf82eda785761a3d43ebc6fc3,2026-12-22T01:00:00Z,Oregon St Beavers,New Mexico Lobos,draftkings,totals,Over,165.5,-115,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,0470c3ebf82eda785761a3d43ebc6fc3,2026-12-22T01:00:00Z,Oregon St Beavers,New Mexico Lobos,draftkings,totals,Under,165.5,-105,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7641f9cb08fd9c9949110230c6870e13,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,draftkings,spreads,North Carolina Tar Heels,-26.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7641f9cb08fd9c9949110230c6870e13,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,draftkings,spreads,The Citadel Bulldogs,26.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7641f9cb08fd9c9949110230c6870e13,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,draftkings,totals,Over,151.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7641f9cb08fd9c9949110230c6870e13,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,draftkings,totals,Under,151.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7641f9cb08fd9c9949110230c6870e13,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,fanduel,spreads,North Carolina Tar Heels,-26.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7641f9cb08fd9c9949110230c6870e13,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,fanduel,spreads,The Citadel Bulldogs,26.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7641f9cb08fd9c9949110230c6870e13,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,fanduel,totals,Over,151.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7641f9cb08fd9c9949110230c6870e13,2026-12-22T01:00:00Z,North Carolina Tar Heels,The Citadel Bulldogs,fanduel,totals,Under,151.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,162c82b6c1837774fd4d4924a7affc2b,2026-12-22T01:00:00Z,Texas Longhorns,Prairie View Panthers,draftkings,spreads,Prairie View Panthers,39.5,-113,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,162c82b6c1837774fd4d4924a7affc2b,2026-12-22T01:00:00Z,Texas Longhorns,Prairie View Panthers,draftkings,spreads,Texas Longhorns,-39.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,162c82b6c1837774fd4d4924a7affc2b,2026-12-22T01:00:00Z,Texas Longhorns,Prairie View Panthers,draftkings,totals,Over,149.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,162c82b6c1837774fd4d4924a7affc2b,2026-12-22T01:00:00Z,Texas Longhorns,Prairie View Panthers,draftkings,totals,Under,149.5,-113,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,162c82b6c1837774fd4d4924a7affc2b,2026-12-22T01:00:00Z,Texas Longhorns,Prairie View Panthers,fanduel,spreads,Prairie View Panthers,39.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,162c82b6c1837774fd4d4924a7affc2b,2026-12-22T01:00:00Z,Texas Longhorns,Prairie View Panthers,fanduel,spreads,Texas Longhorns,-39.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,162c82b6c1837774fd4d4924a7affc2b,2026-12-22T01:00:00Z,Texas Longhorns,Prairie View Panthers,fanduel,totals,Over,149.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,162c82b6c1837774fd4d4924a7affc2b,2026-12-22T01:00:00Z,Texas Longhorns,Prairie View Panthers,fanduel,totals,Under,149.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,140a3e4a93c6555736cd10f0e09befc1,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,draftkings,spreads,Stephen F. Austin Lumberjacks,1.5,-131,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,140a3e4a93c6555736cd10f0e09befc1,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,draftkings,spreads,Texas A&M-CC Islanders,-1.5,108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,140a3e4a93c6555736cd10f0e09befc1,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,draftkings,totals,Over,142.5,-113,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,140a3e4a93c6555736cd10f0e09befc1,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,draftkings,totals,Under,142.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,140a3e4a93c6555736cd10f0e09befc1,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,fanduel,spreads,Stephen F. Austin Lumberjacks,-1.5,-104,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,140a3e4a93c6555736cd10f0e09befc1,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,fanduel,spreads,Texas A&M-CC Islanders,1.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,140a3e4a93c6555736cd10f0e09befc1,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,fanduel,totals,Over,144.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,140a3e4a93c6555736cd10f0e09befc1,2026-12-22T01:00:00Z,Texas A&M-CC Islanders,Stephen F. Austin Lumberjacks,fanduel,totals,Under,144.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,de992714bdbc25b8457c213bbb89231e,2026-12-22T02:00:00Z,Arizona Wildcats,Northern Illinois Huskies,draftkings,spreads,Arizona Wildcats,-25.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,de992714bdbc25b8457c213bbb89231e,2026-12-22T02:00:00Z,Arizona Wildcats,Northern Illinois Huskies,draftkings,spreads,Northern Illinois Huskies,25.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,de992714bdbc25b8457c213bbb89231e,2026-12-22T02:00:00Z,Arizona Wildcats,Northern Illinois Huskies,draftkings,totals,Over,152.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,de992714bdbc25b8457c213bbb89231e,2026-12-22T02:00:00Z,Arizona Wildcats,Northern Illinois Huskies,draftkings,totals,Under,152.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,de992714bdbc25b8457c213bbb89231e,2026-12-22T02:00:00Z,Arizona Wildcats,Northern Illinois Huskies,fanduel,spreads,Arizona Wildcats,-25.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,de992714bdbc25b8457c213bbb89231e,2026-12-22T02:00:00Z,Arizona Wildcats,Northern Illinois Huskies,fanduel,spreads,Northern Illinois Huskies,25.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,de992714bdbc25b8457c213bbb89231e,2026-12-22T02:00:00Z,Arizona Wildcats,Northern Illinois Huskies,fanduel,totals,Over,152.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,de992714bdbc25b8457c213bbb89231e,2026-12-22T02:00:00Z,Arizona Wildcats,Northern Illinois Huskies,fanduel,totals,Under,152.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5dcd6a0023f26be6b21365e7f14fe5b7,2026-12-22T02:00:00Z,Illinois St Redbirds,Belmont Bruins,draftkings,spreads,Belmont Bruins,7.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,5dcd6a0023f26be6b21365e7f14fe5b7,2026-12-22T02:00:00Z,Illinois St Redbirds,Belmont Bruins,draftkings,spreads,Illinois St Redbirds,-7.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,5dcd6a0023f26be6b21365e7f14fe5b7,2026-12-22T02:00:00Z,Illinois St Redbirds,Belmont Bruins,draftkings,totals,Over,140.5,-105,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,5dcd6a0023f26be6b21365e7f14fe5b7,2026-12-22T02:00:00Z,Illinois St Redbirds,Belmont Bruins,draftkings,totals,Under,140.5,-115,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,5dcd6a0023f26be6b21365e7f14fe5b7,2026-12-22T02:00:00Z,Illinois St Redbirds,Belmont Bruins,fanduel,spreads,Belmont Bruins,7.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5dcd6a0023f26be6b21365e7f14fe5b7,2026-12-22T02:00:00Z,Illinois St Redbirds,Belmont Bruins,fanduel,spreads,Illinois St Redbirds,-7.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5dcd6a0023f26be6b21365e7f14fe5b7,2026-12-22T02:00:00Z,Illinois St Redbirds,Belmont Bruins,fanduel,totals,Over,139.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5dcd6a0023f26be6b21365e7f14fe5b7,2026-12-22T02:00:00Z,Illinois St Redbirds,Belmont Bruins,fanduel,totals,Under,139.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7995c71ee81b024ca404c6a59871081e,2026-12-22T02:00:00Z,UTEP Miners,Kent State Golden Flashes,fanduel,spreads,Kent State Golden Flashes,3.5,-108,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7995c71ee81b024ca404c6a59871081e,2026-12-22T02:00:00Z,UTEP Miners,Kent State Golden Flashes,fanduel,spreads,UTEP Miners,-3.5,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7995c71ee81b024ca404c6a59871081e,2026-12-22T02:00:00Z,UTEP Miners,Kent State Golden Flashes,fanduel,totals,Over,141.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7995c71ee81b024ca404c6a59871081e,2026-12-22T02:00:00Z,UTEP Miners,Kent State Golden Flashes,fanduel,totals,Under,141.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7995c71ee81b024ca404c6a59871081e,2026-12-22T02:00:00Z,UTEP Miners,Kent State Golden Flashes,draftkings,spreads,Kent State Golden Flashes,3.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7995c71ee81b024ca404c6a59871081e,2026-12-22T02:00:00Z,UTEP Miners,Kent State Golden Flashes,draftkings,spreads,UTEP Miners,-3.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7995c71ee81b024ca404c6a59871081e,2026-12-22T02:00:00Z,UTEP Miners,Kent State Golden Flashes,draftkings,totals,Over,140.5,-111,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,7995c71ee81b024ca404c6a59871081e,2026-12-22T02:00:00Z,UTEP Miners,Kent State Golden Flashes,draftkings,totals,Under,140.5,-109,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,0a055cc3d38959534684e761e8ca917c,2026-12-22T17:00:00Z,William & Mary Tribe,Coastal Carolina Chanticleers,fanduel,spreads,Coastal Carolina Chanticleers,6.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0a055cc3d38959534684e761e8ca917c,2026-12-22T17:00:00Z,William & Mary Tribe,Coastal Carolina Chanticleers,fanduel,spreads,William & Mary Tribe,-6.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0a055cc3d38959534684e761e8ca917c,2026-12-22T17:00:00Z,William & Mary Tribe,Coastal Carolina Chanticleers,fanduel,totals,Over,158.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0a055cc3d38959534684e761e8ca917c,2026-12-22T17:00:00Z,William & Mary Tribe,Coastal Carolina Chanticleers,fanduel,totals,Under,158.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ea5bb06dbb96e24fae3a2b222ebf511a,2026-12-22T17:00:00Z,Tulane Green Wave,Western Kentucky Hilltoppers,fanduel,spreads,Tulane Green Wave,9.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ea5bb06dbb96e24fae3a2b222ebf511a,2026-12-22T17:00:00Z,Tulane Green Wave,Western Kentucky Hilltoppers,fanduel,spreads,Western Kentucky Hilltoppers,-9.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ea5bb06dbb96e24fae3a2b222ebf511a,2026-12-22T17:00:00Z,Tulane Green Wave,Western Kentucky Hilltoppers,fanduel,totals,Over,150.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ea5bb06dbb96e24fae3a2b222ebf511a,2026-12-22T17:00:00Z,Tulane Green Wave,Western Kentucky Hilltoppers,fanduel,totals,Under,150.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,46af094c061406d91a7e59b32673bec3,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,fanduel,spreads,Kentucky Wildcats,-28.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,46af094c061406d91a7e59b32673bec3,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,fanduel,spreads,Sacred Heart Pioneers,28.5,-104,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,46af094c061406d91a7e59b32673bec3,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,fanduel,totals,Over,155.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,46af094c061406d91a7e59b32673bec3,2026-12-22T18:00:00Z,Kentucky Wildcats,Sacred Heart Pioneers,fanduel,totals,Under,155.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0205d1971e76e1fa126dfc22413d0700,2026-12-22T18:00:00Z,UCF Knights,Towson Tigers,fanduel,spreads,Towson Tigers,9.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0205d1971e76e1fa126dfc22413d0700,2026-12-22T18:00:00Z,UCF Knights,Towson Tigers,fanduel,spreads,UCF Knights,-9.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0205d1971e76e1fa126dfc22413d0700,2026-12-22T18:00:00Z,UCF Knights,Towson Tigers,fanduel,totals,Over,143.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0205d1971e76e1fa126dfc22413d0700,2026-12-22T18:00:00Z,UCF Knights,Towson Tigers,fanduel,totals,Under,143.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,bffc10c95321bd75907836f258e1a307,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,fanduel,spreads,Clemson Tigers,-12.5,-106,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,bffc10c95321bd75907836f258e1a307,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,fanduel,spreads,Colgate Raiders,12.5,-114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,bffc10c95321bd75907836f258e1a307,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,fanduel,totals,Over,134.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,bffc10c95321bd75907836f258e1a307,2026-12-22T19:00:00Z,Clemson Tigers,Colgate Raiders,fanduel,totals,Under,134.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,1aa18f4d688382ac9ffef3adb8cb30d5,2026-12-22T19:00:00Z,Davidson Wildcats,Tenn-Martin Skyhawks,fanduel,spreads,Davidson Wildcats,-9.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,1aa18f4d688382ac9ffef3adb8cb30d5,2026-12-22T19:00:00Z,Davidson Wildcats,Tenn-Martin Skyhawks,fanduel,spreads,Tenn-Martin Skyhawks,9.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,1aa18f4d688382ac9ffef3adb8cb30d5,2026-12-22T19:00:00Z,Davidson Wildcats,Tenn-Martin Skyhawks,fanduel,totals,Over,137.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,1aa18f4d688382ac9ffef3adb8cb30d5,2026-12-22T19:00:00Z,Davidson Wildcats,Tenn-Martin Skyhawks,fanduel,totals,Under,137.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5ecc19f68f8a4c792b1c7f18d5228aaa,2026-12-22T20:00:00Z,Colorado Buffaloes,North Dakota Fighting Hawks,fanduel,spreads,Colorado Buffaloes,-19.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5ecc19f68f8a4c792b1c7f18d5228aaa,2026-12-22T20:00:00Z,Colorado Buffaloes,North Dakota Fighting Hawks,fanduel,spreads,North Dakota Fighting Hawks,19.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5ecc19f68f8a4c792b1c7f18d5228aaa,2026-12-22T20:00:00Z,Colorado Buffaloes,North Dakota Fighting Hawks,fanduel,totals,Over,148.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5ecc19f68f8a4c792b1c7f18d5228aaa,2026-12-22T20:00:00Z,Colorado Buffaloes,North Dakota Fighting Hawks,fanduel,totals,Under,148.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0fe83af38ebe3ff426293b460d5f73fe,2026-12-22T21:00:00Z,Brown Bears,Stony Brook Seawolves,fanduel,spreads,Brown Bears,5.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0fe83af38ebe3ff426293b460d5f73fe,2026-12-22T21:00:00Z,Brown Bears,Stony Brook Seawolves,fanduel,spreads,Stony Brook Seawolves,-5.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0fe83af38ebe3ff426293b460d5f73fe,2026-12-22T21:00:00Z,Brown Bears,Stony Brook Seawolves,fanduel,totals,Over,138.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,0fe83af38ebe3ff426293b460d5f73fe,2026-12-22T21:00:00Z,Brown Bears,Stony Brook Seawolves,fanduel,totals,Under,138.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,60f1214480de8524154c06a143e1cfca,2026-12-22T21:00:00Z,San Diego Toreros,CSU Bakersfield Roadrunners,fanduel,spreads,CSU Bakersfield Roadrunners,8.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,60f1214480de8524154c06a143e1cfca,2026-12-22T21:00:00Z,San Diego Toreros,CSU Bakersfield Roadrunners,fanduel,spreads,San Diego Toreros,-8.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,60f1214480de8524154c06a143e1cfca,2026-12-22T21:00:00Z,San Diego Toreros,CSU Bakersfield Roadrunners,fanduel,totals,Over,144.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,60f1214480de8524154c06a143e1cfca,2026-12-22T21:00:00Z,San Diego Toreros,CSU Bakersfield Roadrunners,fanduel,totals,Under,144.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a40e83916b1db16ff4ab3e5d19113ea0,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,fanduel,spreads,Ole Miss Rebels,-29.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a40e83916b1db16ff4ab3e5d19113ea0,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,fanduel,spreads,Southern Miss Golden Eagles,29.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a40e83916b1db16ff4ab3e5d19113ea0,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,fanduel,totals,Over,149.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,a40e83916b1db16ff4ab3e5d19113ea0,2026-12-22T21:00:00Z,Ole Miss Rebels,Southern Miss Golden Eagles,fanduel,totals,Under,149.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,c71c5451744ee4e963aee6c8b506cc23,2026-12-22T21:00:00Z,UCLA Bruins,UC Riverside Highlanders,fanduel,spreads,UCLA Bruins,-29.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,c71c5451744ee4e963aee6c8b506cc23,2026-12-22T21:00:00Z,UCLA Bruins,UC Riverside Highlanders,fanduel,spreads,UC Riverside Highlanders,29.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,c71c5451744ee4e963aee6c8b506cc23,2026-12-22T21:00:00Z,UCLA Bruins,UC Riverside Highlanders,fanduel,totals,Over,154.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,c71c5451744ee4e963aee6c8b506cc23,2026-12-22T21:00:00Z,UCLA Bruins,UC Riverside Highlanders,fanduel,totals,Under,154.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ca97b91b0ba800ce4e69cab3c4d9becc,2026-12-22T22:00:00Z,Long Beach St 49ers,Portland Pilots,fanduel,spreads,Long Beach St 49ers,-1.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ca97b91b0ba800ce4e69cab3c4d9becc,2026-12-22T22:00:00Z,Long Beach St 49ers,Portland Pilots,fanduel,spreads,Portland Pilots,1.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ca97b91b0ba800ce4e69cab3c4d9becc,2026-12-22T22:00:00Z,Long Beach St 49ers,Portland Pilots,fanduel,totals,Over,146.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,ca97b91b0ba800ce4e69cab3c4d9becc,2026-12-22T22:00:00Z,Long Beach St 49ers,Portland Pilots,fanduel,totals,Under,146.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8f737a82e2d8ae728675798fc66d635f,2026-12-22T23:00:00Z,Rhode Island Rams,Buffalo Bulls,fanduel,spreads,Buffalo Bulls,6.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8f737a82e2d8ae728675798fc66d635f,2026-12-22T23:00:00Z,Rhode Island Rams,Buffalo Bulls,fanduel,spreads,Rhode Island Rams,-6.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8f737a82e2d8ae728675798fc66d635f,2026-12-22T23:00:00Z,Rhode Island Rams,Buffalo Bulls,fanduel,totals,Over,142.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8f737a82e2d8ae728675798fc66d635f,2026-12-22T23:00:00Z,Rhode Island Rams,Buffalo Bulls,fanduel,totals,Under,142.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5c009e73b82b16c61c29094fffe0b504,2026-12-22T23:00:00Z,California Golden Bears,Northeastern Huskies,fanduel,spreads,California Golden Bears,-15.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5c009e73b82b16c61c29094fffe0b504,2026-12-22T23:00:00Z,California Golden Bears,Northeastern Huskies,fanduel,spreads,Northeastern Huskies,15.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5c009e73b82b16c61c29094fffe0b504,2026-12-22T23:00:00Z,California Golden Bears,Northeastern Huskies,fanduel,totals,Over,153.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5c009e73b82b16c61c29094fffe0b504,2026-12-22T23:00:00Z,California Golden Bears,Northeastern Huskies,fanduel,totals,Under,153.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8d88c5b6314b0b693207034e0864682b,2026-12-22T23:00:00Z,Charlotte 49ers,North Carolina A&T Aggies,fanduel,spreads,Charlotte 49ers,-15.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8d88c5b6314b0b693207034e0864682b,2026-12-22T23:00:00Z,Charlotte 49ers,North Carolina A&T Aggies,fanduel,spreads,North Carolina A&T Aggies,15.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8d88c5b6314b0b693207034e0864682b,2026-12-22T23:00:00Z,Charlotte 49ers,North Carolina A&T Aggies,fanduel,totals,Over,142.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,8d88c5b6314b0b693207034e0864682b,2026-12-22T23:00:00Z,Charlotte 49ers,North Carolina A&T Aggies,fanduel,totals,Under,142.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f67f7a24fb7b10cdec07022d19b93d9a,2026-12-22T23:00:00Z,Kansas Jayhawks,Indiana St Sycamores,fanduel,spreads,Indiana St Sycamores,30.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f67f7a24fb7b10cdec07022d19b93d9a,2026-12-22T23:00:00Z,Kansas Jayhawks,Indiana St Sycamores,fanduel,spreads,Kansas Jayhawks,-30.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f67f7a24fb7b10cdec07022d19b93d9a,2026-12-22T23:00:00Z,Kansas Jayhawks,Indiana St Sycamores,fanduel,totals,Over,154.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,f67f7a24fb7b10cdec07022d19b93d9a,2026-12-22T23:00:00Z,Kansas Jayhawks,Indiana St Sycamores,fanduel,totals,Under,154.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,720e11fcc260072d5efe1219fdef6f1c,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,fanduel,spreads,Louisiana Ragin' Cajuns,28.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,720e11fcc260072d5efe1219fdef6f1c,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,fanduel,spreads,LSU Tigers,-28.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,720e11fcc260072d5efe1219fdef6f1c,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,fanduel,totals,Over,138.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,720e11fcc260072d5efe1219fdef6f1c,2026-12-22T23:00:00Z,LSU Tigers,Louisiana Ragin' Cajuns,fanduel,totals,Under,138.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7ebc807aaa9d4d218c375dbd5b436e3a,2026-12-22T23:00:00Z,Loyola Marymount Lions,Wyoming Cowboys,fanduel,spreads,Loyola Marymount Lions,7.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7ebc807aaa9d4d218c375dbd5b436e3a,2026-12-22T23:00:00Z,Loyola Marymount Lions,Wyoming Cowboys,fanduel,spreads,Wyoming Cowboys,-7.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7ebc807aaa9d4d218c375dbd5b436e3a,2026-12-22T23:00:00Z,Loyola Marymount Lions,Wyoming Cowboys,fanduel,totals,Over,140.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,7ebc807aaa9d4d218c375dbd5b436e3a,2026-12-22T23:00:00Z,Loyola Marymount Lions,Wyoming Cowboys,fanduel,totals,Under,140.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5d738afd3a4a0e5843554c3fb3e9b6ef,2026-12-22T23:00:00Z,Michigan St Spartans,Oakland Golden Grizzlies,fanduel,spreads,Michigan St Spartans,-26.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5d738afd3a4a0e5843554c3fb3e9b6ef,2026-12-22T23:00:00Z,Michigan St Spartans,Oakland Golden Grizzlies,fanduel,spreads,Oakland Golden Grizzlies,26.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5d738afd3a4a0e5843554c3fb3e9b6ef,2026-12-22T23:00:00Z,Michigan St Spartans,Oakland Golden Grizzlies,fanduel,totals,Over,148.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5d738afd3a4a0e5843554c3fb3e9b6ef,2026-12-22T23:00:00Z,Michigan St Spartans,Oakland Golden Grizzlies,fanduel,totals,Under,148.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,01aaf9c1763e38615d4507fca1bc6207,2026-12-22T23:00:00Z,Wofford Terriers,Western Carolina Catamounts,fanduel,spreads,Western Carolina Catamounts,-1.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,01aaf9c1763e38615d4507fca1bc6207,2026-12-22T23:00:00Z,Wofford Terriers,Western Carolina Catamounts,fanduel,spreads,Wofford Terriers,1.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,01aaf9c1763e38615d4507fca1bc6207,2026-12-22T23:00:00Z,Wofford Terriers,Western Carolina Catamounts,fanduel,totals,Over,149.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,01aaf9c1763e38615d4507fca1bc6207,2026-12-22T23:00:00Z,Wofford Terriers,Western Carolina Catamounts,fanduel,totals,Under,149.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,bba3fa5b5786ba1aedb2df35018d0ea1,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,fanduel,spreads,Providence Friars,1.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,bba3fa5b5786ba1aedb2df35018d0ea1,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,fanduel,spreads,Villanova Wildcats,-1.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,bba3fa5b5786ba1aedb2df35018d0ea1,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,fanduel,totals,Over,142.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,bba3fa5b5786ba1aedb2df35018d0ea1,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,fanduel,totals,Under,142.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,bba3fa5b5786ba1aedb2df35018d0ea1,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,draftkings,spreads,Providence Friars,2.5,-114,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,bba3fa5b5786ba1aedb2df35018d0ea1,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,draftkings,spreads,Villanova Wildcats,-2.5,-106,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,bba3fa5b5786ba1aedb2df35018d0ea1,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,draftkings,totals,Over,143.5,-113,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,bba3fa5b5786ba1aedb2df35018d0ea1,2026-12-22T23:30:00Z,Villanova Wildcats,Providence Friars,draftkings,totals,Under,143.5,-107,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,134b24d99d7549fb213ea508ad5ec084,2026-12-23T00:00:00Z,Arkansas Razorbacks,Central Michigan Chippewas,fanduel,spreads,Arkansas Razorbacks,-28.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,134b24d99d7549fb213ea508ad5ec084,2026-12-23T00:00:00Z,Arkansas Razorbacks,Central Michigan Chippewas,fanduel,spreads,Central Michigan Chippewas,28.5,-104,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,134b24d99d7549fb213ea508ad5ec084,2026-12-23T00:00:00Z,Arkansas Razorbacks,Central Michigan Chippewas,fanduel,totals,Over,154.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,134b24d99d7549fb213ea508ad5ec084,2026-12-23T00:00:00Z,Arkansas Razorbacks,Central Michigan Chippewas,fanduel,totals,Under,154.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5e06d760fb27eeb8419051dc70de0846,2026-12-23T00:00:00Z,Charleston Cougars,South Florida Bulls,fanduel,spreads,Charleston Cougars,2.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5e06d760fb27eeb8419051dc70de0846,2026-12-23T00:00:00Z,Charleston Cougars,South Florida Bulls,fanduel,spreads,South Florida Bulls,-2.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5e06d760fb27eeb8419051dc70de0846,2026-12-23T00:00:00Z,Charleston Cougars,South Florida Bulls,fanduel,totals,Over,171.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,5e06d760fb27eeb8419051dc70de0846,2026-12-23T00:00:00Z,Charleston Cougars,South Florida Bulls,fanduel,totals,Under,171.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,168eb4af13d711a495d1e81796ba0a2b,2026-12-23T00:00:00Z,Penn State Nittany Lions,Saint Joseph's Hawks,fanduel,spreads,Penn State Nittany Lions,-1.5,100,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,168eb4af13d711a495d1e81796ba0a2b,2026-12-23T00:00:00Z,Penn State Nittany Lions,Saint Joseph's Hawks,fanduel,spreads,Saint Joseph's Hawks,1.5,-122,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,168eb4af13d711a495d1e81796ba0a2b,2026-12-23T00:00:00Z,Penn State Nittany Lions,Saint Joseph's Hawks,fanduel,totals,Over,148.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,168eb4af13d711a495d1e81796ba0a2b,2026-12-23T00:00:00Z,Penn State Nittany Lions,Saint Joseph's Hawks,fanduel,totals,Under,148.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,99d802e08381e153c1038a00e358cb9c,2026-12-23T00:00:00Z,Princeton Tigers,Temple Owls,fanduel,spreads,Princeton Tigers,-1.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,99d802e08381e153c1038a00e358cb9c,2026-12-23T00:00:00Z,Princeton Tigers,Temple Owls,fanduel,spreads,Temple Owls,1.5,-120,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,99d802e08381e153c1038a00e358cb9c,2026-12-23T00:00:00Z,Princeton Tigers,Temple Owls,fanduel,totals,Over,145.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,99d802e08381e153c1038a00e358cb9c,2026-12-23T00:00:00Z,Princeton Tigers,Temple Owls,fanduel,totals,Under,145.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,29a785e6d94e6d8aade9cc50a15a7f86,2026-12-23T01:30:00Z,Xavier Musketeers,Creighton Bluejays,fanduel,spreads,Creighton Bluejays,4.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,29a785e6d94e6d8aade9cc50a15a7f86,2026-12-23T01:30:00Z,Xavier Musketeers,Creighton Bluejays,fanduel,spreads,Xavier Musketeers,-4.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,29a785e6d94e6d8aade9cc50a15a7f86,2026-12-23T01:30:00Z,Xavier Musketeers,Creighton Bluejays,fanduel,totals,Over,158.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,29a785e6d94e6d8aade9cc50a15a7f86,2026-12-23T01:30:00Z,Xavier Musketeers,Creighton Bluejays,fanduel,totals,Under,158.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,29a785e6d94e6d8aade9cc50a15a7f86,2026-12-23T01:30:00Z,Xavier Musketeers,Creighton Bluejays,draftkings,spreads,Creighton Bluejays,3.5,-108,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,29a785e6d94e6d8aade9cc50a15a7f86,2026-12-23T01:30:00Z,Xavier Musketeers,Creighton Bluejays,draftkings,spreads,Xavier Musketeers,-3.5,-112,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,29a785e6d94e6d8aade9cc50a15a7f86,2026-12-23T01:30:00Z,Xavier Musketeers,Creighton Bluejays,draftkings,totals,Over,159.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,29a785e6d94e6d8aade9cc50a15a7f86,2026-12-23T01:30:00Z,Xavier Musketeers,Creighton Bluejays,draftkings,totals,Under,159.5,-110,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,d8bf3520003a6fb8fa31f9968e36f794,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,fanduel,spreads,Oklahoma Sooners,2.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,d8bf3520003a6fb8fa31f9968e36f794,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,fanduel,spreads,SMU Mustangs,-2.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,d8bf3520003a6fb8fa31f9968e36f794,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,fanduel,totals,Over,145.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,d8bf3520003a6fb8fa31f9968e36f794,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,fanduel,totals,Under,145.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,d8bf3520003a6fb8fa31f9968e36f794,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,draftkings,spreads,Oklahoma Sooners,2.5,-105,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,d8bf3520003a6fb8fa31f9968e36f794,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,draftkings,spreads,SMU Mustangs,-2.5,-116,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,d8bf3520003a6fb8fa31f9968e36f794,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,draftkings,totals,Over,147.5,-105,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,d8bf3520003a6fb8fa31f9968e36f794,2026-12-23T01:30:00Z,SMU Mustangs,Oklahoma Sooners,draftkings,totals,Under,147.5,-115,2026-12-21T22:45:28Z
+2026-12-21T22:45+00:00,basketball_ncaab,81457ce6d90f292269a6556767eef4e3,2026-12-23T02:00:00Z,BYU Cougars,La Salle Explorers,fanduel,spreads,BYU Cougars,-27.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,81457ce6d90f292269a6556767eef4e3,2026-12-23T02:00:00Z,BYU Cougars,La Salle Explorers,fanduel,spreads,La Salle Explorers,27.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,81457ce6d90f292269a6556767eef4e3,2026-12-23T02:00:00Z,BYU Cougars,La Salle Explorers,fanduel,totals,Over,160.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_ncaab,81457ce6d90f292269a6556767eef4e3,2026-12-23T02:00:00Z,BYU Cougars,La Salle Explorers,fanduel,totals,Under,160.5,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,basketball_nba,dd9fa39a6ba8816678764ec93ef67b8b,2026-12-22T00:10:00Z,Charlotte Hornets,Philadelphia 76ers,fanduel,h2h,Charlotte Hornets,,108,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,dd9fa39a6ba8816678764ec93ef67b8b,2026-12-22T00:10:00Z,Charlotte Hornets,Philadelphia 76ers,fanduel,h2h,Philadelphia 76ers,,-126,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,dd9fa39a6ba8816678764ec93ef67b8b,2026-12-22T00:10:00Z,Charlotte Hornets,Philadelphia 76ers,fanduel,spreads,Charlotte Hornets,1.5,-108,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,dd9fa39a6ba8816678764ec93ef67b8b,2026-12-22T00:10:00Z,Charlotte Hornets,Philadelphia 76ers,fanduel,spreads,Philadelphia 76ers,-1.5,-112,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,dd9fa39a6ba8816678764ec93ef67b8b,2026-12-22T00:10:00Z,Charlotte Hornets,Philadelphia 76ers,draftkings,h2h,Charlotte Hornets,,104,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,dd9fa39a6ba8816678764ec93ef67b8b,2026-12-22T00:10:00Z,Charlotte Hornets,Philadelphia 76ers,draftkings,h2h,Philadelphia 76ers,,-124,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,dd9fa39a6ba8816678764ec93ef67b8b,2026-12-22T00:10:00Z,Charlotte Hornets,Philadelphia 76ers,draftkings,spreads,Charlotte Hornets,1.5,-107,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,dd9fa39a6ba8816678764ec93ef67b8b,2026-12-22T00:10:00Z,Charlotte Hornets,Philadelphia 76ers,draftkings,spreads,Philadelphia 76ers,-1.5,-113,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,f8ea204f50d5bb3fef7bea4eed6acd37,2026-12-22T00:10:00Z,Cleveland Cavaliers,New York Knicks,fanduel,h2h,Cleveland Cavaliers,,-118,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,f8ea204f50d5bb3fef7bea4eed6acd37,2026-12-22T00:10:00Z,Cleveland Cavaliers,New York Knicks,fanduel,h2h,New York Knicks,,100,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,f8ea204f50d5bb3fef7bea4eed6acd37,2026-12-22T00:10:00Z,Cleveland Cavaliers,New York Knicks,fanduel,spreads,Cleveland Cavaliers,-1.5,-110,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,f8ea204f50d5bb3fef7bea4eed6acd37,2026-12-22T00:10:00Z,Cleveland Cavaliers,New York Knicks,fanduel,spreads,New York Knicks,1.5,-110,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,f8ea204f50d5bb3fef7bea4eed6acd37,2026-12-22T00:10:00Z,Cleveland Cavaliers,New York Knicks,draftkings,h2h,Cleveland Cavaliers,,-121,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,f8ea204f50d5bb3fef7bea4eed6acd37,2026-12-22T00:10:00Z,Cleveland Cavaliers,New York Knicks,draftkings,h2h,New York Knicks,,102,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,f8ea204f50d5bb3fef7bea4eed6acd37,2026-12-22T00:10:00Z,Cleveland Cavaliers,New York Knicks,draftkings,spreads,Cleveland Cavaliers,-1.5,-110,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,f8ea204f50d5bb3fef7bea4eed6acd37,2026-12-22T00:10:00Z,Cleveland Cavaliers,New York Knicks,draftkings,spreads,New York Knicks,1.5,-110,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,cb8922b3ac0e004b0dbf29e5bf98509e,2026-12-22T00:10:00Z,Orlando Magic,Sacramento Kings,fanduel,h2h,Orlando Magic,,-550,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,cb8922b3ac0e004b0dbf29e5bf98509e,2026-12-22T00:10:00Z,Orlando Magic,Sacramento Kings,fanduel,h2h,Sacramento Kings,,410,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,cb8922b3ac0e004b0dbf29e5bf98509e,2026-12-22T00:10:00Z,Orlando Magic,Sacramento Kings,fanduel,spreads,Orlando Magic,-11.5,-114,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,cb8922b3ac0e004b0dbf29e5bf98509e,2026-12-22T00:10:00Z,Orlando Magic,Sacramento Kings,fanduel,spreads,Sacramento Kings,11.5,-106,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,cb8922b3ac0e004b0dbf29e5bf98509e,2026-12-22T00:10:00Z,Orlando Magic,Sacramento Kings,draftkings,h2h,Orlando Magic,,-537,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,cb8922b3ac0e004b0dbf29e5bf98509e,2026-12-22T00:10:00Z,Orlando Magic,Sacramento Kings,draftkings,h2h,Sacramento Kings,,406,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,cb8922b3ac0e004b0dbf29e5bf98509e,2026-12-22T00:10:00Z,Orlando Magic,Sacramento Kings,draftkings,spreads,Orlando Magic,-11.5,-116,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,cb8922b3ac0e004b0dbf29e5bf98509e,2026-12-22T00:10:00Z,Orlando Magic,Sacramento Kings,draftkings,spreads,Sacramento Kings,11.5,-104,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,5cfb7d965de425be6f221c01d4fd4d36,2026-12-22T00:40:00Z,Brooklyn Nets,Portland Trail Blazers,fanduel,h2h,Brooklyn Nets,,300,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,5cfb7d965de425be6f221c01d4fd4d36,2026-12-22T00:40:00Z,Brooklyn Nets,Portland Trail Blazers,fanduel,h2h,Portland Trail Blazers,,-375,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,5cfb7d965de425be6f221c01d4fd4d36,2026-12-22T00:40:00Z,Brooklyn Nets,Portland Trail Blazers,fanduel,spreads,Brooklyn Nets,9.5,-104,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,5cfb7d965de425be6f221c01d4fd4d36,2026-12-22T00:40:00Z,Brooklyn Nets,Portland Trail Blazers,fanduel,spreads,Portland Trail Blazers,-9.5,-118,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,5cfb7d965de425be6f221c01d4fd4d36,2026-12-22T00:40:00Z,Brooklyn Nets,Portland Trail Blazers,draftkings,h2h,Brooklyn Nets,,284,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,5cfb7d965de425be6f221c01d4fd4d36,2026-12-22T00:40:00Z,Brooklyn Nets,Portland Trail Blazers,draftkings,h2h,Portland Trail Blazers,,-355,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,5cfb7d965de425be6f221c01d4fd4d36,2026-12-22T00:40:00Z,Brooklyn Nets,Portland Trail Blazers,draftkings,spreads,Brooklyn Nets,9.5,-108,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,5cfb7d965de425be6f221c01d4fd4d36,2026-12-22T00:40:00Z,Brooklyn Nets,Portland Trail Blazers,draftkings,spreads,Portland Trail Blazers,-9.5,-112,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,1e66036661055475504803371bc82ec3,2026-12-22T00:40:00Z,Miami Heat,Chicago Bulls,fanduel,h2h,Chicago Bulls,,220,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,1e66036661055475504803371bc82ec3,2026-12-22T00:40:00Z,Miami Heat,Chicago Bulls,fanduel,h2h,Miami Heat,,-270,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,1e66036661055475504803371bc82ec3,2026-12-22T00:40:00Z,Miami Heat,Chicago Bulls,fanduel,spreads,Chicago Bulls,7.5,-110,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,1e66036661055475504803371bc82ec3,2026-12-22T00:40:00Z,Miami Heat,Chicago Bulls,fanduel,spreads,Miami Heat,-7.5,-110,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,1e66036661055475504803371bc82ec3,2026-12-22T00:40:00Z,Miami Heat,Chicago Bulls,draftkings,h2h,Chicago Bulls,,230,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,1e66036661055475504803371bc82ec3,2026-12-22T00:40:00Z,Miami Heat,Chicago Bulls,draftkings,h2h,Miami Heat,,-281,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,1e66036661055475504803371bc82ec3,2026-12-22T00:40:00Z,Miami Heat,Chicago Bulls,draftkings,spreads,Chicago Bulls,7.5,-105,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,1e66036661055475504803371bc82ec3,2026-12-22T00:40:00Z,Miami Heat,Chicago Bulls,draftkings,spreads,Miami Heat,-7.5,-115,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanduel,h2h,Memphis Grizzlies,,-180,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanduel,h2h,New Orleans Pelicans,,152,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanduel,spreads,Memphis Grizzlies,-4.5,-115,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,fanduel,spreads,New Orleans Pelicans,4.5,-105,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,draftkings,h2h,Memphis Grizzlies,,-186,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,draftkings,h2h,New Orleans Pelicans,,155,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,draftkings,spreads,Memphis Grizzlies,-4.5,-112,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,5a32e711737a0a8e2e2e1882a3d375b9,2026-12-22T01:10:00Z,New Orleans Pelicans,Memphis Grizzlies,draftkings,spreads,New Orleans Pelicans,4.5,-108,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanduel,h2h,Milwaukee Bucks,,385,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanduel,h2h,San Antonio Spurs,,-500,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanduel,spreads,Milwaukee Bucks,11.5,-114,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,fanduel,spreads,San Antonio Spurs,-11.5,-106,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,draftkings,h2h,Milwaukee Bucks,,395,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,draftkings,h2h,San Antonio Spurs,,-520,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,draftkings,spreads,Milwaukee Bucks,11.5,-111,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,ed4c5282f50add2243a234ceedcd6f90,2026-12-22T01:10:00Z,San Antonio Spurs,Milwaukee Bucks,draftkings,spreads,San Antonio Spurs,-11.5,-109,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanduel,h2h,Minnesota Timberwolves,,-330,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanduel,h2h,Phoenix Suns,,265,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanduel,spreads,Minnesota Timberwolves,-8.5,-112,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,fanduel,spreads,Phoenix Suns,8.5,-108,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,draftkings,h2h,Minnesota Timberwolves,,-338,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,draftkings,h2h,Phoenix Suns,,272,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,draftkings,spreads,Minnesota Timberwolves,-8.5,-114,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,f5a5219eab1cc44727004fe2bbc4ea22,2026-12-22T01:10:00Z,Minnesota Timberwolves,Phoenix Suns,draftkings,spreads,Phoenix Suns,8.5,-106,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanduel,h2h,Indiana Pacers,,310,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanduel,h2h,Los Angeles Lakers,,-390,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanduel,spreads,Indiana Pacers,9.5,-105,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,fanduel,spreads,Los Angeles Lakers,-9.5,-115,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,draftkings,h2h,Indiana Pacers,,319,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,draftkings,h2h,Los Angeles Lakers,,-406,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,draftkings,spreads,Indiana Pacers,9.5,-106,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,483be8704eeb3002663fd426b539bc84,2026-12-22T03:10:00Z,Los Angeles Lakers,Indiana Pacers,draftkings,spreads,Los Angeles Lakers,-9.5,-114,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,h2h,Denver Nuggets,,-480,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,h2h,Los Angeles Clippers,,370,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,spreads,Denver Nuggets,-11.5,-104,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,fanduel,spreads,Los Angeles Clippers,11.5,-118,2026-12-21T22:45:42Z
+2026-12-21T22:45+00:00,basketball_nba,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,h2h,Denver Nuggets,,-474,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,h2h,Los Angeles Clippers,,365,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,spreads,Denver Nuggets,-11.5,-106,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,basketball_nba,9536629c7d2edf902f2dd7eac0729c35,2026-12-22T03:40:00Z,Los Angeles Clippers,Denver Nuggets,draftkings,spreads,Los Angeles Clippers,11.5,-114,2026-12-21T22:45:26Z
+2026-12-21T22:45+00:00,icehockey_nhl,6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,draftkings,h2h,Columbus Blue Jackets,,-112,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,draftkings,h2h,Philadelphia Flyers,,-108,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,draftkings,totals,Over,5.5,-122,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,draftkings,totals,Under,5.5,102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,fanduel,h2h,Columbus Blue Jackets,,-125,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,fanduel,h2h,Philadelphia Flyers,,104,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,fanduel,totals,Over,5.5,-118,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,6c5e8b60a463205d64e3a5db96319c13,2026-12-22T00:10:00Z,Philadelphia Flyers,Columbus Blue Jackets,fanduel,totals,Under,5.5,-104,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,draftkings,h2h,Florida Panthers,,-225,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,draftkings,h2h,St Louis Blues,,185,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,draftkings,totals,Over,6.5,-122,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,draftkings,totals,Under,6.5,102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,fanduel,h2h,Florida Panthers,,-230,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,fanduel,h2h,St Louis Blues,,188,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,fanduel,totals,Over,6.5,-120,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,5de6d12180d75fba9029f84a5651b836,2026-12-22T00:10:00Z,Florida Panthers,St Louis Blues,fanduel,totals,Under,6.5,-102,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,draftkings,h2h,Utah Mammoth,,-290,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,draftkings,h2h,Vancouver Canucks,,235,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,draftkings,totals,Over,6.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,draftkings,totals,Under,6.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,fanduel,h2h,Utah Mammoth,,-295,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,fanduel,h2h,Vancouver Canucks,,235,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,fanduel,totals,Over,6.5,-105,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,257f833b542bd4b78849f950d094b363,2026-12-22T02:10:00Z,Vancouver Canucks,Utah Mammoth,fanduel,totals,Under,6.5,-115,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,draftkings,h2h,Carolina Hurricanes,,-162,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,draftkings,h2h,Vegas Golden Knights,,136,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,draftkings,totals,Over,6.5,102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,draftkings,totals,Under,6.5,-122,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,fanduel,h2h,Carolina Hurricanes,,-166,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,fanduel,h2h,Vegas Golden Knights,,138,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,fanduel,totals,Over,6.5,104,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,a4acec2883d676fc6147a7c30b805a95,2026-12-22T03:10:00Z,Vegas Golden Knights,Carolina Hurricanes,fanduel,totals,Under,6.5,-128,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,1a16a5553f43a8db58b0709871d52d6b,2026-12-23T00:07:00Z,New York Rangers,New Jersey Devils,fanduel,h2h,New Jersey Devils,,-164,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,1a16a5553f43a8db58b0709871d52d6b,2026-12-23T00:07:00Z,New York Rangers,New Jersey Devils,fanduel,h2h,New York Rangers,,136,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,1a16a5553f43a8db58b0709871d52d6b,2026-12-23T00:07:00Z,New York Rangers,New Jersey Devils,fanduel,totals,Over,6.5,-102,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,1a16a5553f43a8db58b0709871d52d6b,2026-12-23T00:07:00Z,New York Rangers,New Jersey Devils,fanduel,totals,Under,6.5,-120,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,1a16a5553f43a8db58b0709871d52d6b,2026-12-23T00:07:00Z,New York Rangers,New Jersey Devils,draftkings,h2h,New Jersey Devils,,-162,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,1a16a5553f43a8db58b0709871d52d6b,2026-12-23T00:07:00Z,New York Rangers,New Jersey Devils,draftkings,h2h,New York Rangers,,136,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,1a16a5553f43a8db58b0709871d52d6b,2026-12-23T00:07:00Z,New York Rangers,New Jersey Devils,draftkings,totals,Over,6.5,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,1a16a5553f43a8db58b0709871d52d6b,2026-12-23T00:07:00Z,New York Rangers,New Jersey Devils,draftkings,totals,Under,6.5,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,61b08628b7c2ab5ac507beb7b2991ff8,2026-12-23T00:08:00Z,New York Islanders,Boston Bruins,fanduel,h2h,Boston Bruins,,-114,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,61b08628b7c2ab5ac507beb7b2991ff8,2026-12-23T00:08:00Z,New York Islanders,Boston Bruins,fanduel,h2h,New York Islanders,,-105,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,61b08628b7c2ab5ac507beb7b2991ff8,2026-12-23T00:08:00Z,New York Islanders,Boston Bruins,fanduel,totals,Over,6.5,-102,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,61b08628b7c2ab5ac507beb7b2991ff8,2026-12-23T00:08:00Z,New York Islanders,Boston Bruins,fanduel,totals,Under,6.5,-120,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,61b08628b7c2ab5ac507beb7b2991ff8,2026-12-23T00:08:00Z,New York Islanders,Boston Bruins,draftkings,h2h,Boston Bruins,,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,61b08628b7c2ab5ac507beb7b2991ff8,2026-12-23T00:08:00Z,New York Islanders,Boston Bruins,draftkings,h2h,New York Islanders,,-110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,61b08628b7c2ab5ac507beb7b2991ff8,2026-12-23T00:08:00Z,New York Islanders,Boston Bruins,draftkings,totals,Over,6.5,105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,61b08628b7c2ab5ac507beb7b2991ff8,2026-12-23T00:08:00Z,New York Islanders,Boston Bruins,draftkings,totals,Under,6.5,-125,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,0c2638b54e1604842923cc6c8940997a,2026-12-23T00:09:00Z,Detroit Red Wings,Toronto Maple Leafs,fanduel,h2h,Detroit Red Wings,,-154,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,0c2638b54e1604842923cc6c8940997a,2026-12-23T00:09:00Z,Detroit Red Wings,Toronto Maple Leafs,fanduel,h2h,Toronto Maple Leafs,,128,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,0c2638b54e1604842923cc6c8940997a,2026-12-23T00:09:00Z,Detroit Red Wings,Toronto Maple Leafs,fanduel,totals,Over,5.5,-140,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,0c2638b54e1604842923cc6c8940997a,2026-12-23T00:09:00Z,Detroit Red Wings,Toronto Maple Leafs,fanduel,totals,Under,5.5,114,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,0c2638b54e1604842923cc6c8940997a,2026-12-23T00:09:00Z,Detroit Red Wings,Toronto Maple Leafs,draftkings,h2h,Detroit Red Wings,,-155,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,0c2638b54e1604842923cc6c8940997a,2026-12-23T00:09:00Z,Detroit Red Wings,Toronto Maple Leafs,draftkings,h2h,Toronto Maple Leafs,,130,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,0c2638b54e1604842923cc6c8940997a,2026-12-23T00:09:00Z,Detroit Red Wings,Toronto Maple Leafs,draftkings,totals,Over,5.5,-135,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,0c2638b54e1604842923cc6c8940997a,2026-12-23T00:09:00Z,Detroit Red Wings,Toronto Maple Leafs,draftkings,totals,Under,5.5,114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,afc1846227e47a2697530a805bc28b0f,2026-12-23T00:10:00Z,Pittsburgh Penguins,Buffalo Sabres,fanduel,h2h,Buffalo Sabres,,-118,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,afc1846227e47a2697530a805bc28b0f,2026-12-23T00:10:00Z,Pittsburgh Penguins,Buffalo Sabres,fanduel,h2h,Pittsburgh Penguins,,-102,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,afc1846227e47a2697530a805bc28b0f,2026-12-23T00:10:00Z,Pittsburgh Penguins,Buffalo Sabres,fanduel,totals,Over,6.5,-122,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,afc1846227e47a2697530a805bc28b0f,2026-12-23T00:10:00Z,Pittsburgh Penguins,Buffalo Sabres,fanduel,totals,Under,6.5,100,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,afc1846227e47a2697530a805bc28b0f,2026-12-23T00:10:00Z,Pittsburgh Penguins,Buffalo Sabres,draftkings,h2h,Buffalo Sabres,,-118,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,afc1846227e47a2697530a805bc28b0f,2026-12-23T00:10:00Z,Pittsburgh Penguins,Buffalo Sabres,draftkings,h2h,Pittsburgh Penguins,,-102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,afc1846227e47a2697530a805bc28b0f,2026-12-23T00:10:00Z,Pittsburgh Penguins,Buffalo Sabres,draftkings,totals,Over,6.5,-125,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,afc1846227e47a2697530a805bc28b0f,2026-12-23T00:10:00Z,Pittsburgh Penguins,Buffalo Sabres,draftkings,totals,Under,6.5,105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,ef50e8971b9ce8ebd505fdb998876cb6,2026-12-23T00:11:00Z,Columbus Blue Jackets,Montréal Canadiens,fanduel,h2h,Columbus Blue Jackets,,142,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,ef50e8971b9ce8ebd505fdb998876cb6,2026-12-23T00:11:00Z,Columbus Blue Jackets,Montréal Canadiens,fanduel,h2h,Montréal Canadiens,,-172,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,ef50e8971b9ce8ebd505fdb998876cb6,2026-12-23T00:11:00Z,Columbus Blue Jackets,Montréal Canadiens,fanduel,totals,Over,5.5,-134,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,ef50e8971b9ce8ebd505fdb998876cb6,2026-12-23T00:11:00Z,Columbus Blue Jackets,Montréal Canadiens,fanduel,totals,Under,5.5,110,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,ef50e8971b9ce8ebd505fdb998876cb6,2026-12-23T00:11:00Z,Columbus Blue Jackets,Montréal Canadiens,draftkings,h2h,Columbus Blue Jackets,,136,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,ef50e8971b9ce8ebd505fdb998876cb6,2026-12-23T00:11:00Z,Columbus Blue Jackets,Montréal Canadiens,draftkings,h2h,Montréal Canadiens,,-162,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,ef50e8971b9ce8ebd505fdb998876cb6,2026-12-23T00:11:00Z,Columbus Blue Jackets,Montréal Canadiens,draftkings,totals,Over,6.5,114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,ef50e8971b9ce8ebd505fdb998876cb6,2026-12-23T00:11:00Z,Columbus Blue Jackets,Montréal Canadiens,draftkings,totals,Under,6.5,-135,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,a535413087830f38978dedf89f43dde3,2026-12-23T00:12:00Z,Tampa Bay Lightning,St Louis Blues,fanduel,h2h,St Louis Blues,,210,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,a535413087830f38978dedf89f43dde3,2026-12-23T00:12:00Z,Tampa Bay Lightning,St Louis Blues,fanduel,h2h,Tampa Bay Lightning,,-260,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,a535413087830f38978dedf89f43dde3,2026-12-23T00:12:00Z,Tampa Bay Lightning,St Louis Blues,fanduel,totals,Over,6.5,116,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,a535413087830f38978dedf89f43dde3,2026-12-23T00:12:00Z,Tampa Bay Lightning,St Louis Blues,fanduel,totals,Under,6.5,-142,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,a535413087830f38978dedf89f43dde3,2026-12-23T00:12:00Z,Tampa Bay Lightning,St Louis Blues,draftkings,h2h,St Louis Blues,,185,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,a535413087830f38978dedf89f43dde3,2026-12-23T00:12:00Z,Tampa Bay Lightning,St Louis Blues,draftkings,h2h,Tampa Bay Lightning,,-225,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,a535413087830f38978dedf89f43dde3,2026-12-23T00:12:00Z,Tampa Bay Lightning,St Louis Blues,draftkings,totals,Over,6.5,105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,a535413087830f38978dedf89f43dde3,2026-12-23T00:12:00Z,Tampa Bay Lightning,St Louis Blues,draftkings,totals,Under,6.5,-125,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Minnesota Wild,Los Angeles Kings,fanduel,h2h,Los Angeles Kings,,164,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Minnesota Wild,Los Angeles Kings,fanduel,h2h,Minnesota Wild,,-200,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Minnesota Wild,Los Angeles Kings,fanduel,totals,Over,5.5,-130,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Minnesota Wild,Los Angeles Kings,fanduel,totals,Under,5.5,106,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Minnesota Wild,Los Angeles Kings,draftkings,h2h,Los Angeles Kings,,160,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Minnesota Wild,Los Angeles Kings,draftkings,h2h,Minnesota Wild,,-192,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Minnesota Wild,Los Angeles Kings,draftkings,totals,Over,5.5,-130,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,9fb25b074fb99a8d35adca47db348e82,2026-12-23T01:08:00Z,Minnesota Wild,Los Angeles Kings,draftkings,totals,Under,5.5,110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Nashville Predators,Winnipeg Jets,fanduel,h2h,Nashville Predators,,-154,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Nashville Predators,Winnipeg Jets,fanduel,h2h,Winnipeg Jets,,128,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Nashville Predators,Winnipeg Jets,fanduel,totals,Over,6.5,112,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Nashville Predators,Winnipeg Jets,fanduel,totals,Under,6.5,-138,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Nashville Predators,Winnipeg Jets,draftkings,h2h,Nashville Predators,,-148,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Nashville Predators,Winnipeg Jets,draftkings,h2h,Winnipeg Jets,,124,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Nashville Predators,Winnipeg Jets,draftkings,totals,Over,5.5,-135,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,9466429ee2930e9a47c2b80f1f65f44f,2026-12-23T01:09:00Z,Nashville Predators,Winnipeg Jets,draftkings,totals,Under,5.5,114,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,e9ce4a9543be82d7b4c60684864c9133,2026-12-23T01:10:00Z,Dallas Stars,Calgary Flames,fanduel,h2h,Calgary Flames,,195,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,e9ce4a9543be82d7b4c60684864c9133,2026-12-23T01:10:00Z,Dallas Stars,Calgary Flames,fanduel,h2h,Dallas Stars,,-240,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,e9ce4a9543be82d7b4c60684864c9133,2026-12-23T01:10:00Z,Dallas Stars,Calgary Flames,fanduel,totals,Over,5.5,-110,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,e9ce4a9543be82d7b4c60684864c9133,2026-12-23T01:10:00Z,Dallas Stars,Calgary Flames,fanduel,totals,Under,5.5,-110,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,e9ce4a9543be82d7b4c60684864c9133,2026-12-23T01:10:00Z,Dallas Stars,Calgary Flames,draftkings,h2h,Calgary Flames,,200,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,e9ce4a9543be82d7b4c60684864c9133,2026-12-23T01:10:00Z,Dallas Stars,Calgary Flames,draftkings,h2h,Dallas Stars,,-245,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,e9ce4a9543be82d7b4c60684864c9133,2026-12-23T01:10:00Z,Dallas Stars,Calgary Flames,draftkings,totals,Over,5.5,-115,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,e9ce4a9543be82d7b4c60684864c9133,2026-12-23T01:10:00Z,Dallas Stars,Calgary Flames,draftkings,totals,Under,5.5,-105,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,939276de7f765940ea4224460b6b93d8,2026-12-23T02:39:20Z,Anaheim Ducks,Vegas Golden Knights,fanduel,h2h,Anaheim Ducks,,102,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,939276de7f765940ea4224460b6b93d8,2026-12-23T02:39:20Z,Anaheim Ducks,Vegas Golden Knights,fanduel,h2h,Vegas Golden Knights,,-122,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,939276de7f765940ea4224460b6b93d8,2026-12-23T02:39:20Z,Anaheim Ducks,Vegas Golden Knights,fanduel,totals,Over,6.5,-124,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,939276de7f765940ea4224460b6b93d8,2026-12-23T02:39:20Z,Anaheim Ducks,Vegas Golden Knights,fanduel,totals,Under,6.5,102,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,939276de7f765940ea4224460b6b93d8,2026-12-23T02:39:20Z,Anaheim Ducks,Vegas Golden Knights,draftkings,h2h,Anaheim Ducks,,102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,939276de7f765940ea4224460b6b93d8,2026-12-23T02:39:20Z,Anaheim Ducks,Vegas Golden Knights,draftkings,h2h,Vegas Golden Knights,,-122,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,939276de7f765940ea4224460b6b93d8,2026-12-23T02:39:20Z,Anaheim Ducks,Vegas Golden Knights,draftkings,totals,Over,6.5,-130,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,939276de7f765940ea4224460b6b93d8,2026-12-23T02:39:20Z,Anaheim Ducks,Vegas Golden Knights,draftkings,totals,Under,6.5,110,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,98ab16981c6f18cf5ff529680ce03413,2026-12-23T02:40:00Z,Seattle Kraken,San Jose Sharks,fanduel,h2h,San Jose Sharks,,-125,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,98ab16981c6f18cf5ff529680ce03413,2026-12-23T02:40:00Z,Seattle Kraken,San Jose Sharks,fanduel,h2h,Seattle Kraken,,104,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,98ab16981c6f18cf5ff529680ce03413,2026-12-23T02:40:00Z,Seattle Kraken,San Jose Sharks,fanduel,totals,Over,6.5,-128,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,98ab16981c6f18cf5ff529680ce03413,2026-12-23T02:40:00Z,Seattle Kraken,San Jose Sharks,fanduel,totals,Under,6.5,104,2026-12-21T22:45:07Z
+2026-12-21T22:45+00:00,icehockey_nhl,98ab16981c6f18cf5ff529680ce03413,2026-12-23T02:40:00Z,Seattle Kraken,San Jose Sharks,draftkings,h2h,San Jose Sharks,,-122,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,98ab16981c6f18cf5ff529680ce03413,2026-12-23T02:40:00Z,Seattle Kraken,San Jose Sharks,draftkings,h2h,Seattle Kraken,,102,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,98ab16981c6f18cf5ff529680ce03413,2026-12-23T02:40:00Z,Seattle Kraken,San Jose Sharks,draftkings,totals,Over,6.5,-125,2026-12-21T22:45:14Z
+2026-12-21T22:45+00:00,icehockey_nhl,98ab16981c6f18cf5ff529680ce03413,2026-12-23T02:40:00Z,Seattle Kraken,San Jose Sharks,draftkings,totals,Under,6.5,105,2026-12-21T22:45:14Z
