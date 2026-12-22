@@ -1,8 +1,8 @@
 {
- "ranAt": "2026-12-22T04:03+00:00",
- "games": 190,
- "changed": 114,
- "newGames": 0,
+ "ranAt": "2026-12-22T04:18+00:00",
+ "games": 191,
+ "changed": 115,
+ "newGames": 1,
  "errors": [],
  "errorCount": 0,
  "leagues": {
@@ -25,15 +25,15 @@
   "cbb": {
    "gamesNext24h": 72,
    "changedLast4h": 72,
-   "hoursSinceAnyChange": 0.2,
-   "paidAgree": 0,
+   "hoursSinceAnyChange": 0.3,
+   "paidAgree": 72,
    "paidDisagree": 0,
    "stuck": false
   },
   "cfb": {
    "gamesNext24h": 3,
    "changedLast4h": 3,
-   "hoursSinceAnyChange": 0.8,
+   "hoursSinceAnyChange": 0.3,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -49,7 +49,7 @@
   "eng3": {
    "gamesNext24h": 1,
    "changedLast4h": 0,
-   "hoursSinceAnyChange": 8.3,
+   "hoursSinceAnyChange": 8.5,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -87,7 +87,7 @@
    "stuck": false
   },
   "nba": {
-   "gamesNext24h": 0,
+   "gamesNext24h": 1,
    "changedLast4h": 0,
    "hoursSinceAnyChange": null,
    "paidAgree": 0,
@@ -105,7 +105,7 @@
   "nhl": {
    "gamesNext24h": 11,
    "changedLast4h": 11,
-   "hoursSinceAnyChange": 0.8,
+   "hoursSinceAnyChange": 0.3,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -113,7 +113,7 @@
   "por1": {
    "gamesNext24h": 2,
    "changedLast4h": 0,
-   "hoursSinceAnyChange": 5.9,
+   "hoursSinceAnyChange": 6.2,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -131,6 +131,6 @@
   "date": "2026-12-21",
   "count": 0,
   "sports": [],
-  "creditsRemaining": 207
+  "creditsRemaining": 203
  }
 }
