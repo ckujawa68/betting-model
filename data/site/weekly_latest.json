@@ -1,78 +1,78 @@
 {
  "weekStart": "2026-12-14",
  "weekEnd": "2026-12-20",
- "builtOn": "2026-12-21",
+ "builtOn": "2026-12-22",
  "real": {
   "week": {
-   "w": 13,
-   "l": 19,
+   "w": 15,
+   "l": 22,
    "p": 0,
-   "units": -1.85,
-   "hit": 0.406,
-   "clv": 0.79,
-   "clvN": 21,
-   "pending": 5
+   "units": -3.05,
+   "hit": 0.405,
+   "clv": 0.73,
+   "clvN": 24,
+   "pending": 0
   },
   "top3": {
    "w": 9,
-   "l": 9,
+   "l": 12,
    "p": 0,
-   "units": 1.33,
-   "hit": 0.5,
-   "clv": 1.5,
-   "clvN": 12,
-   "pending": 3
+   "units": -1.67,
+   "hit": 0.429,
+   "clv": 1.23,
+   "clvN": 13,
+   "pending": 0
   },
   "number1": {
    "w": 3,
-   "l": 3,
+   "l": 4,
    "p": 0,
-   "units": 1.69,
-   "hit": 0.5,
+   "units": 0.69,
+   "hit": 0.429,
    "clv": 3.62,
    "clvN": 4,
-   "pending": 1
+   "pending": 0
   },
   "season": {
-   "w": 63,
-   "l": 72,
+   "w": 65,
+   "l": 75,
    "p": 2,
-   "units": -5.19,
-   "hit": 0.467,
-   "clv": 0.24,
-   "clvN": 96,
+   "units": -6.39,
+   "hit": 0.464,
+   "clv": 0.25,
+   "clvN": 99,
    "pending": 5
   },
   "bySport": {
    "cbb": {
     "w": 5,
-    "l": 7,
-    "p": 0,
-    "units": -2.36,
-    "hit": 0.417,
-    "clv": 0.33,
-    "clvN": 12,
-    "pending": 1
-   },
-   "nba": {
-    "w": 2,
     "l": 8,
     "p": 0,
-    "units": -4.46,
-    "hit": 0.2,
-    "clv": null,
-    "clvN": 0,
-    "pending": 3
+    "units": -3.36,
+    "hit": 0.385,
+    "clv": 0.15,
+    "clvN": 13,
+    "pending": 0
+   },
+   "nba": {
+    "w": 3,
+    "l": 10,
+    "p": 0,
+    "units": -5.53,
+    "hit": 0.231,
+    "clv": 2.0,
+    "clvN": 1,
+    "pending": 0
    },
    "nfl": {
-    "w": 2,
+    "w": 3,
     "l": 0,
     "p": 0,
-    "units": 1.8,
+    "units": 2.67,
     "hit": 1.0,
-    "clv": 0.5,
-    "clvN": 2,
-    "pending": 1
+    "clv": 0.67,
+    "clvN": 3,
+    "pending": 0
    },
    "nhl": {
     "w": 3,
@@ -98,24 +98,24 @@
  },
  "practice": {
   "week": {
-   "w": 92,
-   "l": 75,
+   "w": 111,
+   "l": 93,
    "p": 0,
-   "units": 10.18,
-   "hit": 0.551,
-   "clv": 0.21,
-   "clvN": 165,
-   "pending": 37
+   "units": 9.57,
+   "hit": 0.544,
+   "clv": 0.26,
+   "clvN": 200,
+   "pending": 0
   },
   "season": {
-   "w": 367,
-   "l": 398,
+   "w": 386,
+   "l": 416,
    "p": 2,
-   "units": -57.62,
-   "hit": 0.48,
-   "clv": 0.07,
-   "clvN": 513,
-   "pending": 44
+   "units": -58.23,
+   "hit": 0.481,
+   "clv": 0.1,
+   "clvN": 548,
+   "pending": 47
   }
  },
  "scout": {
@@ -153,14 +153,14 @@
     "pending": 0
    },
    "season": {
-    "w": 126,
-    "l": 132,
+    "w": 133,
+    "l": 138,
     "p": 0,
-    "units": -17.99,
-    "hit": 0.488,
-    "clv": 0.41,
-    "clvN": 258,
-    "pending": 13
+    "units": -17.66,
+    "hit": 0.491,
+    "clv": 0.32,
+    "clvN": 271,
+    "pending": 32
    }
   },
   "nba-ratings-v1": {
@@ -212,47 +212,47 @@
   {
    "id": "real",
    "label": "Real picks",
-   "scored": 135,
-   "logLoss": 0.674,
-   "marketLogLoss": 0.6734,
-   "skill": -0.0007,
-   "clv": 0.24
+   "scored": 140,
+   "logLoss": 0.6674,
+   "marketLogLoss": 0.6666,
+   "skill": -0.0008,
+   "clv": 0.25
   },
   {
    "id": "practice",
    "label": "Practice picks",
-   "scored": 765,
-   "logLoss": 0.6886,
-   "marketLogLoss": 0.6869,
-   "skill": -0.0018,
-   "clv": 0.07
+   "scored": 802,
+   "logLoss": 0.6871,
+   "marketLogLoss": 0.6858,
+   "skill": -0.0013,
+   "clv": 0.1
   },
   {
    "id": "model-board-raw",
    "label": "CBB ratings model, every game",
-   "scored": 399,
-   "logLoss": 0.7254,
-   "marketLogLoss": 0.6937,
-   "skill": -0.0317,
-   "clv": 0.22
+   "scored": 444,
+   "logLoss": 0.7256,
+   "marketLogLoss": 0.6931,
+   "skill": -0.0325,
+   "clv": 0.09
   },
   {
    "id": "model-board-blend",
    "label": "CBB market blend, every game",
-   "scored": 368,
-   "logLoss": 0.693,
-   "marketLogLoss": 0.6937,
-   "skill": 0.0008,
-   "clv": 0.26
+   "scored": 413,
+   "logLoss": 0.6931,
+   "marketLogLoss": 0.6931,
+   "skill": 0.0,
+   "clv": 0.11
   },
   {
    "id": "model-picks-raw",
    "label": "CBB ratings model, its bets",
-   "scored": 242,
-   "logLoss": 0.7678,
-   "marketLogLoss": 0.694,
-   "skill": -0.0738,
-   "clv": 0.41
+   "scored": 255,
+   "logLoss": 0.7653,
+   "marketLogLoss": 0.6938,
+   "skill": -0.0715,
+   "clv": 0.32
   },
   {
    "id": "model-picks-blend",
@@ -659,7 +659,7 @@
    "odds": -110,
    "result": "loss",
    "final": "App State Mountaineers 51, Louisiana Tech Bulldogs 47",
-   "clv": 2.0,
+   "clv": 2,
    "top3": true,
    "number1": false,
    "lossReason": "our-cold-shooting"
@@ -670,7 +670,7 @@
    "odds": -110,
    "result": "win",
    "final": "UNC Greensboro Spartans 67, East Tennessee State Buccaneers 73",
-   "clv": 0.0,
+   "clv": 0,
    "top3": true,
    "number1": false,
    "lossReason": ""
@@ -681,7 +681,7 @@
    "odds": -115,
    "result": "win",
    "final": "Chicago Bears 28, Buffalo Bills 34",
-   "clv": 0.0,
+   "clv": 0,
    "top3": false,
    "number1": false,
    "lossReason": ""
@@ -701,42 +701,42 @@
    "date": "2026-12-20",
    "pick": "Sacramento Kings ML +600 (BetMGM)",
    "odds": 600,
-   "result": "pending",
-   "final": "",
-   "clv": null,
+   "result": "loss",
+   "final": "Sacramento Kings 107, Miami Heat 119",
+   "clv": 50,
    "top3": true,
    "number1": true,
-   "lossReason": ""
+   "lossReason": "variance-close"
   },
   {
    "date": "2026-12-20",
    "pick": "New Orleans Pelicans ML +350 (FanDuel)",
    "odds": 350,
-   "result": "pending",
-   "final": "",
-   "clv": null,
+   "result": "loss",
+   "final": "San Antonio Spurs 109, New Orleans Pelicans 96",
+   "clv": 10,
    "top3": true,
    "number1": false,
-   "lossReason": ""
+   "lossReason": "variance-close"
   },
   {
    "date": "2026-12-20",
    "pick": "Over 142.5 (Kalshi 48c, about +101 after fee)",
    "odds": 101,
-   "result": "pending",
-   "final": "",
-   "clv": null,
+   "result": "loss",
+   "final": "UC Irvine Anteaters 72, Hawai'i Rainbow Warriors 70",
+   "clv": -2,
    "top3": true,
    "number1": false,
-   "lossReason": ""
+   "lossReason": "line-moved-against"
   },
   {
    "date": "2026-12-20",
    "pick": "Over 42.5 -115 (FanDuel)",
    "odds": -115,
-   "result": "pending",
-   "final": "",
-   "clv": null,
+   "result": "win",
+   "final": "New Orleans Saints 32, Tampa Bay Buccaneers 20",
+   "clv": 1,
    "top3": false,
    "number1": false,
    "lossReason": ""
@@ -745,9 +745,9 @@
    "date": "2026-12-20",
    "pick": "Washington Wizards +3.5 -108 (BetMGM)",
    "odds": -108,
-   "result": "pending",
-   "final": "",
-   "clv": null,
+   "result": "win",
+   "final": "Washington Wizards 102, Brooklyn Nets 105",
+   "clv": 2,
    "top3": false,
    "number1": false,
    "lossReason": ""
