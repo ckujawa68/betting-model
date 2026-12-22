@@ -15136,9 +15136,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 319,
+  "closeMinutesBefore": 3,
+  "clv": 32,
   "condition": "",
   "confident": false,
   "date": "2026-12-21",
@@ -15163,7 +15163,7 @@
    "soft-book-lag",
    "underdog"
   ],
-  "final": "",
+  "final": "Indiana Pacers 108, Los Angeles Lakers 109",
   "game": "Indiana Pacers at Los Angeles Lakers",
   "labMatches": [],
   "league": "NBA",
@@ -15172,8 +15172,8 @@
   "line": null,
   "linePick": 351,
   "linePickTime": "2026-12-21T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "variance-close",
+  "margin": -1,
   "noVigHomeProb": null,
   "number1": false,
   "odds": 351,
@@ -15183,9 +15183,26 @@
   "pick": "Indiana Pacers ML (Kalshi 21c, about +351 after fee)",
   "pickDate": "2026-12-21",
   "pinnacleFairProb": 0.2279,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "closeSource": "espn 2026-12-22T02:57+00:00",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "Our price beat the close by 32 cents."
+    },
+    {
+     "factor": "underdog",
+     "held": false,
+     "note": "Lost by one point."
+    }
+   ],
+   "lesson": "One-point loss with positive CLV: variance. Long-shot family now 2-13 in real picks with mostly positive CLV.",
+   "whatHappened": "Lakers beat Indiana 109-108. Pacers moneyline closed +319 (ESPN DraftKings, 3 min before) vs our Kalshi 21c (about +351 after fee): CLV +32 cents."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 162,
   "side": "Indiana Pacers",
   "similar": [
@@ -15252,9 +15269,9 @@
   "betType": "spread",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": -14.5,
+  "closeMinutesBefore": 5,
+  "clv": -2,
   "condition": "",
   "confident": false,
   "date": "2026-12-21",
@@ -15280,7 +15297,7 @@
    "market-lean",
    "own-model"
   ],
-  "final": "",
+  "final": "Jacksonville State Gamecocks 80, Wichita State Shockers 79",
   "game": "Jacksonville State Gamecocks at Wichita State Shockers",
   "labMatches": [],
   "league": "NCAAB",
@@ -15289,8 +15306,8 @@
   "line": -16.5,
   "linePick": -16.5,
   "linePickTime": "2026-12-21T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "line-moved-against",
+  "margin": -17.5,
   "modelEdge": 5.2,
   "modelFairSpread": -21.7,
   "noVigHomeProb": null,
@@ -15302,9 +15319,31 @@
   "pick": "Wichita State -16.5 -105 (DraftKings)",
   "pickDate": "2026-12-21",
   "pinnacleFairProb": 0.5194,
-  "postmortem": null,
+  "postmortem": {
+   "category": "line value lost (closing line moved against us)",
+   "closeSource": "espn 2026-12-21T23:55+00:00",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": false,
+     "note": "DraftKings -16.5 -105 looked above Pinnacle, but the market fell 2 points."
+    },
+    {
+     "factor": "market-lean",
+     "held": false,
+     "note": "Lean was Wichita by about 1; market closed the other way."
+    },
+    {
+     "factor": "own-model",
+     "held": false,
+     "note": "CBB model had Wichita -21.7; outright loss."
+    }
+   ],
+   "lesson": "CBB double-digit favorites from the scanner keep losing (now 1-7 real); the market moved against this one too. No rule change (slice, not a hypothesis).",
+   "whatHappened": "Jacksonville State won outright 80-79 at Wichita State. Spread closed -14.5 (ESPN DraftKings, 5 min before) vs our -16.5: CLV -2."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 160,
   "side": "Wichita St Shockers",
   "similar": [
@@ -15361,9 +15400,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 443,
+  "closeMinutesBefore": 9,
+  "clv": 282,
   "condition": "",
   "confident": false,
   "date": "2026-12-21",
@@ -15389,7 +15428,7 @@
    "underdog",
    "lab"
   ],
-  "final": "",
+  "final": "Milwaukee Bucks 103, San Antonio Spurs 118",
   "game": "Milwaukee Bucks at San Antonio Spurs",
   "labMatches": [
    {
@@ -15407,8 +15446,8 @@
   "line": null,
   "linePick": 725,
   "linePickTime": "2026-12-21T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "variance-close",
+  "margin": -15,
   "noVigHomeProb": null,
   "number1": false,
   "odds": 725,
@@ -15418,9 +15457,26 @@
   "pick": "Milwaukee Bucks ML +725 (BetMGM)",
   "pickDate": "2026-12-21",
   "pinnacleFairProb": 0.1276,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "closeSource": "espn 2026-12-22T00:51+00:00",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "BetMGM +725 was far above the close."
+    },
+    {
+     "factor": "underdog",
+     "held": false,
+     "note": "Lost by 15."
+    }
+   ],
+   "lesson": "Huge closing value, clear loss: a 1-in-8 price bet doing what price bets do. No change.",
+   "whatHappened": "San Antonio beat Milwaukee 118-103. Bucks moneyline closed +443 (ESPN DraftKings, 9 min before) vs our BetMGM +725: CLV +282 cents, the biggest move our way so far."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 161,
   "side": "Milwaukee Bucks",
   "similar": [
@@ -15487,9 +15543,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 284,
+  "closeMinutesBefore": 7,
+  "clv": -70,
   "condition": "",
   "confident": false,
   "date": "2026-12-21",
@@ -15515,7 +15571,7 @@
    "underdog",
    "market-lean"
   ],
-  "final": "",
+  "final": "Portland Trail Blazers 95, Brooklyn Nets 112",
   "game": "Portland Trail Blazers at Brooklyn Nets",
   "labMatches": [],
   "league": "NBA",
@@ -15525,7 +15581,7 @@
   "linePick": 214,
   "linePickTime": "2026-12-21T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 17,
   "noVigHomeProb": null,
   "number1": true,
   "odds": 214,
@@ -15535,9 +15591,26 @@
   "pick": "Brooklyn Nets ML +214 (DraftKings)",
   "pickDate": "2026-12-21",
   "pinnacleFairProb": 0.3271,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "closeSource": "espn 2026-12-22T00:23+00:00",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": false,
+     "note": "Market moved 70 cents against us after the morning."
+    },
+    {
+     "factor": "underdog",
+     "held": true,
+     "note": "Won outright by 17."
+    }
+   ],
+   "lesson": "Lucky win: negative CLV. Counts as a win, not as evidence for the method.",
+   "whatHappened": "Brooklyn beat Portland 112-95. Nets moneyline closed +284 (ESPN DraftKings, 7 min before) vs our DraftKings +214: CLV -70 cents (the market moved toward Portland), but the Nets won by 17."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 159,
   "side": "Brooklyn Nets",
   "similar": [
@@ -15604,9 +15677,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": null,
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 235,
+  "closeMinutesBefore": 13,
+  "clv": 25,
   "condition": "",
   "confident": false,
   "date": "2026-12-21",
@@ -15631,7 +15704,7 @@
    "soft-book-lag",
    "underdog"
   ],
-  "final": "",
+  "final": "Utah Mammoth 1, Vancouver Canucks 5",
   "game": "Utah Mammoth at Vancouver Canucks",
   "labMatches": [],
   "league": "NHL",
@@ -15641,7 +15714,7 @@
   "linePick": 260,
   "linePickTime": "2026-12-21T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 4,
   "noVigHomeProb": null,
   "number1": false,
   "odds": 260,
@@ -15651,9 +15724,21 @@
   "pick": "Vancouver Canucks ML +260 (BetMGM)",
   "pickDate": "2026-12-21",
   "pinnacleFairProb": 0.2829,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "closeSource": "espn 2026-12-22T01:47+00:00",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "BetMGM +260 beat the close by 25 cents."
+    }
+   ],
+   "lesson": "Win with positive CLV.",
+   "whatHappened": "Vancouver beat Utah 5-1. Canucks moneyline closed +235 (ESPN DraftKings, 13 min before) vs our BetMGM +260: CLV +25 cents."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 163,
   "side": "Vancouver Canucks",
   "similar": [
@@ -15685,5 +15770,592 @@
   "why": "EDGE +0.5%. Stake 0.5u. BetMGM Canucks +260 is the best price on your four apps (FanDuel +235, DraftKings +225) and above Pinnacle's fair price (Pinnacle +244 = 28.3% no-vig; +260 needs 27.8%). Vancouver is a home dog to Utah; the sharp lean is slightly toward Utah (1.2 points, under our 1.5 threshold). Starting goalies were not confirmed at 7:23 AM; the price assumes the expected starters, so check the pre-game update. BetMGM via snapshot 7:23 AM ET. Best number: +260; still playable at +250; skip at +244 or shorter. Bet now (soft-book gap). Best price: BetMGM Canucks ML +260 (DraftKings +225).",
   "id": "2026-12-21-uta-van-ml",
   "gameKey": "nhl|401892981"
+ },
+ {
+  "bestBook": "kalshi",
+  "bestContractPrice": 51,
+  "bestLine": 179.5,
+  "bestOdds": -112,
+  "betTiming": "now",
+  "betType": "total",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-22",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0025,
+  "edgeTier": "edge",
+  "espnId": "401911831",
+  "estCover": 0.5308,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5308,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle 178 Over -111 / Under -109 at 7:23 AM ET (no-vig Under 49.8%), moved to 179.5 with the repo's landing rates for 178 and 179 (scanner fair 53.1%). Market-only (H27 arm).",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "market-lean",
+   "pace-total"
+  ],
+  "final": "",
+  "game": "Mercer Bears at Tennessee Tech Golden Eagles",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "ours",
+  "leanSize": 0.8,
+  "line": 179.5,
+  "linePick": 179.5,
+  "linePickTime": "2026-12-22T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "noVigHomeProb": null,
+  "number1": false,
+  "odds": -112,
+  "oddsEventId": "89dc45115c108bf6665bc612db697760",
+  "openLine": 179.5,
+  "oppOdds": 100,
+  "pick": "Under 179.5 (Kalshi 51c, about -112 after fee)",
+  "pickDate": "2026-12-22",
+  "pinnacleFairProb": 0.5308,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 166,
+  "side": "Under",
+  "similar": [
+   {
+    "id": "2026-12-19-uncg-etsu-u1435",
+    "result": "win",
+    "why": "win, CLV +0 (market-lean, pace-total, soft-book-lag)"
+   },
+   {
+    "id": "2026-12-17-gb-und-u1485",
+    "result": "loss",
+    "why": "line-moved-against, CLV -3 (market-lean, pace-total, soft-book-lag)"
+   },
+   {
+    "id": "2026-12-15-etamu-uca-u1445",
+    "result": "loss",
+    "why": "opponent-hot-shooting, CLV +1 (pace-total, soft-book-lag)"
+   },
+   {
+    "id": "2026-12-15-clem-scar-u1355",
+    "result": "win",
+    "why": "win, CLV +1 (pace-total)"
+   },
+   {
+    "id": "2026-12-09-rid-gtown-u1485",
+    "result": "loss",
+    "why": "opponent-hot-shooting, CLV +2 (soft-book-lag)"
+   },
+   {
+    "id": "2026-12-08-utrgv-txst-u1395",
+    "result": "win",
+    "why": "win, CLV +0 (pace-total)"
+   },
+   {
+    "id": "2026-11-28-p-sie-hall",
+    "result": "loss",
+    "why": "opponent-hot-shooting (practice) (pace-total)"
+   }
+  ],
+  "situation": {
+   "band": "high",
+   "role": "under",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-22T18:30[America/Chicago]",
+  "top3": true,
+  "ts": 1797942553390,
+  "waitingOn": "",
+  "why": "EDGE +0.3%. Stake 0.5u. Kalshi Under 179.5 YES at 51c (about -112 after its 1.75c fee, needs 52.8%) is the only app at 179.5 and beats Pinnacle's fair price (Pinnacle 178, moved to 179.5 = 53.1%). Sharp market leans under by 0.8 (Pinnacle fair 178.0 vs DraftKings 178.8). A very high total for two fast teams. Caution: Kalshi spread/total prices have lost closing value so far (scanner record on Kalshi 46-56, -0.6 points vs close; hypothesis H29 open). DraftKings, FanDuel and BetMGM have only Under 178.5 at -105 to -107 (about break-even). Kalshi via snapshot 7:23 AM ET. Best number: Under 179.5 at 51c; still playable at 52c (or Under 178.5 -105); skip at 53c or 178. Bet now (soft-book gap). Best price: Kalshi Under 179.5 YES 51c (DraftKings Under 178.5 -107).",
+  "id": "2026-12-22-mer-tntc-u1795",
+  "gameKey": "cbb|401911831"
+ },
+ {
+  "bestBook": "fanduel",
+  "bestContractPrice": null,
+  "bestLine": 149.5,
+  "bestOdds": -106,
+  "betTiming": "now",
+  "betType": "total",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": true,
+  "date": "2026-12-22",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0117,
+  "edgeTier": "edge",
+  "espnId": "401917179",
+  "estCover": 0.5263,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5263,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle 148.5 Over -108 / Under -112 at 7:23 AM ET (no-vig Under 50.9%), moved to 149.5 with the repo's landing rate for exactly 149 (scanner fair 52.6%). Market-only (H27 arm).",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "market-lean"
+  ],
+  "final": "",
+  "game": "Saint Joseph's Hawks at Penn State Nittany Lions",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "ours",
+  "leanSize": 0.5,
+  "line": 149.5,
+  "linePick": 149.5,
+  "linePickTime": "2026-12-22T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "noVigHomeProb": null,
+  "number1": true,
+  "odds": -106,
+  "oddsEventId": "168eb4af13d711a495d1e81796ba0a2b",
+  "openLine": 148.5,
+  "oppOdds": -114,
+  "pick": "Under 149.5 -106 (FanDuel)",
+  "pickDate": "2026-12-22",
+  "pinnacleFairProb": 0.5263,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 164,
+  "side": "Under",
+  "similar": [
+   {
+    "id": "2026-12-19-uncg-etsu-u1435",
+    "result": "win",
+    "why": "win, CLV +0 (market-lean, soft-book-lag)"
+   },
+   {
+    "id": "2026-12-17-gb-und-u1485",
+    "result": "loss",
+    "why": "line-moved-against, CLV -3 (market-lean, soft-book-lag)"
+   },
+   {
+    "id": "2026-12-15-etamu-uca-u1445",
+    "result": "loss",
+    "why": "opponent-hot-shooting, CLV +1 (soft-book-lag)"
+   },
+   {
+    "id": "2026-12-15-clem-scar-u1355",
+    "result": "win",
+    "why": "win, CLV +1"
+   },
+   {
+    "id": "2026-12-09-rid-gtown-u1485",
+    "result": "loss",
+    "why": "opponent-hot-shooting, CLV +2 (soft-book-lag)"
+   },
+   {
+    "id": "2026-12-08-utrgv-txst-u1395",
+    "result": "win",
+    "why": "win, CLV +0"
+   },
+   {
+    "id": "2026-11-28-p-sie-hall",
+    "result": "loss",
+    "why": "opponent-hot-shooting (practice)"
+   }
+  ],
+  "situation": {
+   "band": "mid",
+   "role": "under",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.75,
+  "start": "2026-12-22T18:00[America/Chicago]",
+  "top3": true,
+  "ts": 1797942553390,
+  "waitingOn": "",
+  "why": "EDGE +1.2%. Stake 0.75u. FanDuel Under 149.5 -106 is a point above Pinnacle's 148.5 (Over -108 / Under -112) and beats Pinnacle's fair price moved to 149.5 (52.6%; -106 needs 51.5%). Sharp market leans under by 0.5 (Pinnacle fair 148.3 vs DraftKings 148.8). Penn State center Ivan Juric (leading scorer and rebounder, back) is expected to miss a second straight game (scout, Field Level Media; already in the line since the 148.5 open) and the game is reported at the GIANT Center in Hershey. DraftKings has only Under 148.5 -107 (a point worse); BetMGM Under 149.5 -115. FanDuel via snapshot 7:23 AM ET (ESPN hourly 7:16 AM shows DraftKings 148.5 -113/-107). Best number: Under 149.5 -106; still playable at 149.5 -110; skip at 148.5. Bet now (soft-book gap). Best price: FanDuel Under 149.5 -106.",
+  "id": "2026-12-22-sju-psu-u1495",
+  "gameKey": "cbb|401917179"
+ },
+ {
+  "bestBook": "betmgm",
+  "bestContractPrice": null,
+  "bestLine": null,
+  "bestOdds": 105,
+  "betTiming": "now",
+  "betType": "moneyline",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-22",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0053,
+  "edgeTier": "edge",
+  "espnId": "401910169",
+  "estCover": 0.4931,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.4931,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle Raptors -103 / Wizards -109 at 7:22 AM ET, no-vig Raptors 49.3%. Market-only (H27 arm).",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "underdog",
+   "injury-condition"
+  ],
+  "final": "",
+  "game": "Toronto Raptors at Washington Wizards",
+  "labMatches": [],
+  "league": "NBA",
+  "leanSide": "none",
+  "leanSize": 0.0009,
+  "line": null,
+  "linePick": 105,
+  "linePickTime": "2026-12-22T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "noVigHomeProb": 0.4932,
+  "number1": false,
+  "odds": 105,
+  "oddsEventId": "d21907eacb8c50d2d52ce084bc76c9e6",
+  "openLine": -114,
+  "oppOdds": -125,
+  "pick": "Toronto Raptors ML +105 (BetMGM)",
+  "pickDate": "2026-12-22",
+  "pinnacleFairProb": 0.4931,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 167,
+  "side": "Toronto Raptors",
+  "similar": [
+   {
+    "id": "2026-12-20-sas-nop-ml",
+    "result": "loss",
+    "why": "variance-close, CLV +10 (soft-book-lag, underdog)"
+   },
+   {
+    "id": "2026-12-20-sac-mia-ml",
+    "result": "loss",
+    "why": "variance-close, CLV +50 (soft-book-lag, underdog)"
+   },
+   {
+    "id": "2026-12-18-uta-bos-ml",
+    "result": "loss",
+    "why": "variance-close, CLV +54 (soft-book-lag, underdog)"
+   },
+   {
+    "id": "2026-12-18-nyk-was-ml",
+    "result": "win",
+    "why": "win, CLV -46 (soft-book-lag, underdog)"
+   },
+   {
+    "id": "2026-12-18-lac-mia-ml",
+    "result": "loss",
+    "why": "variance-close, CLV +95 (soft-book-lag, underdog)"
+   },
+   {
+    "id": "2026-12-16-was-bos-ml",
+    "result": "loss",
+    "why": "variance-close, CLV +128 (soft-book-lag, underdog)"
+   },
+   {
+    "id": "2026-12-18-p-sac-nop-ml",
+    "result": "win",
+    "why": "win, CLV +18 (practice) (soft-book-lag, underdog)"
+   },
+   {
+    "id": "2026-12-18-p-phx-mil-ml",
+    "result": "loss",
+    "why": "line-moved-against, CLV -21 (practice) (soft-book-lag, underdog)"
+   },
+   {
+    "id": "2026-12-02-p-knicks-bucks",
+    "result": "win",
+    "why": "win (practice) (underdog)"
+   }
+  ],
+  "situation": {
+   "band": "dog +100 to +149",
+   "role": "underdog",
+   "timing": "midseason",
+   "venue": "away"
+  },
+  "sport": "nba",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2026-12-22T18:00[America/Chicago]",
+  "top3": false,
+  "ts": 1797942553390,
+  "waitingOn": "",
+  "why": "EDGE +0.5%. Stake 0.5u. BetMGM Raptors +105 is above Pinnacle's fair price (Pinnacle Raptors -103 = 49.3% no-vig; +105 needs 48.8%). SAME GAME AND SIDE as Raptors +1.5: together they are one bet on Toronto, so take only the spread if you want one. BetMGM shades the favorite (Wizards -125) and leaves Toronto long; Raptors opened -114 before Barnes was ruled out. Poeltl questionable (a scratch hurts us). DraftKings Raptors -105, FanDuel +100. BetMGM via snapshot 7:22 AM ET (ESPN hourly 7:16 AM shows DraftKings -112/-105). Best number: +105; still playable at +103; skip at +100 or shorter. Bet now (soft-book gap). Best price: BetMGM Raptors ML +105 (DraftKings -105).",
+  "id": "2026-12-22-tor-was-ml",
+  "gameKey": "nba|401910169"
+ },
+ {
+  "bestBook": "betmgm",
+  "bestContractPrice": null,
+  "bestLine": 1.5,
+  "bestOdds": -105,
+  "betTiming": "now",
+  "betType": "spread",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-22",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0135,
+  "edgeTier": "edge",
+  "espnId": "401910169",
+  "estCover": 0.5257,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5257,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle Wizards -1.0 -102 / Raptors +1.0 -110 at 7:22 AM ET, moved to Raptors +1.5 with the repo's NBA landing rate for a 1-point margin (scanner fair 52.6%). Market-only (H27 arm). Poeltl questionable: priced by Pinnacle, no extra adjustment.",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "underdog",
+   "injury-condition"
+  ],
+  "final": "",
+  "game": "Toronto Raptors at Washington Wizards",
+  "labMatches": [],
+  "league": "NBA",
+  "leanSide": "none",
+  "leanSize": 0.32,
+  "line": 1.5,
+  "linePick": 1.5,
+  "linePickTime": "2026-12-22T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "noVigHomeProb": 0.4848,
+  "number1": false,
+  "odds": -105,
+  "oddsEventId": "d21907eacb8c50d2d52ce084bc76c9e6",
+  "openLine": -1.5,
+  "oppOdds": -112,
+  "pick": "Toronto Raptors +1.5 -105 (BetMGM)",
+  "pickDate": "2026-12-22",
+  "pinnacleFairProb": 0.5257,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 165,
+  "side": "Toronto Raptors",
+  "similar": [
+   {
+    "id": "2026-12-20-was-bkn-p35",
+    "result": "win",
+    "why": "win, CLV +2 (underdog)"
+   },
+   {
+    "id": "2026-12-03-wizards-heat",
+    "result": "win",
+    "why": "win, CLV +0 (underdog)"
+   },
+   {
+    "id": "2026-11-25-wolves-thunder",
+    "result": "win",
+    "why": "win (underdog)"
+   },
+   {
+    "id": "2026-12-06-p-orlandomag-clevelandc",
+    "result": "win",
+    "why": "win, CLV +0 (practice)"
+   },
+   {
+    "id": "2026-12-06-p-milwaukeeb-utahjazz",
+    "result": "loss",
+    "why": "model-wrong-on-team, CLV +1 (practice)"
+   },
+   {
+    "id": "2026-12-06-p-losangeles-oklahomaci",
+    "result": "loss",
+    "why": "variance-close, CLV +4 (practice)"
+   }
+  ],
+  "situation": {
+   "band": "0-3",
+   "role": "underdog",
+   "timing": "midseason",
+   "venue": "away"
+  },
+  "sport": "nba",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.75,
+  "start": "2026-12-22T18:00[America/Chicago]",
+  "top3": true,
+  "ts": 1797942553390,
+  "waitingOn": "",
+  "why": "EDGE +1.4%. Stake 0.75u. BetMGM Raptors +1.5 -105 beats Pinnacle's fair price (Pinnacle Raptors +1 -110 / Wizards -1 -102, moved to +1.5 = 52.6%; -105 needs 51.2%). The line flipped 3 points toward Washington since it opened (Raptors -1.5) after Scottie Barnes was ruled out (knee, at least a week) with Kawhi Leonard also out; Pinnacle stops at Wizards -1 while every app sits at -1.5. Jakob Poeltl is questionable (oblique): a scratch would hurt us, which is why this is not marked confident. Sharp lean toward Toronto 0.3 points (under our 0.5 threshold). DraftKings Raptors +1.5 -117 and FanDuel -115 are much worse. BetMGM via snapshot 7:22 AM ET. Best number: +1.5 -105; still playable at +1.5 -110; skip at +1 or -115. Bet now (soft-book gap). Best price: BetMGM Raptors +1.5 -105 (DraftKings +1.5 -117).",
+  "id": "2026-12-22-tor-was-p15",
+  "gameKey": "nba|401910169"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 142.5,
+  "bestOdds": -107,
+  "betTiming": "wait",
+  "betType": "total",
+  "blendedRate": null,
+  "checkAt": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2026-12-22",
+  "decision": "",
+  "decisionNote": "",
+  "edge": -0.0029,
+  "edgeTier": "fill",
+  "espnId": "401911529",
+  "estCover": 0.514,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.514,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle 142.5 Over -104 / Under -117 at 7:23 AM ET, no-vig Under 51.4% at the same number. Market-only (H27 arm).",
+   "outsideAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "market-lean"
+  ],
+  "final": "",
+  "game": "UC Davis Aggies at Seattle U Redhawks",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "ours",
+  "leanSize": 0.8,
+  "line": 142.5,
+  "linePick": 142.5,
+  "linePickTime": "2026-12-22T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "noVigHomeProb": null,
+  "number1": false,
+  "odds": -107,
+  "oddsEventId": "c1b1c97cb9335f319d1636e418f92e57",
+  "openLine": 140.5,
+  "oppOdds": -113,
+  "pick": "Under 142.5 -107 (DraftKings)",
+  "pickDate": "2026-12-22",
+  "pinnacleFairProb": 0.514,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 168,
+  "side": "Under",
+  "similar": [
+   {
+    "id": "2026-12-19-uncg-etsu-u1435",
+    "result": "win",
+    "why": "win, CLV +0 (market-lean)"
+   },
+   {
+    "id": "2026-12-17-gb-und-u1485",
+    "result": "loss",
+    "why": "line-moved-against, CLV -3 (market-lean)"
+   },
+   {
+    "id": "2026-12-15-etamu-uca-u1445",
+    "result": "loss",
+    "why": "opponent-hot-shooting, CLV +1"
+   },
+   {
+    "id": "2026-12-15-clem-scar-u1355",
+    "result": "win",
+    "why": "win, CLV +1"
+   },
+   {
+    "id": "2026-12-09-rid-gtown-u1485",
+    "result": "loss",
+    "why": "opponent-hot-shooting, CLV +2"
+   },
+   {
+    "id": "2026-12-08-utrgv-txst-u1395",
+    "result": "win",
+    "why": "win, CLV +0"
+   },
+   {
+    "id": "2026-11-28-p-sie-hall",
+    "result": "loss",
+    "why": "opponent-hot-shooting (practice)"
+   }
+  ],
+  "situation": {
+   "band": "mid",
+   "role": "under",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.25,
+  "start": "2026-12-22T21:00[America/Chicago]",
+  "top3": false,
+  "ts": 1797942553390,
+  "waitingOn": "",
+  "why": "BEST AVAILABLE, NO EDGE. Stake 0.25u. DraftKings Under 142.5 -107 is 0.3 points of win probability short of Pinnacle's fair price at the same number (Pinnacle Under -117 / Over -104 = 51.4% no-vig; -107 needs 51.7%). FanDuel's -105 is a hair better (+0.2%), but DraftKings is within 5 cents so it is named. Sharp market leans under by 0.8 (Pinnacle fair 142.0 vs DraftKings 142.8); the total has risen from 140.5 at open. Late game: 10 PM ET in Seattle. DraftKings via snapshot 7:23 AM ET (ESPN hourly 7:16 AM confirmed 142.5 -113/-107). Best number: Under 142.5 -105 to -107; still playable at -110; skip at 141.5. Fine to wait for the pre-game update at 6:25 PM ET. Best price: DraftKings Under 142.5 -107 (FanDuel -105).",
+  "id": "2026-12-22-ucd-sea-u1425",
+  "gameKey": "cbb|401911529"
  }
 ]
