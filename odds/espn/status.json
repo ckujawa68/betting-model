@@ -1,17 +1,17 @@
 {
- "ranAt": "2026-12-22T22:46+00:00",
- "games": 126,
- "changed": 114,
- "newGames": 1,
+ "ranAt": "2026-12-22T23:00+00:00",
+ "games": 125,
+ "changed": 102,
+ "newGames": 0,
  "errors": [],
  "errorCount": 0,
  "leagues": {
   "cbb": {
-   "gamesNext24h": 56,
-   "changedLast4h": 56,
+   "gamesNext24h": 46,
+   "changedLast4h": 46,
    "hoursSinceAnyChange": 0.2,
-   "paidAgree": 0,
-   "paidDisagree": 0,
+   "paidAgree": 45,
+   "paidDisagree": 1,
    "stuck": false
   },
   "cfb": {
@@ -33,7 +33,7 @@
   "gre1": {
    "gamesNext24h": 1,
    "changedLast4h": 1,
-   "hoursSinceAnyChange": 2.0,
+   "hoursSinceAnyChange": 2.2,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -42,7 +42,7 @@
    "gamesNext24h": 3,
    "changedLast4h": 3,
    "hoursSinceAnyChange": 0.2,
-   "paidAgree": 0,
+   "paidAgree": 3,
    "paidDisagree": 0,
    "stuck": false
   },
@@ -61,20 +61,12 @@
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
-  },
-  "por1": {
-   "gamesNext24h": 0,
-   "changedLast4h": 0,
-   "hoursSinceAnyChange": null,
-   "paidAgree": 0,
-   "paidDisagree": 0,
-   "stuck": false
   }
  },
  "fallback": {
   "date": "2026-12-22",
   "count": 0,
   "sports": [],
-  "creditsRemaining": 197
+  "creditsRemaining": 193
  }
 }
