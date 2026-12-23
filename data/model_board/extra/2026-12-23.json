@@ -1,0 +1,42 @@
+{
+ "model": "extra-ratings-v0",
+ "builtAt": "2026-12-23T12:26+00:00",
+ "games": [
+  {
+   "espnId": "401896717",
+   "start": "2026-12-23T18:00Z",
+   "home": "Olympiacos",
+   "away": "AEK Athens",
+   "fairHomeMargin": 0.27,
+   "sigma": 1.65,
+   "market": "ml3",
+   "postedHomeMl": -110.0,
+   "postedAwayMl": 290.0,
+   "postedDrawMl": 255.0,
+   "homeProb": 0.4437,
+   "noVigHomeProb": 0.4933,
+   "edge": -4.96,
+   "league": "gre1",
+   "date": "2026-12-23",
+   "gamesUsed": 104
+  },
+  {
+   "espnId": "401892116",
+   "start": "2026-12-26T08:40Z",
+   "home": "Western Sydney Wanderers FC",
+   "away": "Newcastle Jets",
+   "fairHomeMargin": 0.28,
+   "sigma": 1.65,
+   "market": "ml3",
+   "postedHomeMl": -155.0,
+   "postedAwayMl": 320.0,
+   "postedDrawMl": 350.0,
+   "homeProb": 0.4461,
+   "noVigHomeProb": 0.5691,
+   "edge": -12.3,
+   "league": "aus1",
+   "date": "2026-12-26",
+   "gamesUsed": 46
+  }
+ ]
+}

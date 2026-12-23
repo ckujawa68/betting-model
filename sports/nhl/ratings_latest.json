@@ -1,42 +1,38 @@
 {
  "model": "nhl-ratings-v1",
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "season": "2026-27",
- "gamesUsed": 581,
- "hca": 0.154,
+ "gamesUsed": 592,
+ "hca": 0.153,
  "prior": "2025-26 (history, 1498 games)",
  "ratings": [
   {
    "team": "CAR",
-   "rating": 1.01
+   "rating": 1.0
   },
   {
    "team": "COL",
-   "rating": 0.76
+   "rating": 0.75
   },
   {
    "team": "EDM",
-   "rating": 0.4
-  },
-  {
-   "team": "MIN",
-   "rating": 0.4
-  },
-  {
-   "team": "NJD",
-   "rating": 0.37
-  },
-  {
-   "team": "TBL",
-   "rating": 0.35
+   "rating": 0.39
   },
   {
    "team": "DAL",
+   "rating": 0.36
+  },
+  {
+   "team": "NJD",
+   "rating": 0.36
+  },
+  {
+   "team": "TBL",
    "rating": 0.34
   },
   {
-   "team": "VGK",
-   "rating": 0.29
+   "team": "MIN",
+   "rating": 0.33
   },
   {
    "team": "OTT",
@@ -45,6 +41,10 @@
   {
    "team": "WSH",
    "rating": 0.28
+  },
+  {
+   "team": "VGK",
+   "rating": 0.27
   },
   {
    "team": "BUF",
@@ -56,46 +56,50 @@
   },
   {
    "team": "MTL",
-   "rating": 0.11
+   "rating": 0.1
   },
   {
    "team": "STL",
-   "rating": 0.08
-  },
-  {
-   "team": "BOS",
-   "rating": -0.0
+   "rating": 0.09
   },
   {
    "team": "WPG",
-   "rating": 0.0
+   "rating": 0.01
   },
   {
    "team": "UTA",
    "rating": -0.01
   },
   {
-   "team": "NSH",
-   "rating": -0.05
+   "team": "BOS",
+   "rating": -0.03
   },
   {
-   "team": "CBJ",
-   "rating": -0.1
+   "team": "NSH",
+   "rating": -0.06
+  },
+  {
+   "team": "LAK",
+   "rating": -0.07
   },
   {
    "team": "NYI",
-   "rating": -0.1
+   "rating": -0.07
+  },
+  {
+   "team": "CBJ",
+   "rating": -0.09
   },
   {
    "team": "PHI",
    "rating": -0.1
   },
   {
-   "team": "LAK",
-   "rating": -0.14
+   "team": "NYR",
+   "rating": -0.15
   },
   {
-   "team": "NYR",
+   "team": "ANA",
    "rating": -0.16
   },
   {
@@ -103,28 +107,24 @@
    "rating": -0.17
   },
   {
-   "team": "ANA",
-   "rating": -0.19
-  },
-  {
    "team": "DET",
-   "rating": -0.27
+   "rating": -0.24
   },
   {
    "team": "SEA",
-   "rating": -0.29
-  },
-  {
-   "team": "TOR",
    "rating": -0.33
   },
   {
+   "team": "TOR",
+   "rating": -0.36
+  },
+  {
    "team": "CGY",
-   "rating": -0.6
+   "rating": -0.62
   },
   {
    "team": "SJS",
-   "rating": -0.69
+   "rating": -0.65
   },
   {
    "team": "CHI",
