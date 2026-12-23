@@ -1,23 +1,63 @@
 {
- "ranAt": "2026-12-23T13:59+00:00",
- "games": 80,
- "changed": 64,
- "newGames": 1,
+ "ranAt": "2026-12-23T14:13+00:00",
+ "games": 152,
+ "changed": 16,
+ "newGames": 0,
  "errors": [],
  "errorCount": 0,
  "leagues": {
+  "aus1": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "bel1": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
   "cbb": {
    "gamesNext24h": 9,
    "changedLast4h": 9,
    "hoursSinceAnyChange": 0.2,
-   "paidAgree": 6,
-   "paidDisagree": 3,
+   "paidAgree": 5,
+   "paidDisagree": 4,
    "stuck": false
   },
   "cfb": {
    "gamesNext24h": 4,
    "changedLast4h": 4,
    "hoursSinceAnyChange": 0.2,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "eng2": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "eng3": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "eng4": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -33,7 +73,15 @@
   "gre1": {
    "gamesNext24h": 1,
    "changedLast4h": 1,
-   "hoursSinceAnyChange": 0.7,
+   "hoursSinceAnyChange": 0.2,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "ita2": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -42,8 +90,8 @@
    "gamesNext24h": 15,
    "changedLast4h": 15,
    "hoursSinceAnyChange": 0.2,
-   "paidAgree": 9,
-   "paidDisagree": 6,
+   "paidAgree": 8,
+   "paidDisagree": 7,
    "stuck": false
   },
   "nfl": {
@@ -54,10 +102,26 @@
    "paidDisagree": 0,
    "stuck": false
   },
+  "por1": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
+  "sco1": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
   "wcbb": {
    "gamesNext24h": 5,
-   "changedLast4h": 4,
-   "hoursSinceAnyChange": 1.4,
+   "changedLast4h": 5,
+   "hoursSinceAnyChange": 0.2,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
