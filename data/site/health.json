@@ -1,54 +1,54 @@
 {
- "checkedAt": "2026-12-23T12:28+00:00",
+ "checkedAt": "2026-12-24T12:28+00:00",
  "ok": true,
  "checks": [
   {
    "name": "Odds snapshot",
    "ok": true,
    "critical": true,
-   "detail": "latest 2026-12-23T12:23+00:00 (0.1 h old); games per sport {'basketball_ncaab': 9, 'basketball_nba': 20}"
+   "detail": "latest 2026-12-24T12:23+00:00 (0.1 h old); games per sport {'basketball_nba': 5, 'americanfootball_nfl': 32}"
   },
   {
    "name": "Final scores",
    "ok": true,
    "critical": true,
-   "detail": "latest results file 2026-12-22; errors last run: 0"
+   "detail": "latest results file 2026-12-23; errors last run: 0"
   },
   {
    "name": "Hourly ESPN lines",
    "ok": true,
    "critical": true,
-   "detail": "last run 2026-12-23T12:20+00:00 (0.1 h ago), 147 games with lines, 0 fetch errors"
+   "detail": "last run 2026-12-24T12:18+00:00 (0.2 h ago), 141 games with lines, 0 fetch errors"
   },
   {
    "name": "Closing-line quality",
    "ok": true,
    "critical": false,
-   "detail": "2026-12-22: median close confirmed 8 min before tip over 95 games (target 60 or less)"
+   "detail": "2026-12-23: median close confirmed 8 min before tip over 35 games (target 60 or less)"
   },
   {
    "name": "College basketball model",
    "ok": true,
    "critical": true,
-   "detail": "asof 2026-12-23, games used 2137, fair lines 9"
+   "detail": "asof 2026-12-24, games used 2221, fair lines 0"
   },
   {
    "name": "NBA model",
    "ok": true,
    "critical": false,
-   "detail": "asof 2026-12-23, season 2026-27, games used 438, prior 2025-26 (history, 1322 games), fair lines 20"
+   "detail": "asof 2026-12-24, season 2026-27, games used 453, prior 2025-26 (history, 1322 games), fair lines 5"
   },
   {
    "name": "NHL model",
    "ok": true,
    "critical": false,
-   "detail": "asof 2026-12-23, season 2026-27, games used 592, prior 2025-26 (history, 1498 games), fair lines 0"
+   "detail": "asof 2026-12-24, season 2026-27, games used 592, prior 2025-26 (history, 1498 games), fair lines 11"
   },
   {
    "name": "Model-only picks",
    "ok": true,
    "critical": false,
-   "detail": "record 150-153-0, units -17.45, avg CLV 0.3, pending 5"
+   "detail": "record 154-154-0, units -14.81, avg CLV 0.3, pending 0"
   },
   {
    "name": "Scouting inbox",

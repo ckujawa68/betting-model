@@ -1,32 +1,32 @@
 {
- "builtAt": "2026-12-23T12:28+00:00",
+ "builtAt": "2026-12-24T12:28+00:00",
  "all": {
-  "bets": 239,
-  "graded": 239,
-  "won": 113.0,
-  "lost": 126.0,
+  "bets": 242,
+  "graded": 242,
+  "won": 115.0,
+  "lost": 127.0,
   "pushes": 0,
-  "units": -23.15,
-  "roi": -0.0968,
+  "units": -22.37,
+  "roi": -0.0924,
   "avgClaimedEv": 0.0,
-  "moneylineEvAtClose": -0.0617,
-  "moneylineClvN": 15,
-  "pointsVsClose": 0.01,
-  "pointsClvN": 157
+  "moneylineEvAtClose": -0.0693,
+  "moneylineClvN": 14,
+  "pointsVsClose": 0.13,
+  "pointsClvN": 142
  },
  "byAgreement": {
   "agree": {
-   "bets": 72,
-   "graded": 72,
-   "won": 32.0,
-   "lost": 40.0,
+   "bets": 74,
+   "graded": 74,
+   "won": 33.0,
+   "lost": 41.0,
    "pushes": 0,
-   "units": -11.11,
-   "roi": -0.1543,
+   "units": -11.19,
+   "roi": -0.1512,
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": 0.02,
+   "pointsVsClose": 0.07,
    "pointsClvN": 44
   },
   "disagree": {
@@ -40,8 +40,8 @@
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": -0.01,
    "moneylineClvN": 1,
-   "pointsVsClose": -0.15,
-   "pointsClvN": 40
+   "pointsVsClose": -0.13,
+   "pointsClvN": 39
   },
   "neutral": {
    "bets": 31,
@@ -54,38 +54,38 @@
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": 0.18,
-   "pointsClvN": 22
+   "pointsVsClose": 0.19,
+   "pointsClvN": 21
   },
   "no-model": {
-   "bets": 74,
-   "graded": 74,
-   "won": 33.0,
+   "bets": 75,
+   "graded": 75,
+   "won": 34.0,
    "lost": 41.0,
    "pushes": 0,
-   "units": -10.99,
-   "roi": -0.1486,
+   "units": -10.15,
+   "roi": -0.1353,
    "avgClaimedEv": 0.0,
-   "moneylineEvAtClose": -0.0654,
-   "moneylineClvN": 14,
-   "pointsVsClose": 0.06,
-   "pointsClvN": 51
+   "moneylineEvAtClose": -0.0739,
+   "moneylineClvN": 13,
+   "pointsVsClose": 0.42,
+   "pointsClvN": 38
   }
  },
  "byLeague": {
   "cbb": {
    "agree": {
-    "bets": 72,
-    "graded": 72,
-    "won": 32.0,
-    "lost": 40.0,
+    "bets": 74,
+    "graded": 74,
+    "won": 33.0,
+    "lost": 41.0,
     "pushes": 0,
-    "units": -11.11,
-    "roi": -0.1543,
+    "units": -11.19,
+    "roi": -0.1512,
     "avgClaimedEv": 0.0,
     "moneylineEvAtClose": null,
     "moneylineClvN": 0,
-    "pointsVsClose": 0.02,
+    "pointsVsClose": 0.07,
     "pointsClvN": 44
    },
    "disagree": {
@@ -99,8 +99,8 @@
     "avgClaimedEv": 0.0,
     "moneylineEvAtClose": null,
     "moneylineClvN": 0,
-    "pointsVsClose": -0.15,
-    "pointsClvN": 40
+    "pointsVsClose": -0.13,
+    "pointsClvN": 39
    }
   },
   "epl": {
@@ -226,18 +226,18 @@
  },
  "byLeanSize": {
   "0.5-1 pt": {
-   "bets": 208,
-   "graded": 208,
-   "won": 98.0,
-   "lost": 110.0,
+   "bets": 211,
+   "graded": 211,
+   "won": 100.0,
+   "lost": 111.0,
    "pushes": 0,
-   "units": -20.14,
-   "roi": -0.0968,
+   "units": -19.37,
+   "roi": -0.0918,
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": -0.08,
-   "pointsClvN": 147
+   "pointsVsClose": 0.03,
+   "pointsClvN": 132
   },
   "1-2 pts": {
    "bets": 11,
@@ -269,6 +269,57 @@
   }
  },
  "recent": [
+  {
+   "date": "2026-12-23",
+   "league": "cbb",
+   "market": "spreads",
+   "agree": "agree",
+   "game": "Georgetown Hoyas at UConn Huskies",
+   "side": "home",
+   "point": -15.5,
+   "price": -108,
+   "leanSize": 0.65,
+   "modelEdge": 2.5,
+   "won": 1.0,
+   "wt": 1.0,
+   "profit": 0.9259,
+   "ev": 0.0,
+   "clv": -2.0
+  },
+  {
+   "date": "2026-12-23",
+   "league": "cbb",
+   "market": "totals",
+   "agree": "agree",
+   "game": "St. John's Red Storm at Seton Hall Pirates",
+   "side": "under",
+   "point": 142.5,
+   "price": -110,
+   "leanSize": 0.71,
+   "modelEdge": -4.8,
+   "won": 0.0,
+   "wt": 1.0,
+   "profit": -1.0,
+   "ev": 0.0,
+   "clv": 3.0
+  },
+  {
+   "date": "2026-12-23",
+   "league": "nba",
+   "market": "spreads",
+   "agree": "no-model",
+   "game": "Dallas Mavericks at Sacramento Kings",
+   "side": "away",
+   "point": -5.5,
+   "price": -118,
+   "leanSize": 0.5,
+   "modelEdge": null,
+   "won": 1.0,
+   "wt": 1.0,
+   "profit": 0.8475,
+   "ev": 0.0,
+   "clv": 2.0
+  },
   {
    "date": "2026-12-22",
    "league": "cbb",
@@ -642,57 +693,6 @@
    "profit": 0.9524,
    "ev": 0.0,
    "clv": null
-  },
-  {
-   "date": "2026-12-21",
-   "league": "cbb",
-   "market": "totals",
-   "agree": "neutral",
-   "game": "Northern Arizona Lumberjacks at Iowa State Cyclones",
-   "side": "over",
-   "point": 137.5,
-   "price": -111,
-   "leanSize": 0.51,
-   "modelEdge": 0.7,
-   "won": 0.0,
-   "wt": 1.0,
-   "profit": -1.0,
-   "ev": 0.0,
-   "clv": 0.0
-  },
-  {
-   "date": "2026-12-21",
-   "league": "cbb",
-   "market": "spreads",
-   "agree": "disagree",
-   "game": "Cleveland St Vikings at Pittsburgh Panthers",
-   "side": "away",
-   "point": 25.5,
-   "price": -110,
-   "leanSize": 0.5,
-   "modelEdge": 3.9,
-   "won": 0.0,
-   "wt": 1.0,
-   "profit": -1.0,
-   "ev": 0.0,
-   "clv": 0.0
-  },
-  {
-   "date": "2026-12-21",
-   "league": "cbb",
-   "market": "spreads",
-   "agree": "agree",
-   "game": "Jacksonville St Gamecocks at Wichita St Shockers",
-   "side": "home",
-   "point": -16.5,
-   "price": -105,
-   "leanSize": 0.95,
-   "modelEdge": 4.8,
-   "won": 0.0,
-   "wt": 1.0,
-   "profit": -1.0,
-   "ev": 0.0,
-   "clv": -2.0
   }
  ],
  "note": "H13: DraftKings' price on the side Pinnacle's fair line leans to, logged once per game each morning; 'agree' = our model points the same way by a clear margin. Decision at 300 graded 'agree' bets: closing value above zero and return >= 0 in two separate periods, and better than 'disagree'. A test only; it changes no pick."

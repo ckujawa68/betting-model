@@ -1,7 +1,7 @@
 {
  "weekStart": "2026-12-14",
  "weekEnd": "2026-12-20",
- "builtOn": "2026-12-23",
+ "builtOn": "2026-12-24",
  "real": {
   "week": {
    "w": 15,
@@ -34,14 +34,14 @@
    "pending": 0
   },
   "season": {
-   "w": 67,
-   "l": 78,
+   "w": 68,
+   "l": 82,
    "p": 2,
-   "units": -4.65,
-   "hit": 0.462,
-   "clv": 0.23,
-   "clvN": 100,
-   "pending": 5
+   "units": -7.71,
+   "hit": 0.453,
+   "clv": 0.25,
+   "clvN": 104,
+   "pending": 6
   },
   "bySport": {
    "cbb": {
@@ -108,14 +108,14 @@
    "pending": 0
   },
   "season": {
-   "w": 400,
-   "l": 442,
+   "w": 430,
+   "l": 472,
    "p": 2,
-   "units": -71.59,
-   "hit": 0.475,
+   "units": -74.57,
+   "hit": 0.477,
    "clv": 0.12,
-   "clvN": 587,
-   "pending": 67
+   "clvN": 647,
+   "pending": 13
   }
  },
  "scout": {
@@ -153,14 +153,14 @@
     "pending": 0
    },
    "season": {
-    "w": 150,
-    "l": 153,
+    "w": 154,
+    "l": 154,
     "p": 0,
-    "units": -17.45,
-    "hit": 0.495,
+    "units": -14.81,
+    "hit": 0.5,
     "clv": 0.3,
-    "clvN": 303,
-    "pending": 5
+    "clvN": 308,
+    "pending": 0
    }
   },
   "nba-ratings-v1": {
@@ -182,7 +182,7 @@
     "hit": 0.143,
     "clv": 0.14,
     "clvN": 7,
-    "pending": 0
+    "pending": 2
    }
   },
   "nhl-ratings-v1": {
@@ -212,46 +212,46 @@
   {
    "id": "real",
    "label": "Real picks",
-   "scored": 145,
-   "logLoss": 0.6686,
-   "marketLogLoss": 0.6681,
-   "skill": -0.0005,
-   "clv": 0.23
+   "scored": 150,
+   "logLoss": 0.6699,
+   "marketLogLoss": 0.6686,
+   "skill": -0.0013,
+   "clv": 0.25
   },
   {
    "id": "practice",
    "label": "Practice picks",
-   "scored": 842,
-   "logLoss": 0.6876,
-   "marketLogLoss": 0.686,
-   "skill": -0.0016,
+   "scored": 902,
+   "logLoss": 0.6877,
+   "marketLogLoss": 0.6863,
+   "skill": -0.0014,
    "clv": 0.12
   },
   {
    "id": "model-board-raw",
    "label": "CBB ratings model, every game",
-   "scored": 519,
-   "logLoss": 0.725,
+   "scored": 528,
+   "logLoss": 0.7238,
    "marketLogLoss": 0.6929,
-   "skill": -0.0322,
-   "clv": 0.1
+   "skill": -0.0309,
+   "clv": 0.12
   },
   {
    "id": "model-board-blend",
    "label": "CBB market blend, every game",
-   "scored": 488,
-   "logLoss": 0.6931,
+   "scored": 497,
+   "logLoss": 0.693,
    "marketLogLoss": 0.6928,
-   "skill": -0.0003,
-   "clv": 0.12
+   "skill": -0.0002,
+   "clv": 0.14
   },
   {
    "id": "model-picks-raw",
    "label": "CBB ratings model, its bets",
-   "scored": 287,
-   "logLoss": 0.7601,
-   "marketLogLoss": 0.6939,
-   "skill": -0.0662,
+   "scored": 292,
+   "logLoss": 0.757,
+   "marketLogLoss": 0.694,
+   "skill": -0.063,
    "clv": 0.3
   },
   {
