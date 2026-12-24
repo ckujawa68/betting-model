@@ -1,15 +1,23 @@
 {
- "ranAt": "2026-12-24T17:20+00:00",
- "games": 67,
- "changed": 1,
- "newGames": 0,
+ "ranAt": "2026-12-24T17:34+00:00",
+ "games": 71,
+ "changed": 12,
+ "newGames": 4,
  "errors": [],
  "errorCount": 0,
  "leagues": {
+  "cbb": {
+   "gamesNext24h": 0,
+   "changedLast4h": 0,
+   "hoursSinceAnyChange": null,
+   "paidAgree": 0,
+   "paidDisagree": 0,
+   "stuck": false
+  },
   "cfb": {
    "gamesNext24h": 2,
    "changedLast4h": 2,
-   "hoursSinceAnyChange": 0.2,
+   "hoursSinceAnyChange": 0.5,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
@@ -25,7 +33,7 @@
   "nba": {
    "gamesNext24h": 1,
    "changedLast4h": 1,
-   "hoursSinceAnyChange": 0.2,
+   "hoursSinceAnyChange": 0.5,
    "paidAgree": 0,
    "paidDisagree": 0,
    "stuck": false
