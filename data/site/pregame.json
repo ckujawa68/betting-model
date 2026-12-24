@@ -1,222 +1,211 @@
 {
- "builtAt": "2026-12-23T19:16+00:00",
- "date": "2026-12-23",
- "target": "2026-12-23T20:30+00:00",
+ "builtAt": "2026-12-24T18:16+00:00",
+ "date": "2026-12-24",
+ "target": "2026-12-24T19:30+00:00",
  "picks": [
   {
-   "id": "2026-12-23-sas-bkn-ml",
-   "league": "nba",
-   "espnId": "401910176",
-   "pick": "Brooklyn Nets ML (Kalshi 18c, about +425 after fee)",
-   "game": "San Antonio Spurs at Brooklyn Nets",
-   "start": "2026-12-24T00:40+00:00",
-   "edgeTier": "edge",
+   "id": "2026-12-24-sdsu-unlv-ml",
+   "league": "cfb",
+   "espnId": "401874416",
+   "pick": "San Diego State ML +130 (DraftKings)",
+   "game": "San Diego State Aztecs vs. UNLV Rebels (Hawaii Bowl, Honolulu, neutral)",
+   "start": "2026-12-25T00:00+00:00",
+   "edgeTier": "fill",
    "top3": true,
-   "number1": true,
+   "number1": false,
    "morning": {
-    "book": "kalshi",
+    "book": "draftkings",
     "line": null,
-    "price": 425
+    "price": 130
    },
-   "side": "home",
+   "side": "away",
    "market": "h2h",
-   "home": "Brooklyn Nets",
-   "away": "San Antonio Spurs",
+   "home": "UNLV Rebels",
+   "away": "San Diego State Aztecs",
    "now": {
-    "book": "fanduel",
+    "book": "draftkings",
     "line": null,
-    "price": 420,
-    "at": "2026-12-23T19:16+00:00"
+    "price": 170,
+    "at": "2026-12-24T18:16+00:00"
    },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0026,
-   "edgeMorning": 0.0142,
-   "edgeNow": 0.0096,
+   "draftkingsNow": {
+    "book": "draftkings",
+    "line": null,
+    "price": 170,
+    "at": "2026-12-24T18:16+00:00"
+   },
+   "pinnacleMove": null,
+   "edgeMorning": -0.0178,
+   "edgeNow": 0.0466,
    "verdict": "STILL GOOD",
    "why": "edge still there; market steady",
    "snapshots": {
-    "morning": "2026-12-23T12:23+00:00",
-    "latest": "2026-12-23T19:16+00:00"
+    "morning": null,
+    "latest": null
    }
   },
   {
-   "id": "2026-12-23-cle-was-ml",
-   "league": "nba",
-   "espnId": "401910174",
-   "pick": "Washington Wizards ML +250 (DraftKings)",
-   "game": "Cleveland Cavaliers at Washington Wizards",
-   "start": "2026-12-24T00:10+00:00",
-   "edgeTier": "edge",
+   "id": "2026-12-24-wyo-tul-ml",
+   "league": "cfb",
+   "espnId": "401874415",
+   "pick": "Tulane ML -102 (DraftKings)",
+   "game": "Wyoming Cowboys vs. Tulane Green Wave (New Mexico Bowl, Albuquerque, neutral)",
+   "start": "2026-12-24T19:30+00:00",
+   "edgeTier": "fill",
    "top3": false,
    "number1": false,
    "morning": {
     "book": "draftkings",
     "line": null,
-    "price": 250
+    "price": -102
    },
    "side": "home",
    "market": "h2h",
-   "home": "Washington Wizards",
-   "away": "Cleveland Cavaliers",
-   "now": {
-    "book": "fanduel",
-    "line": null,
-    "price": 275,
-    "at": "2026-12-23T19:16+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0148,
-   "edgeMorning": 0.0012,
-   "edgeNow": 0.0054,
-   "verdict": "SMALLER STAKE",
-   "why": "still an edge at the new price, but the sharp market moved against us",
-   "snapshots": {
-    "morning": "2026-12-23T12:23+00:00",
-    "latest": "2026-12-23T19:16+00:00"
-   }
-  },
-  {
-   "id": "2026-12-23-bsu-unm-p15",
-   "league": "cbb",
-   "espnId": "401929173",
-   "pick": "Boise State +1.5 (Kalshi 44c, about +119 after fee)",
-   "game": "Boise State Broncos vs. New Mexico Lobos (San Juan Capistrano, Calif., neutral)",
-   "start": "2026-12-23T20:30+00:00",
-   "edgeTier": "edge",
-   "top3": true,
-   "number1": false,
-   "morning": {
-    "book": "kalshi",
-    "line": 1.5,
-    "price": 119
-   },
-   "side": "away",
-   "market": "spreads",
-   "home": "New Mexico Lobos",
-   "away": "Boise State Broncos",
-   "now": {
-    "book": "fanduel",
-    "line": 3.5,
-    "price": -115,
-    "at": "2026-12-23T19:16+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0081,
-   "edgeMorning": 0.0066,
-   "edgeNow": -0.0112,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-23T12:23+00:00",
-    "latest": "2026-12-23T19:16+00:00"
-   }
-  },
-  {
-   "id": "2026-12-23-idaho-asu-p205",
-   "league": "cbb",
-   "espnId": "401921738",
-   "pick": "Idaho +20.5 (Kalshi 47c, about +105 after fee)",
-   "game": "Idaho Vandals at Arizona State Sun Devils",
-   "start": "2026-12-24T01:00+00:00",
-   "edgeTier": "edge",
-   "top3": true,
-   "number1": false,
-   "morning": {
-    "book": "kalshi",
-    "line": 20.5,
-    "price": 105
-   },
-   "side": "away",
-   "market": "spreads",
-   "home": "Arizona St Sun Devils",
-   "away": "Idaho Vandals",
-   "now": {
-    "book": "kalshi",
-    "line": 20.5,
-    "price": 108,
-    "at": "2026-12-23T19:16+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0136,
-   "edgeMorning": 0.0043,
-   "edgeNow": -0.0201,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-23T12:23+00:00",
-    "latest": "2026-12-23T19:16+00:00"
-   }
-  },
-  {
-   "id": "2026-12-23-sju-shu-p85",
-   "league": "cbb",
-   "espnId": "401920577",
-   "pick": "Seton Hall +8.5 -104 (FanDuel)",
-   "game": "St. John's Red Storm at Seton Hall Pirates",
-   "start": "2026-12-24T01:00+00:00",
-   "edgeTier": "edge",
-   "top3": false,
-   "number1": false,
-   "morning": {
-    "book": "fanduel",
-    "line": 8.5,
-    "price": -104
-   },
-   "side": "home",
-   "market": "spreads",
-   "home": "Seton Hall Pirates",
-   "away": "St. John's Red Storm",
+   "home": "Tulane Green Wave",
+   "away": "Wyoming Cowboys",
    "now": {
     "book": "draftkings",
-    "line": 7.5,
-    "price": -103,
-    "at": "2026-12-23T19:16+00:00"
+    "line": null,
+    "price": -108,
+    "at": "2026-12-24T18:16+00:00"
    },
-   "draftkingsNow": null,
-   "pinnacleMove": 0.0122,
-   "edgeMorning": 0.0013,
-   "edgeNow": -0.0141,
+   "draftkingsNow": {
+    "book": "draftkings",
+    "line": null,
+    "price": -108,
+    "at": "2026-12-24T18:16+00:00"
+   },
+   "pinnacleMove": null,
+   "edgeMorning": -0.0224,
+   "edgeNow": -0.0366,
    "verdict": "SKIP",
-   "why": "edge gone at the best current price",
+   "why": "still no edge (fill pick)",
    "snapshots": {
-    "morning": "2026-12-23T12:23+00:00",
-    "latest": "2026-12-23T19:16+00:00"
+    "morning": null,
+    "latest": null
    }
   },
   {
-   "id": "2026-12-23-min-mil-ml",
-   "league": "nba",
-   "espnId": "401910181",
-   "pick": "Milwaukee Bucks ML +370 (FanDuel)",
-   "game": "Minnesota Timberwolves at Milwaukee Bucks",
-   "start": "2026-12-24T01:10+00:00",
-   "edgeTier": "edge",
+   "id": "2026-12-24-hou-phi-ml",
+   "league": "nfl",
+   "espnId": "401873140",
+   "pick": "Philadelphia Eagles ML +272 (DraftKings)",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "start": "2026-12-25T01:15+00:00",
+   "edgeTier": "fill",
    "top3": false,
    "number1": false,
    "morning": {
-    "book": "fanduel",
+    "book": "draftkings",
     "line": null,
-    "price": 370
+    "price": 272
    },
    "side": "home",
    "market": "h2h",
-   "home": "Milwaukee Bucks",
-   "away": "Minnesota Timberwolves",
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
+   "now": {
+    "book": "draftkings",
+    "line": null,
+    "price": 248,
+    "at": "2026-12-24T18:16+00:00"
+   },
+   "draftkingsNow": {
+    "book": "draftkings",
+    "line": null,
+    "price": 248,
+    "at": "2026-12-24T18:16+00:00"
+   },
+   "pinnacleMove": null,
+   "edgeMorning": -0.0171,
+   "edgeNow": -0.0357,
+   "verdict": "SKIP",
+   "why": "still no edge (fill pick)",
+   "snapshots": {
+    "morning": null,
+    "latest": null
+   }
+  },
+  {
+   "id": "2026-12-24-hou-phi-p7",
+   "league": "nfl",
+   "espnId": "401873140",
+   "pick": "Philadelphia Eagles +7 -112 (DraftKings)",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "start": "2026-12-25T01:15+00:00",
+   "edgeTier": "fill",
+   "top3": true,
+   "number1": true,
+   "morning": {
+    "book": "draftkings",
+    "line": 7,
+    "price": -112
+   },
+   "side": "home",
+   "market": "spreads",
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
    "now": {
     "book": "fanduel",
-    "line": null,
-    "price": 400,
-    "at": "2026-12-23T19:16+00:00"
+    "line": 7.0,
+    "price": -108,
+    "at": "2026-12-24T12:23+00:00"
    },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0101,
-   "edgeMorning": 0.0018,
-   "edgeNow": 0.0045,
+   "draftkingsNow": {
+    "book": "draftkings",
+    "line": 6.5,
+    "price": -111,
+    "at": "2026-12-24T18:16+00:00"
+   },
+   "pinnacleMove": 0.0,
+   "edgeMorning": -0.0129,
+   "edgeNow": -0.0035,
    "verdict": "SKIP",
-   "why": "edge gone at the best current price",
+   "why": "still no edge (fill pick)",
    "snapshots": {
-    "morning": "2026-12-23T12:23+00:00",
-    "latest": "2026-12-23T19:16+00:00"
+    "morning": "2026-12-24T12:23+00:00",
+    "latest": "2026-12-24T12:23+00:00"
+   }
+  },
+  {
+   "id": "2026-12-24-hou-phi-u355",
+   "league": "nfl",
+   "espnId": "401873140",
+   "pick": "Under 35.5 -107 (DraftKings)",
+   "game": "Houston Texans at Philadelphia Eagles",
+   "start": "2026-12-25T01:15+00:00",
+   "edgeTier": "fill",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "draftkings",
+    "line": 35.5,
+    "price": -107
+   },
+   "side": "under",
+   "market": "totals",
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
+   "now": {
+    "book": "draftkings",
+    "line": 35.5,
+    "price": -104,
+    "at": "2026-12-24T18:16+00:00"
+   },
+   "draftkingsNow": {
+    "book": "draftkings",
+    "line": 35.5,
+    "price": -104,
+    "at": "2026-12-24T18:16+00:00"
+   },
+   "pinnacleMove": 0.0,
+   "edgeMorning": -0.0135,
+   "edgeNow": -0.0065,
+   "verdict": "SKIP",
+   "why": "still no edge (fill pick)",
+   "snapshots": {
+    "morning": "2026-12-24T12:23+00:00",
+    "latest": "2026-12-24T12:23+00:00"
    }
   }
  ],
