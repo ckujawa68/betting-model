@@ -6402,5 +6402,57 @@
    }
   },
   "checked": "2026-12-24"
+ },
+ {
+  "sport": "nfl",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "weekday",
+   "pub_low"
+  ],
+  "title": "Unpopular NFL underdogs in weekday standalone games",
+  "story": "Thursday, Monday and holiday games are standalone national-TV slates where recreational handle is heaviest and piles onto favorites and popular teams; books can shade the favorite, leaving the unpopular dog a half point or more too high.",
+  "id": "L081",
+  "source": "story",
+  "since": "2026-12-24",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cfb",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "playoff",
+   "tot_steam_down"
+  ],
+  "title": "Follow bowl-season total steam down (bet at the close)",
+  "story": "Bowl totals move late on opt-outs, portal departures and weather that the opener could not know; when the total is steamed down the information is real and the close may still not fully reflect depleted offenses.",
+  "id": "L082",
+  "source": "story",
+  "since": "2026-12-24",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "early",
+   "tot_steam_down"
+  ],
+  "title": "Early-season NHL unders after total steam down",
+  "story": "Early in the season NHL totals lean on last year's scoring and move mainly on confirmed goalies; a total steamed down early usually means a strong starter or a weak lineup, and thin early-season totals markets may under-move.",
+  "id": "L083",
+  "source": "story",
+  "since": "2026-12-24",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
