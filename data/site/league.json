@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T17:57+00:00",
+ "updated": "2026-12-25T12:23+00:00",
  "rule": "proven: 200+ graded bets, units above 0 and closing-line value t of 2 or more on 100+ closes. promising: 50+ graded and closing-line value t of 1.5 or more on 30+ closes. failing: 100+ graded and return below -8%, or closing-line value t of -1.5 or less on 30+ closes. Everything else: unproven. A hot streak never changes a status.",
  "about": "Every mechanical model with its own graded record. Closing-line value (CLV) is points better than DraftKings' closing line , counted only when the close was confirmed 60 minutes or less before the start. The three RULE rows are walk-forward tests of how to choose a model each day.",
  "trueCloses": {
-  "games": 1065,
-  "withTrueClose": 785,
-  "share": 0.737
+  "games": 1036,
+  "withTrueClose": 788,
+  "share": 0.761
  },
  "hotNow": "fade-claude-edge",
  "bestClvNow": "claude-edge",
@@ -122,21 +122,21 @@
     "rate": 0.4819
    },
    "last14": {
-    "n": 456,
-    "w": 213.0,
-    "l": 243.0,
+    "n": 444,
+    "w": 206.0,
+    "l": 238.0,
     "p": 0,
-    "units": -14.19,
-    "roi": -0.0311,
-    "rate": 0.4671
+    "units": -16.42,
+    "roi": -0.037,
+    "rate": 0.464
    },
    "last7": {
-    "n": 293,
-    "w": 133.0,
-    "l": 160.0,
+    "n": 271,
+    "w": 123.0,
+    "l": 148.0,
     "p": 0,
-    "units": -9.83,
-    "roi": -0.0336,
+    "units": -6.55,
+    "roi": -0.0242,
     "rate": 0.4539
    },
    "last10": "LLLLWWWLWW",
@@ -165,22 +165,22 @@
     "rate": 0.5
    },
    "last14": {
-    "n": 164,
-    "w": 78.0,
-    "l": 86.0,
+    "n": 159,
+    "w": 75.0,
+    "l": 84.0,
     "p": 1,
-    "units": -15.25,
-    "roi": -0.0924,
-    "rate": 0.4756
+    "units": -15.69,
+    "roi": -0.0981,
+    "rate": 0.4717
    },
    "last7": {
-    "n": 103,
-    "w": 46.0,
-    "l": 57.0,
+    "n": 89,
+    "w": 39.0,
+    "l": 50.0,
     "p": 1,
-    "units": -15.35,
-    "roi": -0.1476,
-    "rate": 0.4466
+    "units": -14.59,
+    "roi": -0.1622,
+    "rate": 0.4382
    },
    "last10": "LLWWWWLWLW",
    "streak": "W1",
@@ -251,22 +251,22 @@
     "rate": 0.3804
    },
    "last14": {
-    "n": 50,
-    "w": 17.0,
-    "l": 33.0,
+    "n": 46,
+    "w": 16.0,
+    "l": 30.0,
     "p": 0,
-    "units": -8.85,
-    "roi": -0.177,
-    "rate": 0.34
+    "units": -6.76,
+    "roi": -0.1469,
+    "rate": 0.3478
    },
    "last7": {
-    "n": 28,
-    "w": 11.0,
-    "l": 17.0,
+    "n": 24,
+    "w": 9.0,
+    "l": 15.0,
     "p": 0,
-    "units": 0.9,
-    "roi": 0.0322,
-    "rate": 0.3929
+    "units": -0.41,
+    "roi": -0.0169,
+    "rate": 0.375
    },
    "last10": "LWLLLLWLLW",
    "streak": "W1",
@@ -303,13 +303,13 @@
     "rate": 0.5381
    },
    "last7": {
-    "n": 105,
-    "w": 62.0,
-    "l": 43.0,
+    "n": 97,
+    "w": 55.0,
+    "l": 42.0,
     "p": 0,
-    "units": 13.03,
-    "roi": 0.1241,
-    "rate": 0.5905
+    "units": 7.85,
+    "roi": 0.081,
+    "rate": 0.567
    },
    "last10": "WLWWWLWWWW",
    "streak": "W4",
@@ -337,22 +337,22 @@
     "rate": 0.4844
    },
    "last14": {
-    "n": 169,
-    "w": 79.0,
-    "l": 90.0,
+    "n": 165,
+    "w": 78.0,
+    "l": 87.0,
     "p": 0,
-    "units": -12.53,
-    "roi": -0.0741,
-    "rate": 0.4675
+    "units": -10.66,
+    "roi": -0.0646,
+    "rate": 0.4727
    },
    "last7": {
-    "n": 112,
-    "w": 48.0,
-    "l": 64.0,
+    "n": 105,
+    "w": 43.0,
+    "l": 62.0,
     "p": 0,
-    "units": -17.45,
-    "roi": -0.1558,
-    "rate": 0.4286
+    "units": -20.41,
+    "roi": -0.1944,
+    "rate": 0.4095
    },
    "last10": "WWWLLWLWWL",
    "streak": "L1",
@@ -380,22 +380,22 @@
     "rate": 0.4459
    },
    "last14": {
-    "n": 63,
+    "n": 62,
     "w": 28.0,
-    "l": 35.0,
+    "l": 34.0,
     "p": 0,
-    "units": -9.8,
-    "roi": -0.1556,
-    "rate": 0.4444
+    "units": -8.8,
+    "roi": -0.1419,
+    "rate": 0.4516
    },
    "last7": {
-    "n": 31,
-    "w": 12.0,
+    "n": 30,
+    "w": 11.0,
     "l": 19.0,
     "p": 0,
-    "units": -8.23,
-    "roi": -0.2655,
-    "rate": 0.3871
+    "units": -9.0,
+    "roi": -0.3,
+    "rate": 0.3667
    },
    "last10": "LLLWWLWLWL",
    "streak": "L1",
@@ -423,22 +423,22 @@
     "rate": 0.5714
    },
    "last14": {
-    "n": 18,
-    "w": 10.0,
+    "n": 17,
+    "w": 9.0,
     "l": 8.0,
     "p": 0,
-    "units": 6.09,
-    "roi": 0.3382,
-    "rate": 0.5556
+    "units": 4.95,
+    "roi": 0.2911,
+    "rate": 0.5294
    },
    "last7": {
-    "n": 3,
+    "n": 2,
     "w": 1.0,
-    "l": 2.0,
+    "l": 1.0,
     "p": 0,
-    "units": -1.07,
-    "roi": -0.358,
-    "rate": 0.3333
+    "units": -0.07,
+    "roi": -0.0371,
+    "rate": 0.5
    },
    "last10": "LWWLLWLLWL",
    "streak": "L1",
@@ -466,22 +466,22 @@
     "rate": 0.485
    },
    "last14": {
-    "n": 145,
-    "w": 71.0,
-    "l": 74.0,
+    "n": 141,
+    "w": 70.0,
+    "l": 71.0,
     "p": 0,
-    "units": -9.43,
-    "roi": -0.0651,
-    "rate": 0.4897
+    "units": -7.36,
+    "roi": -0.0522,
+    "rate": 0.4965
    },
    "last7": {
-    "n": 75,
-    "w": 37.0,
-    "l": 38.0,
+    "n": 70,
+    "w": 34.0,
+    "l": 36.0,
     "p": 0,
-    "units": -4.29,
-    "roi": -0.0573,
-    "rate": 0.4933
+    "units": -4.93,
+    "roi": -0.0705,
+    "rate": 0.4857
    },
    "last10": "WLLWWWWLWL",
    "streak": "L1",
@@ -518,13 +518,13 @@
     "rate": 0.4619
    },
    "last7": {
-    "n": 105,
-    "w": 43.0,
-    "l": 62.0,
+    "n": 97,
+    "w": 42.0,
+    "l": 55.0,
     "p": 0,
-    "units": -22.91,
-    "roi": -0.2182,
-    "rate": 0.4095
+    "units": -16.82,
+    "roi": -0.1734,
+    "rate": 0.433
    },
    "last10": "LWLLLWLLLL",
    "streak": "L4",
@@ -552,22 +552,22 @@
     "rate": 0.6196
    },
    "last14": {
-    "n": 50,
-    "w": 33.0,
-    "l": 17.0,
+    "n": 46,
+    "w": 30.0,
+    "l": 16.0,
     "p": 0,
-    "units": 1.42,
-    "roi": 0.0284,
-    "rate": 0.66
+    "units": 0.42,
+    "roi": 0.0092,
+    "rate": 0.6522
    },
    "last7": {
-    "n": 28,
-    "w": 17.0,
-    "l": 11.0,
+    "n": 24,
+    "w": 15.0,
+    "l": 9.0,
     "p": 0,
-    "units": -2.14,
-    "roi": -0.0763,
-    "rate": 0.6071
+    "units": -0.53,
+    "roi": -0.0221,
+    "rate": 0.625
    },
    "last10": "WLWWWWLWWL",
    "streak": "L1",
@@ -681,22 +681,22 @@
     "rate": 0.2923
    },
    "last14": {
-    "n": 61,
-    "w": 18.0,
-    "l": 43.0,
+    "n": 58,
+    "w": 16.0,
+    "l": 42.0,
     "p": 0,
-    "units": -4.34,
-    "roi": -0.0711,
-    "rate": 0.2951
+    "units": -4.53,
+    "roi": -0.0781,
+    "rate": 0.2759
    },
    "last7": {
-    "n": 39,
-    "w": 12.0,
-    "l": 27.0,
+    "n": 36,
+    "w": 11.0,
+    "l": 25.0,
     "p": 0,
-    "units": 2.19,
-    "roi": 0.0561,
-    "rate": 0.3077
+    "units": 2.54,
+    "roi": 0.0705,
+    "rate": 0.3056
    },
    "last10": "WWLWLLLLLL",
    "streak": "L6",
@@ -767,22 +767,22 @@
     "rate": 0.4863
    },
    "last14": {
-    "n": 1599,
-    "w": 759.0,
-    "l": 840.0,
+    "n": 1561,
+    "w": 740.0,
+    "l": 821.0,
     "p": 1,
-    "units": -84.69,
+    "units": -82.67,
     "roi": -0.0529,
-    "rate": 0.4747
+    "rate": 0.4741
    },
    "last7": {
-    "n": 932,
-    "w": 427.0,
-    "l": 505.0,
+    "n": 855,
+    "w": 388.0,
+    "l": 467.0,
     "p": 1,
-    "units": -65.62,
-    "roi": -0.0703,
-    "rate": 0.4582
+    "units": -63.39,
+    "roi": -0.0741,
+    "rate": 0.4538
    },
    "last10": "WWWWLLWWLW",
    "streak": "W1",
@@ -819,13 +819,13 @@
     "rate": 0.5412
    },
    "last7": {
-    "n": 75,
-    "w": 40.0,
-    "l": 35.0,
+    "n": 70,
+    "w": 37.0,
+    "l": 33.0,
     "p": 0,
-    "units": 1.61,
-    "roi": 0.0214,
-    "rate": 0.5333
+    "units": 0.97,
+    "roi": 0.0138,
+    "rate": 0.5286
    },
    "last10": "LWLLLLWLLW",
    "streak": "W1",
@@ -853,22 +853,22 @@
     "rate": 0.5682
    },
    "last14": {
-    "n": 44,
-    "w": 25.0,
-    "l": 19.0,
+    "n": 39,
+    "w": 22.0,
+    "l": 17.0,
     "p": 0,
-    "units": -3.42,
-    "roi": -0.0777,
-    "rate": 0.5682
+    "units": -3.86,
+    "roi": -0.0991,
+    "rate": 0.5641
    },
    "last7": {
-    "n": 28,
-    "w": 17.0,
-    "l": 11.0,
+    "n": 24,
+    "w": 15.0,
+    "l": 9.0,
     "p": 0,
-    "units": -2.14,
-    "roi": -0.0763,
-    "rate": 0.6071
+    "units": -0.53,
+    "roi": -0.0221,
+    "rate": 0.625
    },
    "last10": "WLWWWWLWWL",
    "streak": "L1",
