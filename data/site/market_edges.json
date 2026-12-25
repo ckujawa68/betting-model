@@ -1,7 +1,7 @@
 {
- "builtAt": "2026-12-25T12:23+00:00",
+ "builtAt": "2026-12-25T15:43+00:00",
  "snapshots": {
-  "basketball_nba": "2026-12-25T12:23+00:00",
+  "basketball_nba": "2026-12-25T15:43+00:00",
   "americanfootball_nfl": "2026-12-25T12:23+00:00",
   "icehockey_nhl": "2026-12-25T12:23+00:00",
   "soccer_epl": "2026-12-25T12:23+00:00"
@@ -29,19 +29,19 @@
   }
  },
  "rule": "fair = Pinnacle no-vig at the same moment (spreads and totals moved to the book's number when it differs by up to 1.5 points); ev = decimal price (after exchange fees) x fair - 1",
- "compared": 1636,
- "positive": 66,
+ "compared": 1634,
+ "positive": 53,
  "positiveByBook": {
-  "fanduel": 11,
-  "betrivers": 13,
-  "hardrockbet": 7,
-  "ballybet": 15,
-  "draftkings": 12,
-  "betmgm": 3,
-  "espnbet": 4,
-  "kalshi": 1
+  "draftkings": 11,
+  "betrivers": 11,
+  "ballybet": 13,
+  "fanduel": 9,
+  "espnbet": 2,
+  "kalshi": 1,
+  "betmgm": 2,
+  "hardrockbet": 4
  },
- "atLeast1pct": 9,
+ "atLeast1pct": 8,
  "candidates": [
   {
    "side": "home",
@@ -114,30 +114,6 @@
    "home": "Miami Dolphins",
    "away": "Buffalo Bills",
    "market": "totals"
-  },
-  {
-   "side": "away",
-   "point": null,
-   "book": "fanduel",
-   "role": "primary",
-   "price": 172,
-   "fee": false,
-   "ref_book": "pinnacle",
-   "ref_price": 158,
-   "fair_prob": 0.3757,
-   "ev": 0.0218,
-   "ref_point": null,
-   "ref_age_min": 0,
-   "book_age_min": 0,
-   "snapshot_utc": "2026-12-25T12:23+00:00",
-   "sport": "basketball_nba",
-   "league": "nba",
-   "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
-   "espn_id": "401909100",
-   "commence_utc": "2026-12-26T01:00:00Z",
-   "home": "Minnesota Timberwolves",
-   "away": "Oklahoma City Thunder",
-   "market": "h2h"
   },
   {
    "side": "draw",
