@@ -1,8 +1,7 @@
 {
- "builtAt": "2026-12-24T18:16+00:00",
+ "builtAt": "2026-12-25T03:21+00:00",
  "snapshots": {
-  "basketball_ncaab": "2026-12-23T19:16+00:00",
-  "basketball_nba": "2026-12-24T12:23+00:00",
+  "basketball_nba": "2026-12-25T03:21+00:00",
   "americanfootball_nfl": "2026-12-24T12:23+00:00"
  },
  "primaryBooks": {
@@ -28,18 +27,16 @@
   }
  },
  "rule": "fair = Pinnacle no-vig at the same moment (spreads and totals moved to the book's number when it differs by up to 1.5 points); ev = decimal price (after exchange fees) x fair - 1",
- "compared": 1146,
- "positive": 38,
+ "compared": 924,
+ "positive": 28,
  "positiveByBook": {
-  "espnbet": 5,
-  "kalshi": 1,
-  "betrivers": 6,
-  "ballybet": 6,
-  "draftkings": 12,
-  "fanduel": 7,
-  "hardrockbet": 1
+  "espnbet": 2,
+  "draftkings": 9,
+  "fanduel": 6,
+  "betrivers": 5,
+  "ballybet": 6
  },
- "atLeast1pct": 6,
+ "atLeast1pct": 4,
  "candidates": [
   {
    "side": "under",
@@ -90,30 +87,6 @@
    "market": "totals"
   },
   {
-   "side": "away",
-   "point": null,
-   "book": "draftkings",
-   "role": "primary",
-   "price": -137,
-   "fee": false,
-   "ref_book": "pinnacle",
-   "ref_price": -157,
-   "fair_prob": 0.5925,
-   "ev": 0.025,
-   "ref_point": null,
-   "ref_age_min": 0,
-   "book_age_min": 0,
-   "snapshot_utc": "2026-12-24T12:23+00:00",
-   "sport": "basketball_nba",
-   "league": "nba",
-   "event_id": "85a2379bc49135f2759709e55af0c4c6",
-   "espn_id": "401909101",
-   "commence_utc": "2026-12-26T03:30:00Z",
-   "home": "Golden State Warriors",
-   "away": "Denver Nuggets",
-   "market": "h2h"
-  },
-  {
    "side": "under",
    "point": 53.5,
    "book": "draftkings",
@@ -136,30 +109,6 @@
    "home": "Indianapolis Colts",
    "away": "Cincinnati Bengals",
    "market": "totals"
-  },
-  {
-   "side": "home",
-   "point": null,
-   "book": "draftkings",
-   "role": "primary",
-   "price": -148,
-   "fee": false,
-   "ref_book": "pinnacle",
-   "ref_price": -165,
-   "fair_prob": 0.604,
-   "ev": 0.0122,
-   "ref_point": null,
-   "ref_age_min": 0,
-   "book_age_min": 0,
-   "snapshot_utc": "2026-12-24T12:23+00:00",
-   "sport": "basketball_nba",
-   "league": "nba",
-   "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
-   "espn_id": "401909099",
-   "commence_utc": "2026-12-25T22:00:00Z",
-   "home": "Los Angeles Lakers",
-   "away": "Philadelphia 76ers",
-   "market": "h2h"
   },
   {
    "side": "under",
@@ -279,30 +228,6 @@
    "commence_utc": "2027-01-03T21:05:00Z",
    "home": "Arizona Cardinals",
    "away": "Las Vegas Raiders",
-   "market": "spreads"
-  },
-  {
-   "side": "home",
-   "point": -17.5,
-   "book": "kalshi",
-   "role": "primary",
-   "price": 113,
-   "fee": true,
-   "ref_book": "pinnacle",
-   "ref_price": -109,
-   "fair_prob": 0.4902,
-   "ev": 0.0068,
-   "ref_point": -17.0,
-   "ref_age_min": -1,
-   "book_age_min": -1,
-   "snapshot_utc": "2026-12-23T19:16+00:00",
-   "sport": "basketball_ncaab",
-   "league": "cbb",
-   "event_id": "eb0ecf30584c1b24bc08a8b7cbbfbeb0",
-   "espn_id": "401911194",
-   "commence_utc": "2026-12-24T00:00:00Z",
-   "home": "Dayton Flyers",
-   "away": "SE Louisiana Lions",
    "market": "spreads"
   }
  ],
