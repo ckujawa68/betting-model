@@ -6607,5 +6607,59 @@
    }
   },
   "checked": "2026-12-25"
+ },
+ {
+  "sport": "nfl",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "late",
+   "tot_low",
+   "tot_steam_down"
+  ],
+  "title": "Late-season low NFL totals after steam down go under",
+  "story": "Late-season weather and conservative play push totals down; when sharp money already moved a low total down, books may stop short of the full adjustment because recreational bettors keep backing overs.",
+  "id": "L084",
+  "source": "story",
+  "since": "2026-12-25",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nba",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "three_in_four",
+   "pub_low"
+  ],
+  "title": "Unpopular NBA dogs on a third game in four days",
+  "story": "The public and the books both mark tired teams down; when such a dog also draws few bets, the fatigue discount may be overdone, since public money piles on the rested favorite.",
+  "id": "L085",
+  "source": "story",
+  "since": "2026-12-25",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nhl",
+  "market": "ml",
+  "bet": "team",
+  "when": [
+   "dog",
+   "steam_for",
+   "weekday"
+  ],
+  "title": "Follow weekday NHL steam on underdogs (bet at the close)",
+  "story": "Weekday NHL markets are thin and goalie news arrives late; sharp money moving a dog shorter usually reflects a confirmed goalie the soft books have not fully priced, and recreational bettors keep backing favorites.",
+  "id": "L086",
+  "source": "story",
+  "since": "2026-12-25",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
