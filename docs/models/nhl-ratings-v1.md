@@ -1,6 +1,6 @@
 # NHL ratings model (`nhl-ratings-v1`)
 
-*Champion, NHL. Card rebuilt 2026-12-24.*
+*Champion, NHL. Card rebuilt 2026-12-25.*
 
 ## What it does
 One goal-margin rating per team plus home advantage, turned into a home-win probability for the moneyline.
@@ -20,7 +20,7 @@ Walk-forward, 14,015 games (2011-12 to 2022-23), against closing moneylines.
 - Model 3+ points over break-even: 2240-2844 (44.1%, ROI -2.8%)
 
 ## Live record
-- Its bets: 4-5, +0.01 units, average CLV -5.11 (9), 0 pending
+- Its bets: 4-5, +0.01 units, average CLV -5.11 (9), 2 pending
 - Every game on the board: 17 scored, log loss 0.5728 vs market 0.5442 (skill -0.0286)
 
 ## Limits
