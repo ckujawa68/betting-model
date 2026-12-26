@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-25T12:28+00:00",
+ "builtAt": "2026-12-26T12:28+00:00",
  "gates": {
   "min_disc": 300,
   "min_disc_teaser": 200,
@@ -14,8 +14,8 @@
   "open_clv_t": 2.5
  },
  "counts": {
-  "rejected": 56,
-  "forward-testing": 27
+  "rejected": 57,
+  "forward-testing": 29
  },
  "scan": {
   "tried": 4060,
@@ -216,13 +216,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 51,
-    "wins": 24,
-    "rate": 0.4706,
-    "breakeven": 0.5217,
-    "roi": -0.097,
-    "z": -0.73,
-    "p": 0.7673731663582293
+    "n": 54,
+    "wins": 26,
+    "rate": 0.4815,
+    "breakeven": 0.5216,
+    "roi": -0.0755,
+    "z": -0.591,
+    "p": 0.7227265745157331
    },
    "discovery": {
     "n": 0,
@@ -261,13 +261,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 16,
+    "n": 14,
     "wins": 6,
-    "rate": 0.375,
-    "breakeven": 0.5294,
-    "roi": -0.2921,
-    "z": -1.238,
-    "p": 0.8921125696437161
+    "rate": 0.4286,
+    "breakeven": 0.5303,
+    "roi": -0.1909,
+    "z": -0.762,
+    "p": 0.7770958116133124
    },
    "discovery": {
     "n": 0,
@@ -306,13 +306,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 6,
-    "wins": 2,
-    "rate": 0.3333,
-    "breakeven": 0.5298,
-    "roi": -0.372,
-    "z": -0.965,
-    "p": 0.8326148672598029
+    "n": 8,
+    "wins": 3,
+    "rate": 0.375,
+    "breakeven": 0.5276,
+    "roi": -0.2963,
+    "z": -0.865,
+    "p": 0.8064601408383198
    },
    "discovery": {
     "n": 0,
@@ -353,13 +353,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 5,
-    "wins": 3,
-    "rate": 0.6,
-    "breakeven": 0.5022,
-    "roi": 0.1644,
-    "z": 0.438,
-    "p": 0.33081165783710287
+    "n": 4,
+    "wins": 2,
+    "rate": 0.5,
+    "breakeven": 0.5028,
+    "roi": -0.0445,
+    "z": -0.011,
+    "p": 0.5044224794145029
    },
    "discovery": {
     "n": 0,
@@ -380,18 +380,18 @@
     "p": null
    },
    "forwardOpen": {
-    "n": 5,
-    "wins": 3,
-    "rate": 0.6,
-    "breakeven": 0.4939,
-    "roi": 0.198,
-    "z": 0.475,
-    "p": 0.3173313507261599
+    "n": 4,
+    "wins": 2,
+    "rate": 0.5,
+    "breakeven": 0.4836,
+    "roi": 0.0301,
+    "z": 0.065,
+    "p": 0.4738910266668153
    },
    "clv": {
-    "n": 5,
-    "mean": 0.771,
-    "t": 0.5
+    "n": 4,
+    "mean": 1.778,
+    "t": 1.17
    },
    "historyOpen": {
     "n": 0,
@@ -443,52 +443,6 @@
     "roi": 0.0369,
     "z": 0.653,
     "p": 0.2570231005825485
-   },
-   "forwardOpen": null,
-   "clv": null,
-   "historyOpen": null
-  },
-  {
-   "id": "L038",
-   "title": "NHL overs after upward total steam on weekdays",
-   "sport": "nhl",
-   "market": "total",
-   "bet": "over",
-   "when": [
-    "tot_steam_up",
-    "weekday"
-   ],
-   "source": "story",
-   "since": "2026-12-08",
-   "stage": "forward-testing",
-   "q": null,
-   "betAt": "close",
-   "forward": {
-    "n": 3,
-    "wins": 1,
-    "rate": 0.3333,
-    "breakeven": 0.4765,
-    "roi": -0.2867,
-    "z": -0.497,
-    "p": 0.6903385371049453
-   },
-   "discovery": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
-   },
-   "vault": {
-    "n": 5,
-    "wins": 3,
-    "rate": 0.6,
-    "breakeven": 0.5238,
-    "roi": 0.1455,
-    "z": 0.341,
-    "p": 0.36650619130592094
    },
    "forwardOpen": null,
    "clv": null,
@@ -674,6 +628,52 @@
     "roi": -0.1515,
     "z": -0.674,
     "p": 0.7499078714646028
+   },
+   "forwardOpen": null,
+   "clv": null,
+   "historyOpen": null
+  },
+  {
+   "id": "L038",
+   "title": "NHL overs after upward total steam on weekdays",
+   "sport": "nhl",
+   "market": "total",
+   "bet": "over",
+   "when": [
+    "tot_steam_up",
+    "weekday"
+   ],
+   "source": "story",
+   "since": "2026-12-08",
+   "stage": "forward-testing",
+   "q": null,
+   "betAt": "close",
+   "forward": {
+    "n": 2,
+    "wins": 1,
+    "rate": 0.5,
+    "breakeven": 0.4812,
+    "roi": 0.07,
+    "z": 0.053,
+    "p": 0.4787389637330245
+   },
+   "discovery": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "vault": {
+    "n": 5,
+    "wins": 3,
+    "rate": 0.6,
+    "breakeven": 0.5238,
+    "roi": 0.1455,
+    "z": 0.341,
+    "p": 0.36650619130592094
    },
    "forwardOpen": null,
    "clv": null,
@@ -1512,9 +1512,103 @@
    "forwardOpen": null,
    "clv": null,
    "historyOpen": null
+  },
+  {
+   "id": "L084",
+   "title": "Late-season low NFL totals after steam down go under",
+   "sport": "nfl",
+   "market": "total",
+   "bet": "under",
+   "when": [
+    "late",
+    "tot_low",
+    "tot_steam_down"
+   ],
+   "source": "story",
+   "since": "2026-12-25",
+   "stage": "forward-testing",
+   "q": null,
+   "betAt": "close",
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "discovery": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "vault": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "forwardOpen": null,
+   "clv": null,
+   "historyOpen": null
+  },
+  {
+   "id": "L086",
+   "title": "Follow weekday NHL steam on underdogs (bet at the close)",
+   "sport": "nhl",
+   "market": "ml",
+   "bet": "team",
+   "when": [
+    "dog",
+    "steam_for",
+    "weekday"
+   ],
+   "source": "story",
+   "since": "2026-12-25",
+   "stage": "forward-testing",
+   "q": null,
+   "betAt": "close",
+   "forward": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "discovery": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "vault": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "forwardOpen": null,
+   "clv": null,
+   "historyOpen": null
   }
  ],
- "rejected": 56,
+ "rejected": 57,
  "openLeaders": [
   {
    "id": "L045",
@@ -1600,13 +1694,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 20,
-    "wins": 7,
-    "rate": 0.35,
-    "breakeven": 0.5304,
-    "roi": -0.3374,
-    "z": -1.617,
-    "p": 0.947096122066033
+    "n": 19,
+    "wins": 6,
+    "rate": 0.3158,
+    "breakeven": 0.5296,
+    "roi": -0.399,
+    "z": -1.868,
+    "p": 0.9691372091832768
    },
    "discovery": {
     "n": 3780,
@@ -1627,18 +1721,18 @@
     "p": 0.5119108349770095
    },
    "forwardOpen": {
-    "n": 20,
-    "wins": 7,
-    "rate": 0.35,
+    "n": 19,
+    "wins": 6,
+    "rate": 0.3158,
     "breakeven": 0.5238,
-    "roi": -0.3318,
-    "z": -1.556,
-    "p": 0.9401893657748533
+    "roi": -0.3971,
+    "z": -1.816,
+    "p": 0.9652792376913235
    },
    "clv": {
-    "n": 20,
-    "mean": 0.55,
-    "t": 2.98
+    "n": 19,
+    "mean": 0.579,
+    "t": 3.01
    },
    "historyOpen": {
     "n": 1568,
@@ -1666,13 +1760,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 40,
+    "n": 39,
     "wins": 16,
-    "rate": 0.4,
-    "breakeven": 0.5198,
-    "roi": -0.2277,
-    "z": -1.517,
-    "p": 0.9354131560515556
+    "rate": 0.4103,
+    "breakeven": 0.5194,
+    "roi": -0.2079,
+    "z": -1.364,
+    "p": 0.9137902691301836
    },
    "discovery": {
     "n": 6115,
@@ -1693,17 +1787,17 @@
     "p": 0.9996509421055714
    },
    "forwardOpen": {
-    "n": 40,
+    "n": 39,
     "wins": 17,
-    "rate": 0.425,
+    "rate": 0.4359,
     "breakeven": 0.5238,
-    "roi": -0.1886,
-    "z": -1.251,
-    "p": 0.8945823858912593
+    "roi": -0.1678,
+    "z": -1.099,
+    "p": 0.8641745530889305
    },
    "clv": {
-    "n": 37,
-    "mean": 1.162,
+    "n": 36,
+    "mean": 1.194,
     "t": 2.09
    },
    "historyOpen": {
@@ -1782,6 +1876,73 @@
    }
   },
   {
+   "id": "L055",
+   "title": "NHL home underdogs vs a team on a back-to-back",
+   "sport": "nhl",
+   "market": "ml",
+   "bet": "team",
+   "when": [
+    "dog",
+    "home",
+    "opp_b2b"
+   ],
+   "source": "story",
+   "since": "2026-12-14",
+   "stage": "forward-testing",
+   "q": null,
+   "betAt": "close",
+   "forward": {
+    "n": 4,
+    "wins": 2,
+    "rate": 0.5,
+    "breakeven": 0.5028,
+    "roi": -0.0445,
+    "z": -0.011,
+    "p": 0.5044224794145029
+   },
+   "discovery": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "vault": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   },
+   "forwardOpen": {
+    "n": 4,
+    "wins": 2,
+    "rate": 0.5,
+    "breakeven": 0.4836,
+    "roi": 0.0301,
+    "z": 0.065,
+    "p": 0.4738910266668153
+   },
+   "clv": {
+    "n": 4,
+    "mean": 1.778,
+    "t": 1.17
+   },
+   "historyOpen": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "breakeven": null,
+    "roi": null,
+    "z": null,
+    "p": null
+   }
+  },
+  {
    "id": "L043",
    "title": "Home teams cold against the spread vs opponents hot against it",
    "sport": "cbb",
@@ -1798,13 +1959,13 @@
    "q": null,
    "betAt": "close",
    "forward": {
-    "n": 6,
+    "n": 5,
     "wins": 1,
-    "rate": 0.1667,
-    "breakeven": 0.5221,
-    "roi": -0.6715,
-    "z": -1.743,
-    "p": 0.9593713486190326
+    "rate": 0.2,
+    "breakeven": 0.5205,
+    "roi": -0.6058,
+    "z": -1.435,
+    "p": 0.924297240722264
    },
    "discovery": {
     "n": 337,
@@ -1825,18 +1986,18 @@
     "p": 0.00023714558182474278
    },
    "forwardOpen": {
-    "n": 6,
-    "wins": 2,
-    "rate": 0.3333,
+    "n": 5,
+    "wins": 1,
+    "rate": 0.2,
     "breakeven": 0.5238,
-    "roi": -0.3636,
-    "z": -0.934,
-    "p": 0.8248993054103522
+    "roi": -0.6182,
+    "z": -1.45,
+    "p": 0.9264379506621191
    },
    "clv": {
-    "n": 6,
-    "mean": 0.5,
-    "t": 1.0
+    "n": 5,
+    "mean": 0.4,
+    "t": 0.67
    },
    "historyOpen": {
     "n": 109,
@@ -1968,73 +2129,6 @@
    "clv": {
     "n": 2,
     "mean": 1.0,
-    "t": 0.5
-   },
-   "historyOpen": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
-   }
-  },
-  {
-   "id": "L055",
-   "title": "NHL home underdogs vs a team on a back-to-back",
-   "sport": "nhl",
-   "market": "ml",
-   "bet": "team",
-   "when": [
-    "dog",
-    "home",
-    "opp_b2b"
-   ],
-   "source": "story",
-   "since": "2026-12-14",
-   "stage": "forward-testing",
-   "q": null,
-   "betAt": "close",
-   "forward": {
-    "n": 5,
-    "wins": 3,
-    "rate": 0.6,
-    "breakeven": 0.5022,
-    "roi": 0.1644,
-    "z": 0.438,
-    "p": 0.33081165783710287
-   },
-   "discovery": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
-   },
-   "vault": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "breakeven": null,
-    "roi": null,
-    "z": null,
-    "p": null
-   },
-   "forwardOpen": {
-    "n": 5,
-    "wins": 3,
-    "rate": 0.6,
-    "breakeven": 0.4939,
-    "roi": 0.198,
-    "z": 0.475,
-    "p": 0.3173313507261599
-   },
-   "clv": {
-    "n": 5,
-    "mean": 0.771,
     "t": 0.5
    },
    "historyOpen": {

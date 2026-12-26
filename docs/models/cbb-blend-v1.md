@@ -1,6 +1,6 @@
 # College basketball market blend (`cbb-blend-v1`)
 
-*Challenger, CBB. Card rebuilt 2026-12-25.*
+*Challenger, CBB. Card rebuilt 2026-12-26.*
 
 ## What it does
 The ratings model shrunk toward the posted line: fair spread = w x model + (1 - w) x posted spread.

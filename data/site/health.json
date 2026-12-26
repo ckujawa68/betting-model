@@ -1,48 +1,48 @@
 {
- "checkedAt": "2026-12-25T12:28+00:00",
+ "checkedAt": "2026-12-26T12:28+00:00",
  "ok": true,
  "checks": [
   {
    "name": "Odds snapshot",
    "ok": true,
    "critical": true,
-   "detail": "latest 2026-12-25T12:23+00:00 (0.1 h old); games per sport {'basketball_nba': 5, 'icehockey_nhl': 11, 'americanfootball_nfl': 31, 'soccer_epl': 21}"
+   "detail": "latest 2026-12-26T12:23+00:00 (0.1 h old); games per sport {'basketball_nba': 8, 'icehockey_nhl': 11, 'americanfootball_nfl': 28, 'soccer_epl': 21}"
   },
   {
    "name": "Final scores",
    "ok": true,
    "critical": true,
-   "detail": "latest results file 2026-12-24; errors last run: 0"
+   "detail": "latest results file 2026-12-25; errors last run: 0"
   },
   {
    "name": "Hourly ESPN lines",
    "ok": true,
    "critical": true,
-   "detail": "last run 2026-12-25T12:12+00:00 (0.3 h ago), 147 games with lines, 0 fetch errors"
+   "detail": "last run 2026-12-26T12:13+00:00 (0.3 h ago), 155 games with lines, 0 fetch errors"
   },
   {
    "name": "Closing-line quality",
    "ok": true,
    "critical": false,
-   "detail": "2026-12-24: median close confirmed 5 min before tip over 3 games (target 60 or less)"
+   "detail": "2026-12-25: median close confirmed 5 min before tip over 8 games (target 60 or less)"
   },
   {
    "name": "College basketball model",
    "ok": true,
    "critical": true,
-   "detail": "asof 2026-12-25, games used 2221, fair lines 0"
+   "detail": "asof 2026-12-26, games used 2221, fair lines 10"
   },
   {
    "name": "NBA model",
    "ok": true,
    "critical": false,
-   "detail": "asof 2026-12-25, season 2026-27, games used 453, prior 2025-26 (history, 1322 games), fair lines 5"
+   "detail": "asof 2026-12-26, season 2026-27, games used 458, prior 2025-26 (history, 1322 games), fair lines 8"
   },
   {
    "name": "NHL model",
    "ok": true,
    "critical": false,
-   "detail": "asof 2026-12-25, season 2026-27, games used 592, prior 2025-26 (history, 1498 games), fair lines 11"
+   "detail": "asof 2026-12-26, season 2026-27, games used 592, prior 2025-26 (history, 1498 games), fair lines 11"
   },
   {
    "name": "Model-only picks",
