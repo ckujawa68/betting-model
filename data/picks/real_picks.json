@@ -18746,11 +18746,17 @@
    "uncertaintyAdj": 0
   },
   "factors": [
-   "line-move"
+   "line-move",
+   "lab"
   ],
   "final": null,
   "game": "Charlotte Hornets at Atlanta Hawks",
-  "labMatches": [],
+  "labMatches": [
+   {
+    "id": "L030",
+    "stage": "forward-testing"
+   }
+  ],
   "league": "NBA",
   "leanSide": "none",
   "leanSize": 1.5,
