@@ -1,192 +1,169 @@
 {
- "builtAt": "2026-12-25T15:43+00:00",
- "date": "2026-12-25",
- "target": "2026-12-25T17:00+00:00",
+ "builtAt": "2026-12-26T19:22+00:00",
+ "date": "2026-12-26",
+ "target": "2026-12-26T20:30+00:00",
  "picks": [
   {
-   "id": "2026-12-25-sas-nyk-ml",
+   "id": "2026-12-26-cha-atl-ml",
    "league": "nba",
-   "espnId": "401909097",
-   "pick": "New York Knicks ML +180 (FanDuel)",
-   "game": "San Antonio Spurs at New York Knicks",
-   "start": "2026-12-25T17:00+00:00",
-   "edgeTier": "edge",
-   "top3": true,
+   "espnId": "401910188",
+   "pick": "Atlanta Hawks ML -196 (FanDuel)",
+   "game": "Charlotte Hornets at Atlanta Hawks",
+   "start": "2026-12-26T20:30+00:00",
+   "edgeTier": "fill",
+   "top3": false,
    "number1": false,
    "morning": {
     "book": "fanduel",
     "line": null,
-    "price": 180
+    "price": -196
    },
    "side": "home",
    "market": "h2h",
-   "home": "New York Knicks",
-   "away": "San Antonio Spurs",
+   "home": "Atlanta Hawks",
+   "away": "Charlotte Hornets",
    "now": {
     "book": "betmgm",
     "line": null,
-    "price": 165,
-    "at": "2026-12-25T15:43+00:00"
+    "price": -210,
+    "at": "2026-12-26T19:22+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": 0.0125,
-   "edgeMorning": 0.0016,
-   "edgeNow": -0.0061,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-25T12:23+00:00",
-    "latest": "2026-12-25T15:43+00:00"
-   }
-  },
-  {
-   "id": "2026-12-25-mia-bos-ml",
-   "league": "nba",
-   "espnId": "401909098",
-   "pick": "Miami Heat ML +191 (DraftKings)",
-   "game": "Miami Heat at Boston Celtics",
-   "start": "2026-12-25T19:30+00:00",
-   "edgeTier": "fill",
-   "top3": false,
-   "number1": false,
-   "morning": {
-    "book": "draftkings",
-    "line": null,
-    "price": 191
-   },
-   "side": "away",
-   "market": "h2h",
-   "home": "Boston Celtics",
-   "away": "Miami Heat",
-   "now": {
-    "book": "draftkings",
-    "line": null,
-    "price": 191,
-    "at": "2026-12-25T15:43+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0055,
-   "edgeMorning": -0.0063,
-   "edgeNow": -0.0118,
+   "pinnacleMove": -0.0006,
+   "edgeMorning": -0.0032,
+   "edgeNow": -0.019,
    "verdict": "SKIP",
    "why": "still no edge (fill pick)",
    "snapshots": {
-    "morning": "2026-12-25T12:23+00:00",
-    "latest": "2026-12-25T15:43+00:00"
+    "morning": "2026-12-26T12:23+00:00",
+    "latest": "2026-12-26T19:22+00:00"
    }
   },
   {
-   "id": "2026-12-25-phi-lal-p15",
+   "id": "2026-12-26-tor-orl-ml",
    "league": "nba",
-   "espnId": "401909099",
-   "pick": "Los Angeles Lakers +1.5 -114 (DraftKings)",
-   "game": "Philadelphia 76ers at Los Angeles Lakers",
-   "start": "2026-12-25T22:00+00:00",
+   "espnId": "401910191",
+   "pick": "Orlando Magic ML -152 (FanDuel)",
+   "game": "Toronto Raptors at Orlando Magic",
+   "start": "2026-12-27T00:00+00:00",
    "edgeTier": "fill",
-   "top3": false,
-   "number1": false,
-   "morning": {
-    "book": "draftkings",
-    "line": 1.5,
-    "price": -114
-   },
-   "side": "home",
-   "market": "spreads",
-   "home": "Los Angeles Lakers",
-   "away": "Philadelphia 76ers",
-   "now": {
-    "book": "betmgm",
-    "line": 1.5,
-    "price": -112,
-    "at": "2026-12-25T15:43+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0022,
-   "edgeMorning": -0.0047,
-   "edgeNow": -0.0025,
-   "verdict": "SKIP",
-   "why": "still no edge (fill pick)",
-   "snapshots": {
-    "morning": "2026-12-25T12:23+00:00",
-    "latest": "2026-12-25T15:43+00:00"
-   }
-  },
-  {
-   "id": "2026-12-25-okc-min-ml",
-   "league": "nba",
-   "espnId": "401909100",
-   "pick": "Oklahoma City Thunder ML +170 (DraftKings)",
-   "game": "Oklahoma City Thunder at Minnesota Timberwolves",
-   "start": "2026-12-26T01:00+00:00",
-   "edgeTier": "edge",
    "top3": true,
    "number1": true,
    "morning": {
-    "book": "draftkings",
+    "book": "fanduel",
     "line": null,
-    "price": 170
+    "price": -152
    },
-   "side": "away",
+   "side": "home",
    "market": "h2h",
-   "home": "Minnesota Timberwolves",
-   "away": "Oklahoma City Thunder",
+   "home": "Orlando Magic",
+   "away": "Toronto Raptors",
    "now": {
     "book": "draftkings",
     "line": null,
-    "price": 155,
-    "at": "2026-12-25T15:43+00:00"
+    "price": -161,
+    "at": "2026-12-26T19:22+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": 0.0024,
-   "edgeMorning": 0.0053,
-   "edgeNow": -0.0141,
+   "pinnacleMove": -0.0007,
+   "edgeMorning": -0.0007,
+   "edgeNow": -0.0151,
    "verdict": "SKIP",
-   "why": "edge gone at the best current price",
+   "why": "still no edge (fill pick)",
    "snapshots": {
-    "morning": "2026-12-25T12:23+00:00",
-    "latest": "2026-12-25T15:43+00:00"
+    "morning": "2026-12-26T12:23+00:00",
+    "latest": "2026-12-26T19:22+00:00"
    }
   },
   {
-   "id": "2026-12-25-lar-sea-u385",
-   "league": "nfl",
-   "espnId": "401873143",
-   "pick": "Under 38.5 +100 (FanDuel)",
-   "game": "Los Angeles Rams at Seattle Seahawks",
-   "start": "2026-12-26T01:15+00:00",
+   "id": "2026-12-26-van-cgy-o65",
+   "league": "nhl",
+   "espnId": "401893002",
+   "pick": "Over 6.5 -105 (DraftKings)",
+   "game": "Vancouver Canucks at Calgary Flames",
+   "start": "2026-12-27T03:00+00:00",
+   "edgeTier": "fill",
+   "top3": false,
+   "number1": false,
+   "morning": {
+    "book": "draftkings",
+    "line": 6.5,
+    "price": -105
+   },
+   "side": "over",
+   "market": "totals",
+   "home": "Calgary Flames",
+   "away": "Vancouver Canucks",
+   "now": {
+    "book": "draftkings",
+    "line": 6.5,
+    "price": -105,
+    "at": "2026-12-26T19:22+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": -0.0113,
+   "edgeMorning": -0.0032,
+   "edgeNow": -0.0145,
+   "verdict": "SKIP",
+   "why": "still no edge (fill pick)",
+   "snapshots": {
+    "morning": "2026-12-26T12:23+00:00",
+    "latest": "2026-12-26T19:22+00:00"
+   }
+  },
+  {
+   "id": "2026-12-26-mem-lac-ml",
+   "league": "nba",
+   "espnId": "401910194",
+   "pick": "LA Clippers ML (Kalshi 24c, about +296 after fee)",
+   "game": "Memphis Grizzlies at LA Clippers",
+   "start": "2026-12-27T03:30+00:00",
    "edgeTier": "fill",
    "top3": true,
    "number1": false,
    "morning": {
-    "book": "fanduel",
-    "line": 38.5,
-    "price": 100
+    "book": "kalshi",
+    "line": null,
+    "price": 296
    },
-   "side": "under",
-   "market": "totals",
-   "home": "Seattle Seahawks",
-   "away": "Los Angeles Rams",
+   "side": "home",
+   "market": "h2h",
+   "home": "Los Angeles Clippers",
+   "away": "Memphis Grizzlies",
    "now": {
-    "book": "fanduel",
-    "line": 38.5,
-    "price": 100,
-    "at": "2026-12-25T12:23+00:00"
+    "book": "kalshi",
+    "line": null,
+    "price": 317,
+    "at": "2026-12-26T19:22+00:00"
    },
-   "draftkingsNow": {
-    "book": "draftkings",
-    "line": 38.5,
-    "price": -109,
-    "at": "2026-12-25T15:43+00:00"
-   },
-   "pinnacleMove": 0.0,
-   "edgeMorning": -0.0057,
-   "edgeNow": -0.0057,
+   "draftkingsNow": null,
+   "pinnacleMove": -0.0043,
+   "edgeMorning": -0.0028,
+   "edgeNow": -0.0069,
    "verdict": "SKIP",
    "why": "still no edge (fill pick)",
    "snapshots": {
-    "morning": "2026-12-25T12:23+00:00",
-    "latest": "2026-12-25T12:23+00:00"
+    "morning": "2026-12-26T12:23+00:00",
+    "latest": "2026-12-26T19:22+00:00"
    }
+  },
+  {
+   "id": "2026-12-26-bou-tot-draw",
+   "league": "soccer",
+   "espnId": "401878731",
+   "pick": "Bournemouth-Tottenham Draw +260 (BetMGM)",
+   "game": "AFC Bournemouth at Tottenham Hotspur",
+   "start": "2026-12-26T15:00+00:00",
+   "edgeTier": "fill",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "betmgm",
+    "line": null,
+    "price": 260
+   },
+   "verdict": "STARTED",
+   "why": "game already started"
   }
  ],
  "about": "Pre-game check of today's picks. Picks stay recorded and graded at the morning line; the verdict is advice for your own bet. pinnacleMove = change in Pinnacle's fair probability for our side since the morning (+ = toward us)."
