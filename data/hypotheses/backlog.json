@@ -6813,5 +6813,57 @@
    }
   },
   "checked": "2026-12-26"
+ },
+ {
+  "sport": "cfb",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "neutral",
+   "tot_high"
+  ],
+  "title": "High neutral-site CFB totals go under (bowl season)",
+  "story": "Bowl games carry opt-outs, long layoffs and unfamiliar venues that hurt offensive timing more than defense, while the public bets overs in high-total showcase games, pushing totals up.",
+  "id": "L087",
+  "source": "story",
+  "since": "2026-12-26",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nba",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "both_prev_over",
+   "tot_high"
+  ],
+  "title": "High NBA totals after both teams went over go under",
+  "story": "Recency: after both teams just went over, the public bets overs and books shade high totals up further, so the number overshoots what pace and efficiency support.",
+  "id": "L088",
+  "source": "story",
+  "since": "2026-12-26",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nhl",
+  "market": "ml",
+  "bet": "team",
+  "when": [
+   "dog",
+   "rested",
+   "opp_b2b"
+  ],
+  "title": "Rested NHL dogs vs a favorite on a back-to-back",
+  "story": "The public backs the better team on the moneyline regardless of schedule; a tired favorite often starts its backup goalie, which is confirmed late, after the morning price is set.",
+  "id": "L089",
+  "source": "story",
+  "since": "2026-12-26",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
