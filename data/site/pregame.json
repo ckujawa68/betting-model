@@ -1,169 +1,223 @@
 {
- "builtAt": "2026-12-26T19:22+00:00",
- "date": "2026-12-26",
- "target": "2026-12-26T20:30+00:00",
+ "builtAt": "2026-12-27T19:16+00:00",
+ "date": "2026-12-27",
+ "target": "2026-12-27T20:30+00:00",
  "picks": [
   {
-   "id": "2026-12-26-cha-atl-ml",
+   "id": "2026-12-27-okc-hou-ml",
    "league": "nba",
-   "espnId": "401910188",
-   "pick": "Atlanta Hawks ML -196 (FanDuel)",
-   "game": "Charlotte Hornets at Atlanta Hawks",
-   "start": "2026-12-26T20:30+00:00",
-   "edgeTier": "fill",
+   "espnId": "401910195",
+   "pick": "Oklahoma City Thunder ML +850 (BetMGM)",
+   "game": "Oklahoma City Thunder at Houston Rockets",
+   "start": "2026-12-27T20:30+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "betmgm",
+    "line": null,
+    "price": 850
+   },
+   "side": "away",
+   "market": "h2h",
+   "home": "Houston Rockets",
+   "away": "Oklahoma City Thunder",
+   "now": {
+    "book": "betmgm",
+    "line": null,
+    "price": 1050,
+    "at": "2026-12-27T19:16+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": -0.0242,
+   "edgeMorning": 0.0067,
+   "edgeNow": 0.0071,
+   "verdict": "SMALLER STAKE",
+   "why": "still an edge at the new price, but the sharp market moved against us",
+   "snapshots": {
+    "morning": "2026-12-27T12:23+00:00",
+    "latest": "2026-12-27T19:16+00:00"
+   }
+  },
+  {
+   "id": "2026-12-27-mil-orl-ml",
+   "league": "nba",
+   "espnId": "401910199",
+   "pick": "Milwaukee Bucks ML +265 (FanDuel)",
+   "game": "Milwaukee Bucks at Orlando Magic",
+   "start": "2026-12-27T23:00+00:00",
+   "edgeTier": "edge",
    "top3": false,
    "number1": false,
    "morning": {
     "book": "fanduel",
     "line": null,
-    "price": -196
+    "price": 265
    },
-   "side": "home",
+   "side": "away",
    "market": "h2h",
-   "home": "Atlanta Hawks",
-   "away": "Charlotte Hornets",
+   "home": "Orlando Magic",
+   "away": "Milwaukee Bucks",
    "now": {
-    "book": "betmgm",
+    "book": "kalshi",
     "line": null,
-    "price": -210,
-    "at": "2026-12-26T19:22+00:00"
+    "price": 285,
+    "at": "2026-12-27T19:16+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": -0.0006,
-   "edgeMorning": -0.0032,
-   "edgeNow": -0.019,
+   "pinnacleMove": -0.0111,
+   "edgeMorning": 0.0004,
+   "edgeNow": -0.01,
    "verdict": "SKIP",
-   "why": "still no edge (fill pick)",
+   "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-26T12:23+00:00",
-    "latest": "2026-12-26T19:22+00:00"
+    "morning": "2026-12-27T12:23+00:00",
+    "latest": "2026-12-27T19:16+00:00"
    }
   },
   {
-   "id": "2026-12-26-tor-orl-ml",
+   "id": "2026-12-27-was-cle-ml",
    "league": "nba",
-   "espnId": "401910191",
-   "pick": "Orlando Magic ML -152 (FanDuel)",
-   "game": "Toronto Raptors at Orlando Magic",
-   "start": "2026-12-27T00:00+00:00",
-   "edgeTier": "fill",
+   "espnId": "401910196",
+   "pick": "Washington Wizards ML +420 (FanDuel)",
+   "game": "Washington Wizards at Cleveland Cavaliers",
+   "start": "2026-12-27T23:00+00:00",
+   "edgeTier": "edge",
+   "top3": false,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": null,
+    "price": 420
+   },
+   "side": "away",
+   "market": "h2h",
+   "home": "Cleveland Cavaliers",
+   "away": "Washington Wizards",
+   "now": {
+    "book": "draftkings",
+    "line": null,
+    "price": 313,
+    "at": "2026-12-27T19:16+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": 0.0461,
+   "edgeMorning": 0.0018,
+   "edgeNow": -0.0018,
+   "verdict": "SKIP",
+   "why": "edge gone at the best current price",
+   "snapshots": {
+    "morning": "2026-12-27T12:23+00:00",
+    "latest": "2026-12-27T19:16+00:00"
+   }
+  },
+  {
+   "id": "2026-12-27-ind-den-ml",
+   "league": "nba",
+   "espnId": "401910203",
+   "pick": "Indiana Pacers ML +360 (FanDuel)",
+   "game": "Indiana Pacers at Denver Nuggets",
+   "start": "2026-12-28T01:00+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": null,
+    "price": 360
+   },
+   "side": "away",
+   "market": "h2h",
+   "home": "Denver Nuggets",
+   "away": "Indiana Pacers",
+   "now": {
+    "book": "fanduel",
+    "line": null,
+    "price": 350,
+    "at": "2026-12-27T19:16+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": -0.0088,
+   "edgeMorning": 0.0074,
+   "edgeNow": -0.0062,
+   "verdict": "SKIP",
+   "why": "edge gone at the best current price",
+   "snapshots": {
+    "morning": "2026-12-27T12:23+00:00",
+    "latest": "2026-12-27T19:16+00:00"
+   }
+  },
+  {
+   "id": "2026-12-27-mem-lal-ml",
+   "league": "nba",
+   "espnId": "401910206",
+   "pick": "Los Angeles Lakers ML -126 (FanDuel)",
+   "game": "Memphis Grizzlies at Los Angeles Lakers",
+   "start": "2026-12-28T02:00+00:00",
+   "edgeTier": "edge",
+   "top3": false,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": null,
+    "price": -126
+   },
+   "side": "home",
+   "market": "h2h",
+   "home": "Los Angeles Lakers",
+   "away": "Memphis Grizzlies",
+   "now": {
+    "book": "draftkings",
+    "line": null,
+    "price": -131,
+    "at": "2026-12-27T19:16+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": -0.0063,
+   "edgeMorning": 0.0008,
+   "edgeNow": -0.0151,
+   "verdict": "SKIP",
+   "why": "edge gone at the best current price",
+   "snapshots": {
+    "morning": "2026-12-27T12:23+00:00",
+    "latest": "2026-12-27T19:16+00:00"
+   }
+  },
+  {
+   "id": "2026-12-27-phi-lac-ml",
+   "league": "nba",
+   "espnId": "401910205",
+   "pick": "LA Clippers ML +310 (FanDuel)",
+   "game": "Philadelphia 76ers at LA Clippers",
+   "start": "2026-12-28T02:00+00:00",
+   "edgeTier": "edge",
    "top3": true,
    "number1": true,
    "morning": {
     "book": "fanduel",
     "line": null,
-    "price": -152
-   },
-   "side": "home",
-   "market": "h2h",
-   "home": "Orlando Magic",
-   "away": "Toronto Raptors",
-   "now": {
-    "book": "draftkings",
-    "line": null,
-    "price": -161,
-    "at": "2026-12-26T19:22+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0007,
-   "edgeMorning": -0.0007,
-   "edgeNow": -0.0151,
-   "verdict": "SKIP",
-   "why": "still no edge (fill pick)",
-   "snapshots": {
-    "morning": "2026-12-26T12:23+00:00",
-    "latest": "2026-12-26T19:22+00:00"
-   }
-  },
-  {
-   "id": "2026-12-26-van-cgy-o65",
-   "league": "nhl",
-   "espnId": "401893002",
-   "pick": "Over 6.5 -105 (DraftKings)",
-   "game": "Vancouver Canucks at Calgary Flames",
-   "start": "2026-12-27T03:00+00:00",
-   "edgeTier": "fill",
-   "top3": false,
-   "number1": false,
-   "morning": {
-    "book": "draftkings",
-    "line": 6.5,
-    "price": -105
-   },
-   "side": "over",
-   "market": "totals",
-   "home": "Calgary Flames",
-   "away": "Vancouver Canucks",
-   "now": {
-    "book": "draftkings",
-    "line": 6.5,
-    "price": -105,
-    "at": "2026-12-26T19:22+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0113,
-   "edgeMorning": -0.0032,
-   "edgeNow": -0.0145,
-   "verdict": "SKIP",
-   "why": "still no edge (fill pick)",
-   "snapshots": {
-    "morning": "2026-12-26T12:23+00:00",
-    "latest": "2026-12-26T19:22+00:00"
-   }
-  },
-  {
-   "id": "2026-12-26-mem-lac-ml",
-   "league": "nba",
-   "espnId": "401910194",
-   "pick": "LA Clippers ML (Kalshi 24c, about +296 after fee)",
-   "game": "Memphis Grizzlies at LA Clippers",
-   "start": "2026-12-27T03:30+00:00",
-   "edgeTier": "fill",
-   "top3": true,
-   "number1": false,
-   "morning": {
-    "book": "kalshi",
-    "line": null,
-    "price": 296
+    "price": 310
    },
    "side": "home",
    "market": "h2h",
    "home": "Los Angeles Clippers",
-   "away": "Memphis Grizzlies",
+   "away": "Philadelphia 76ers",
    "now": {
     "book": "kalshi",
     "line": null,
-    "price": 317,
-    "at": "2026-12-26T19:22+00:00"
+    "price": 335,
+    "at": "2026-12-27T19:16+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": -0.0043,
-   "edgeMorning": -0.0028,
-   "edgeNow": -0.0069,
+   "pinnacleMove": -0.0153,
+   "edgeMorning": 0.015,
+   "edgeNow": 0.0013,
    "verdict": "SKIP",
-   "why": "still no edge (fill pick)",
+   "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-26T12:23+00:00",
-    "latest": "2026-12-26T19:22+00:00"
+    "morning": "2026-12-27T12:23+00:00",
+    "latest": "2026-12-27T19:16+00:00"
    }
-  },
-  {
-   "id": "2026-12-26-bou-tot-draw",
-   "league": "soccer",
-   "espnId": "401878731",
-   "pick": "Bournemouth-Tottenham Draw +260 (BetMGM)",
-   "game": "AFC Bournemouth at Tottenham Hotspur",
-   "start": "2026-12-26T15:00+00:00",
-   "edgeTier": "fill",
-   "top3": true,
-   "number1": false,
-   "morning": {
-    "book": "betmgm",
-    "line": null,
-    "price": 260
-   },
-   "verdict": "STARTED",
-   "why": "game already started"
   }
  ],
  "about": "Pre-game check of today's picks. Picks stay recorded and graded at the morning line; the verdict is advice for your own bet. pinnacleMove = change in Pinnacle's fair probability for our side since the morning (+ = toward us)."

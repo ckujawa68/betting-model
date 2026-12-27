@@ -1,7 +1,7 @@
 {
- "builtAt": "2026-12-27T17:31+00:00",
+ "builtAt": "2026-12-27T19:16+00:00",
  "snapshots": {
-  "basketball_nba": "2026-12-27T12:23+00:00",
+  "basketball_nba": "2026-12-27T19:16+00:00",
   "icehockey_nhl": "2026-12-27T12:23+00:00",
   "americanfootball_nfl": "2026-12-26T12:23+00:00",
   "soccer_epl": "2026-12-26T12:23+00:00",
@@ -31,1339 +31,6 @@
  },
  "about": "Every book's line and price from the latest paid snapshot. best = the best price on the owner's four apps (ev vs Pinnacle's fair price when Pinnacle has the game). lean = how far Pinnacle's fair line is from DraftKings' (points, or win probability for moneylines) and which side it favors. moved = Pinnacle and DraftKings since the first snapshot of the day.",
  "games": [
-  {
-   "sport": "americanfootball_nfl",
-   "league": "nfl",
-   "eventId": "bd13d00f06ad222b0a1b6ea4d0add763",
-   "start": "2026-12-27T18:00:00Z",
-   "home": "Atlanta Falcons",
-   "away": "Tampa Bay Buccaneers",
-   "snapshot": "2026-12-26T12:23+00:00",
-   "markets": {
-    "spreads": {
-     "books": {
-      "draftkings": {
-       "point": 3.0,
-       "home": -102.0,
-       "away": -117.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": 3.5,
-       "home": -117.0,
-       "away": 113.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": 3.0,
-       "home": -105.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": 3.0,
-       "home": 100.0,
-       "away": -120.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "ballybet": {
-       "point": 2.5,
-       "home": 105.0,
-       "away": -129.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": 3.0,
-       "home": -113.0,
-       "away": -109.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": 3.0,
-       "home": -102.0,
-       "away": -118.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "pinnacle": {
-       "point": 3.0,
-       "home": 101.0,
-       "away": -114.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "espnbet": {
-       "point": 3.5,
-       "home": -120.0,
-       "away": 100.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": 3.0,
-       "home": 100.0,
-       "away": -120.0,
-       "draw": null,
-       "role": "other"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "draftkings",
-       "price": -102,
-       "point": 3.0,
-       "ev": -0.0436
-      },
-      "away": {
-       "book": "kalshi",
-       "price": 113,
-       "point": -3.5,
-       "ev": -0.0305
-      }
-     },
-     "lean": {
-      "side": "away",
-      "size": 0.01,
-      "units": "points",
-      "pinFair": 3.19,
-      "bookFair": 3.18,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    },
-    "totals": {
-     "books": {
-      "draftkings": {
-       "point": 41.5,
-       "home": -105.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": 41.5,
-       "home": 104.0,
-       "away": -108.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": 41.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": 41.0,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "ballybet": {
-       "point": 41.5,
-       "home": -110.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": 41.5,
-       "home": -110.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": 41.5,
-       "home": -108.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "pinnacle": {
-       "point": 41.0,
-       "home": -111.0,
-       "away": -103.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "espnbet": {
-       "point": 41.5,
-       "home": 100.0,
-       "away": -120.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": 41.0,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "other"
-      }
-     },
-     "best": {
-      "over": {
-       "book": "kalshi",
-       "price": 104,
-       "point": 41.5,
-       "ev": -0.0367
-      },
-      "under": {
-       "book": "fanduel",
-       "price": -110,
-       "point": 41.5,
-       "ev": -0.0245
-      }
-     },
-     "lean": {
-      "side": "under",
-      "size": 0.0,
-      "units": "points",
-      "pinFair": 41.23,
-      "bookFair": 41.23,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    }
-   }
-  },
-  {
-   "sport": "americanfootball_nfl",
-   "league": "nfl",
-   "eventId": "0f23afce92c2f0af28973c0a7533763e",
-   "start": "2026-12-27T18:00:00Z",
-   "home": "Baltimore Ravens",
-   "away": "Cleveland Browns",
-   "snapshot": "2026-12-26T12:23+00:00",
-   "markets": {
-    "spreads": {
-     "books": {
-      "draftkings": {
-       "point": -3.0,
-       "home": -113.0,
-       "away": -107.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": -3.5,
-       "home": 117.0,
-       "away": -122.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": -3.0,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": -3.0,
-       "home": -114.0,
-       "away": -106.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "betrivers": {
-       "point": -3.0,
-       "home": -113.0,
-       "away": -117.0,
-       "draw": null,
-       "role": "other"
-      },
-      "ballybet": {
-       "point": -2.5,
-       "home": -127.0,
-       "away": 104.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": -3.0,
-       "home": -110.0,
-       "away": -108.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "espnbet": {
-       "point": -3.0,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": -3.0,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      },
-      "pinnacle": {
-       "point": -3.0,
-       "home": -113.0,
-       "away": 101.0,
-       "draw": null,
-       "role": "reference"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "fanduel",
-       "price": -110,
-       "point": -3.0,
-       "ev": -0.0148
-      },
-      "away": {
-       "book": "draftkings",
-       "price": -107,
-       "point": 3.0,
-       "ev": -0.0638
-      }
-     },
-     "lean": {
-      "side": "home",
-      "size": 0.11,
-      "units": "points",
-      "pinFair": -3.18,
-      "bookFair": -3.07,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    },
-    "totals": {
-     "books": {
-      "draftkings": {
-       "point": 41.5,
-       "home": -103.0,
-       "away": -116.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": 41.5,
-       "home": 100.0,
-       "away": -104.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": 41.5,
-       "home": -105.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": 41.0,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "betrivers": {
-       "point": 40.5,
-       "home": -117.0,
-       "away": -106.0,
-       "draw": null,
-       "role": "other"
-      },
-      "ballybet": {
-       "point": 40.5,
-       "home": -117.0,
-       "away": -106.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": 41.0,
-       "home": -112.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "espnbet": {
-       "point": 41.5,
-       "home": -105.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": 41.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      },
-      "pinnacle": {
-       "point": 41.5,
-       "home": -105.0,
-       "away": -109.0,
-       "draw": null,
-       "role": "reference"
-      }
-     },
-     "best": {
-      "over": {
-       "book": "draftkings",
-       "price": -103,
-       "point": 41.5,
-       "ev": -0.0235
-      },
-      "under": {
-       "book": "kalshi",
-       "price": -104,
-       "point": 41.5,
-       "ev": -0.0432
-      }
-     },
-     "lean": {
-      "side": "over",
-      "size": 0.24,
-      "units": "points",
-      "pinFair": 41.39,
-      "bookFair": 41.15,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    }
-   }
-  },
-  {
-   "sport": "americanfootball_nfl",
-   "league": "nfl",
-   "eventId": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-   "start": "2026-12-27T18:00:00Z",
-   "home": "Miami Dolphins",
-   "away": "Los Angeles Chargers",
-   "snapshot": "2026-12-26T12:23+00:00",
-   "markets": {
-    "spreads": {
-     "books": {
-      "draftkings": {
-       "point": 4.5,
-       "home": -114.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": 3.5,
-       "home": 100.0,
-       "away": -120.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": 4.0,
-       "home": -108.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "ballybet": {
-       "point": 4.5,
-       "home": -114.0,
-       "away": -109.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": 4.5,
-       "home": -114.0,
-       "away": -109.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": 4.0,
-       "home": -108.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "pinnacle": {
-       "point": 4.0,
-       "home": -102.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "espnbet": {
-       "point": 4.5,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": 4.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "draftkings",
-       "price": -114,
-       "point": 4.5,
-       "ev": -0.0458
-      },
-      "away": {
-       "book": "fanduel",
-       "price": -120,
-       "point": -3.5,
-       "ev": -0.0344
-      }
-     },
-     "lean": {
-      "side": "away",
-      "size": 0.04,
-      "units": "points",
-      "pinFair": 4.26,
-      "bookFair": 4.22,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    },
-    "totals": {
-     "books": {
-      "draftkings": {
-       "point": 42.5,
-       "home": -105.0,
-       "away": -114.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": 41.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": 41.5,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "ballybet": {
-       "point": 41.5,
-       "home": -110.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": 41.5,
-       "home": -110.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": 42.0,
-       "home": -108.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "pinnacle": {
-       "point": 41.5,
-       "home": -114.0,
-       "away": 100.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "espnbet": {
-       "point": 42.5,
-       "home": -105.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": 42.0,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      }
-     },
-     "best": {
-      "over": {
-       "book": "fanduel",
-       "price": -110,
-       "point": 41.5,
-       "ev": -0.0152
-      },
-      "under": {
-       "book": "draftkings",
-       "price": -114,
-       "point": 42.5,
-       "ev": -0.0442
-      }
-     },
-     "lean": {
-      "side": "under",
-      "size": 0.11,
-      "units": "points",
-      "pinFair": 42.0,
-      "bookFair": 42.11,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    }
-   }
-  },
-  {
-   "sport": "americanfootball_nfl",
-   "league": "nfl",
-   "eventId": "8fd00347b6d77ce384d83cba814430d7",
-   "start": "2026-12-27T18:00:00Z",
-   "home": "New Orleans Saints",
-   "away": "Arizona Cardinals",
-   "snapshot": "2026-12-26T12:23+00:00",
-   "markets": {
-    "spreads": {
-     "books": {
-      "draftkings": {
-       "point": -6.5,
-       "home": -107.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": -6.5,
-       "home": 100.0,
-       "away": -104.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": -6.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": -6.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "betrivers": {
-       "point": -6.0,
-       "home": -108.0,
-       "away": -114.0,
-       "draw": null,
-       "role": "other"
-      },
-      "ballybet": {
-       "point": -6.5,
-       "home": -103.0,
-       "away": -122.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": -6.5,
-       "home": -108.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "espnbet": {
-       "point": -7.0,
-       "home": -105.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": -6.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      },
-      "pinnacle": {
-       "point": -6.5,
-       "home": -103.0,
-       "away": -109.0,
-       "draw": null,
-       "role": "reference"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "draftkings",
-       "price": -107,
-       "point": -6.5,
-       "ev": -0.046
-      },
-      "away": {
-       "book": "fanduel",
-       "price": -110,
-       "point": 6.5,
-       "ev": -0.0323
-      }
-     },
-     "lean": {
-      "side": "away",
-      "size": 0.04,
-      "units": "points",
-      "pinFair": -6.3,
-      "bookFair": -6.34,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    },
-    "totals": {
-     "books": {
-      "draftkings": {
-       "point": 45.5,
-       "home": -104.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": 45.5,
-       "home": 104.0,
-       "away": -108.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": 44.5,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": 45.0,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "betrivers": {
-       "point": 44.5,
-       "home": -110.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "other"
-      },
-      "ballybet": {
-       "point": 44.5,
-       "home": -110.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": 45.0,
-       "home": -108.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "espnbet": {
-       "point": 45.5,
-       "home": -105.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": 45.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      },
-      "pinnacle": {
-       "point": 44.5,
-       "home": -117.0,
-       "away": 102.0,
-       "draw": null,
-       "role": "reference"
-      }
-     },
-     "best": {
-      "over": {
-       "book": "betmgm",
-       "price": -108,
-       "point": 45.0,
-       "ev": -0.02
-      },
-      "under": {
-       "book": "draftkings",
-       "price": -115,
-       "point": 45.5,
-       "ev": -0.0584
-      }
-     },
-     "lean": {
-      "side": "over",
-      "size": 0.33,
-      "units": "points",
-      "pinFair": 45.35,
-      "bookFair": 45.02,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    }
-   }
-  },
-  {
-   "sport": "americanfootball_nfl",
-   "league": "nfl",
-   "eventId": "669a7b568c2a64f9a136dadb0eda1da8",
-   "start": "2026-12-27T18:00:00Z",
-   "home": "New York Jets",
-   "away": "New England Patriots",
-   "snapshot": "2026-12-26T12:23+00:00",
-   "markets": {
-    "spreads": {
-     "books": {
-      "draftkings": {
-       "point": -3.0,
-       "home": -105.0,
-       "away": -114.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": -2.5,
-       "home": -113.0,
-       "away": 108.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": -2.5,
-       "home": -120.0,
-       "away": 100.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": -3.0,
-       "home": -107.0,
-       "away": -113.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "ballybet": {
-       "point": -2.5,
-       "home": -118.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": -2.5,
-       "home": -118.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": -2.5,
-       "home": -118.0,
-       "away": -102.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "espnbet": {
-       "point": -2.5,
-       "home": -120.0,
-       "away": 100.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": -2.5,
-       "home": -120.0,
-       "away": 100.0,
-       "draw": null,
-       "role": "other"
-      },
-      "pinnacle": {
-       "point": -3.0,
-       "home": -102.0,
-       "away": -111.0,
-       "draw": null,
-       "role": "reference"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "betmgm",
-       "price": -118,
-       "point": -2.5,
-       "ev": -0.0121
-      },
-      "away": {
-       "book": "draftkings",
-       "price": -114,
-       "point": 3.0,
-       "ev": -0.0422
-      }
-     },
-     "lean": {
-      "side": "away",
-      "size": 0.0,
-      "units": "points",
-      "pinFair": -2.89,
-      "bookFair": -2.89,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    },
-    "totals": {
-     "books": {
-      "draftkings": {
-       "point": 41.5,
-       "home": -103.0,
-       "away": -117.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": 41.5,
-       "home": 104.0,
-       "away": -113.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": 40.5,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": 41.0,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "ballybet": {
-       "point": 41.5,
-       "home": -107.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": 41.5,
-       "home": -107.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": 41.0,
-       "home": -110.0,
-       "away": -108.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "espnbet": {
-       "point": 41.5,
-       "home": -105.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": 41.0,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      },
-      "pinnacle": {
-       "point": 41.0,
-       "home": -111.0,
-       "away": -103.0,
-       "draw": null,
-       "role": "reference"
-      }
-     },
-     "best": {
-      "over": {
-       "book": "fanduel",
-       "price": -115,
-       "point": 40.5,
-       "ev": -0.0109
-      },
-      "under": {
-       "book": "draftkings",
-       "price": -117,
-       "point": 41.5,
-       "ev": -0.0523
-      }
-     },
-     "lean": {
-      "side": "over",
-      "size": 0.11,
-      "units": "points",
-      "pinFair": 41.23,
-      "bookFair": 41.12,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    }
-   }
-  },
-  {
-   "sport": "americanfootball_nfl",
-   "league": "nfl",
-   "eventId": "74cb0e112d069cdbda1671ae85531f43",
-   "start": "2026-12-27T18:00:00Z",
-   "home": "Pittsburgh Steelers",
-   "away": "Carolina Panthers",
-   "snapshot": "2026-12-26T12:23+00:00",
-   "markets": {
-    "spreads": {
-     "books": {
-      "draftkings": {
-       "point": 3.0,
-       "home": -118.0,
-       "away": -102.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": 2.5,
-       "home": 117.0,
-       "away": -122.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": 3.0,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": 3.0,
-       "home": -116.0,
-       "away": -104.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "ballybet": {
-       "point": 3.5,
-       "home": -129.0,
-       "away": 104.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": 3.0,
-       "home": -113.0,
-       "away": -117.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": 3.0,
-       "home": -112.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "pinnacle": {
-       "point": 3.0,
-       "home": -114.0,
-       "away": 102.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "espnbet": {
-       "point": 3.0,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": 2.5,
-       "home": 100.0,
-       "away": -120.0,
-       "draw": null,
-       "role": "other"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "kalshi",
-       "price": 117,
-       "point": 2.5,
-       "ev": -0.0102
-      },
-      "away": {
-       "book": "draftkings",
-       "price": -102,
-       "point": -3.0,
-       "ev": -0.0461
-      }
-     },
-     "lean": {
-      "side": "home",
-      "size": 0.01,
-      "units": "points",
-      "pinFair": 2.8,
-      "bookFair": 2.81,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    },
-    "totals": {
-     "books": {
-      "draftkings": {
-       "point": 42.5,
-       "home": -119.0,
-       "away": -101.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": 43.5,
-       "home": 104.0,
-       "away": -108.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": 42.5,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": 43.0,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "ballybet": {
-       "point": 42.5,
-       "home": -120.0,
-       "away": -104.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": 42.5,
-       "home": -120.0,
-       "away": -104.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": 43.0,
-       "home": -108.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "pinnacle": {
-       "point": 43.0,
-       "home": -107.0,
-       "away": -107.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "espnbet": {
-       "point": 42.5,
-       "home": -115.0,
-       "away": -105.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": 43.0,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      }
-     },
-     "best": {
-      "over": {
-       "book": "fanduel",
-       "price": -115,
-       "point": 42.5,
-       "ev": -0.0325
-      },
-      "under": {
-       "book": "kalshi",
-       "price": -108,
-       "point": 43.5,
-       "ev": -0.0358
-      }
-     },
-     "lean": {
-      "side": "under",
-      "size": 0.0,
-      "units": "points",
-      "pinFair": 43.0,
-      "bookFair": 43.0,
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    }
-   }
-  },
-  {
-   "sport": "soccer_epl",
-   "league": "epl",
-   "eventId": "66cb0f1b125af7ca4659af3183762b24",
-   "start": "2026-12-27T19:00:00Z",
-   "home": "Crystal Palace",
-   "away": "Arsenal",
-   "snapshot": "2026-12-26T12:23+00:00",
-   "markets": {
-    "h2h": {
-     "books": {
-      "pinnacle": {
-       "point": null,
-       "home": 686.0,
-       "away": -247.0,
-       "draw": 410.0,
-       "role": "reference"
-      },
-      "kalshi": {
-       "point": null,
-       "home": 733.0,
-       "away": -233.0,
-       "draw": 426.0,
-       "role": "primary"
-      },
-      "fanduel": {
-       "point": null,
-       "home": 650.0,
-       "away": -260.0,
-       "draw": 400.0,
-       "role": "primary"
-      },
-      "betmgm": {
-       "point": null,
-       "home": 550.0,
-       "away": -235.0,
-       "draw": 425.0,
-       "role": "primary"
-      },
-      "betrivers": {
-       "point": null,
-       "home": 750.0,
-       "away": -265.0,
-       "draw": 390.0,
-       "role": "other"
-      },
-      "ballybet": {
-       "point": null,
-       "home": 750.0,
-       "away": -265.0,
-       "draw": 390.0,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": null,
-       "home": 700.0,
-       "away": -275.0,
-       "draw": 400.0,
-       "role": "other"
-      },
-      "draftkings": {
-       "point": null,
-       "home": 650.0,
-       "away": -250.0,
-       "draw": 400.0,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": null,
-       "home": 680.0,
-       "away": -245.0,
-       "draw": 407.0,
-       "role": "reference"
-      },
-      "espnbet": {
-       "point": null,
-       "home": 600.0,
-       "away": -260.0,
-       "draw": 380.0,
-       "role": "other"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "kalshi",
-       "price": 733,
-       "point": null,
-       "ev": -0.0356
-      },
-      "away": {
-       "book": "betmgm",
-       "price": -235,
-       "point": null,
-       "ev": -0.0197
-      },
-      "draw": {
-       "book": "betmgm",
-       "price": 425,
-       "point": null,
-       "ev": -0.0055
-      }
-     },
-     "lean": {
-      "side": "away",
-      "size": 0.0044,
-      "units": "prob",
-      "pinFair": [
-       0.1229,
-       0.6877,
-       0.1894
-      ],
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    }
-   }
-  },
   {
    "sport": "icehockey_nhl",
    "league": "nhl",
@@ -1578,77 +245,77 @@
    "start": "2026-12-27T20:40:00Z",
    "home": "Houston Rockets",
    "away": "Oklahoma City Thunder",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
       "fanduel": {
        "point": null,
-       "home": -1200.0,
-       "away": 750.0,
+       "home": -1350.0,
+       "away": 810.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": null,
-       "home": -900.0,
-       "away": 809.0,
+       "home": -1011.0,
+       "away": 900.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
        "point": null,
-       "home": -1000.0,
-       "away": 661.0,
+       "home": -1400.0,
+       "away": 836.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
        "point": null,
-       "home": -1040.0,
-       "away": 670.0,
+       "home": -1440.0,
+       "away": 840.0,
        "draw": null,
        "role": "primary"
       },
       "betrivers": {
        "point": null,
-       "home": -1667.0,
-       "away": 850.0,
+       "home": -2500.0,
+       "away": 1050.0,
        "draw": null,
        "role": "other"
       },
       "ballybet": {
        "point": null,
-       "home": -1667.0,
-       "away": 850.0,
+       "home": -2500.0,
+       "away": 1050.0,
        "draw": null,
        "role": "other"
       },
       "betmgm": {
        "point": null,
-       "home": -1200.0,
-       "away": 850.0,
+       "home": -1600.0,
+       "away": 1050.0,
        "draw": null,
        "role": "primary"
       },
       "hardrockbet": {
        "point": null,
-       "home": -1100.0,
-       "away": 700.0,
+       "home": -1300.0,
+       "away": 750.0,
        "draw": null,
        "role": "other"
       },
       "espnbet": {
        "point": null,
-       "home": -1200.0,
-       "away": 700.0,
+       "home": -1800.0,
+       "away": 900.0,
        "draw": null,
        "role": "other"
       },
       "pinnacle": {
        "point": null,
-       "home": -996.0,
-       "away": 673.0,
+       "home": -1267.0,
+       "away": 867.0,
        "draw": null,
        "role": "reference"
       }
@@ -1656,125 +323,145 @@
      "best": {
       "home": {
        "book": "kalshi",
-       "price": -900,
+       "price": -1011,
        "point": null,
-       "ev": -0.0341
+       "ev": -0.0176
       },
       "away": {
        "book": "betmgm",
-       "price": 850,
+       "price": 1050,
        "point": null,
-       "ev": 0.1838
+       "ev": 0.1543
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.0,
+      "size": 0.0018,
       "units": "prob",
       "pinFair": [
-       0.8754,
-       0.1246
+       0.8996,
+       0.1004
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -996,
+       "to": -1267
+      },
+      "draftkings": {
+       "from": -1040,
+       "to": -1440
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
       "fanduel": {
-       "point": -15.5,
-       "home": -115.0,
-       "away": -105.0,
+       "point": -17.5,
+       "home": -105.0,
+       "away": -115.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": -17.5,
-       "home": 113.0,
-       "away": -117.0,
+       "home": -104.0,
+       "away": 100.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
-       "point": -16.0,
-       "home": -112.0,
-       "away": -108.0,
+       "point": -17.5,
+       "home": -113.0,
+       "away": -107.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
-       "point": -16.5,
-       "home": -106.0,
-       "away": -114.0,
+       "point": -17.5,
+       "home": -112.0,
+       "away": -108.0,
        "draw": null,
        "role": "primary"
       },
       "betrivers": {
-       "point": -16.5,
-       "home": -108.0,
-       "away": -114.0,
+       "point": -17.5,
+       "home": -118.0,
+       "away": -105.0,
        "draw": null,
        "role": "other"
       },
       "ballybet": {
-       "point": -16.5,
-       "home": -108.0,
-       "away": -114.0,
+       "point": -17.5,
+       "home": -118.0,
+       "away": -105.0,
        "draw": null,
        "role": "other"
       },
       "betmgm": {
-       "point": -16.5,
-       "home": -108.0,
+       "point": -17.5,
+       "home": -110.0,
        "away": -110.0,
        "draw": null,
        "role": "primary"
       },
       "hardrockbet": {
-       "point": -15.5,
-       "home": -115.0,
-       "away": -105.0,
+       "point": -17.5,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "other"
       },
       "espnbet": {
-       "point": -16.5,
-       "home": -105.0,
-       "away": -115.0,
+       "point": -17.5,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "other"
       },
       "pinnacle": {
-       "point": -16.0,
-       "home": -109.0,
-       "away": -103.0,
+       "point": -17.5,
+       "home": -108.0,
+       "away": -102.0,
        "draw": null,
        "role": "reference"
       }
      },
      "best": {
       "home": {
-       "book": "kalshi",
-       "price": 113,
+       "book": "fanduel",
+       "price": -105,
        "point": -17.5,
-       "ev": -0.0206
+       "ev": -0.0102
       },
       "away": {
-       "book": "betmgm",
-       "price": -110,
-       "point": 16.5,
-       "ev": -0.0395
+       "book": "kalshi",
+       "price": 100,
+       "point": 17.5,
+       "ev": -0.0473
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.27,
+      "size": 0.13,
       "units": "points",
-      "pinFair": -16.34,
-      "bookFair": -16.07,
+      "pinFair": -17.85,
+      "bookFair": -17.72,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -16.0,
+       "to": -17.5
+      },
+      "draftkings": {
+       "from": -16.5,
+       "to": -17.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
@@ -2402,77 +1089,77 @@
    "start": "2026-12-27T23:10:00Z",
    "home": "Cleveland Cavaliers",
    "away": "Washington Wizards",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
       "fanduel": {
        "point": null,
-       "home": -560.0,
-       "away": 420.0,
+       "home": -390.0,
+       "away": 310.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": null,
-       "home": -426.0,
-       "away": 400.0,
+       "home": -335.0,
+       "away": 317.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
        "point": null,
-       "home": -510.0,
-       "away": 390.0,
+       "home": -415.0,
+       "away": 327.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
        "point": null,
-       "home": -511.0,
-       "away": 389.0,
+       "home": -397.0,
+       "away": 313.0,
        "draw": null,
        "role": "primary"
       },
       "ballybet": {
        "point": null,
-       "home": -670.0,
-       "away": 450.0,
+       "home": -435.0,
+       "away": 335.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
        "point": null,
-       "home": -670.0,
-       "away": 450.0,
+       "home": -435.0,
+       "away": 335.0,
        "draw": null,
        "role": "other"
       },
       "betmgm": {
        "point": null,
-       "home": -525.0,
-       "away": 400.0,
+       "home": -375.0,
+       "away": 310.0,
        "draw": null,
        "role": "primary"
       },
       "espnbet": {
        "point": null,
-       "home": -600.0,
-       "away": 400.0,
+       "home": -425.0,
+       "away": 320.0,
        "draw": null,
        "role": "other"
       },
       "pinnacle": {
        "point": null,
-       "home": -513.0,
-       "away": 396.0,
+       "home": -360.0,
+       "away": 304.0,
        "draw": null,
        "role": "reference"
       },
       "hardrockbet": {
        "point": null,
-       "home": -550.0,
-       "away": 400.0,
+       "home": -425.0,
+       "away": 325.0,
        "draw": null,
        "role": "other"
       }
@@ -2480,125 +1167,145 @@
      "best": {
       "home": {
        "book": "kalshi",
-       "price": -426,
+       "price": -335,
        "point": null,
-       "ev": -0.018
+       "ev": -0.0291
       },
       "away": {
-       "book": "fanduel",
-       "price": 420,
+       "book": "draftkings",
+       "price": 313,
        "point": null,
-       "ev": 0.0095
+       "ev": -0.0076
       }
      },
      "lean": {
-      "side": "home",
-      "size": 0.0023,
+      "side": "away",
+      "size": 0.0077,
       "units": "prob",
       "pinFair": [
-       0.8059,
-       0.1941
+       0.7597,
+       0.2403
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -513,
+       "to": -360
+      },
+      "draftkings": {
+       "from": -511,
+       "to": -397
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
       "fanduel": {
-       "point": -11.5,
-       "home": -108.0,
-       "away": -112.0,
+       "point": -10.5,
+       "home": -106.0,
+       "away": -114.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
-       "point": -11.5,
-       "home": -104.0,
-       "away": 100.0,
+       "point": -10.5,
+       "home": 108.0,
+       "away": -113.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
-       "point": -11.5,
-       "home": -113.0,
-       "away": -107.0,
+       "point": -10.0,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
-       "point": -11.5,
-       "home": -115.0,
-       "away": -105.0,
+       "point": -9.5,
+       "home": -114.0,
+       "away": -106.0,
        "draw": null,
        "role": "primary"
       },
       "ballybet": {
-       "point": -11.5,
-       "home": -115.0,
-       "away": -108.0,
+       "point": -9.5,
+       "home": -117.0,
+       "away": -106.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
-       "point": -11.5,
-       "home": -115.0,
-       "away": -108.0,
+       "point": -9.5,
+       "home": -117.0,
+       "away": -106.0,
        "draw": null,
        "role": "other"
       },
       "betmgm": {
-       "point": -11.5,
-       "home": -110.0,
-       "away": -108.0,
+       "point": -9.5,
+       "home": -112.0,
+       "away": -105.0,
        "draw": null,
        "role": "primary"
       },
       "espnbet": {
-       "point": -11.5,
+       "point": -9.5,
        "home": -115.0,
        "away": -105.0,
        "draw": null,
        "role": "other"
       },
       "pinnacle": {
-       "point": -11.5,
-       "home": -109.0,
-       "away": -103.0,
+       "point": -10.0,
+       "home": -102.0,
+       "away": -108.0,
        "draw": null,
        "role": "reference"
       },
       "hardrockbet": {
-       "point": -11.5,
-       "home": -110.0,
-       "away": -110.0,
+       "point": -10.5,
+       "home": -105.0,
+       "away": -115.0,
        "draw": null,
        "role": "other"
       }
      },
      "best": {
       "home": {
-       "book": "fanduel",
-       "price": -108,
-       "point": -11.5,
-       "ev": -0.0238
+       "book": "kalshi",
+       "price": 108,
+       "point": -10.5,
+       "ev": -0.0386
       },
       "away": {
-       "book": "draftkings",
-       "price": -105,
-       "point": 11.5,
-       "ev": -0.0372
+       "book": "fanduel",
+       "price": -114,
+       "point": 10.5,
+       "ev": -0.022
       }
      },
      "lean": {
       "side": "away",
-      "size": 0.14,
+      "size": 0.06,
       "units": "points",
-      "pinFair": -11.75,
-      "bookFair": -11.89,
+      "pinFair": -9.75,
+      "bookFair": -9.81,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -11.5,
+       "to": -10.0
+      },
+      "draftkings": {
+       "from": -11.5,
+       "to": -9.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
@@ -2609,7 +1316,234 @@
    "start": "2026-12-27T23:10:00Z",
    "home": "Miami Heat",
    "away": "Charlotte Hornets",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
+   "markets": {
+    "h2h": {
+     "books": {
+      "fanduel": {
+       "point": null,
+       "home": -450.0,
+       "away": 350.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "kalshi": {
+       "point": null,
+       "home": -355.0,
+       "away": 335.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "betonlineag": {
+       "point": null,
+       "home": -400.0,
+       "away": 316.0,
+       "draw": null,
+       "role": "reference"
+      },
+      "draftkings": {
+       "point": null,
+       "home": -408.0,
+       "away": 321.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "espnbet": {
+       "point": null,
+       "home": -425.0,
+       "away": 320.0,
+       "draw": null,
+       "role": "other"
+      },
+      "ballybet": {
+       "point": null,
+       "home": -500.0,
+       "away": 370.0,
+       "draw": null,
+       "role": "other"
+      },
+      "betrivers": {
+       "point": null,
+       "home": -500.0,
+       "away": 360.0,
+       "draw": null,
+       "role": "other"
+      },
+      "betmgm": {
+       "point": null,
+       "home": -425.0,
+       "away": 320.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "pinnacle": {
+       "point": null,
+       "home": -375.0,
+       "away": 314.0,
+       "draw": null,
+       "role": "reference"
+      },
+      "hardrockbet": {
+       "point": null,
+       "home": -450.0,
+       "away": 350.0,
+       "draw": null,
+       "role": "other"
+      }
+     },
+     "best": {
+      "home": {
+       "book": "kalshi",
+       "price": -355,
+       "point": null,
+       "ev": -0.0335
+      },
+      "away": {
+       "book": "fanduel",
+       "price": 350,
+       "point": null,
+       "ev": 0.0543
+      }
+     },
+     "lean": {
+      "side": "away",
+      "size": 0.006,
+      "units": "prob",
+      "pinFair": [
+       0.7657,
+       0.2343
+      ],
+      "vsBook": "draftkings"
+     },
+     "moved": {
+      "pinnacle": {
+       "from": -395,
+       "to": -375
+      },
+      "draftkings": {
+       "from": -380,
+       "to": -408
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
+    },
+    "spreads": {
+     "books": {
+      "fanduel": {
+       "point": -10.5,
+       "home": -108.0,
+       "away": -112.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "kalshi": {
+       "point": -10.5,
+       "home": 100.0,
+       "away": -104.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "betonlineag": {
+       "point": -10.0,
+       "home": -110.0,
+       "away": -110.0,
+       "draw": null,
+       "role": "reference"
+      },
+      "draftkings": {
+       "point": -9.5,
+       "home": -117.0,
+       "away": -104.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "espnbet": {
+       "point": -10.5,
+       "home": -105.0,
+       "away": -115.0,
+       "draw": null,
+       "role": "other"
+      },
+      "ballybet": {
+       "point": -10.5,
+       "home": -108.0,
+       "away": -114.0,
+       "draw": null,
+       "role": "other"
+      },
+      "betrivers": {
+       "point": -10.5,
+       "home": -109.0,
+       "away": -113.0,
+       "draw": null,
+       "role": "other"
+      },
+      "betmgm": {
+       "point": -9.5,
+       "home": -115.0,
+       "away": -105.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "pinnacle": {
+       "point": -10.0,
+       "home": -105.0,
+       "away": -105.0,
+       "draw": null,
+       "role": "reference"
+      },
+      "hardrockbet": {
+       "point": -10.5,
+       "home": -110.0,
+       "away": -110.0,
+       "draw": null,
+       "role": "other"
+      }
+     },
+     "best": {
+      "home": {
+       "book": "betmgm",
+       "price": -115,
+       "point": -9.5,
+       "ev": -0.039
+      },
+      "away": {
+       "book": "kalshi",
+       "price": -104,
+       "point": 10.5,
+       "ev": -0.0252
+      }
+     },
+     "lean": {
+      "side": "away",
+      "size": 0.0,
+      "units": "points",
+      "pinFair": -10.0,
+      "bookFair": -10.0,
+      "vsBook": "draftkings"
+     },
+     "moved": {
+      "pinnacle": {
+       "from": -9.5,
+       "to": -10.0
+      },
+      "draftkings": {
+       "from": -9.5,
+       "to": -9.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
+    }
+   }
+  },
+  {
+   "sport": "basketball_nba",
+   "league": "nba",
+   "eventId": "0bc6f06ce733090aebc162502efa0d7d",
+   "start": "2026-12-27T23:10:00Z",
+   "home": "New York Knicks",
+   "away": "Brooklyn Nets",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -2622,367 +1556,202 @@
       },
       "kalshi": {
        "point": null,
-       "home": -355.0,
-       "away": 317.0,
+       "home": -400.0,
+       "away": 355.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
        "point": null,
-       "home": -380.0,
-       "away": 303.0,
+       "home": -430.0,
+       "away": 337.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
        "point": null,
-       "home": -380.0,
-       "away": 301.0,
+       "home": -441.0,
+       "away": 343.0,
        "draw": null,
        "role": "primary"
       },
-      "espnbet": {
-       "point": null,
-       "home": -400.0,
-       "away": 300.0,
-       "draw": null,
-       "role": "other"
-      },
       "ballybet": {
        "point": null,
-       "home": -435.0,
-       "away": 330.0,
+       "home": -530.0,
+       "away": 375.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
        "point": null,
-       "home": -435.0,
-       "away": 330.0,
+       "home": -530.0,
+       "away": 375.0,
+       "draw": null,
+       "role": "other"
+      },
+      "espnbet": {
+       "point": null,
+       "home": -450.0,
+       "away": 340.0,
        "draw": null,
        "role": "other"
       },
       "betmgm": {
        "point": null,
-       "home": -375.0,
-       "away": 300.0,
+       "home": -450.0,
+       "away": 340.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
        "point": null,
-       "home": -395.0,
-       "away": 318.0,
+       "home": -410.0,
+       "away": 340.0,
        "draw": null,
        "role": "reference"
       },
       "hardrockbet": {
        "point": null,
-       "home": -400.0,
-       "away": 325.0,
+       "home": -475.0,
+       "away": 350.0,
        "draw": null,
        "role": "other"
       }
      },
      "best": {
       "home": {
-       "book": "betmgm",
-       "price": -375,
+       "book": "fanduel",
+       "price": -420,
        "point": null,
-       "ev": -0.0255
+       "ev": -0.0348
       },
       "away": {
-       "book": "fanduel",
-       "price": 330,
+       "book": "draftkings",
+       "price": 343,
        "point": null,
-       "ev": -0.0082
+       "ev": -0.0236
       }
      },
      "lean": {
-      "side": "home",
-      "size": 0.0089,
+      "side": "away",
+      "size": 0.0035,
       "units": "prob",
       "pinFair": [
-       0.7693,
-       0.2307
+       0.7796,
+       0.2204
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "draftkings": {
+       "from": -522,
+       "to": -441
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
       "fanduel": {
-       "point": -9.5,
-       "home": -115.0,
-       "away": -105.0,
+       "point": -10.5,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
-       "point": -9.5,
-       "home": -104.0,
-       "away": 100.0,
+       "point": -10.5,
+       "home": 100.0,
+       "away": -104.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
-       "point": -9.5,
-       "home": -110.0,
-       "away": -110.0,
+       "point": -11.0,
+       "home": -105.0,
+       "away": -115.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
-       "point": -9.5,
-       "home": -110.0,
-       "away": -110.0,
+       "point": -10.5,
+       "home": -114.0,
+       "away": -106.0,
        "draw": null,
        "role": "primary"
       },
-      "espnbet": {
-       "point": -9.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      },
       "ballybet": {
-       "point": -9.5,
-       "home": -115.0,
-       "away": -108.0,
+       "point": -10.5,
+       "home": -112.0,
+       "away": -112.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
-       "point": -9.5,
+       "point": -10.5,
+       "home": -112.0,
+       "away": -112.0,
+       "draw": null,
+       "role": "other"
+      },
+      "espnbet": {
+       "point": -10.5,
        "home": -115.0,
-       "away": -108.0,
+       "away": -105.0,
        "draw": null,
        "role": "other"
       },
       "betmgm": {
-       "point": -9.5,
+       "point": -10.5,
        "home": -110.0,
        "away": -108.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
-       "point": -9.5,
-       "home": -109.0,
+       "point": -10.5,
+       "home": -107.0,
        "away": -103.0,
        "draw": null,
        "role": "reference"
       },
       "hardrockbet": {
-       "point": -9.5,
-       "home": -110.0,
-       "away": -110.0,
+       "point": -10.5,
+       "home": -115.0,
+       "away": -105.0,
        "draw": null,
        "role": "other"
       }
      },
      "best": {
       "home": {
-       "book": "draftkings",
-       "price": -110,
-       "point": -9.5,
-       "ev": -0.0323
+       "book": "kalshi",
+       "price": 100,
+       "point": -10.5,
+       "ev": -0.0248
       },
       "away": {
-       "book": "fanduel",
-       "price": -105,
-       "point": 9.5,
-       "ev": -0.0372
+       "book": "draftkings",
+       "price": -106,
+       "point": 10.5,
+       "ev": -0.0373
       }
      },
      "lean": {
-      "side": "home",
-      "size": 0.25,
+      "side": "away",
+      "size": 0.14,
       "units": "points",
-      "pinFair": -9.75,
-      "bookFair": -9.5,
+      "pinFair": -10.67,
+      "bookFair": -10.81,
       "vsBook": "draftkings"
      },
-     "moved": null
-    }
-   }
-  },
-  {
-   "sport": "basketball_nba",
-   "league": "nba",
-   "eventId": "0bc6f06ce733090aebc162502efa0d7d",
-   "start": "2026-12-27T23:10:00Z",
-   "home": "New York Knicks",
-   "away": "Brooklyn Nets",
-   "snapshot": "2026-12-27T12:23+00:00",
-   "markets": {
-    "h2h": {
-     "books": {
-      "fanduel": {
-       "point": null,
-       "home": -520.0,
-       "away": 400.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": null,
-       "home": -456.0,
-       "away": 426.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": null,
-       "home": -520.0,
-       "away": 396.0,
-       "draw": null,
-       "role": "reference"
-      },
+     "moved": {
       "draftkings": {
-       "point": null,
-       "home": -522.0,
-       "away": 396.0,
-       "draw": null,
-       "role": "primary"
+       "from": -11.5,
+       "to": -10.5
       },
-      "ballybet": {
-       "point": null,
-       "home": -480.0,
-       "away": 360.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": null,
-       "home": -480.0,
-       "away": 360.0,
-       "draw": null,
-       "role": "other"
-      },
-      "espnbet": {
-       "point": null,
-       "home": -600.0,
-       "away": 400.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": null,
-       "home": -500.0,
-       "away": 400.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "hardrockbet": {
-       "point": null,
-       "home": -575.0,
-       "away": 425.0,
-       "draw": null,
-       "role": "other"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "kalshi",
-       "price": -456,
-       "point": null,
-       "ev": -0.0292
-      },
-      "away": {
-       "book": "fanduel",
-       "price": 400,
-       "point": null,
-       "ev": -0.031
-      }
-     },
-     "lean": null,
-     "moved": null
-    },
-    "spreads": {
-     "books": {
-      "fanduel": {
-       "point": -11.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": -11.5,
-       "home": 104.0,
-       "away": -108.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": -11.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "draftkings": {
-       "point": -11.5,
-       "home": -108.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "ballybet": {
-       "point": -10.5,
-       "home": -112.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": -10.5,
-       "home": -112.0,
-       "away": -112.0,
-       "draw": null,
-       "role": "other"
-      },
-      "espnbet": {
-       "point": -11.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betmgm": {
-       "point": -11.5,
-       "home": -110.0,
-       "away": -108.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "hardrockbet": {
-       "point": -11.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "kalshi",
-       "price": 104,
-       "point": -11.5,
-       "ev": -0.0151
-      },
-      "away": {
-       "book": "betmgm",
-       "price": -108,
-       "point": 11.5,
-       "ev": -0.037
-      }
-     },
-     "lean": null,
-     "moved": null
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
@@ -2993,7 +1762,7 @@
    "start": "2026-12-27T23:10:00Z",
    "home": "Orlando Magic",
    "away": "Milwaukee Bucks",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
@@ -3006,64 +1775,64 @@
       },
       "kalshi": {
        "point": null,
-       "home": -285.0,
-       "away": 270.0,
+       "home": -317.0,
+       "away": 285.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
        "point": null,
-       "home": -290.0,
-       "away": 237.0,
+       "home": -325.0,
+       "away": 263.0,
        "draw": null,
        "role": "reference"
       },
       "ballybet": {
        "point": null,
-       "home": -315.0,
-       "away": 250.0,
+       "home": -360.0,
+       "away": 275.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
        "point": null,
-       "home": -315.0,
-       "away": 250.0,
+       "home": -360.0,
+       "away": 275.0,
        "draw": null,
        "role": "other"
       },
       "draftkings": {
        "point": null,
-       "home": -298.0,
-       "away": 242.0,
+       "home": -325.0,
+       "away": 262.0,
        "draw": null,
        "role": "primary"
       },
       "betmgm": {
        "point": null,
-       "home": -300.0,
-       "away": 250.0,
+       "home": -325.0,
+       "away": 260.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
        "point": null,
-       "home": -302.0,
-       "away": 252.0,
+       "home": -314.0,
+       "away": 269.0,
        "draw": null,
        "role": "reference"
       },
       "espnbet": {
        "point": null,
-       "home": -290.0,
-       "away": 240.0,
+       "home": -320.0,
+       "away": 260.0,
        "draw": null,
        "role": "other"
       },
       "hardrockbet": {
        "point": null,
-       "home": -300.0,
-       "away": 240.0,
+       "home": -350.0,
+       "away": 275.0,
        "draw": null,
        "role": "other"
       }
@@ -3071,33 +1840,43 @@
      "best": {
       "home": {
        "book": "draftkings",
-       "price": -298,
+       "price": -325,
        "point": null,
-       "ev": -0.0309
+       "ev": -0.0366
       },
       "away": {
-       "book": "fanduel",
-       "price": 265,
+       "book": "kalshi",
+       "price": 285,
        "point": null,
-       "ev": 0.0015
+       "ev": -0.0364
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.0064,
+      "size": 0.0021,
       "units": "prob",
       "pinFair": [
-       0.7256,
-       0.2744
+       0.7368,
+       0.2632
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -302,
+       "to": -314
+      },
+      "draftkings": {
+       "from": -298,
+       "to": -325
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
       "fanduel": {
-       "point": -7.5,
+       "point": -8.5,
        "home": -110.0,
        "away": -110.0,
        "draw": null,
@@ -3105,91 +1884,101 @@
       },
       "kalshi": {
        "point": -8.5,
-       "home": 104.0,
-       "away": -108.0,
+       "home": -104.0,
+       "away": 100.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
-       "point": -7.5,
-       "home": -110.0,
-       "away": -110.0,
+       "point": -8.5,
+       "home": -107.0,
+       "away": -113.0,
        "draw": null,
        "role": "reference"
       },
       "ballybet": {
-       "point": -7.5,
-       "home": -113.0,
-       "away": -109.0,
+       "point": -8.5,
+       "home": -110.0,
+       "away": -112.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
-       "point": -7.5,
-       "home": -113.0,
-       "away": -109.0,
+       "point": -8.5,
+       "home": -110.0,
+       "away": -112.0,
        "draw": null,
        "role": "other"
       },
       "draftkings": {
-       "point": -7.5,
-       "home": -114.0,
-       "away": -106.0,
+       "point": -8.5,
+       "home": -108.0,
+       "away": -112.0,
        "draw": null,
        "role": "primary"
       },
       "betmgm": {
-       "point": -7.5,
-       "home": -112.0,
-       "away": -105.0,
+       "point": -8.5,
+       "home": -108.0,
+       "away": -110.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
-       "point": -8.0,
-       "home": -108.0,
-       "away": -104.0,
+       "point": -8.5,
+       "home": -105.0,
+       "away": -105.0,
        "draw": null,
        "role": "reference"
       },
       "espnbet": {
-       "point": -7.5,
-       "home": -115.0,
-       "away": -105.0,
+       "point": -8.5,
+       "home": -105.0,
+       "away": -115.0,
        "draw": null,
        "role": "other"
       },
       "hardrockbet": {
-       "point": -7.5,
-       "home": -115.0,
-       "away": -105.0,
+       "point": -8.5,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "other"
       }
      },
      "best": {
       "home": {
-       "book": "fanduel",
-       "price": -110,
-       "point": -7.5,
-       "ev": -0.0052
+       "book": "draftkings",
+       "price": -108,
+       "point": -8.5,
+       "ev": -0.037
       },
       "away": {
        "book": "kalshi",
-       "price": -108,
+       "price": 100,
        "point": 8.5,
-       "ev": -0.0462
+       "ev": -0.0338
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.38,
+      "size": 0.13,
       "units": "points",
-      "pinFair": -8.14,
-      "bookFair": -7.76,
+      "pinFair": -8.5,
+      "bookFair": -8.37,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -8.0,
+       "to": -8.5
+      },
+      "draftkings": {
+       "from": -7.5,
+       "to": -8.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
@@ -3200,70 +1989,70 @@
    "start": "2026-12-27T23:10:00Z",
    "home": "Sacramento Kings",
    "away": "Utah Jazz",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
       "fanduel": {
        "point": null,
-       "home": 112.0,
-       "away": -132.0,
+       "home": 124.0,
+       "away": -144.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": null,
-       "home": 113.0,
-       "away": -122.0,
+       "home": 127.0,
+       "away": -138.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
        "point": null,
-       "home": 115.0,
-       "away": -135.0,
+       "home": 128.0,
+       "away": -148.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
        "point": null,
-       "home": 114.0,
-       "away": -134.0,
+       "home": 124.0,
+       "away": -147.0,
        "draw": null,
        "role": "primary"
       },
       "ballybet": {
        "point": null,
-       "home": 110.0,
-       "away": -132.0,
+       "home": 120.0,
+       "away": -148.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
        "point": null,
-       "home": 110.0,
-       "away": -132.0,
+       "home": 120.0,
+       "away": -148.0,
        "draw": null,
        "role": "other"
       },
       "betmgm": {
        "point": null,
-       "home": 110.0,
-       "away": -135.0,
+       "home": 125.0,
+       "away": -145.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
        "point": null,
-       "home": 110.0,
-       "away": -124.0,
+       "home": 127.0,
+       "away": -141.0,
        "draw": null,
        "role": "reference"
       },
       "espnbet": {
        "point": null,
-       "home": 115.0,
-       "away": -135.0,
+       "home": 125.0,
+       "away": -145.0,
        "draw": null,
        "role": "other"
       },
@@ -3277,48 +2066,58 @@
      },
      "best": {
       "home": {
-       "book": "draftkings",
-       "price": 114,
+       "book": "betmgm",
+       "price": 125,
        "point": null,
-       "ev": -0.0104
+       "ev": -0.0335
       },
       "away": {
-       "book": "kalshi",
-       "price": -122,
+       "book": "fanduel",
+       "price": -144,
        "point": null,
-       "ev": -0.0517
+       "ev": -0.0334
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.0131,
+      "size": 0.0009,
       "units": "prob",
       "pinFair": [
-       0.4624,
-       0.5376
+       0.4295,
+       0.5705
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 110,
+       "to": 127
+      },
+      "draftkings": {
+       "from": 114,
+       "to": 124
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
       "fanduel": {
        "point": 2.5,
-       "home": -112.0,
-       "away": -108.0,
+       "home": -106.0,
+       "away": -114.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": 2.5,
-       "home": -108.0,
-       "away": 104.0,
+       "home": 100.0,
+       "away": -104.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
-       "point": 2.0,
+       "point": 3.0,
        "home": -110.0,
        "away": -110.0,
        "draw": null,
@@ -3326,43 +2125,43 @@
       },
       "draftkings": {
        "point": 2.5,
-       "home": -117.0,
-       "away": -103.0,
+       "home": -108.0,
+       "away": -112.0,
        "draw": null,
        "role": "primary"
       },
       "ballybet": {
-       "point": 1.5,
-       "home": -105.0,
-       "away": -118.0,
+       "point": 2.5,
+       "home": -109.0,
+       "away": -113.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
-       "point": 1.5,
-       "home": -105.0,
-       "away": -118.0,
+       "point": 2.5,
+       "home": -109.0,
+       "away": -113.0,
        "draw": null,
        "role": "other"
       },
       "betmgm": {
        "point": 2.5,
-       "home": -118.0,
-       "away": -102.0,
+       "home": -105.0,
+       "away": -115.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
        "point": 2.5,
-       "home": -113.0,
-       "away": 100.0,
+       "home": 101.0,
+       "away": -111.0,
        "draw": null,
        "role": "reference"
       },
       "espnbet": {
        "point": 2.5,
-       "home": -120.0,
-       "away": 100.0,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "other"
       },
@@ -3376,27 +2175,37 @@
      },
      "best": {
       "home": {
-       "book": "fanduel",
-       "price": -112,
+       "book": "betmgm",
+       "price": -105,
        "point": 2.5,
-       "ev": -0.0255
+       "ev": -0.051
       },
       "away": {
-       "book": "betmgm",
-       "price": -102,
+       "book": "kalshi",
+       "price": -104,
        "point": -2.5,
-       "ev": -0.0391
+       "ev": -0.0253
       }
      },
      "lean": {
       "side": "away",
-      "size": 0.01,
+      "size": 0.29,
       "units": "points",
-      "pinFair": 2.05,
-      "bookFair": 2.04,
+      "pinFair": 2.92,
+      "bookFair": 2.63,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "draftkings": {
+       "from": 2.5,
+       "to": 2.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
@@ -3584,203 +2393,223 @@
    "start": "2026-12-28T00:10:00Z",
    "home": "Detroit Pistons",
    "away": "Portland Trail Blazers",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
       "fanduel": {
        "point": null,
-       "home": -154.0,
-       "away": 130.0,
+       "home": -118.0,
+       "away": 100.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
        "point": null,
-       "home": -150.0,
-       "away": 130.0,
+       "home": -125.0,
+       "away": 105.0,
        "draw": null,
        "role": "reference"
       },
       "kalshi": {
        "point": null,
-       "home": -144.0,
-       "away": 133.0,
+       "home": -117.0,
+       "away": 108.0,
        "draw": null,
        "role": "primary"
       },
       "draftkings": {
        "point": null,
-       "home": -151.0,
-       "away": 127.0,
+       "home": -124.0,
+       "away": 105.0,
        "draw": null,
        "role": "primary"
       },
       "betmgm": {
        "point": null,
-       "home": -160.0,
-       "away": 130.0,
+       "home": -125.0,
+       "away": 105.0,
        "draw": null,
        "role": "primary"
       },
       "espnbet": {
        "point": null,
-       "home": -145.0,
-       "away": 125.0,
+       "home": -125.0,
+       "away": 105.0,
        "draw": null,
        "role": "other"
       },
       "ballybet": {
        "point": null,
-       "home": -167.0,
-       "away": 138.0,
+       "home": -129.0,
+       "away": 107.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
        "point": null,
-       "home": -167.0,
-       "away": 138.0,
+       "home": -129.0,
+       "away": 107.0,
        "draw": null,
        "role": "other"
       },
       "hardrockbet": {
        "point": null,
-       "home": -150.0,
-       "away": 125.0,
+       "home": -125.0,
+       "away": 105.0,
        "draw": null,
        "role": "other"
       },
       "pinnacle": {
        "point": null,
-       "home": -149.0,
-       "away": 132.0,
+       "home": -118.0,
+       "away": 107.0,
        "draw": null,
        "role": "reference"
       }
      },
      "best": {
       "home": {
-       "book": "draftkings",
-       "price": -151,
+       "book": "fanduel",
+       "price": -118,
        "point": null,
-       "ev": -0.0338
+       "ev": -0.0238
       },
       "away": {
-       "book": "fanduel",
-       "price": 130,
+       "book": "draftkings",
+       "price": 105,
        "point": null,
-       "ev": -0.037
+       "ev": -0.0332
       }
      },
      "lean": {
-      "side": "home",
-      "size": 0.004,
+      "side": "away",
+      "size": 0.0032,
       "units": "prob",
       "pinFair": [
-       0.5813,
-       0.4187
+       0.5284,
+       0.4716
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -149,
+       "to": -118
+      },
+      "draftkings": {
+       "from": -151,
+       "to": -124
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
       "fanduel": {
-       "point": -3.5,
+       "point": -1.5,
        "home": -112.0,
        "away": -108.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
-       "point": -3.0,
-       "home": -110.0,
-       "away": -110.0,
+       "point": -2.0,
+       "home": -105.0,
+       "away": -115.0,
        "draw": null,
        "role": "reference"
       },
       "kalshi": {
-       "point": -3.5,
-       "home": 104.0,
-       "away": -108.0,
+       "point": -1.5,
+       "home": -108.0,
+       "away": 100.0,
        "draw": null,
        "role": "primary"
       },
       "draftkings": {
-       "point": -3.5,
-       "home": -105.0,
-       "away": -116.0,
+       "point": -1.5,
+       "home": -113.0,
+       "away": -107.0,
        "draw": null,
        "role": "primary"
       },
       "betmgm": {
-       "point": -3.5,
-       "home": -105.0,
-       "away": -112.0,
+       "point": -1.5,
+       "home": -112.0,
+       "away": -105.0,
        "draw": null,
        "role": "primary"
       },
       "espnbet": {
-       "point": -3.5,
-       "home": -105.0,
-       "away": -115.0,
+       "point": -1.5,
+       "home": -110.0,
+       "away": -110.0,
        "draw": null,
        "role": "other"
       },
       "ballybet": {
-       "point": -3.5,
-       "home": -113.0,
-       "away": -109.0,
+       "point": -1.5,
+       "home": -114.0,
+       "away": -108.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
-       "point": -3.5,
-       "home": -113.0,
-       "away": -109.0,
+       "point": -1.5,
+       "home": -114.0,
+       "away": -108.0,
        "draw": null,
        "role": "other"
       },
       "hardrockbet": {
-       "point": -3.5,
-       "home": -105.0,
-       "away": -115.0,
+       "point": -1.5,
+       "home": -115.0,
+       "away": -105.0,
        "draw": null,
        "role": "other"
       },
       "pinnacle": {
-       "point": -3.0,
-       "home": -110.0,
-       "away": -102.0,
+       "point": -2.0,
+       "home": 100.0,
+       "away": -111.0,
        "draw": null,
        "role": "reference"
       }
      },
      "best": {
       "home": {
-       "book": "kalshi",
-       "price": 104,
-       "point": -3.5,
-       "ev": -0.0296
+       "book": "fanduel",
+       "price": -112,
+       "point": -1.5,
+       "ev": -0.0464
       },
       "away": {
-       "book": "fanduel",
-       "price": -108,
-       "point": 3.5,
-       "ev": -0.0229
+       "book": "betmgm",
+       "price": -105,
+       "point": 1.5,
+       "ev": -0.0312
       }
      },
      "lean": {
-      "side": "home",
-      "size": 0.14,
+      "side": "away",
+      "size": 0.08,
       "units": "points",
-      "pinFair": -3.28,
-      "bookFair": -3.14,
+      "pinFair": -1.62,
+      "bookFair": -1.7,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -3.0,
+       "to": -2.0
+      },
+      "draftkings": {
+       "from": -3.5,
+       "to": -1.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
@@ -3791,176 +2620,186 @@
    "start": "2026-12-28T00:10:00Z",
    "home": "San Antonio Spurs",
    "away": "Atlanta Hawks",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
       "fanduel": {
        "point": null,
-       "home": -194.0,
-       "away": 162.0,
+       "home": -196.0,
+       "away": 164.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": null,
-       "home": -203.0,
-       "away": 186.0,
+       "home": -178.0,
+       "away": 170.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
        "point": null,
-       "home": -225.0,
-       "away": 189.0,
+       "home": -195.0,
+       "away": 170.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
        "point": null,
-       "home": -227.0,
-       "away": 188.0,
+       "home": -191.0,
+       "away": 160.0,
        "draw": null,
        "role": "primary"
       },
       "betmgm": {
        "point": null,
-       "home": -220.0,
-       "away": 180.0,
+       "home": -200.0,
+       "away": 165.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
        "point": null,
-       "home": -211.0,
-       "away": 182.0,
+       "home": -183.0,
+       "away": 164.0,
        "draw": null,
        "role": "reference"
       },
       "espnbet": {
        "point": null,
-       "home": -215.0,
-       "away": 180.0,
+       "home": -185.0,
+       "away": 155.0,
        "draw": null,
        "role": "other"
       },
       "ballybet": {
        "point": null,
-       "home": -250.0,
-       "away": 200.0,
+       "home": -200.0,
+       "away": 160.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
        "point": null,
-       "home": -250.0,
-       "away": 200.0,
+       "home": -200.0,
+       "away": 160.0,
        "draw": null,
        "role": "other"
       },
       "hardrockbet": {
        "point": null,
-       "home": -220.0,
-       "away": 180.0,
+       "home": -190.0,
+       "away": 160.0,
        "draw": null,
        "role": "other"
       }
      },
      "best": {
       "home": {
-       "book": "fanduel",
-       "price": -194,
+       "book": "draftkings",
+       "price": -191,
        "point": null,
-       "ev": -0.0047
+       "ev": -0.0392
       },
       "away": {
-       "book": "draftkings",
-       "price": 188,
+       "book": "betmgm",
+       "price": 165,
        "point": null,
-       "ev": -0.0114
+       "ev": -0.0211
       }
      },
      "lean": {
-      "side": "away",
-      "size": 0.0098,
+      "side": "home",
+      "size": 0.0001,
       "units": "prob",
       "pinFair": [
-       0.6567,
-       0.3433
+       0.6306,
+       0.3694
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -211,
+       "to": -183
+      },
+      "draftkings": {
+       "from": -227,
+       "to": -191
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
       "fanduel": {
        "point": -5.5,
-       "home": -110.0,
-       "away": -110.0,
+       "home": -105.0,
+       "away": -115.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": -5.5,
-       "home": -108.0,
-       "away": 100.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": -6.0,
-       "home": -102.0,
-       "away": -118.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "draftkings": {
-       "point": -5.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betmgm": {
-       "point": -5.5,
-       "home": -110.0,
+       "home": 104.0,
        "away": -108.0,
        "draw": null,
        "role": "primary"
       },
+      "betonlineag": {
+       "point": -5.0,
+       "home": -110.0,
+       "away": -110.0,
+       "draw": null,
+       "role": "reference"
+      },
+      "draftkings": {
+       "point": -4.5,
+       "home": -118.0,
+       "away": -102.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "betmgm": {
+       "point": -4.5,
+       "home": -120.0,
+       "away": 100.0,
+       "draw": null,
+       "role": "primary"
+      },
       "pinnacle": {
-       "point": -6.0,
-       "home": 100.0,
-       "away": -113.0,
+       "point": -5.0,
+       "home": -104.0,
+       "away": -106.0,
        "draw": null,
        "role": "reference"
       },
       "espnbet": {
-       "point": -5.5,
-       "home": -110.0,
-       "away": -110.0,
+       "point": -4.5,
+       "home": -115.0,
+       "away": -105.0,
        "draw": null,
        "role": "other"
       },
       "ballybet": {
-       "point": -6.5,
-       "home": -109.0,
-       "away": -113.0,
+       "point": -4.5,
+       "home": -117.0,
+       "away": -107.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
-       "point": -6.5,
-       "home": -109.0,
-       "away": -113.0,
+       "point": -4.5,
+       "home": -117.0,
+       "away": -107.0,
        "draw": null,
        "role": "other"
       },
       "hardrockbet": {
-       "point": -5.5,
-       "home": -110.0,
-       "away": -110.0,
+       "point": -4.5,
+       "home": -115.0,
+       "away": -105.0,
        "draw": null,
        "role": "other"
       }
@@ -3968,26 +2807,36 @@
      "best": {
       "home": {
        "book": "draftkings",
-       "price": -110,
-       "point": -5.5,
-       "ev": -0.0422
+       "price": -118,
+       "point": -4.5,
+       "ev": -0.0501
       },
       "away": {
-       "book": "kalshi",
+       "book": "betmgm",
        "price": 100,
-       "point": 5.5,
-       "ev": -0.0371
+       "point": 4.5,
+       "ev": -0.0284
       }
      },
      "lean": {
-      "side": "home",
-      "size": 0.05,
+      "side": "away",
+      "size": 0.0,
       "units": "points",
-      "pinFair": -5.55,
-      "bookFair": -5.5,
+      "pinFair": -5.0,
+      "bookFair": -5.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -6.0,
+       "to": -5.0
+      },
+      "draftkings": {
+       "from": -5.5,
+       "to": -4.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
@@ -4529,14 +3378,14 @@
    "start": "2026-12-28T01:10:00Z",
    "home": "Denver Nuggets",
    "away": "Indiana Pacers",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
       "fanduel": {
        "point": null,
-       "home": -460.0,
-       "away": 360.0,
+       "home": -450.0,
+       "away": 350.0,
        "draw": null,
        "role": "primary"
       },
@@ -4549,56 +3398,56 @@
       },
       "betonlineag": {
        "point": null,
-       "home": -400.0,
-       "away": 316.0,
+       "home": -440.0,
+       "away": 344.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
        "point": null,
-       "home": -405.0,
-       "away": 319.0,
+       "home": -440.0,
+       "away": 342.0,
        "draw": null,
        "role": "primary"
       },
       "betmgm": {
        "point": null,
-       "home": -425.0,
-       "away": 320.0,
+       "home": -450.0,
+       "away": 350.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
        "point": null,
-       "home": -410.0,
-       "away": 329.0,
+       "home": -422.0,
+       "away": 349.0,
        "draw": null,
        "role": "reference"
       },
       "espnbet": {
        "point": null,
-       "home": -425.0,
-       "away": 320.0,
+       "home": -450.0,
+       "away": 340.0,
        "draw": null,
        "role": "other"
       },
       "ballybet": {
        "point": null,
-       "home": -435.0,
-       "away": 330.0,
+       "home": -500.0,
+       "away": 375.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
        "point": null,
-       "home": -435.0,
-       "away": 330.0,
+       "home": -500.0,
+       "away": 375.0,
        "draw": null,
        "role": "other"
       },
       "hardrockbet": {
        "point": null,
-       "home": -450.0,
+       "home": -475.0,
        "away": 350.0,
        "draw": null,
        "role": "other"
@@ -4609,94 +3458,104 @@
        "book": "kalshi",
        "price": -376,
        "point": null,
-       "ev": -0.0328
+       "ev": -0.0219
       },
       "away": {
        "book": "fanduel",
-       "price": 360,
+       "price": 350,
        "point": null,
-       "ev": 0.034
+       "ev": -0.028
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.0046,
+      "size": 0.0013,
       "units": "prob",
       "pinFair": [
-       0.7752,
-       0.2248
+       0.784,
+       0.216
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -410,
+       "to": -422
+      },
+      "draftkings": {
+       "from": -405,
+       "to": -440
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
       "fanduel": {
-       "point": -9.5,
-       "home": -115.0,
-       "away": -105.0,
+       "point": -10.5,
+       "home": -112.0,
+       "away": -108.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": -10.5,
-       "home": 108.0,
-       "away": -113.0,
+       "home": -104.0,
+       "away": 100.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
-       "point": -10.0,
-       "home": -110.0,
-       "away": -110.0,
+       "point": -10.5,
+       "home": -115.0,
+       "away": -105.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
-       "point": -9.5,
-       "home": -114.0,
+       "point": -10.5,
+       "home": -115.0,
        "away": -106.0,
        "draw": null,
        "role": "primary"
       },
       "betmgm": {
-       "point": -9.5,
-       "home": -115.0,
-       "away": -105.0,
+       "point": -10.5,
+       "home": -110.0,
+       "away": -108.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
-       "point": -10.0,
-       "home": -108.0,
-       "away": -104.0,
+       "point": -11.0,
+       "home": -104.0,
+       "away": -106.0,
        "draw": null,
        "role": "reference"
       },
       "espnbet": {
-       "point": -9.5,
+       "point": -10.5,
        "home": -115.0,
        "away": -105.0,
        "draw": null,
        "role": "other"
       },
       "ballybet": {
-       "point": -9.5,
-       "home": -112.0,
-       "away": -110.0,
+       "point": -10.5,
+       "home": -110.0,
+       "away": -112.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
-       "point": -9.5,
-       "home": -112.0,
-       "away": -110.0,
+       "point": -10.5,
+       "home": -110.0,
+       "away": -112.0,
        "draw": null,
        "role": "other"
       },
       "hardrockbet": {
-       "point": -9.5,
+       "point": -10.5,
        "home": -110.0,
        "away": -110.0,
        "draw": null,
@@ -4705,27 +3564,37 @@
      },
      "best": {
       "home": {
-       "book": "kalshi",
-       "price": 108,
+       "book": "betmgm",
+       "price": -110,
        "point": -10.5,
-       "ev": -0.0154
+       "ev": -0.0232
       },
       "away": {
-       "book": "fanduel",
-       "price": -105,
-       "point": 9.5,
-       "ev": -0.0601
+       "book": "draftkings",
+       "price": -106,
+       "point": 10.5,
+       "ev": -0.051
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.35,
+      "size": 0.15,
       "units": "points",
-      "pinFair": -10.16,
-      "bookFair": -9.81,
+      "pinFair": -11.0,
+      "bookFair": -10.85,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -10.0,
+       "to": -11.0
+      },
+      "draftkings": {
+       "from": -9.5,
+       "to": -10.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
@@ -5148,174 +4017,75 @@
    "start": "2026-12-28T01:40:00Z",
    "home": "Golden State Warriors",
    "away": "Minnesota Timberwolves",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
       "fanduel": {
        "point": null,
-       "home": 104.0,
-       "away": -122.0,
+       "home": 100.0,
+       "away": -118.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": null,
-       "home": 108.0,
-       "away": -108.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": null,
        "home": 100.0,
-       "away": -120.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "ballybet": {
-       "point": null,
-       "home": 105.0,
-       "away": -127.0,
-       "draw": null,
-       "role": "other"
-      },
-      "betrivers": {
-       "point": null,
-       "home": 105.0,
-       "away": -127.0,
-       "draw": null,
-       "role": "other"
-      },
-      "draftkings": {
-       "point": null,
-       "home": 104.0,
-       "away": -123.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betmgm": {
-       "point": null,
-       "home": 100.0,
-       "away": -120.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "pinnacle": {
-       "point": null,
-       "home": 104.0,
-       "away": -117.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "espnbet": {
-       "point": null,
-       "home": 105.0,
-       "away": -125.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": null,
-       "home": 105.0,
-       "away": -125.0,
-       "draw": null,
-       "role": "other"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "draftkings",
-       "price": 104,
-       "point": null,
-       "ev": -0.0285
-      },
-      "away": {
-       "book": "kalshi",
-       "price": -108,
-       "point": null,
-       "ev": -0.0241
-      }
-     },
-     "lean": {
-      "side": "home",
-      "size": 0.0057,
-      "units": "prob",
-      "pinFair": [
-       0.4762,
-       0.5238
-      ],
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    },
-    "spreads": {
-     "books": {
-      "fanduel": {
-       "point": 1.5,
-       "home": -105.0,
-       "away": -115.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": 1.5,
-       "home": -104.0,
        "away": -104.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
-       "point": 1.0,
-       "home": -107.0,
-       "away": -113.0,
+       "point": null,
+       "home": -105.0,
+       "away": -115.0,
        "draw": null,
        "role": "reference"
       },
       "ballybet": {
-       "point": 1.5,
-       "home": -109.0,
-       "away": -113.0,
+       "point": null,
+       "home": 104.0,
+       "away": -125.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
-       "point": 1.5,
-       "home": -109.0,
-       "away": -113.0,
+       "point": null,
+       "home": 104.0,
+       "away": -125.0,
        "draw": null,
        "role": "other"
       },
       "draftkings": {
-       "point": 1.5,
-       "home": -111.0,
-       "away": -108.0,
+       "point": null,
+       "home": -103.0,
+       "away": -115.0,
        "draw": null,
        "role": "primary"
       },
       "betmgm": {
-       "point": 1.5,
-       "home": -110.0,
-       "away": -108.0,
+       "point": null,
+       "home": -102.0,
+       "away": -118.0,
        "draw": null,
        "role": "primary"
       },
       "pinnacle": {
-       "point": 2.0,
-       "home": -113.0,
-       "away": 101.0,
+       "point": null,
+       "home": -105.0,
+       "away": -107.0,
        "draw": null,
        "role": "reference"
       },
       "espnbet": {
-       "point": 1.5,
-       "home": -110.0,
-       "away": -110.0,
+       "point": null,
+       "home": 100.0,
+       "away": -120.0,
        "draw": null,
        "role": "other"
       },
       "hardrockbet": {
-       "point": 1.5,
+       "point": null,
        "home": -105.0,
        "away": -115.0,
        "draw": null,
@@ -5325,26 +4095,145 @@
      "best": {
       "home": {
        "book": "fanduel",
-       "price": -105,
+       "price": 100,
+       "point": null,
+       "ev": -0.0046
+      },
+      "away": {
+       "book": "kalshi",
+       "price": -104,
+       "point": null,
+       "ev": -0.0474
+      }
+     },
+     "lean": {
+      "side": "home",
+      "size": 0.0109,
+      "units": "prob",
+      "pinFair": [
+       0.4977,
+       0.5023
+      ],
+      "vsBook": "draftkings"
+     },
+     "moved": {
+      "pinnacle": {
+       "from": 104,
+       "to": -105
+      },
+      "draftkings": {
+       "from": 104,
+       "to": -103
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
+    },
+    "spreads": {
+     "books": {
+      "fanduel": {
        "point": 1.5,
-       "ev": -0.0247
+       "home": -114.0,
+       "away": -106.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "kalshi": {
+       "point": 1.5,
+       "home": -113.0,
+       "away": 104.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "betonlineag": {
+       "point": 1.0,
+       "home": -110.0,
+       "away": -110.0,
+       "draw": null,
+       "role": "reference"
+      },
+      "ballybet": {
+       "point": 1.5,
+       "home": -109.0,
+       "away": -113.0,
+       "draw": null,
+       "role": "other"
+      },
+      "betrivers": {
+       "point": 1.5,
+       "home": -109.0,
+       "away": -113.0,
+       "draw": null,
+       "role": "other"
+      },
+      "draftkings": {
+       "point": 1.5,
+       "home": -119.0,
+       "away": -102.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "betmgm": {
+       "point": 1.5,
+       "home": -115.0,
+       "away": -105.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "pinnacle": {
+       "point": 1.5,
+       "home": -114.0,
+       "away": 101.0,
+       "draw": null,
+       "role": "reference"
+      },
+      "espnbet": {
+       "point": 1.5,
+       "home": -120.0,
+       "away": 100.0,
+       "draw": null,
+       "role": "other"
+      },
+      "hardrockbet": {
+       "point": 1.5,
+       "home": -115.0,
+       "away": -105.0,
+       "draw": null,
+       "role": "other"
+      }
+     },
+     "best": {
+      "home": {
+       "book": "fanduel",
+       "price": -114,
+       "point": 1.5,
+       "ev": -0.0293
       },
       "away": {
        "book": "draftkings",
-       "price": -108,
+       "price": -102,
        "point": -1.5,
-       "ev": -0.0362
+       "ev": -0.0436
       }
      },
      "lean": {
       "side": "away",
-      "size": 0.01,
+      "size": 0.0,
       "units": "points",
-      "pinFair": 1.51,
-      "bookFair": 1.5,
+      "pinFair": 1.0,
+      "bookFair": 1.0,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 2.0,
+       "to": 1.5
+      },
+      "draftkings": {
+       "from": 1.5,
+       "to": 1.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
@@ -5355,176 +4244,77 @@
    "start": "2026-12-28T02:10:00Z",
    "home": "Los Angeles Clippers",
    "away": "Philadelphia 76ers",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
       "fanduel": {
        "point": null,
-       "home": 310.0,
-       "away": -390.0,
+       "home": 295.0,
+       "away": -370.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": null,
-       "home": 300.0,
-       "away": -335.0,
+       "home": 335.0,
+       "away": -355.0,
        "draw": null,
        "role": "primary"
       },
       "betonlineag": {
        "point": null,
-       "home": 280.0,
-       "away": -350.0,
+       "home": 310.0,
+       "away": -390.0,
        "draw": null,
        "role": "reference"
       },
       "draftkings": {
        "point": null,
-       "home": 279.0,
-       "away": -348.0,
+       "home": 311.0,
+       "away": -394.0,
        "draw": null,
        "role": "primary"
       },
       "betmgm": {
        "point": null,
        "home": 290.0,
-       "away": -350.0,
+       "away": -375.0,
        "draw": null,
        "role": "primary"
       },
       "betrivers": {
        "point": null,
-       "home": 310.0,
-       "away": -400.0,
+       "home": 320.0,
+       "away": -420.0,
        "draw": null,
        "role": "other"
       },
       "ballybet": {
        "point": null,
-       "home": 310.0,
-       "away": -400.0,
+       "home": 320.0,
+       "away": -420.0,
        "draw": null,
        "role": "other"
       },
       "hardrockbet": {
        "point": null,
        "home": 300.0,
-       "away": -375.0,
+       "away": -400.0,
        "draw": null,
        "role": "other"
       },
       "espnbet": {
        "point": null,
-       "home": 280.0,
-       "away": -360.0,
+       "home": 300.0,
+       "away": -400.0,
        "draw": null,
        "role": "other"
       },
       "pinnacle": {
        "point": null,
-       "home": 273.0,
-       "away": -330.0,
-       "draw": null,
-       "role": "reference"
-      }
-     },
-     "best": {
-      "home": {
-       "book": "fanduel",
-       "price": 310,
-       "point": null,
-       "ev": 0.0615
-      },
-      "away": {
-       "book": "draftkings",
-       "price": -348,
-       "point": null,
-       "ev": -0.0459
-      }
-     },
-     "lean": {
-      "side": "home",
-      "size": 0.0053,
-      "units": "prob",
-      "pinFair": [
-       0.2589,
-       0.7411
-      ],
-      "vsBook": "draftkings"
-     },
-     "moved": null
-    },
-    "spreads": {
-     "books": {
-      "fanduel": {
-       "point": 8.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "kalshi": {
-       "point": 8.5,
-       "home": 104.0,
-       "away": -108.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betonlineag": {
-       "point": 8.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "reference"
-      },
-      "draftkings": {
-       "point": 8.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betmgm": {
-       "point": 8.5,
-       "home": -108.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "primary"
-      },
-      "betrivers": {
-       "point": 8.5,
-       "home": -105.0,
-       "away": -118.0,
-       "draw": null,
-       "role": "other"
-      },
-      "ballybet": {
-       "point": 8.5,
-       "home": -105.0,
-       "away": -118.0,
-       "draw": null,
-       "role": "other"
-      },
-      "hardrockbet": {
-       "point": 8.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      },
-      "espnbet": {
-       "point": 8.5,
-       "home": -110.0,
-       "away": -110.0,
-       "draw": null,
-       "role": "other"
-      },
-      "pinnacle": {
-       "point": 8.5,
-       "home": -101.0,
-       "away": -112.0,
+       "home": 296.0,
+       "away": -363.0,
        "draw": null,
        "role": "reference"
       }
@@ -5532,26 +4322,145 @@
      "best": {
       "home": {
        "book": "kalshi",
-       "price": 104,
-       "point": 8.5,
-       "ev": -0.0398
+       "price": 335,
+       "point": null,
+       "ev": 0.0056
+      },
+      "away": {
+       "book": "fanduel",
+       "price": -370,
+       "point": null,
+       "ev": -0.0392
+      }
+     },
+     "lean": {
+      "side": "home",
+      "size": 0.0099,
+      "units": "prob",
+      "pinFair": [
+       0.2436,
+       0.7564
+      ],
+      "vsBook": "draftkings"
+     },
+     "moved": {
+      "pinnacle": {
+       "from": 273,
+       "to": 296
+      },
+      "draftkings": {
+       "from": 279,
+       "to": 311
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
+    },
+    "spreads": {
+     "books": {
+      "fanduel": {
+       "point": 9.5,
+       "home": -106.0,
+       "away": -114.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "kalshi": {
+       "point": 9.5,
+       "home": -104.0,
+       "away": 100.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "betonlineag": {
+       "point": 9.5,
+       "home": -108.0,
+       "away": -112.0,
+       "draw": null,
+       "role": "reference"
+      },
+      "draftkings": {
+       "point": 9.5,
+       "home": -113.0,
+       "away": -107.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "betmgm": {
+       "point": 9.5,
+       "home": -110.0,
+       "away": -108.0,
+       "draw": null,
+       "role": "primary"
+      },
+      "betrivers": {
+       "point": 9.5,
+       "home": -115.0,
+       "away": -107.0,
+       "draw": null,
+       "role": "other"
+      },
+      "ballybet": {
+       "point": 9.5,
+       "home": -115.0,
+       "away": -107.0,
+       "draw": null,
+       "role": "other"
+      },
+      "hardrockbet": {
+       "point": 9.5,
+       "home": -110.0,
+       "away": -110.0,
+       "draw": null,
+       "role": "other"
+      },
+      "espnbet": {
+       "point": 9.5,
+       "home": -105.0,
+       "away": -115.0,
+       "draw": null,
+       "role": "other"
+      },
+      "pinnacle": {
+       "point": 9.5,
+       "home": -105.0,
+       "away": -107.0,
+       "draw": null,
+       "role": "reference"
+      }
+     },
+     "best": {
+      "home": {
+       "book": "fanduel",
+       "price": -106,
+       "point": 9.5,
+       "ev": -0.0328
       },
       "away": {
        "book": "draftkings",
-       "price": -110,
-       "point": -8.5,
-       "ev": -0.0215
+       "price": -107,
+       "point": -9.5,
+       "ev": -0.0283
       }
      },
      "lean": {
       "side": "away",
-      "size": 0.45,
+      "size": 0.23,
       "units": "points",
-      "pinFair": 8.95,
-      "bookFair": 8.5,
+      "pinFair": 9.5,
+      "bookFair": 9.27,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": 8.5,
+       "to": 9.5
+      },
+      "draftkings": {
+       "from": 8.5,
+       "to": 9.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
@@ -5562,21 +4471,21 @@
    "start": "2026-12-28T02:10:00Z",
    "home": "Los Angeles Lakers",
    "away": "Memphis Grizzlies",
-   "snapshot": "2026-12-27T12:23+00:00",
+   "snapshot": "2026-12-27T19:16+00:00",
    "markets": {
     "h2h": {
      "books": {
       "fanduel": {
        "point": null,
-       "home": -126.0,
-       "away": 108.0,
+       "home": -134.0,
+       "away": 114.0,
        "draw": null,
        "role": "primary"
       },
       "kalshi": {
        "point": null,
        "home": -127.0,
-       "away": 122.0,
+       "away": 117.0,
        "draw": null,
        "role": "primary"
       },
@@ -5603,15 +4512,15 @@
       },
       "ballybet": {
        "point": null,
-       "home": -136.0,
-       "away": 112.0,
+       "home": -139.0,
+       "away": 114.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
        "point": null,
-       "home": -136.0,
-       "away": 112.0,
+       "home": -139.0,
+       "away": 114.0,
        "draw": null,
        "role": "other"
       },
@@ -5631,44 +4540,54 @@
       },
       "pinnacle": {
        "point": null,
-       "home": -135.0,
-       "away": 120.0,
+       "home": -130.0,
+       "away": 118.0,
        "draw": null,
        "role": "reference"
       }
      },
      "best": {
       "home": {
-       "book": "fanduel",
-       "price": -126,
+       "book": "draftkings",
+       "price": -131,
        "point": null,
-       "ev": 0.0013
+       "ev": -0.0266
       },
       "away": {
        "book": "betmgm",
        "price": 115,
        "point": null,
-       "ev": -0.0503
+       "ev": -0.0368
       }
      },
      "lean": {
       "side": "home",
-      "size": 0.0135,
+      "size": 0.0073,
       "units": "prob",
       "pinFair": [
-       0.5583,
-       0.4417
+       0.552,
+       0.448
       ],
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -135,
+       "to": -130
+      },
+      "draftkings": {
+       "from": -131,
+       "to": -131
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     },
     "spreads": {
      "books": {
       "fanduel": {
        "point": -2.5,
-       "home": -105.0,
-       "away": -115.0,
+       "home": -112.0,
+       "away": -108.0,
        "draw": null,
        "role": "primary"
       },
@@ -5695,22 +4614,22 @@
       },
       "betonlineag": {
        "point": -2.5,
-       "home": -110.0,
-       "away": -110.0,
+       "home": -108.0,
+       "away": -112.0,
        "draw": null,
        "role": "reference"
       },
       "ballybet": {
        "point": -2.5,
-       "home": -109.0,
-       "away": -121.0,
+       "home": -107.0,
+       "away": -115.0,
        "draw": null,
        "role": "other"
       },
       "betrivers": {
        "point": -2.5,
-       "home": -109.0,
-       "away": -121.0,
+       "home": -107.0,
+       "away": -115.0,
        "draw": null,
        "role": "other"
       },
@@ -5730,35 +4649,45 @@
       },
       "pinnacle": {
        "point": -2.5,
-       "home": -106.0,
-       "away": -106.0,
+       "home": -103.0,
+       "away": -107.0,
        "draw": null,
        "role": "reference"
       }
      },
      "best": {
       "home": {
-       "book": "fanduel",
-       "price": -105,
+       "book": "betmgm",
+       "price": -108,
        "point": -2.5,
-       "ev": -0.0238
+       "ev": -0.046
       },
       "away": {
        "book": "kalshi",
        "price": 100,
        "point": 2.5,
-       "ev": -0.0338
+       "ev": -0.0248
       }
      },
      "lean": {
       "side": "away",
-      "size": 0.0,
+      "size": 0.14,
       "units": "points",
-      "pinFair": -2.5,
+      "pinFair": -2.36,
       "bookFair": -2.5,
       "vsBook": "draftkings"
      },
-     "moved": null
+     "moved": {
+      "pinnacle": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "draftkings": {
+       "from": -2.5,
+       "to": -2.5
+      },
+      "since": "2026-12-27T12:23+00:00"
+     }
     }
    }
   },
