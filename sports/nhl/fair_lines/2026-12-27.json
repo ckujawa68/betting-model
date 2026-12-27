@@ -1,0 +1,98 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2026-12-27",
+ "builtAt": "2026-12-27T12:27+00:00",
+ "fair": [
+  {
+   "gameId": "401893005",
+   "startUtc": "2026-12-27T20:00Z",
+   "homeName": "Chicago Blackhawks",
+   "awayName": "Philadelphia Flyers",
+   "date": "2026-12-27",
+   "home": "CHI",
+   "away": "PHI",
+   "fairHomeMargin": -0.54,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.407,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893007",
+   "startUtc": "2026-12-27T22:00Z",
+   "homeName": "St. Louis Blues",
+   "awayName": "New York Rangers",
+   "date": "2026-12-27",
+   "home": "STL",
+   "away": "NYR",
+   "fairHomeMargin": 0.41,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5706,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893006",
+   "startUtc": "2026-12-27T23:00Z",
+   "homeName": "Columbus Blue Jackets",
+   "awayName": "Edmonton Oilers",
+   "date": "2026-12-27",
+   "home": "CBJ",
+   "away": "EDM",
+   "fairHomeMargin": -0.33,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.4437,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893008",
+   "startUtc": "2026-12-28T00:00Z",
+   "homeName": "Montreal Canadiens",
+   "awayName": "Dallas Stars",
+   "date": "2026-12-27",
+   "home": "MTL",
+   "away": "DAL",
+   "fairHomeMargin": -0.09,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.485,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893009",
+   "startUtc": "2026-12-28T00:00Z",
+   "homeName": "New Jersey Devils",
+   "awayName": "Boston Bruins",
+   "date": "2026-12-27",
+   "home": "NJD",
+   "away": "BOS",
+   "fairHomeMargin": 0.49,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5843,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893010",
+   "startUtc": "2026-12-28T00:00Z",
+   "homeName": "New York Islanders",
+   "awayName": "Ottawa Senators",
+   "date": "2026-12-27",
+   "home": "NYI",
+   "away": "OTT",
+   "fairHomeMargin": -0.21,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.4635,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893011",
+   "startUtc": "2026-12-28T01:00Z",
+   "homeName": "Anaheim Ducks",
+   "awayName": "Colorado Avalanche",
+   "date": "2026-12-27",
+   "home": "ANA",
+   "away": "COL",
+   "fairHomeMargin": -0.74,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.3738,
+   "sigma": 2.3
+  }
+ ]
+}

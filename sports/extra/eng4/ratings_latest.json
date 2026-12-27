@@ -1,14 +1,18 @@
 {
  "model": "eng4-ratings-v0",
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "season": "2026-27",
- "gamesUsed": 238,
- "hca": 0.36,
+ "gamesUsed": 250,
+ "hca": 0.367,
  "prior": "2025-26 (557 games)",
  "ratings": [
   {
    "team": "Barnet",
-   "rating": 0.41
+   "rating": 0.44
+  },
+  {
+   "team": "Chesterfield",
+   "rating": 0.38
   },
   {
    "team": "Grimsby Town",
@@ -23,16 +27,12 @@
    "rating": 0.31
   },
   {
-   "team": "Chesterfield",
-   "rating": 0.31
-  },
-  {
-   "team": "Salford City",
+   "team": "Walsall",
    "rating": 0.24
   },
   {
-   "team": "Walsall",
-   "rating": 0.22
+   "team": "Salford City",
+   "rating": 0.23
   },
   {
    "team": "Notts County",
@@ -43,12 +43,8 @@
    "rating": 0.2
   },
   {
-   "team": "York City",
-   "rating": 0.15
-  },
-  {
-   "team": "Accrington Stanley",
-   "rating": 0.12
+   "team": "Tranmere Rovers",
+   "rating": 0.13
   },
   {
    "team": "Port Vale",
@@ -56,39 +52,47 @@
   },
   {
    "team": "Fleetwood Town",
-   "rating": 0.08
-  },
-  {
-   "team": "Exeter City",
    "rating": 0.07
   },
   {
-   "team": "Tranmere Rovers",
-   "rating": 0.05
+   "team": "Newport County",
+   "rating": 0.06
   },
   {
-   "team": "Newport County",
-   "rating": -0.02
+   "team": "Accrington Stanley",
+   "rating": 0.03
+  },
+  {
+   "team": "York City",
+   "rating": 0.03
+  },
+  {
+   "team": "Exeter City",
+   "rating": -0.0
   },
   {
    "team": "Crewe Alexandra",
+   "rating": -0.03
+  },
+  {
+   "team": "Oldham Athletic",
    "rating": -0.04
-  },
-  {
-   "team": "Colchester United",
-   "rating": -0.12
-  },
-  {
-   "team": "Northampton Town",
-   "rating": -0.13
   },
   {
    "team": "Gillingham",
    "rating": -0.14
   },
   {
-   "team": "Oldham Athletic",
+   "team": "Colchester United",
    "rating": -0.16
+  },
+  {
+   "team": "Rochdale",
+   "rating": -0.19
+  },
+  {
+   "team": "Northampton Town",
+   "rating": -0.2
   },
   {
    "team": "Harrogate Town",
@@ -99,24 +103,20 @@
    "rating": -0.23
   },
   {
-   "team": "Rochdale",
-   "rating": -0.23
+   "team": "Swindon Town",
+   "rating": -0.25
   },
   {
    "team": "Rotherham United",
-   "rating": -0.23
-  },
-  {
-   "team": "Bristol Rovers",
-   "rating": -0.29
-  },
-  {
-   "team": "Swindon Town",
-   "rating": -0.3
+   "rating": -0.27
   },
   {
    "team": "Barrow",
    "rating": -0.31
+  },
+  {
+   "team": "Bristol Rovers",
+   "rating": -0.32
   },
   {
    "team": "Crawley Town",
@@ -124,7 +124,7 @@
   },
   {
    "team": "Shrewsbury Town",
-   "rating": -0.4
+   "rating": -0.44
   }
  ]
 }

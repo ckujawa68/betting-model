@@ -1,9 +1,9 @@
 {
  "model": "ita2-ratings-v0",
- "asof": "2026-12-26",
+ "asof": "2026-12-27",
  "season": "2026-27",
- "gamesUsed": 180,
- "hca": 0.313,
+ "gamesUsed": 181,
+ "hca": 0.328,
  "prior": "2025-26 (390 games)",
  "ratings": [
   {
@@ -23,6 +23,10 @@
    "rating": 0.41
   },
   {
+   "team": "US Avellino",
+   "rating": 0.31
+  },
+  {
    "team": "Monza",
    "rating": 0.3
   },
@@ -33,10 +37,6 @@
   {
    "team": "Benevento",
    "rating": 0.21
-  },
-  {
-   "team": "US Avellino",
-   "rating": 0.14
   },
   {
    "team": "Ascoli",
@@ -71,10 +71,6 @@
    "rating": -0.1
   },
   {
-   "team": "Juve Stabia",
-   "rating": -0.12
-  },
-  {
    "team": "Spezia",
    "rating": -0.13
   },
@@ -99,6 +95,10 @@
    "rating": -0.24
   },
   {
+   "team": "Juve Stabia",
+   "rating": -0.29
+  },
+  {
    "team": "Arezzo",
    "rating": -0.34
   },
@@ -112,7 +112,7 @@
   },
   {
    "team": "Virtus Entella",
-   "rating": -0.48
+   "rating": -0.47
   }
  ]
 }

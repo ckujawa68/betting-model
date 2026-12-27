@@ -1,6 +1,6 @@
 {
  "model": "cbb-ratings-v1",
- "updated": "2026-12-27T12:23+00:00",
+ "updated": "2026-12-27T12:29+00:00",
  "all": {
   "w": 154,
   "l": 154,
@@ -375,15 +375,15 @@
   },
   "nhl-ratings-v1": {
    "all": {
-    "w": 4,
+    "w": 6,
     "l": 5,
     "p": 0,
-    "n": 9,
-    "units": 0.01,
-    "hit": 0.444,
-    "avgClv": -5.11,
-    "clvN": 9,
-    "pending": 2
+    "n": 11,
+    "units": 2.85,
+    "hit": 0.545,
+    "avgClv": -6.91,
+    "clvN": 11,
+    "pending": 0
    },
    "byHorizon": {
     "same-day": {
@@ -398,15 +398,15 @@
      "pending": 0
     },
     "early-line": {
-     "w": 0,
+     "w": 2,
      "l": 0,
      "p": 0,
-     "n": 0,
-     "units": 0,
-     "hit": null,
-     "avgClv": null,
-     "clvN": 0,
-     "pending": 2
+     "n": 2,
+     "units": 2.84,
+     "hit": 1.0,
+     "avgClv": -15.0,
+     "clvN": 2,
+     "pending": 0
     }
    },
    "byEdge": {
@@ -422,15 +422,15 @@
      "pending": 0
     },
     "3-5%": {
-     "w": 3,
+     "w": 5,
      "l": 0,
      "p": 0,
-     "n": 3,
-     "units": 3.21,
+     "n": 5,
+     "units": 6.05,
      "hit": 1.0,
-     "avgClv": -13.33,
-     "clvN": 3,
-     "pending": 2
+     "avgClv": -14.0,
+     "clvN": 5,
+     "pending": 0
     },
     "5%+": {
      "w": 1,

@@ -1,7 +1,7 @@
 {
  "weekStart": "2026-12-14",
  "weekEnd": "2026-12-20",
- "builtOn": "2026-12-26",
+ "builtOn": "2026-12-27",
  "real": {
   "week": {
    "w": 15,
@@ -34,13 +34,13 @@
    "pending": 0
   },
   "season": {
-   "w": 72,
-   "l": 89,
+   "w": 74,
+   "l": 92,
    "p": 2,
-   "units": -10.87,
-   "hit": 0.447,
-   "clv": 0.22,
-   "clvN": 109,
+   "units": -11.17,
+   "hit": 0.446,
+   "clv": 0.24,
+   "clvN": 111,
    "pending": 5
   },
   "bySport": {
@@ -108,14 +108,14 @@
    "pending": 0
   },
   "season": {
-   "w": 434,
-   "l": 475,
+   "w": 435,
+   "l": 476,
    "p": 2,
-   "units": -73.9,
+   "units": -74.17,
    "hit": 0.477,
    "clv": 0.13,
    "clvN": 654,
-   "pending": 13
+   "pending": 15
   }
  },
  "scout": {
@@ -160,7 +160,7 @@
     "hit": 0.5,
     "clv": 0.3,
     "clvN": 308,
-    "pending": 0
+    "pending": 4
    }
   },
   "nba-ratings-v1": {
@@ -197,14 +197,14 @@
     "pending": 0
    },
    "season": {
-    "w": 4,
+    "w": 6,
     "l": 5,
     "p": 0,
-    "units": 0.01,
-    "hit": 0.444,
+    "units": 2.85,
+    "hit": 0.545,
     "clv": null,
     "clvN": 0,
-    "pending": 2
+    "pending": 0
    }
   }
  },
@@ -212,18 +212,18 @@
   {
    "id": "real",
    "label": "Real picks",
-   "scored": 161,
-   "logLoss": 0.6593,
-   "marketLogLoss": 0.6583,
-   "skill": -0.0009,
-   "clv": 0.22
+   "scored": 166,
+   "logLoss": 0.6592,
+   "marketLogLoss": 0.6584,
+   "skill": -0.0008,
+   "clv": 0.24
   },
   {
    "id": "practice",
    "label": "Practice picks",
-   "scored": 909,
+   "scored": 911,
    "logLoss": 0.6877,
-   "marketLogLoss": 0.6864,
+   "marketLogLoss": 0.6865,
    "skill": -0.0013,
    "clv": 0.13
   },
@@ -320,10 +320,10 @@
   {
    "id": "nhl-picks-raw",
    "label": "NHL ratings model, its bets",
-   "scored": 9,
-   "logLoss": 0.6242,
-   "marketLogLoss": 0.6057,
-   "skill": -0.0185,
+   "scored": 11,
+   "logLoss": 0.6532,
+   "marketLogLoss": 0.663,
+   "skill": 0.0099,
    "clv": null
   },
   {

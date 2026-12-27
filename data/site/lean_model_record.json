@@ -1,18 +1,18 @@
 {
- "builtAt": "2026-12-26T12:28+00:00",
+ "builtAt": "2026-12-27T12:29+00:00",
  "all": {
-  "bets": 248,
-  "graded": 248,
-  "won": 119.0,
-  "lost": 129.0,
+  "bets": 252,
+  "graded": 252,
+  "won": 120.0,
+  "lost": 132.0,
   "pushes": 0,
-  "units": -20.49,
-  "roi": -0.0826,
+  "units": -22.55,
+  "roi": -0.0895,
   "avgClaimedEv": 0.0,
-  "moneylineEvAtClose": -0.0604,
-  "moneylineClvN": 16,
-  "pointsVsClose": 0.07,
-  "pointsClvN": 119
+  "moneylineEvAtClose": -0.04,
+  "moneylineClvN": 15,
+  "pointsVsClose": 0.06,
+  "pointsClvN": 113
  },
  "byAgreement": {
   "agree": {
@@ -26,8 +26,8 @@
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": -0.0181,
    "moneylineClvN": 2,
-   "pointsVsClose": 0.0,
-   "pointsClvN": 33
+   "pointsVsClose": -0.07,
+   "pointsClvN": 30
   },
   "disagree": {
    "bets": 65,
@@ -40,8 +40,8 @@
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": -0.0065,
    "moneylineClvN": 2,
-   "pointsVsClose": -0.21,
-   "pointsClvN": 33
+   "pointsVsClose": -0.35,
+   "pointsClvN": 31
   },
   "neutral": {
    "bets": 31,
@@ -54,22 +54,22 @@
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": 0.06,
-   "pointsClvN": 18
+   "pointsVsClose": 0.0,
+   "pointsClvN": 15
   },
   "no-model": {
-   "bets": 75,
-   "graded": 75,
-   "won": 34.0,
-   "lost": 41.0,
+   "bets": 79,
+   "graded": 79,
+   "won": 35.0,
+   "lost": 44.0,
    "pushes": 0,
-   "units": -10.15,
-   "roi": -0.1353,
+   "units": -12.2,
+   "roi": -0.1545,
    "avgClaimedEv": 0.0,
-   "moneylineEvAtClose": -0.0765,
-   "moneylineClvN": 12,
-   "pointsVsClose": 0.4,
-   "pointsClvN": 35
+   "moneylineEvAtClose": -0.05,
+   "moneylineClvN": 11,
+   "pointsVsClose": 0.54,
+   "pointsClvN": 37
   }
  },
  "byLeague": {
@@ -85,8 +85,8 @@
     "avgClaimedEv": 0.0,
     "moneylineEvAtClose": null,
     "moneylineClvN": 0,
-    "pointsVsClose": -0.09,
-    "pointsClvN": 32
+    "pointsVsClose": -0.17,
+    "pointsClvN": 29
    },
    "disagree": {
     "bets": 61,
@@ -99,8 +99,8 @@
     "avgClaimedEv": 0.0,
     "moneylineEvAtClose": null,
     "moneylineClvN": 0,
-    "pointsVsClose": -0.25,
-    "pointsClvN": 32
+    "pointsVsClose": -0.4,
+    "pointsClvN": 30
    }
   },
   "epl": {
@@ -226,32 +226,32 @@
  },
  "byLeanSize": {
   "0.5-1 pt": {
-   "bets": 213,
-   "graded": 213,
-   "won": 101.0,
-   "lost": 112.0,
+   "bets": 215,
+   "graded": 215,
+   "won": 102.0,
+   "lost": 113.0,
    "pushes": 0,
-   "units": -19.48,
-   "roi": -0.0915,
+   "units": -19.54,
+   "roi": -0.0909,
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": -0.06,
-   "pointsClvN": 109
+   "pointsVsClose": -0.07,
+   "pointsClvN": 102
   },
   "1-2 pts": {
-   "bets": 11,
-   "graded": 11,
+   "bets": 12,
+   "graded": 12,
    "won": 6.0,
-   "lost": 5.0,
+   "lost": 6.0,
    "pushes": 0,
-   "units": 0.31,
-   "roi": 0.0281,
+   "units": -0.69,
+   "roi": -0.0576,
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": 1.4,
-   "pointsClvN": 10
+   "pointsVsClose": 1.27,
+   "pointsClvN": 11
   },
   "2+ pts": {
    "bets": 0,
@@ -269,6 +269,40 @@
   }
  },
  "recent": [
+  {
+   "date": "2026-12-26",
+   "league": "nba",
+   "market": "spreads",
+   "agree": "no-model",
+   "game": "Portland Trail Blazers at Washington Wizards",
+   "side": "away",
+   "point": -5.5,
+   "price": -112,
+   "leanSize": 0.52,
+   "modelEdge": null,
+   "won": 0.0,
+   "wt": 1.0,
+   "profit": -1.0,
+   "ev": 0.0,
+   "clv": 2.0
+  },
+  {
+   "date": "2026-12-26",
+   "league": "epl",
+   "market": "h2h",
+   "agree": "no-model",
+   "game": "Leeds United at Aston Villa",
+   "side": "away",
+   "point": null,
+   "price": 260,
+   "leanSize": 0.017,
+   "modelEdge": null,
+   "won": 0.0,
+   "wt": 1.0,
+   "profit": -1.0,
+   "ev": 0.0,
+   "clv": -0.0283
+  },
   {
    "date": "2026-12-25",
    "league": "nba",
@@ -370,6 +404,40 @@
    "profit": 0.885,
    "ev": 0.0,
    "clv": 1.0
+  },
+  {
+   "date": "2026-12-24",
+   "league": "nfl",
+   "market": "spreads",
+   "agree": "no-model",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "side": "away",
+   "point": -7.5,
+   "price": -106,
+   "leanSize": 0.57,
+   "modelEdge": null,
+   "won": 1.0,
+   "wt": 1.0,
+   "profit": 0.9434,
+   "ev": 0.0,
+   "clv": 2.0
+  },
+  {
+   "date": "2026-12-24",
+   "league": "nfl",
+   "market": "totals",
+   "agree": "no-model",
+   "game": "Cincinnati Bengals at Indianapolis Colts",
+   "side": "under",
+   "point": 53.5,
+   "price": -101,
+   "leanSize": 1.23,
+   "modelEdge": null,
+   "won": 0.0,
+   "wt": 1.0,
+   "profit": -1.0,
+   "ev": 0.0,
+   "clv": 0.0
   },
   {
    "date": "2026-12-23",
@@ -625,74 +693,6 @@
    "profit": 0.8772,
    "ev": 0.0,
    "clv": 1.0
-  },
-  {
-   "date": "2026-12-22",
-   "league": "cbb",
-   "market": "totals",
-   "agree": "agree",
-   "game": "Southern Utah Thunderbirds at Utah Utes",
-   "side": "under",
-   "point": 148.5,
-   "price": -109,
-   "leanSize": 0.5,
-   "modelEdge": -2.5,
-   "won": 1.0,
-   "wt": 1.0,
-   "profit": 0.9174,
-   "ev": 0.0,
-   "clv": 1.0
-  },
-  {
-   "date": "2026-12-22",
-   "league": "cbb",
-   "market": "totals",
-   "agree": "disagree",
-   "game": "North Dakota St Bison at CSU Northridge Matadors",
-   "side": "under",
-   "point": 166.5,
-   "price": -111,
-   "leanSize": 0.5,
-   "modelEdge": 10.8,
-   "won": 1.0,
-   "wt": 1.0,
-   "profit": 0.9009,
-   "ev": 0.0,
-   "clv": 1.0
-  },
-  {
-   "date": "2026-12-22",
-   "league": "cbb",
-   "market": "totals",
-   "agree": "agree",
-   "game": "UC Davis Aggies at Seattle Redhawks",
-   "side": "under",
-   "point": 142.5,
-   "price": -107,
-   "leanSize": 0.8,
-   "modelEdge": -3.9,
-   "won": 0.0,
-   "wt": 1.0,
-   "profit": -1.0,
-   "ev": 0.0,
-   "clv": 1.0
-  },
-  {
-   "date": "2026-12-22",
-   "league": "nba",
-   "market": "h2h",
-   "agree": "no-model",
-   "game": "Detroit Pistons at Oklahoma City Thunder",
-   "side": "home",
-   "point": null,
-   "price": -122,
-   "leanSize": 0.0184,
-   "modelEdge": null,
-   "won": 0.0,
-   "wt": 1.0,
-   "profit": -1.0,
-   "ev": 0.0,
-   "clv": -0.1359
   }
  ],
  "note": "H13: DraftKings' price on the side Pinnacle's fair line leans to, logged once per game each morning; 'agree' = our model points the same way by a clear margin. Decision at 300 graded 'agree' bets: closing value above zero and return >= 0 in two separate periods, and better than 'disagree'. A test only; it changes no pick."
