@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-26T16:59+00:00",
+ "builtAt": "2026-12-27T12:23+00:00",
  "all": {
   "bets": 464,
   "graded": 462,
@@ -9,10 +9,10 @@
   "units": -20.8,
   "roi": -0.0448,
   "avgClaimedEv": 0.0149,
-  "moneylineEvAtClose": 0.0045,
-  "moneylineClvN": 49,
+  "moneylineEvAtClose": 0.0013,
+  "moneylineClvN": 43,
   "pointsVsClose": 0.34,
-  "pointsClvN": 248
+  "pointsClvN": 212
  },
  "otherApps": {
   "bets": 538,
@@ -23,10 +23,10 @@
   "units": -4.4,
   "roi": -0.0082,
   "avgClaimedEv": 0.0144,
-  "moneylineEvAtClose": 0.0085,
-  "moneylineClvN": 64,
-  "pointsVsClose": 0.55,
-  "pointsClvN": 285
+  "moneylineEvAtClose": 0.0097,
+  "moneylineClvN": 56,
+  "pointsVsClose": 0.61,
+  "pointsClvN": 244
  },
  "byEv": {
   "0-1%": {
@@ -38,10 +38,10 @@
    "units": -29.75,
    "roi": -0.1358,
    "avgClaimedEv": 0.0042,
-   "moneylineEvAtClose": -0.0232,
-   "moneylineClvN": 19,
-   "pointsVsClose": 0.12,
-   "pointsClvN": 120
+   "moneylineEvAtClose": -0.0222,
+   "moneylineClvN": 18,
+   "pointsVsClose": 0.17,
+   "pointsClvN": 107
   },
   "1-3%": {
    "bets": 179,
@@ -52,10 +52,10 @@
    "units": 7.04,
    "roi": 0.0393,
    "avgClaimedEv": 0.017,
-   "moneylineEvAtClose": -0.0123,
-   "moneylineClvN": 21,
-   "pointsVsClose": 0.49,
-   "pointsClvN": 92
+   "moneylineEvAtClose": -0.0153,
+   "moneylineClvN": 18,
+   "pointsVsClose": 0.45,
+   "pointsClvN": 76
   },
   "3%+": {
    "bets": 66,
@@ -66,10 +66,10 @@
    "units": 1.91,
    "roi": 0.0289,
    "avgClaimedEv": 0.0447,
-   "moneylineEvAtClose": 0.1024,
-   "moneylineClvN": 9,
-   "pointsVsClose": 0.67,
-   "pointsClvN": 36
+   "moneylineEvAtClose": 0.1044,
+   "moneylineClvN": 7,
+   "pointsVsClose": 0.66,
+   "pointsClvN": 29
   }
  },
  "byMarket": {
@@ -82,8 +82,8 @@
    "units": -5.53,
    "roi": -0.0801,
    "avgClaimedEv": 0.0204,
-   "moneylineEvAtClose": 0.0045,
-   "moneylineClvN": 49,
+   "moneylineEvAtClose": 0.0013,
+   "moneylineClvN": 43,
    "pointsVsClose": null,
    "pointsClvN": 0
   },
@@ -98,8 +98,8 @@
    "avgClaimedEv": 0.0137,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": 0.2,
-   "pointsClvN": 125
+   "pointsVsClose": 0.18,
+   "pointsClvN": 110
   },
   "totals": {
    "bets": 200,
@@ -112,8 +112,8 @@
    "avgClaimedEv": 0.0142,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": 0.48,
-   "pointsClvN": 123
+   "pointsVsClose": 0.51,
+   "pointsClvN": 102
   }
  },
  "bySport": {
@@ -140,10 +140,10 @@
    "units": -11.49,
    "roi": -0.2299,
    "avgClaimedEv": 0.0227,
-   "moneylineEvAtClose": 0.0001,
-   "moneylineClvN": 34,
-   "pointsVsClose": 1.0,
-   "pointsClvN": 7
+   "moneylineEvAtClose": -0.0071,
+   "moneylineClvN": 29,
+   "pointsVsClose": 1.17,
+   "pointsClvN": 6
   },
   "basketball_ncaab": {
    "bets": 301,
@@ -156,8 +156,8 @@
    "avgClaimedEv": 0.0142,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": 0.12,
-   "pointsClvN": 194
+   "pointsVsClose": 0.08,
+   "pointsClvN": 162
   },
   "icehockey_nhl": {
    "bets": 65,
@@ -168,10 +168,10 @@
    "units": 11.89,
    "roi": 0.1829,
    "avgClaimedEv": 0.0143,
-   "moneylineEvAtClose": -0.0015,
-   "moneylineClvN": 5,
-   "pointsVsClose": 0.19,
-   "pointsClvN": 21
+   "moneylineEvAtClose": 0.0085,
+   "moneylineClvN": 4,
+   "pointsVsClose": 0.17,
+   "pointsClvN": 18
   },
   "soccer_epl": {
    "bets": 15,
@@ -200,8 +200,8 @@
    "avgClaimedEv": 0.0107,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": 0.79,
-   "pointsClvN": 62
+   "pointsVsClose": 0.83,
+   "pointsClvN": 54
   },
   "betmgm": {
    "bets": 55,
@@ -212,10 +212,10 @@
    "units": -4.78,
    "roi": -0.0869,
    "avgClaimedEv": 0.0163,
-   "moneylineEvAtClose": 0.0662,
-   "moneylineClvN": 14,
-   "pointsVsClose": -0.12,
-   "pointsClvN": 17
+   "moneylineEvAtClose": 0.0705,
+   "moneylineClvN": 11,
+   "pointsVsClose": -0.07,
+   "pointsClvN": 14
   },
   "betrivers": {
    "bets": 141,
@@ -226,10 +226,10 @@
    "units": 1.12,
    "roi": 0.0079,
    "avgClaimedEv": 0.017,
-   "moneylineEvAtClose": -0.004,
-   "moneylineClvN": 37,
-   "pointsVsClose": 0.6,
-   "pointsClvN": 61
+   "moneylineEvAtClose": -0.0102,
+   "moneylineClvN": 34,
+   "pointsVsClose": 0.62,
+   "pointsClvN": 57
   },
   "draftkings": {
    "bets": 65,
@@ -242,8 +242,8 @@
    "avgClaimedEv": 0.016,
    "moneylineEvAtClose": -0.0289,
    "moneylineClvN": 12,
-   "pointsVsClose": 1.0,
-   "pointsClvN": 35
+   "pointsVsClose": 0.97,
+   "pointsClvN": 34
   },
   "espnbet": {
    "bets": 137,
@@ -254,10 +254,10 @@
    "units": -0.41,
    "roi": -0.003,
    "avgClaimedEv": 0.0147,
-   "moneylineEvAtClose": 0.0222,
-   "moneylineClvN": 16,
-   "pointsVsClose": 0.29,
-   "pointsClvN": 75
+   "moneylineEvAtClose": 0.0426,
+   "moneylineClvN": 12,
+   "pointsVsClose": 0.38,
+   "pointsClvN": 63
   },
   "fanduel": {
    "bets": 213,
@@ -268,10 +268,10 @@
    "units": 1.27,
    "roi": 0.006,
    "avgClaimedEv": 0.0147,
-   "moneylineEvAtClose": -0.0106,
-   "moneylineClvN": 16,
-   "pointsVsClose": 0.91,
-   "pointsClvN": 119
+   "moneylineEvAtClose": -0.0166,
+   "moneylineClvN": 14,
+   "pointsVsClose": 0.85,
+   "pointsClvN": 102
   },
   "hardrockbet": {
    "bets": 163,
@@ -282,10 +282,10 @@
    "units": -9.67,
    "roi": -0.0594,
    "avgClaimedEv": 0.0141,
-   "moneylineEvAtClose": 0.0309,
-   "moneylineClvN": 11,
-   "pointsVsClose": 0.56,
-   "pointsClvN": 87
+   "moneylineEvAtClose": 0.0383,
+   "moneylineClvN": 10,
+   "pointsVsClose": 0.64,
+   "pointsClvN": 70
   },
   "kalshi": {
    "bets": 131,
@@ -296,10 +296,10 @@
    "units": -19.72,
    "roi": -0.1505,
    "avgClaimedEv": 0.0142,
-   "moneylineEvAtClose": -0.0268,
-   "moneylineClvN": 7,
-   "pointsVsClose": -0.75,
-   "pointsClvN": 77
+   "moneylineEvAtClose": -0.0237,
+   "moneylineClvN": 6,
+   "pointsVsClose": -0.76,
+   "pointsClvN": 62
   }
  },
  "recent": [
