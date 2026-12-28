@@ -1,9 +1,9 @@
 {
  "model": "aus1-ratings-v0",
- "asof": "2026-12-27",
+ "asof": "2026-12-28",
  "season": "2026-27",
- "gamesUsed": 47,
- "hca": 0.269,
+ "gamesUsed": 49,
+ "hca": 0.291,
  "prior": "2025-26 (163 games)",
  "ratings": [
   {
@@ -12,15 +12,19 @@
   },
   {
    "team": "Wellington Phoenix",
-   "rating": 0.22
+   "rating": 0.21
   },
   {
-   "team": "Auckland FC",
-   "rating": 0.2
+   "team": "Melbourne City FC",
+   "rating": 0.13
   },
   {
    "team": "Melbourne Victory",
    "rating": 0.13
+  },
+  {
+   "team": "Auckland FC",
+   "rating": 0.08
   },
   {
    "team": "Western Sydney Wanderers FC",
@@ -31,12 +35,8 @@
    "rating": 0.02
   },
   {
-   "team": "Melbourne City FC",
-   "rating": 0.01
-  },
-  {
    "team": "Perth Glory FC",
-   "rating": -0.06
+   "rating": -0.05
   },
   {
    "team": "Brisbane Roar FC",
@@ -44,15 +44,15 @@
   },
   {
    "team": "Newcastle Jets",
-   "rating": -0.12
-  },
-  {
-   "team": "Central Coast Mariners FC",
-   "rating": -0.26
+   "rating": -0.11
   },
   {
    "team": "Adelaide United FC",
-   "rating": -0.32
+   "rating": -0.2
+  },
+  {
+   "team": "Central Coast Mariners FC",
+   "rating": -0.38
   }
  ]
 }

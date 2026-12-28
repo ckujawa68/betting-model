@@ -1,0 +1,98 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2026-12-28",
+ "builtAt": "2026-12-28T12:27+00:00",
+ "fair": [
+  {
+   "gameId": "401893012",
+   "startUtc": "2026-12-28T19:00Z",
+   "homeName": "Minnesota Wild",
+   "awayName": "Vegas Golden Knights",
+   "date": "2026-12-28",
+   "home": "MIN",
+   "away": "VGK",
+   "fairHomeMargin": 0.24,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5415,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893013",
+   "startUtc": "2026-12-29T00:00Z",
+   "homeName": "Buffalo Sabres",
+   "awayName": "Detroit Red Wings",
+   "date": "2026-12-28",
+   "home": "BUF",
+   "away": "DET",
+   "fairHomeMargin": 0.66,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6133,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893014",
+   "startUtc": "2026-12-29T00:00Z",
+   "homeName": "Florida Panthers",
+   "awayName": "Nashville Predators",
+   "date": "2026-12-28",
+   "home": "FLA",
+   "away": "NSH",
+   "fairHomeMargin": 0.44,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5755,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893015",
+   "startUtc": "2026-12-29T00:00Z",
+   "homeName": "Washington Capitals",
+   "awayName": "Edmonton Oilers",
+   "date": "2026-12-28",
+   "home": "WSH",
+   "away": "EDM",
+   "fairHomeMargin": 0.07,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5118,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893016",
+   "startUtc": "2026-12-29T00:00Z",
+   "homeName": "Carolina Hurricanes",
+   "awayName": "Tampa Bay Lightning",
+   "date": "2026-12-28",
+   "home": "CAR",
+   "away": "TBL",
+   "fairHomeMargin": 0.92,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6551,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893017",
+   "startUtc": "2026-12-29T01:00Z",
+   "homeName": "Winnipeg Jets",
+   "awayName": "San Jose Sharks",
+   "date": "2026-12-28",
+   "home": "WPG",
+   "away": "SJS",
+   "fairHomeMargin": 0.84,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.642,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893018",
+   "startUtc": "2026-12-29T02:30Z",
+   "homeName": "Vancouver Canucks",
+   "awayName": "Los Angeles Kings",
+   "date": "2026-12-28",
+   "home": "VAN",
+   "away": "LAK",
+   "fairHomeMargin": -0.79,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.3664,
+   "sigma": 2.3
+  }
+ ]
+}

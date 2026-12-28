@@ -1,18 +1,18 @@
 {
- "builtAt": "2026-12-27T12:29+00:00",
+ "builtAt": "2026-12-28T12:28+00:00",
  "all": {
-  "bets": 252,
-  "graded": 252,
-  "won": 120.0,
+  "bets": 256,
+  "graded": 256,
+  "won": 124.0,
   "lost": 132.0,
   "pushes": 0,
-  "units": -22.55,
-  "roi": -0.0895,
+  "units": -18.77,
+  "roi": -0.0733,
   "avgClaimedEv": 0.0,
-  "moneylineEvAtClose": -0.04,
-  "moneylineClvN": 15,
-  "pointsVsClose": 0.06,
-  "pointsClvN": 113
+  "moneylineEvAtClose": -0.043,
+  "moneylineClvN": 14,
+  "pointsVsClose": 0.02,
+  "pointsClvN": 114
  },
  "byAgreement": {
   "agree": {
@@ -40,8 +40,8 @@
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": -0.0065,
    "moneylineClvN": 2,
-   "pointsVsClose": -0.35,
-   "pointsClvN": 31
+   "pointsVsClose": -0.27,
+   "pointsClvN": 30
   },
   "neutral": {
    "bets": 31,
@@ -58,18 +58,18 @@
    "pointsClvN": 15
   },
   "no-model": {
-   "bets": 79,
-   "graded": 79,
-   "won": 35.0,
+   "bets": 83,
+   "graded": 83,
+   "won": 39.0,
    "lost": 44.0,
    "pushes": 0,
-   "units": -12.2,
-   "roi": -0.1545,
+   "units": -8.42,
+   "roi": -0.1015,
    "avgClaimedEv": 0.0,
-   "moneylineEvAtClose": -0.05,
-   "moneylineClvN": 11,
-   "pointsVsClose": 0.54,
-   "pointsClvN": 37
+   "moneylineEvAtClose": -0.0553,
+   "moneylineClvN": 10,
+   "pointsVsClose": 0.31,
+   "pointsClvN": 39
   }
  },
  "byLeague": {
@@ -99,8 +99,8 @@
     "avgClaimedEv": 0.0,
     "moneylineEvAtClose": null,
     "moneylineClvN": 0,
-    "pointsVsClose": -0.4,
-    "pointsClvN": 30
+    "pointsVsClose": -0.31,
+    "pointsClvN": 29
    }
   },
   "epl": {
@@ -226,18 +226,18 @@
  },
  "byLeanSize": {
   "0.5-1 pt": {
-   "bets": 215,
-   "graded": 215,
-   "won": 102.0,
+   "bets": 219,
+   "graded": 219,
+   "won": 106.0,
    "lost": 113.0,
    "pushes": 0,
-   "units": -19.54,
-   "roi": -0.0909,
+   "units": -15.76,
+   "roi": -0.072,
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": -0.07,
-   "pointsClvN": 102
+   "pointsVsClose": -0.06,
+   "pointsClvN": 105
   },
   "1-2 pts": {
    "bets": 12,
@@ -250,8 +250,8 @@
    "avgClaimedEv": 0.0,
    "moneylineEvAtClose": null,
    "moneylineClvN": 0,
-   "pointsVsClose": 1.27,
-   "pointsClvN": 11
+   "pointsVsClose": 0.89,
+   "pointsClvN": 9
   },
   "2+ pts": {
    "bets": 0,
@@ -336,6 +336,40 @@
    "profit": 1.7,
    "ev": 0.0,
    "clv": 0.0578
+  },
+  {
+   "date": "2026-12-25",
+   "league": "nfl",
+   "market": "totals",
+   "agree": "no-model",
+   "game": "Arizona Cardinals at New Orleans Saints",
+   "side": "over",
+   "point": 44.5,
+   "price": -110,
+   "leanSize": 0.85,
+   "modelEdge": null,
+   "won": 1.0,
+   "wt": 1.0,
+   "profit": 0.9091,
+   "ev": 0.0,
+   "clv": 0.0
+  },
+  {
+   "date": "2026-12-25",
+   "league": "nfl",
+   "market": "totals",
+   "agree": "no-model",
+   "game": "Tennessee Titans at Las Vegas Raiders",
+   "side": "under",
+   "point": 51.5,
+   "price": -102,
+   "leanSize": 0.69,
+   "modelEdge": null,
+   "won": 1.0,
+   "wt": 1.0,
+   "profit": 0.9804,
+   "ev": 0.0,
+   "clv": -1.0
   },
   {
    "date": "2026-12-24",
@@ -438,6 +472,40 @@
    "profit": -1.0,
    "ev": 0.0,
    "clv": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "league": "nfl",
+   "market": "totals",
+   "agree": "no-model",
+   "game": "Arizona Cardinals at New Orleans Saints",
+   "side": "over",
+   "point": 44.5,
+   "price": -110,
+   "leanSize": 0.85,
+   "modelEdge": null,
+   "won": 1.0,
+   "wt": 1.0,
+   "profit": 0.9091,
+   "ev": 0.0,
+   "clv": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "league": "nfl",
+   "market": "totals",
+   "agree": "no-model",
+   "game": "Tennessee Titans at Las Vegas Raiders",
+   "side": "under",
+   "point": 51.5,
+   "price": -102,
+   "leanSize": 0.69,
+   "modelEdge": null,
+   "won": 1.0,
+   "wt": 1.0,
+   "profit": 0.9804,
+   "ev": 0.0,
+   "clv": -1.0
   },
   {
    "date": "2026-12-23",
@@ -623,74 +691,6 @@
    "won": 1.0,
    "wt": 1.0,
    "profit": 0.9346,
-   "ev": 0.0,
-   "clv": 1.0
-  },
-  {
-   "date": "2026-12-22",
-   "league": "cbb",
-   "market": "totals",
-   "agree": "disagree",
-   "game": "Mercer Bears at Tennessee Tech Golden Eagles",
-   "side": "under",
-   "point": 178.5,
-   "price": -107,
-   "leanSize": 0.8,
-   "modelEdge": 11.7,
-   "won": 0.0,
-   "wt": 1.0,
-   "profit": -1.0,
-   "ev": 0.0,
-   "clv": -3.0
-  },
-  {
-   "date": "2026-12-22",
-   "league": "cbb",
-   "market": "totals",
-   "agree": "agree",
-   "game": "UC San Diego Tritons at San Jos\u00e9 St Spartans",
-   "side": "over",
-   "point": 151.5,
-   "price": -108,
-   "leanSize": 0.59,
-   "modelEdge": 9.3,
-   "won": 0.0,
-   "wt": 1.0,
-   "profit": -1.0,
-   "ev": 0.0,
-   "clv": -1.0
-  },
-  {
-   "date": "2026-12-22",
-   "league": "cbb",
-   "market": "spreads",
-   "agree": "neutral",
-   "game": "Canisius Golden Griffins at DePaul Blue Demons",
-   "side": "home",
-   "point": -36.5,
-   "price": -106,
-   "leanSize": 0.5,
-   "modelEdge": -0.1,
-   "won": 1.0,
-   "wt": 1.0,
-   "profit": 0.9434,
-   "ev": 0.0,
-   "clv": -1.0
-  },
-  {
-   "date": "2026-12-22",
-   "league": "cbb",
-   "market": "spreads",
-   "agree": "disagree",
-   "game": "Harvard Crimson at Saint Mary's Gaels",
-   "side": "away",
-   "point": 18.5,
-   "price": -114,
-   "leanSize": 0.51,
-   "modelEdge": 3.2,
-   "won": 1.0,
-   "wt": 1.0,
-   "profit": 0.8772,
    "ev": 0.0,
    "clv": 1.0
   }
