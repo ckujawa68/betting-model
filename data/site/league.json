@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T21:30+00:00",
+ "updated": "2026-12-28T21:43+00:00",
  "rule": "proven: 200+ graded bets, units above 0 and closing-line value t of 2 or more on 100+ closes. promising: 50+ graded and closing-line value t of 1.5 or more on 30+ closes. failing: 100+ graded and return below -8%, or closing-line value t of -1.5 or less on 30+ closes. Everything else: unproven. A hot streak never changes a status.",
  "about": "Every mechanical model with its own graded record. Closing-line value (CLV) is points better than DraftKings' closing line , counted only when the close was confirmed 60 minutes or less before the start. The three RULE rows are walk-forward tests of how to choose a model each day.",
  "trueCloses": {
-  "games": 1046,
-  "withTrueClose": 733,
-  "share": 0.701
+  "games": 1045,
+  "withTrueClose": 732,
+  "share": 0.7
  },
  "hotNow": "fade-claude-edge",
  "bestClvNow": "cbb-ratings",
@@ -228,8 +228,8 @@
    "last10": "LLLWWLWWLW",
    "streak": "W1",
    "clv": {
-    "n": 112,
-    "avg": 0.281,
+    "n": 111,
+    "avg": 0.284,
     "t": 1.73
    },
    "unitsT": -0.4,
@@ -443,9 +443,9 @@
    "last10": "WLWLWLWWLW",
    "streak": "W1",
    "clv": {
-    "n": 74,
-    "avg": -0.122,
-    "t": -0.72
+    "n": 73,
+    "avg": -0.137,
+    "t": -0.8
    },
    "unitsT": -0.82,
    "status": "unproven",
@@ -787,9 +787,9 @@
    "last10": "WLLLLLWLWW",
    "streak": "W2",
    "clv": {
-    "n": 857,
+    "n": 855,
     "avg": 0.286,
-    "t": 2.23
+    "t": 2.22
    },
    "unitsT": -1.15,
    "status": "promising",
