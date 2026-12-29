@@ -1,52 +1,52 @@
 {
  "model": "cbb-ratings-v1",
- "updated": "2026-12-29T12:23+00:00",
+ "updated": "2026-12-29T12:28+00:00",
  "all": {
-  "w": 154,
-  "l": 154,
+  "w": 156,
+  "l": 158,
   "p": 0,
-  "n": 308,
-  "units": -14.81,
-  "hit": 0.5,
-  "avgClv": 0.3,
-  "clvN": 308,
-  "pending": 31
+  "n": 314,
+  "units": -16.94,
+  "hit": 0.497,
+  "avgClv": 0.27,
+  "clvN": 314,
+  "pending": 25
  },
  "byHorizon": {
   "same-day": {
    "w": 135,
-   "l": 133,
+   "l": 135,
    "p": 0,
-   "n": 268,
-   "units": -11.14,
-   "hit": 0.504,
-   "avgClv": 0.36,
-   "clvN": 268,
-   "pending": 25
+   "n": 270,
+   "units": -13.14,
+   "hit": 0.5,
+   "avgClv": 0.34,
+   "clvN": 270,
+   "pending": 23
   },
   "early-line": {
-   "w": 19,
-   "l": 21,
+   "w": 21,
+   "l": 23,
    "p": 0,
-   "n": 40,
-   "units": -3.67,
-   "hit": 0.475,
-   "avgClv": -0.07,
-   "clvN": 40,
-   "pending": 6
+   "n": 44,
+   "units": -3.8,
+   "hit": 0.477,
+   "avgClv": -0.16,
+   "clvN": 44,
+   "pending": 2
   }
  },
  "byEdge": {
   "3-5": {
-   "w": 84,
-   "l": 82,
+   "w": 86,
+   "l": 86,
    "p": 0,
-   "n": 166,
-   "units": -5.95,
-   "hit": 0.506,
-   "avgClv": 0.54,
-   "clvN": 166,
-   "pending": 23
+   "n": 172,
+   "units": -8.08,
+   "hit": 0.5,
+   "avgClv": 0.48,
+   "clvN": 172,
+   "pending": 17
   },
   "5-7": {
    "w": 42,
@@ -75,51 +75,51 @@
  "models": {
   "cbb-ratings-v1": {
    "all": {
-    "w": 154,
-    "l": 154,
+    "w": 156,
+    "l": 158,
     "p": 0,
-    "n": 308,
-    "units": -14.81,
-    "hit": 0.5,
-    "avgClv": 0.3,
-    "clvN": 308,
-    "pending": 31
+    "n": 314,
+    "units": -16.94,
+    "hit": 0.497,
+    "avgClv": 0.27,
+    "clvN": 314,
+    "pending": 25
    },
    "byHorizon": {
     "same-day": {
      "w": 135,
-     "l": 133,
+     "l": 135,
      "p": 0,
-     "n": 268,
-     "units": -11.14,
-     "hit": 0.504,
-     "avgClv": 0.36,
-     "clvN": 268,
-     "pending": 25
+     "n": 270,
+     "units": -13.14,
+     "hit": 0.5,
+     "avgClv": 0.34,
+     "clvN": 270,
+     "pending": 23
     },
     "early-line": {
-     "w": 19,
-     "l": 21,
+     "w": 21,
+     "l": 23,
      "p": 0,
-     "n": 40,
-     "units": -3.67,
-     "hit": 0.475,
-     "avgClv": -0.07,
-     "clvN": 40,
-     "pending": 6
+     "n": 44,
+     "units": -3.8,
+     "hit": 0.477,
+     "avgClv": -0.16,
+     "clvN": 44,
+     "pending": 2
     }
    },
    "byEdge": {
     "3-5": {
-     "w": 84,
-     "l": 82,
+     "w": 86,
+     "l": 86,
      "p": 0,
-     "n": 166,
-     "units": -5.95,
-     "hit": 0.506,
-     "avgClv": 0.54,
-     "clvN": 166,
-     "pending": 23
+     "n": 172,
+     "units": -8.08,
+     "hit": 0.5,
+     "avgClv": 0.48,
+     "clvN": 172,
+     "pending": 17
     },
     "5-7": {
      "w": 42,

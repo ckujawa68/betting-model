@@ -1,47 +1,47 @@
 {
  "weekStart": "2026-12-21",
  "weekEnd": "2026-12-27",
- "builtOn": "2026-12-28",
+ "builtOn": "2026-12-29",
  "real": {
   "week": {
-   "w": 10,
-   "l": 21,
+   "w": 12,
+   "l": 25,
    "p": 0,
-   "units": -8.12,
-   "hit": 0.323,
+   "units": -2.82,
+   "hit": 0.324,
    "clv": 0.19,
    "clvN": 13,
-   "pending": 6
+   "pending": 0
   },
   "top3": {
-   "w": 8,
-   "l": 9,
+   "w": 9,
+   "l": 11,
    "p": 0,
-   "units": 0.32,
-   "hit": 0.471,
+   "units": 6.82,
+   "hit": 0.45,
    "clv": 0.06,
    "clvN": 8,
-   "pending": 3
+   "pending": 0
   },
   "number1": {
    "w": 5,
-   "l": 1,
+   "l": 2,
    "p": 0,
-   "units": 5.33,
-   "hit": 0.833,
+   "units": 4.33,
+   "hit": 0.714,
    "clv": 1.25,
    "clvN": 2,
-   "pending": 1
+   "pending": 0
   },
   "season": {
-   "w": 75,
-   "l": 96,
+   "w": 77,
+   "l": 100,
    "p": 2,
-   "units": -14.51,
-   "hit": 0.439,
+   "units": -9.22,
+   "hit": 0.435,
    "clv": 0.24,
    "clvN": 112,
-   "pending": 6
+   "pending": 5
   },
   "bySport": {
    "cbb": {
@@ -65,14 +65,14 @@
     "pending": 0
    },
    "nba": {
-    "w": 3,
-    "l": 12,
+    "w": 5,
+    "l": 16,
     "p": 0,
-    "units": -7.5,
-    "hit": 0.2,
+    "units": -2.21,
+    "hit": 0.238,
     "clv": 3.0,
     "clvN": 2,
-    "pending": 6
+    "pending": 0
    },
    "nfl": {
     "w": 3,
@@ -108,24 +108,24 @@
  },
  "practice": {
   "week": {
-   "w": 50,
-   "l": 60,
+   "w": 55,
+   "l": 61,
    "p": 0,
-   "units": -15.03,
-   "hit": 0.455,
-   "clv": 0.32,
-   "clvN": 107,
-   "pending": 6
+   "units": -8.31,
+   "hit": 0.474,
+   "clv": 0.37,
+   "clvN": 111,
+   "pending": 0
   },
   "season": {
-   "w": 436,
-   "l": 476,
+   "w": 441,
+   "l": 477,
    "p": 2,
-   "units": -73.26,
-   "hit": 0.478,
-   "clv": 0.14,
-   "clvN": 655,
-   "pending": 26
+   "units": -66.54,
+   "hit": 0.48,
+   "clv": 0.15,
+   "clvN": 659,
+   "pending": 22
   }
  },
  "scout": {
@@ -163,14 +163,14 @@
     "pending": 0
    },
    "season": {
-    "w": 154,
-    "l": 154,
+    "w": 156,
+    "l": 158,
     "p": 0,
-    "units": -14.81,
-    "hit": 0.5,
-    "clv": 0.3,
-    "clvN": 308,
-    "pending": 8
+    "units": -16.94,
+    "hit": 0.497,
+    "clv": 0.27,
+    "clvN": 314,
+    "pending": 25
    }
   },
   "nba-ratings-v1": {
@@ -222,47 +222,47 @@
   {
    "id": "real",
    "label": "Real picks",
-   "scored": 171,
-   "logLoss": 0.6569,
-   "marketLogLoss": 0.6556,
-   "skill": -0.0013,
+   "scored": 177,
+   "logLoss": 0.6565,
+   "marketLogLoss": 0.6555,
+   "skill": -0.0009,
    "clv": 0.24
   },
   {
    "id": "practice",
    "label": "Practice picks",
-   "scored": 912,
-   "logLoss": 0.6877,
-   "marketLogLoss": 0.6865,
-   "skill": -0.0012,
-   "clv": 0.14
+   "scored": 918,
+   "logLoss": 0.6881,
+   "marketLogLoss": 0.6872,
+   "skill": -0.0009,
+   "clv": 0.15
   },
   {
    "id": "model-board-raw",
    "label": "CBB ratings model, every game",
-   "scored": 528,
-   "logLoss": 0.7238,
+   "scored": 538,
+   "logLoss": 0.7241,
    "marketLogLoss": 0.6929,
-   "skill": -0.0309,
-   "clv": 0.14
+   "skill": -0.0312,
+   "clv": -0.03
   },
   {
    "id": "model-board-blend",
    "label": "CBB market blend, every game",
-   "scored": 497,
-   "logLoss": 0.693,
-   "marketLogLoss": 0.6928,
+   "scored": 507,
+   "logLoss": 0.6931,
+   "marketLogLoss": 0.6929,
    "skill": -0.0002,
-   "clv": 0.15
+   "clv": -0.03
   },
   {
    "id": "model-picks-raw",
    "label": "CBB ratings model, its bets",
-   "scored": 292,
-   "logLoss": 0.757,
+   "scored": 298,
+   "logLoss": 0.758,
    "marketLogLoss": 0.694,
-   "skill": -0.063,
-   "clv": 0.3
+   "skill": -0.0639,
+   "clv": 0.27
   },
   {
    "id": "model-picks-blend",
@@ -700,31 +700,31 @@
    "date": "2026-12-27",
    "pick": "LA Clippers ML +310 (FanDuel)",
    "odds": 310,
-   "result": "pending",
-   "final": null,
-   "clv": null,
+   "result": "loss",
+   "final": "76ers 119, Clippers 117",
+   "clv": -71,
    "top3": true,
    "number1": true,
-   "lossReason": ""
+   "lossReason": "line-moved-against"
   },
   {
    "date": "2026-12-27",
    "pick": "Indiana Pacers ML +360 (FanDuel)",
    "odds": 360,
-   "result": "pending",
-   "final": null,
-   "clv": null,
+   "result": "loss",
+   "final": "Nuggets 125, Pacers 102",
+   "clv": -35,
    "top3": true,
    "number1": false,
-   "lossReason": ""
+   "lossReason": "line-moved-against"
   },
   {
    "date": "2026-12-27",
    "pick": "Oklahoma City Thunder ML +850 (BetMGM)",
    "odds": 850,
-   "result": "pending",
-   "final": null,
-   "clv": null,
+   "result": "win",
+   "final": "Thunder 119, Rockets 102",
+   "clv": 10,
    "top3": true,
    "number1": false,
    "lossReason": ""
@@ -733,9 +733,9 @@
    "date": "2026-12-27",
    "pick": "Los Angeles Lakers ML -126 (FanDuel)",
    "odds": -126,
-   "result": "pending",
-   "final": null,
-   "clv": null,
+   "result": "win",
+   "final": "Lakers 110, Grizzlies 98",
+   "clv": -2,
    "top3": false,
    "number1": false,
    "lossReason": ""
@@ -744,23 +744,23 @@
    "date": "2026-12-27",
    "pick": "Milwaukee Bucks ML +265 (FanDuel)",
    "odds": 265,
-   "result": "pending",
-   "final": null,
-   "clv": null,
+   "result": "loss",
+   "final": "Magic 113, Bucks 92",
+   "clv": -5,
    "top3": false,
    "number1": false,
-   "lossReason": ""
+   "lossReason": "model-wrong-on-team"
   },
   {
    "date": "2026-12-27",
    "pick": "Washington Wizards ML +420 (FanDuel)",
    "odds": 420,
-   "result": "pending",
-   "final": null,
-   "clv": null,
+   "result": "loss",
+   "final": "Cavaliers 123, Wizards 104",
+   "clv": 107,
    "top3": false,
    "number1": false,
-   "lossReason": ""
+   "lossReason": "variance-close"
   }
  ]
 }

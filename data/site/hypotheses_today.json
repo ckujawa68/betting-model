@@ -1,21 +1,6 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "matches": [
-  {
-   "id": "L007",
-   "stage": "forward-testing",
-   "betAt": "close",
-   "sport": "nfl",
-   "market": "teaser6",
-   "bet": "team",
-   "date": "2027-01-03",
-   "espnId": "401873165",
-   "start": "2027-01-03T18:00+00:00",
-   "team": "New York Giants",
-   "opponent": "Dallas Cowboys",
-   "line": 2.5,
-   "total": 52.5
-  },
   {
    "id": "L007",
    "stage": "forward-testing",
@@ -29,7 +14,7 @@
    "team": "Tennessee Titans",
    "opponent": "Pittsburgh Steelers",
    "line": 1.5,
-   "total": 38.5
+   "total": 37.5
   },
   {
    "id": "L030",
@@ -38,28 +23,73 @@
    "sport": "nba",
    "market": "spread",
    "bet": "team",
-   "date": "2026-12-28",
-   "espnId": "401910207",
-   "start": "2026-12-29T00:30+00:00",
-   "team": "New Orleans Pelicans",
-   "opponent": "Toronto Raptors",
+   "date": "2026-12-29",
+   "espnId": "401910211",
+   "start": "2026-12-30T00:00+00:00",
+   "team": "Atlanta Hawks",
+   "opponent": "Chicago Bulls",
+   "line": -5.5,
+   "total": 232.5
+  },
+  {
+   "id": "L030",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nba",
+   "market": "spread",
+   "bet": "team",
+   "date": "2026-12-29",
+   "espnId": "401910212",
+   "start": "2026-12-30T00:00+00:00",
+   "team": "Charlotte Hornets",
+   "opponent": "Orlando Magic",
+   "line": -1.5,
+   "total": 204.5
+  },
+  {
+   "id": "L030",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nba",
+   "market": "spread",
+   "bet": "team",
+   "date": "2026-12-29",
+   "espnId": "401910219",
+   "start": "2026-12-30T03:30+00:00",
+   "team": "Houston Rockets",
+   "opponent": "Los Angeles Lakers",
+   "line": -3.5,
+   "total": 226.5
+  },
+  {
+   "id": "L030",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nba",
+   "market": "spread",
+   "bet": "team",
+   "date": "2026-12-29",
+   "espnId": "401910215",
+   "start": "2026-12-30T01:00+00:00",
+   "team": "Memphis Grizzlies",
+   "opponent": "San Antonio Spurs",
    "line": 4.5,
-   "total": 223.5
+   "total": 217.5
   },
   {
-   "id": "L030",
+   "id": "L032",
    "stage": "forward-testing",
    "betAt": "close",
-   "sport": "nba",
+   "sport": "nfl",
    "market": "spread",
    "bet": "team",
-   "date": "2026-12-28",
-   "espnId": "401910209",
-   "start": "2026-12-29T02:00+00:00",
-   "team": "Phoenix Suns",
-   "opponent": "Golden State Warriors",
-   "line": -9.5,
-   "total": 218.5
+   "date": "2027-01-03",
+   "espnId": "401873161",
+   "start": "2027-01-03T18:00+00:00",
+   "team": "Buffalo Bills",
+   "opponent": "Miami Dolphins",
+   "line": -17.5,
+   "total": 43.5
   },
   {
    "id": "L032",
@@ -98,13 +128,58 @@
    "sport": "nfl",
    "market": "spread",
    "bet": "team",
-   "date": "2026-12-28",
-   "espnId": "401873155",
-   "start": "2026-12-29T01:15+00:00",
-   "team": "Detroit Lions",
+   "date": "2027-01-03",
+   "espnId": "401873165",
+   "start": "2027-01-03T18:00+00:00",
+   "team": "Dallas Cowboys",
    "opponent": "New York Giants",
-   "line": -6.5,
-   "total": 50.5
+   "line": -3.0,
+   "total": 53.5
+  },
+  {
+   "id": "L032",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nfl",
+   "market": "spread",
+   "bet": "team",
+   "date": "2027-01-03",
+   "espnId": "401873162",
+   "start": "2027-01-03T18:00+00:00",
+   "team": "Indianapolis Colts",
+   "opponent": "Cleveland Browns",
+   "line": 4.5,
+   "total": 40.5
+  },
+  {
+   "id": "L032",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nfl",
+   "market": "spread",
+   "bet": "team",
+   "date": "2027-01-02",
+   "espnId": "401873158",
+   "start": "2027-01-03T01:00+00:00",
+   "team": "Los Angeles Chargers",
+   "opponent": "Kansas City Chiefs",
+   "line": 7.0,
+   "total": 43.5
+  },
+  {
+   "id": "L032",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nfl",
+   "market": "spread",
+   "bet": "team",
+   "date": "2027-01-03",
+   "espnId": "401873163",
+   "start": "2027-01-03T18:00+00:00",
+   "team": "Minnesota Vikings",
+   "opponent": "New York Jets",
+   "line": -4.5,
+   "total": 37.5
   },
   {
    "id": "L032",
@@ -122,34 +197,19 @@
    "total": 40.5
   },
   {
-   "id": "L033",
+   "id": "L032",
    "stage": "forward-testing",
    "betAt": "close",
-   "sport": "cfb",
+   "sport": "nfl",
    "market": "spread",
    "bet": "team",
-   "date": "2026-12-28",
-   "espnId": "401915453",
-   "start": "2026-12-28T22:00Z",
-   "team": "Arizona Wildcats",
-   "opponent": "Duke Blue Devils",
-   "line": -10.0,
-   "total": 50.5
-  },
-  {
-   "id": "L033",
-   "stage": "forward-testing",
-   "betAt": "close",
-   "sport": "cfb",
-   "market": "spread",
-   "bet": "team",
-   "date": "2026-12-28",
-   "espnId": "401874423",
-   "start": "2026-12-28T19:00Z",
-   "team": "Army Black Knights",
-   "opponent": "Virginia Tech Hokies",
-   "line": -3.5,
-   "total": 43.5
+   "date": "2027-01-02",
+   "espnId": "401873160",
+   "start": "2027-01-02T21:30+00:00",
+   "team": "Washington Commanders",
+   "opponent": "Jacksonville Jaguars",
+   "line": 7.0,
+   "total": 45.5
   },
   {
    "id": "L033",
@@ -163,8 +223,23 @@
    "start": "2026-12-30T16:30Z",
    "team": "Auburn Tigers",
    "opponent": "Louisville Cardinals",
-   "line": -8.5,
-   "total": 50.5
+   "line": -11.5,
+   "total": 49.5
+  },
+  {
+   "id": "L033",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "cfb",
+   "market": "spread",
+   "bet": "team",
+   "date": "2026-12-29",
+   "espnId": "401874425",
+   "start": "2026-12-29T22:30Z",
+   "team": "Clemson Tigers",
+   "opponent": "Oklahoma State Cowboys",
+   "line": -3.0,
+   "total": 49.5
   },
   {
    "id": "L033",
@@ -178,8 +253,8 @@
    "start": "2026-12-30T20:00Z",
    "team": "Kentucky Wildcats",
    "opponent": "Penn State Nittany Lions",
-   "line": -3.5,
-   "total": 45.5
+   "line": -4.5,
+   "total": 44.5
   },
   {
    "id": "L033",
@@ -193,8 +268,23 @@
    "start": "2027-01-02T20:30Z",
    "team": "Memphis Tigers",
    "opponent": "Louisiana Tech Bulldogs",
-   "line": -9.5,
+   "line": -10.5,
    "total": 55.5
+  },
+  {
+   "id": "L033",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "cfb",
+   "market": "spread",
+   "bet": "team",
+   "date": "2026-12-31",
+   "espnId": "401874430",
+   "start": "2026-12-31T20:45Z",
+   "team": "Ole Miss Rebels",
+   "opponent": "USC Trojans",
+   "line": -1.5,
+   "total": 66.5
   },
   {
    "id": "L033",
@@ -208,8 +298,8 @@
    "start": "2026-12-29T19:00Z",
    "team": "South Carolina Gamecocks",
    "opponent": "East Carolina Pirates",
-   "line": -14.5,
-   "total": 46.5
+   "line": -14.0,
+   "total": 47.5
   },
   {
    "id": "L033",
@@ -223,7 +313,7 @@
    "start": "2026-12-31T19:00Z",
    "team": "UCLA Bruins",
    "opponent": "SMU Mustangs",
-   "line": -6.5,
+   "line": -7.5,
    "total": 48.5
   },
   {
@@ -238,8 +328,68 @@
    "start": "2027-01-02T17:00Z",
    "team": "Wisconsin Badgers",
    "opponent": "Oklahoma Sooners",
-   "line": 3.0,
+   "line": 2.5,
    "total": 37.5
+  },
+  {
+   "id": "L036",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nhl",
+   "market": "total",
+   "bet": "under",
+   "date": "2026-12-29",
+   "espnId": "401893022",
+   "start": "2026-12-30T00:00+00:00",
+   "team": null,
+   "opponent": null,
+   "line": -1.5,
+   "total": 5.5
+  },
+  {
+   "id": "L055",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nhl",
+   "market": "ml",
+   "bet": "team",
+   "date": "2026-12-29",
+   "espnId": "401893024",
+   "start": "2026-12-30T01:00+00:00",
+   "team": "Chicago Blackhawks",
+   "opponent": "Vegas Golden Knights",
+   "line": 1.5,
+   "total": 6.5
+  },
+  {
+   "id": "L055",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nhl",
+   "market": "ml",
+   "bet": "team",
+   "date": "2026-12-29",
+   "espnId": "401893023",
+   "start": "2026-12-30T00:00+00:00",
+   "team": "Pittsburgh Penguins",
+   "opponent": "Carolina Hurricanes",
+   "line": 1.5,
+   "total": 6.5
+  },
+  {
+   "id": "L058",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nhl",
+   "market": "total",
+   "bet": "under",
+   "date": "2026-12-29",
+   "espnId": "401893022",
+   "start": "2026-12-30T00:00+00:00",
+   "team": null,
+   "opponent": null,
+   "line": -1.5,
+   "total": 5.5
   },
   {
    "id": "L068",
@@ -253,23 +403,68 @@
    "start": "2027-01-02T17:00Z",
    "team": "Wisconsin Badgers",
    "opponent": "Oklahoma Sooners",
-   "line": 3.0,
+   "line": 2.5,
    "total": 37.5
   },
   {
-   "id": "L082",
+   "id": "L072",
    "stage": "forward-testing",
    "betAt": "close",
-   "sport": "cfb",
+   "sport": "nhl",
+   "market": "ml",
+   "bet": "team",
+   "date": "2026-12-29",
+   "espnId": "401893027",
+   "start": "2026-12-30T02:00+00:00",
+   "team": "New Jersey Devils",
+   "opponent": "Utah Mammoth",
+   "line": -1.5,
+   "total": 6.5
+  },
+  {
+   "id": "L072",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nhl",
+   "market": "ml",
+   "bet": "team",
+   "date": "2026-12-29",
+   "espnId": "401893024",
+   "start": "2026-12-30T01:00+00:00",
+   "team": "Vegas Golden Knights",
+   "opponent": "Chicago Blackhawks",
+   "line": -1.5,
+   "total": 6.5
+  },
+  {
+   "id": "L075",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nfl",
    "market": "total",
    "bet": "under",
-   "date": "2026-12-28",
-   "espnId": "401915453",
-   "start": "2026-12-28T22:00Z",
+   "date": "2027-01-04",
+   "espnId": "401873171",
+   "start": "2027-01-05T01:15+00:00",
    "team": null,
    "opponent": null,
-   "line": -10.0,
-   "total": 50.5
+   "line": -3.5,
+   "total": 42.5
+  },
+  {
+   "id": "L077",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nhl",
+   "market": "ml",
+   "bet": "team",
+   "date": "2026-12-29",
+   "espnId": "401893021",
+   "start": "2026-12-30T00:00+00:00",
+   "team": "Nashville Predators",
+   "opponent": "Tampa Bay Lightning",
+   "line": 1.5,
+   "total": 6.5
   },
   {
    "id": "L082",
@@ -283,8 +478,8 @@
    "start": "2026-12-29T22:30Z",
    "team": null,
    "opponent": null,
-   "line": -2.5,
-   "total": 50.5
+   "line": -3.0,
+   "total": 49.5
   },
   {
    "id": "L082",
@@ -298,8 +493,8 @@
    "start": "2026-12-30T20:00Z",
    "team": null,
    "opponent": null,
-   "line": -3.5,
-   "total": 45.5
+   "line": -4.5,
+   "total": 44.5
   },
   {
    "id": "L082",
@@ -313,7 +508,7 @@
    "start": "2027-01-02T20:30Z",
    "team": null,
    "opponent": null,
-   "line": 9.5,
+   "line": 10.5,
    "total": 55.5
   },
   {
@@ -323,13 +518,28 @@
    "sport": "cfb",
    "market": "total",
    "bet": "under",
-   "date": "2026-12-28",
-   "espnId": "401874423",
-   "start": "2026-12-28T19:00Z",
+   "date": "2027-01-01",
+   "espnId": "401874321",
+   "start": "2027-01-02T01:00Z",
    "team": null,
    "opponent": null,
    "line": 3.5,
-   "total": 43.5
+   "total": 45.5
+  },
+  {
+   "id": "L089",
+   "stage": "forward-testing",
+   "betAt": "close",
+   "sport": "nhl",
+   "market": "ml",
+   "bet": "team",
+   "date": "2026-12-29",
+   "espnId": "401893023",
+   "start": "2026-12-30T00:00+00:00",
+   "team": "Pittsburgh Penguins",
+   "opponent": "Carolina Hurricanes",
+   "line": 1.5,
+   "total": 6.5
   }
  ]
 }
