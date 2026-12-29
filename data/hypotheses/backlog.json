@@ -7451,5 +7451,57 @@
    }
   },
   "checked": "2026-12-29"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "either_b2b",
+   "tot_steam_up"
+  ],
+  "title": "NHL totals steamed up with a team on a back-to-back",
+  "story": "A total that rises when one team is on the second night of a back-to-back usually reflects a backup goalie being expected; the opener misses it and the market may not move far enough, so the over keeps value at the close.",
+  "id": "L095",
+  "source": "story",
+  "since": "2026-12-29",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "low_major",
+   "weekday",
+   "tot_low"
+  ],
+  "title": "Weekday low-major low totals go over",
+  "story": "Low totals in thin weekday low-major markets are set off sharp under money from the previous games; the public rarely bets these, so books may shade them too low and the over can be underpriced.",
+  "id": "L096",
+  "source": "story",
+  "since": "2026-12-29",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nba",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "either_b2b",
+   "tot_steam_up"
+  ],
+  "title": "NBA totals steamed up into a back-to-back go under",
+  "story": "Public bettors push totals up on popular nights; when the rise comes with a team on a back-to-back, tired legs and shorter rotations cut pace and shooting, so the steamed-up number may overshoot and the under holds value at the close.",
+  "id": "L097",
+  "source": "story",
+  "since": "2026-12-29",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
