@@ -7678,5 +7678,41 @@
    }
   },
   "checked": "2026-12-30"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "low_major",
+   "steam_for",
+   "line_7_12"
+  ],
+  "title": "Follow overnight steam on low-major 7-12 point favorites",
+  "story": "Low-major lines are set thin and moved by a few sharp bettors with local injury or lineup information that never reaches the national wire. When a 7-12 point low-major favorite gets steamed (Little Rock -7.5 to -8.5 on 2026-12-30), slower apps lag, and the move itself may carry information the close still underprices.",
+  "id": "L098",
+  "source": "story",
+  "since": "2026-12-30",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "high_major",
+   "weekend",
+   "tot_steam_up"
+  ],
+  "title": "Fade public steam on weekend high-major totals",
+  "story": "Weekend high-major games draw the most recreational money, which leans to overs; a total pushed up on a weekend in a high-major game may be moved by public volume rather than information, so the under at the close may be slightly underpriced.",
+  "id": "L099",
+  "source": "story",
+  "since": "2026-12-30",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
