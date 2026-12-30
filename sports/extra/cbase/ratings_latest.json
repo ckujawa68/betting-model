@@ -1,14 +1,14 @@
 {
  "model": "cbase-ratings-v0",
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "season": "2026",
  "gamesUsed": 5363,
- "hca": 0.693,
+ "hca": 0.692,
  "prior": null,
  "ratings": [
   {
    "team": "Georgia Tech Yellow Jackets",
-   "rating": 0.65
+   "rating": 0.64
   },
   {
    "team": "Georgia Bulldogs",
@@ -16,15 +16,11 @@
   },
   {
    "team": "North Carolina Tar Heels",
-   "rating": 0.46
-  },
-  {
-   "team": "Mississippi State Bulldogs",
    "rating": 0.45
   },
   {
-   "team": "Texas Longhorns",
-   "rating": 0.42
+   "team": "Mississippi State Bulldogs",
+   "rating": 0.44
   },
   {
    "team": "UCLA Bruins",
@@ -33,6 +29,10 @@
   {
    "team": "USC Trojans",
    "rating": 0.42
+  },
+  {
+   "team": "Texas Longhorns",
+   "rating": 0.41
   },
   {
    "team": "West Virginia Mountaineers",
@@ -44,18 +44,18 @@
   },
   {
    "team": "Jacksonville State Gamecocks",
-   "rating": 0.34
+   "rating": 0.33
   },
   {
    "team": "Oregon State Beavers",
    "rating": 0.33
   },
   {
-   "team": "Wake Forest Demon Deacons",
-   "rating": 0.33
+   "team": "Campbell Fighting Camels",
+   "rating": 0.32
   },
   {
-   "team": "Campbell Fighting Camels",
+   "team": "Wake Forest Demon Deacons",
    "rating": 0.32
   },
   {
@@ -64,7 +64,7 @@
   },
   {
    "team": "UTSA Roadrunners",
-   "rating": 0.31
+   "rating": 0.3
   },
   {
    "team": "East Carolina Pirates",
@@ -83,10 +83,6 @@
    "rating": 0.26
   },
   {
-   "team": "Minnesota Golden Gophers",
-   "rating": 0.26
-  },
-  {
    "team": "Northeastern Huskies",
    "rating": 0.26
   },
@@ -96,6 +92,10 @@
   },
   {
    "team": "Gonzaga Bulldogs",
+   "rating": 0.25
+  },
+  {
+   "team": "Minnesota Golden Gophers",
    "rating": 0.25
   },
   {
@@ -119,10 +119,6 @@
    "rating": 0.24
   },
   {
-   "team": "California Baptist Lancers",
-   "rating": 0.23
-  },
-  {
    "team": "Oklahoma State Cowboys",
    "rating": 0.23
   },
@@ -131,7 +127,7 @@
    "rating": 0.22
   },
   {
-   "team": "Tennessee Volunteers",
+   "team": "California Baptist Lancers",
    "rating": 0.22
   },
   {
@@ -143,6 +139,10 @@
    "rating": 0.21
   },
   {
+   "team": "Tennessee Volunteers",
+   "rating": 0.21
+  },
+  {
    "team": "Miami Hurricanes",
    "rating": 0.2
   },
@@ -151,12 +151,12 @@
    "rating": 0.2
   },
   {
-   "team": "Iowa Hawkeyes",
+   "team": "Ole Miss Rebels",
    "rating": 0.19
   },
   {
-   "team": "Ole Miss Rebels",
-   "rating": 0.19
+   "team": "Iowa Hawkeyes",
+   "rating": 0.18
   },
   {
    "team": "Troy Trojans",
@@ -183,15 +183,7 @@
    "rating": 0.16
   },
   {
-   "team": "Purdue Boilermakers",
-   "rating": 0.16
-  },
-  {
    "team": "Dallas Baptist Patriots",
-   "rating": 0.15
-  },
-  {
-   "team": "Missouri State Bears",
    "rating": 0.15
   },
   {
@@ -203,8 +195,16 @@
    "rating": 0.15
   },
   {
+   "team": "Purdue Boilermakers",
+   "rating": 0.15
+  },
+  {
    "team": "Virginia Cavaliers",
    "rating": 0.15
+  },
+  {
+   "team": "Missouri State Bears",
+   "rating": 0.14
   },
   {
    "team": "TCU Horned Frogs",
@@ -216,10 +216,6 @@
   },
   {
    "team": "Louisville Cardinals",
-   "rating": 0.13
-  },
-  {
-   "team": "Saint Mary's Gaels",
    "rating": 0.13
   },
   {
@@ -240,6 +236,10 @@
   },
   {
    "team": "NC State Wolfpack",
+   "rating": 0.12
+  },
+  {
+   "team": "Saint Mary's Gaels",
    "rating": 0.12
   },
   {
@@ -387,10 +387,6 @@
    "rating": 0.02
   },
   {
-   "team": "Sacramento State Hornets",
-   "rating": 0.02
-  },
-  {
    "team": "Santa Clara Broncos",
    "rating": 0.02
   },
@@ -424,6 +420,10 @@
   },
   {
    "team": "Rider Broncs",
+   "rating": 0.01
+  },
+  {
+   "team": "Sacramento State Hornets",
    "rating": 0.01
   },
   {
@@ -488,6 +488,10 @@
   },
   {
    "team": "Cal State Los Angeles Golden Eagles",
+   "rating": -0.01
+  },
+  {
+   "team": "Loras Duhawks",
    "rating": -0.01
   },
   {
@@ -560,10 +564,6 @@
   },
   {
    "team": "Long Island University Sharks",
-   "rating": -0.02
-  },
-  {
-   "team": "Loras Duhawks",
    "rating": -0.02
   },
   {
@@ -771,6 +771,10 @@
    "rating": -0.05
   },
   {
+   "team": "Marshall Thundering Herd",
+   "rating": -0.05
+  },
+  {
    "team": "Mercyhurst Lakers",
    "rating": -0.05
   },
@@ -792,6 +796,10 @@
   },
   {
    "team": "Saint Peter's Peacocks",
+   "rating": -0.05
+  },
+  {
+   "team": "Stetson Hatters",
    "rating": -0.05
   },
   {
@@ -823,7 +831,7 @@
    "rating": -0.06
   },
   {
-   "team": "Marshall Thundering Herd",
+   "team": "Little Rock Trojans",
    "rating": -0.06
   },
   {
@@ -863,10 +871,6 @@
    "rating": -0.06
   },
   {
-   "team": "Stetson Hatters",
-   "rating": -0.06
-  },
-  {
    "team": "UNLV Rebels",
    "rating": -0.06
   },
@@ -891,7 +895,11 @@
    "rating": -0.07
   },
   {
-   "team": "Little Rock Trojans",
+   "team": "La Salle Explorers",
+   "rating": -0.07
+  },
+  {
+   "team": "Marist Red Foxes",
    "rating": -0.07
   },
   {
@@ -963,11 +971,7 @@
    "rating": -0.08
   },
   {
-   "team": "La Salle Explorers",
-   "rating": -0.08
-  },
-  {
-   "team": "Marist Red Foxes",
+   "team": "Milwaukee Panthers",
    "rating": -0.08
   },
   {
@@ -1032,10 +1036,6 @@
   },
   {
    "team": "Evansville Purple Aces",
-   "rating": -0.09
-  },
-  {
-   "team": "Milwaukee Panthers",
    "rating": -0.09
   },
   {
@@ -1107,6 +1107,10 @@
    "rating": -0.11
   },
   {
+   "team": "Arizona Wildcats",
+   "rating": -0.12
+  },
+  {
    "team": "Cal State Bakersfield Roadrunners",
    "rating": -0.12
   },
@@ -1143,10 +1147,6 @@
    "rating": -0.12
   },
   {
-   "team": "Arizona Wildcats",
-   "rating": -0.13
-  },
-  {
    "team": "Coppin State Eagles",
    "rating": -0.13
   },
@@ -1160,6 +1160,10 @@
   },
   {
    "team": "Nicholls Colonels",
+   "rating": -0.13
+  },
+  {
+   "team": "South Dakota State Jackrabbits",
    "rating": -0.13
   },
   {
@@ -1180,10 +1184,6 @@
   },
   {
    "team": "Seattle U Redhawks",
-   "rating": -0.14
-  },
-  {
-   "team": "South Dakota State Jackrabbits",
    "rating": -0.14
   },
   {
@@ -1211,11 +1211,11 @@
    "rating": -0.15
   },
   {
-   "team": "Northern Kentucky Norse",
-   "rating": -0.16
+   "team": "Pepperdine Waves",
+   "rating": -0.15
   },
   {
-   "team": "Pepperdine Waves",
+   "team": "Northern Kentucky Norse",
    "rating": -0.16
   },
   {
@@ -1235,6 +1235,10 @@
    "rating": -0.17
   },
   {
+   "team": "Penn State Nittany Lions",
+   "rating": -0.18
+  },
+  {
    "team": "San Francisco Dons",
    "rating": -0.18
   },
@@ -1244,10 +1248,6 @@
   },
   {
    "team": "Eastern Kentucky Colonels",
-   "rating": -0.19
-  },
-  {
-   "team": "Penn State Nittany Lions",
    "rating": -0.19
   },
   {
@@ -1279,16 +1279,16 @@
    "rating": -0.33
   },
   {
+   "team": "North Carolina A&T Aggies",
+   "rating": -0.36
+  },
+  {
    "team": "Queens University Royals",
    "rating": -0.36
   },
   {
    "team": "UC Riverside Highlanders",
    "rating": -0.36
-  },
-  {
-   "team": "North Carolina A&T Aggies",
-   "rating": -0.37
   },
   {
    "team": "Loyola Marymount Lions",
