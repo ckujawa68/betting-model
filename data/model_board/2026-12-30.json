@@ -1,7 +1,7 @@
 {
  "model": "cbb-ratings-v1",
  "challenger": "cbb-blend-v1",
- "builtAt": "2026-12-30T12:23+00:00",
+ "builtAt": "2026-12-30T18:27+00:00",
  "edgeMin": 3.0,
  "blend": {
   "weightEarly": 0.082,
@@ -20,69 +20,25 @@
  "games": [
   {
    "date": "2026-12-30",
-   "espnId": 401925736,
-   "oddsEventId": "b0732a47646e91d377edad67fded109c",
-   "game": "Toledo Rockets @ Michigan Wolverines",
-   "neutral": false,
-   "postedHomeSpread": -24.5,
-   "homeOddsName": "Michigan Wolverines",
-   "homePrice": -107,
-   "awayPrice": -113,
-   "fairHomeSpread": -20.7,
-   "edge": -3.8,
-   "prob": 0.6298,
-   "blendFairHomeSpread": -24.19,
-   "blendEdge": -0.31,
-   "blendProb": 0.5108,
-   "blendWeight": 0.082,
-   "sigma": 11.47,
-   "start": "2026-12-30T17:00+00:00",
-   "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
-  },
-  {
-   "date": "2026-12-30",
-   "espnId": 401911837,
-   "oddsEventId": "b5684e4149607193eb33e9e7e5197796",
-   "game": "Chattanooga Mocs @ Western Carolina Catamounts",
-   "neutral": false,
-   "postedHomeSpread": -2.5,
-   "homeOddsName": "Western Carolina Catamounts",
-   "homePrice": -113,
-   "awayPrice": -107,
-   "fairHomeSpread": -3.6,
-   "edge": 1.1,
-   "prob": 0.5382,
-   "blendFairHomeSpread": -2.59,
-   "blendEdge": 0.09,
-   "blendProb": 0.5031,
-   "blendWeight": 0.082,
-   "sigma": 11.47,
-   "start": "2026-12-30T18:00+00:00",
-   "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
-  },
-  {
-   "date": "2026-12-30",
    "espnId": 401921291,
    "oddsEventId": "08e77b553fb4b5de101f719cc9f75643",
    "game": "Army Black Knights @ Holy Cross Crusaders",
    "neutral": false,
-   "postedHomeSpread": 3.5,
+   "postedHomeSpread": 1.5,
    "homeOddsName": "Holy Cross Crusaders",
-   "homePrice": -114,
-   "awayPrice": -106,
+   "homePrice": -104,
+   "awayPrice": -116,
    "fairHomeSpread": -2.5,
-   "edge": 6.0,
-   "prob": 0.6995,
-   "blendFairHomeSpread": 3.01,
-   "blendEdge": 0.49,
-   "blendProb": 0.517,
+   "edge": 4.0,
+   "prob": 0.6364,
+   "blendFairHomeSpread": 1.17,
+   "blendEdge": 0.33,
+   "blendProb": 0.5115,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-30T19:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -90,21 +46,21 @@
    "oddsEventId": "690daf178d311ddb8c22afa08abb374d",
    "game": "Boston University Terriers @ Loyola Maryland Greyhounds",
    "neutral": false,
-   "postedHomeSpread": 10.5,
+   "postedHomeSpread": 9.5,
    "homeOddsName": "Loyola (MD) Greyhounds",
-   "homePrice": -105,
-   "awayPrice": -116,
+   "homePrice": -103,
+   "awayPrice": -117,
    "fairHomeSpread": 14.2,
-   "edge": -3.7,
-   "prob": 0.6265,
-   "blendFairHomeSpread": 10.8,
-   "blendEdge": -0.3,
-   "blendProb": 0.5104,
+   "edge": -4.7,
+   "prob": 0.659,
+   "blendFairHomeSpread": 9.89,
+   "blendEdge": -0.39,
+   "blendProb": 0.5136,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-30T19:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -114,8 +70,8 @@
    "neutral": false,
    "postedHomeSpread": -37.5,
    "homeOddsName": "Nebraska Cornhuskers",
-   "homePrice": -113,
-   "awayPrice": -107,
+   "homePrice": -111,
+   "awayPrice": -109,
    "fairHomeSpread": -40.8,
    "edge": 3.3,
    "prob": 0.6132,
@@ -126,7 +82,7 @@
    "sigma": 11.47,
    "start": "2026-12-30T19:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -148,7 +104,7 @@
    "sigma": 11.47,
    "start": "2026-12-30T19:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -158,19 +114,19 @@
    "neutral": false,
    "postedHomeSpread": 1.5,
    "homeOddsName": "Rice Owls",
-   "homePrice": -107,
-   "awayPrice": -112,
-   "fairHomeSpread": -2.8,
-   "edge": 4.3,
-   "prob": 0.6461,
-   "blendFairHomeSpread": 1.15,
-   "blendEdge": 0.35,
-   "blendProb": 0.5122,
+   "homePrice": -111,
+   "awayPrice": -108,
+   "fairHomeSpread": -2.9,
+   "edge": 4.4,
+   "prob": 0.6494,
+   "blendFairHomeSpread": 1.14,
+   "blendEdge": 0.36,
+   "blendProb": 0.5125,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-30T19:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -180,8 +136,8 @@
    "neutral": false,
    "postedHomeSpread": -5.5,
    "homeOddsName": "North Carolina Tar Heels",
-   "homePrice": -111,
-   "awayPrice": -109,
+   "homePrice": -106,
+   "awayPrice": -114,
    "fairHomeSpread": -2.5,
    "edge": -3.0,
    "prob": 0.6032,
@@ -192,7 +148,7 @@
    "sigma": 11.47,
    "start": "2026-12-30T21:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -202,8 +158,8 @@
    "neutral": false,
    "postedHomeSpread": -5.5,
    "homeOddsName": "DePaul Blue Demons",
-   "homePrice": -102,
-   "awayPrice": -118,
+   "homePrice": -101,
+   "awayPrice": -120,
    "fairHomeSpread": -2.2,
    "edge": -3.3,
    "prob": 0.6132,
@@ -214,7 +170,7 @@
    "sigma": 11.47,
    "start": "2026-12-30T21:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -224,19 +180,19 @@
    "neutral": false,
    "postedHomeSpread": 1.5,
    "homeOddsName": "Navy Midshipmen",
-   "homePrice": -106,
-   "awayPrice": -114,
-   "fairHomeSpread": 5.9,
-   "edge": -4.4,
-   "prob": 0.6494,
-   "blendFairHomeSpread": 1.86,
-   "blendEdge": -0.36,
-   "blendProb": 0.5125,
+   "homePrice": -119,
+   "awayPrice": -101,
+   "fairHomeSpread": 5.8,
+   "edge": -4.3,
+   "prob": 0.6461,
+   "blendFairHomeSpread": 1.85,
+   "blendEdge": -0.35,
+   "blendProb": 0.5122,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-30T21:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -246,8 +202,8 @@
    "neutral": false,
    "postedHomeSpread": -9.5,
    "homeOddsName": "Ohio State Buckeyes",
-   "homePrice": -113,
-   "awayPrice": -107,
+   "homePrice": -106,
+   "awayPrice": -114,
    "fairHomeSpread": -6.6,
    "edge": -2.9,
    "prob": 0.5998,
@@ -258,7 +214,7 @@
    "sigma": 11.47,
    "start": "2026-12-30T21:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -266,21 +222,21 @@
    "oddsEventId": "f397a9535619951b45220373042e8089",
    "game": "American University Eagles @ Lehigh Mountain Hawks",
    "neutral": false,
-   "postedHomeSpread": 2.5,
+   "postedHomeSpread": 1.5,
    "homeOddsName": "Lehigh Mountain Hawks",
-   "homePrice": -108,
-   "awayPrice": -112,
+   "homePrice": -107,
+   "awayPrice": -113,
    "fairHomeSpread": 4.1,
-   "edge": -1.6,
-   "prob": 0.5555,
-   "blendFairHomeSpread": 2.63,
-   "blendEdge": -0.13,
-   "blendProb": 0.5045,
+   "edge": -2.6,
+   "prob": 0.5897,
+   "blendFairHomeSpread": 1.71,
+   "blendEdge": -0.21,
+   "blendProb": 0.5073,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-30T21:30+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -290,8 +246,8 @@
    "neutral": false,
    "postedHomeSpread": 3.5,
    "homeOddsName": "Massachusetts Minutemen",
-   "homePrice": -107,
-   "awayPrice": -113,
+   "homePrice": -111,
+   "awayPrice": -109,
    "fairHomeSpread": 4.1,
    "edge": -0.6,
    "prob": 0.5209,
@@ -302,7 +258,7 @@
    "sigma": 11.47,
    "start": "2026-12-30T23:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -312,8 +268,8 @@
    "neutral": false,
    "postedHomeSpread": -1.5,
    "homeOddsName": "Mercer Bears",
-   "homePrice": 101,
-   "awayPrice": -122,
+   "homePrice": 100,
+   "awayPrice": -121,
    "fairHomeSpread": -3.2,
    "edge": 1.7,
    "prob": 0.5589,
@@ -324,7 +280,7 @@
    "sigma": 11.47,
    "start": "2026-12-30T23:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -332,21 +288,21 @@
    "oddsEventId": "deccfbce2c7a184ec3803890ef7b91da",
    "game": "Furman Paladins @ VMI Keydets",
    "neutral": false,
-   "postedHomeSpread": 7.5,
+   "postedHomeSpread": 6.5,
    "homeOddsName": "VMI Keydets",
-   "homePrice": -119,
-   "awayPrice": -102,
+   "homePrice": -108,
+   "awayPrice": -112,
    "fairHomeSpread": 6.2,
-   "edge": 1.3,
-   "prob": 0.5451,
-   "blendFairHomeSpread": 7.39,
-   "blendEdge": 0.11,
-   "blendProb": 0.5038,
+   "edge": 0.3,
+   "prob": 0.5104,
+   "blendFairHomeSpread": 6.48,
+   "blendEdge": 0.02,
+   "blendProb": 0.5007,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-30T23:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -368,7 +324,7 @@
    "sigma": 11.47,
    "start": "2026-12-30T23:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -378,8 +334,8 @@
    "neutral": false,
    "postedHomeSpread": 3.5,
    "homeOddsName": "Providence Friars",
-   "homePrice": -106,
-   "awayPrice": -115,
+   "homePrice": -110,
+   "awayPrice": -110,
    "fairHomeSpread": 6.7,
    "edge": -3.2,
    "prob": 0.6099,
@@ -390,7 +346,7 @@
    "sigma": 11.47,
    "start": "2026-12-30T23:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -412,7 +368,7 @@
    "sigma": 11.47,
    "start": "2026-12-30T23:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -420,21 +376,21 @@
    "oddsEventId": "836f799712f830b9b358c7b5be9b69ef",
    "game": "Tennessee Tech Golden Eagles @ Wofford Terriers",
    "neutral": false,
-   "postedHomeSpread": 10.5,
+   "postedHomeSpread": 11.5,
    "homeOddsName": "Wofford Terriers",
    "homePrice": -113,
    "awayPrice": -107,
    "fairHomeSpread": 17.1,
-   "edge": -6.6,
-   "prob": 0.7175,
-   "blendFairHomeSpread": 11.04,
-   "blendEdge": -0.54,
-   "blendProb": 0.5188,
+   "edge": -5.6,
+   "prob": 0.6873,
+   "blendFairHomeSpread": 11.96,
+   "blendEdge": -0.46,
+   "blendProb": 0.516,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-30T23:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -442,21 +398,21 @@
    "oddsEventId": "3e00f8daf5646955b7505f170fcb7e1a",
    "game": "Colgate Raiders @ Bucknell Bison",
    "neutral": false,
-   "postedHomeSpread": 3.5,
+   "postedHomeSpread": 2.5,
    "homeOddsName": "Bucknell Bison",
-   "homePrice": -110,
-   "awayPrice": -110,
+   "homePrice": -105,
+   "awayPrice": -115,
    "fairHomeSpread": 5.5,
-   "edge": -2.0,
-   "prob": 0.5692,
-   "blendFairHomeSpread": 3.66,
-   "blendEdge": -0.16,
-   "blendProb": 0.5056,
+   "edge": -3.0,
+   "prob": 0.6032,
+   "blendFairHomeSpread": 2.75,
+   "blendEdge": -0.25,
+   "blendProb": 0.5087,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -478,7 +434,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -488,19 +444,19 @@
    "neutral": false,
    "postedHomeSpread": 3.5,
    "homeOddsName": "Duquesne Dukes",
-   "homePrice": -113,
-   "awayPrice": -107,
-   "fairHomeSpread": 8.4,
-   "edge": -4.9,
-   "prob": 0.6654,
-   "blendFairHomeSpread": 3.9,
-   "blendEdge": -0.4,
-   "blendProb": 0.5139,
+   "homePrice": -107,
+   "awayPrice": -113,
+   "fairHomeSpread": 8.3,
+   "edge": -4.8,
+   "prob": 0.6622,
+   "blendFairHomeSpread": 3.89,
+   "blendEdge": -0.39,
+   "blendProb": 0.5136,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -522,7 +478,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -530,21 +486,21 @@
    "oddsEventId": "c2c9b60cd7575501352c9509eb74c523",
    "game": "Milwaukee Panthers @ Detroit Mercy Titans",
    "neutral": false,
-   "postedHomeSpread": 3.5,
+   "postedHomeSpread": 2.5,
    "homeOddsName": "Detroit Mercy Titans",
-   "homePrice": -105,
-   "awayPrice": -115,
+   "homePrice": -109,
+   "awayPrice": -111,
    "fairHomeSpread": 7.1,
-   "edge": -3.6,
-   "prob": 0.6232,
-   "blendFairHomeSpread": 3.8,
-   "blendEdge": -0.3,
-   "blendProb": 0.5104,
+   "edge": -4.6,
+   "prob": 0.6558,
+   "blendFairHomeSpread": 2.88,
+   "blendEdge": -0.38,
+   "blendProb": 0.5132,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -554,19 +510,19 @@
    "neutral": false,
    "postedHomeSpread": 5.5,
    "homeOddsName": "Fordham Rams",
-   "homePrice": -110,
-   "awayPrice": -110,
-   "fairHomeSpread": 4.3,
-   "edge": 1.2,
-   "prob": 0.5417,
-   "blendFairHomeSpread": 5.4,
-   "blendEdge": 0.1,
-   "blendProb": 0.5035,
+   "homePrice": -118,
+   "awayPrice": -102,
+   "fairHomeSpread": 4.2,
+   "edge": 1.3,
+   "prob": 0.5451,
+   "blendFairHomeSpread": 5.39,
+   "blendEdge": 0.11,
+   "blendProb": 0.5038,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -588,7 +544,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -596,21 +552,21 @@
    "oddsEventId": "84b6cccc3ed513496d9f898f63022dbd",
    "game": "Richmond Spiders @ George Mason Patriots",
    "neutral": false,
-   "postedHomeSpread": -9.5,
+   "postedHomeSpread": -8.5,
    "homeOddsName": "George Mason Patriots",
-   "homePrice": -102,
-   "awayPrice": -118,
-   "fairHomeSpread": -6.2,
-   "edge": -3.3,
-   "prob": 0.6132,
-   "blendFairHomeSpread": -9.23,
-   "blendEdge": -0.27,
-   "blendProb": 0.5094,
+   "homePrice": -116,
+   "awayPrice": -104,
+   "fairHomeSpread": -6.3,
+   "edge": -2.2,
+   "prob": 0.5761,
+   "blendFairHomeSpread": -8.32,
+   "blendEdge": -0.18,
+   "blendProb": 0.5063,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -618,21 +574,21 @@
    "oddsEventId": "0edf66e5f69462706f2305a040983eba",
    "game": "Green Bay Phoenix @ Oakland Golden Grizzlies",
    "neutral": false,
-   "postedHomeSpread": -3.5,
+   "postedHomeSpread": -2.5,
    "homeOddsName": "Oakland Golden Grizzlies",
-   "homePrice": -104,
-   "awayPrice": -116,
+   "homePrice": -116,
+   "awayPrice": -104,
    "fairHomeSpread": 4.1,
-   "edge": -7.6,
-   "prob": 0.7462,
-   "blendFairHomeSpread": -2.88,
-   "blendEdge": -0.62,
-   "blendProb": 0.5216,
+   "edge": -6.6,
+   "prob": 0.7175,
+   "blendFairHomeSpread": -1.96,
+   "blendEdge": -0.54,
+   "blendProb": 0.5188,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -654,7 +610,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -662,21 +618,21 @@
    "oddsEventId": "9ff8549dec644c513535e258297155bc",
    "game": "Rhode Island Rams @ Saint Joseph's Hawks",
    "neutral": false,
-   "postedHomeSpread": -7.5,
+   "postedHomeSpread": -6.5,
    "homeOddsName": "Saint Joseph's Hawks",
-   "homePrice": -102,
-   "awayPrice": -118,
+   "homePrice": -114,
+   "awayPrice": -106,
    "fairHomeSpread": -3.1,
-   "edge": -4.4,
-   "prob": 0.6494,
-   "blendFairHomeSpread": -7.14,
-   "blendEdge": -0.36,
-   "blendProb": 0.5125,
+   "edge": -3.4,
+   "prob": 0.6165,
+   "blendFairHomeSpread": -6.22,
+   "blendEdge": -0.28,
+   "blendProb": 0.5097,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -684,21 +640,21 @@
    "oddsEventId": "66b2e5d222ec90e82c91cf4d4666afd8",
    "game": "The Citadel Bulldogs @ UNC Greensboro Spartans",
    "neutral": false,
-   "postedHomeSpread": -6.5,
+   "postedHomeSpread": -7.5,
    "homeOddsName": "UNC Greensboro Spartans",
-   "homePrice": -110,
-   "awayPrice": -109,
+   "homePrice": -104,
+   "awayPrice": -117,
    "fairHomeSpread": -8.3,
-   "edge": 1.8,
-   "prob": 0.5624,
-   "blendFairHomeSpread": -6.65,
-   "blendEdge": 0.15,
-   "blendProb": 0.5052,
+   "edge": 0.8,
+   "prob": 0.5278,
+   "blendFairHomeSpread": -7.57,
+   "blendEdge": 0.07,
+   "blendProb": 0.5024,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-31T00:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -720,7 +676,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T00:30+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -742,7 +698,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T00:30+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -752,8 +708,8 @@
    "neutral": false,
    "postedHomeSpread": -8.5,
    "homeOddsName": "Arkansas-Little Rock Trojans",
-   "homePrice": -104,
-   "awayPrice": -117,
+   "homePrice": -109,
+   "awayPrice": -111,
    "fairHomeSpread": -5.6,
    "edge": -2.9,
    "prob": 0.5998,
@@ -764,7 +720,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T01:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -786,7 +742,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T01:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -798,17 +754,17 @@
    "homeOddsName": "Loyola (Chi) Ramblers",
    "homePrice": -113,
    "awayPrice": -107,
-   "fairHomeSpread": 4.7,
-   "edge": -0.2,
-   "prob": 0.507,
-   "blendFairHomeSpread": 4.52,
-   "blendEdge": -0.02,
-   "blendProb": 0.5007,
+   "fairHomeSpread": 4.6,
+   "edge": -0.1,
+   "prob": 0.5035,
+   "blendFairHomeSpread": 4.51,
+   "blendEdge": -0.01,
+   "blendProb": 0.5003,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-31T01:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -830,7 +786,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T01:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -840,8 +796,8 @@
    "neutral": false,
    "postedHomeSpread": 1.5,
    "homeOddsName": "Virginia Tech Hokies",
-   "homePrice": -110,
-   "awayPrice": -110,
+   "homePrice": -113,
+   "awayPrice": -107,
    "fairHomeSpread": -1.7,
    "edge": 3.2,
    "prob": 0.6099,
@@ -852,7 +808,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T01:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -862,8 +818,8 @@
    "neutral": false,
    "postedHomeSpread": -3.5,
    "homeOddsName": "Tulsa Golden Hurricane",
-   "homePrice": -107,
-   "awayPrice": -113,
+   "homePrice": -114,
+   "awayPrice": -106,
    "fairHomeSpread": -7.9,
    "edge": 4.4,
    "prob": 0.6494,
@@ -874,7 +830,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T01:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -884,8 +840,8 @@
    "neutral": false,
    "postedHomeSpread": 6.5,
    "homeOddsName": "St. Bonaventure Bonnies",
-   "homePrice": -119,
-   "awayPrice": -102,
+   "homePrice": -116,
+   "awayPrice": -104,
    "fairHomeSpread": 5.5,
    "edge": 1.0,
    "prob": 0.5347,
@@ -896,7 +852,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T01:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -904,21 +860,21 @@
    "oddsEventId": "05fba81f657a7476a1c21368034063a0",
    "game": "Lindenwood Lions @ SIU Edwardsville Cougars",
    "neutral": false,
-   "postedHomeSpread": -6.5,
+   "postedHomeSpread": -5.5,
    "homeOddsName": "SIU-Edwardsville Cougars",
-   "homePrice": -103,
-   "awayPrice": -118,
+   "homePrice": -113,
+   "awayPrice": -107,
    "fairHomeSpread": -6.7,
-   "edge": 0.2,
-   "prob": 0.507,
-   "blendFairHomeSpread": -6.52,
-   "blendEdge": 0.02,
-   "blendProb": 0.5007,
+   "edge": 1.2,
+   "prob": 0.5417,
+   "blendFairHomeSpread": -5.6,
+   "blendEdge": 0.1,
+   "blendProb": 0.5035,
    "blendWeight": 0.082,
    "sigma": 11.47,
    "start": "2026-12-31T02:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -940,7 +896,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T02:00+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   },
   {
    "date": "2026-12-30",
@@ -962,7 +918,7 @@
    "sigma": 11.47,
    "start": "2026-12-31T02:30+00:00",
    "book": "draftkings",
-   "snapshotUtc": "2026-12-30T12:23+00:00"
+   "snapshotUtc": "2026-12-30T15:47+00:00"
   }
  ]
 }
