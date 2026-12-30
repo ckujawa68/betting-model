@@ -1,186 +1,258 @@
 {
- "builtAt": "2026-12-29T15:45+00:00",
- "date": "2026-12-29",
- "target": "2026-12-29T17:00+00:00",
+ "builtAt": "2026-12-30T15:47+00:00",
+ "date": "2026-12-30",
+ "target": "2026-12-30T17:00+00:00",
  "picks": [
   {
-   "id": "2026-12-29-uva-clem-o1405",
+   "id": "2026-12-30-tol-mich-o1665",
    "league": "cbb",
-   "espnId": "401918095",
-   "pick": "Virginia-Clemson Over 140.5 -110 (FanDuel)",
-   "game": "Virginia Cavaliers at Clemson Tigers",
-   "start": "2026-12-29T17:00+00:00",
+   "espnId": "401925736",
+   "pick": "Toledo-Michigan Over 166.5 -110 (FanDuel)",
+   "game": "Toledo Rockets at Michigan Wolverines",
+   "start": "2026-12-30T17:00+00:00",
    "edgeTier": "edge",
-   "top3": true,
+   "top3": false,
    "number1": false,
    "morning": {
     "book": "fanduel",
-    "line": 140.5,
+    "line": 166.5,
     "price": -110
    },
    "side": "over",
    "market": "totals",
-   "home": "Clemson Tigers",
-   "away": "Virginia Cavaliers",
+   "home": "Michigan Wolverines",
+   "away": "Toledo Rockets",
    "now": {
-    "book": "fanduel",
-    "line": 140.5,
-    "price": -110,
-    "at": "2026-12-29T15:45+00:00"
+    "book": "betmgm",
+    "line": 167.5,
+    "price": -105,
+    "at": "2026-12-30T15:47+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": -0.0328,
-   "edgeMorning": 0.0047,
-   "edgeNow": -0.0281,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
+   "pinnacleMove": 0.0031,
+   "edgeMorning": 0.0028,
+   "edgeNow": 0.0065,
+   "verdict": "STILL GOOD",
+   "why": "edge still there; market steady",
    "snapshots": {
-    "morning": "2026-12-29T12:23+00:00",
-    "latest": "2026-12-29T15:45+00:00"
+    "morning": "2026-12-30T12:23+00:00",
+    "latest": "2026-12-30T15:47+00:00"
    }
   },
   {
-   "id": "2026-12-29-cbj-mtl-u6",
-   "league": "nhl",
-   "espnId": "401893019",
-   "pick": "Blue Jackets-Canadiens Under 6 -110 (BetMGM)",
-   "game": "Columbus Blue Jackets at Montreal Canadiens",
-   "start": "2026-12-30T00:00+00:00",
+   "id": "2026-12-30-akr-umass-p45",
+   "league": "cbb",
+   "espnId": "401911067",
+   "pick": "Massachusetts +4.5 -110 (FanDuel)",
+   "game": "Akron Zips at Massachusetts Minutemen",
+   "start": "2026-12-30T23:00+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": 4.5,
+    "price": -110
+   },
+   "side": "home",
+   "market": "spreads",
+   "home": "Massachusetts Minutemen",
+   "away": "Akron Zips",
+   "now": {
+    "book": "fanduel",
+    "line": 3.5,
+    "price": -110,
+    "at": "2026-12-30T15:47+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": null,
+   "edgeMorning": 0.0059,
+   "edgeNow": 0.0193,
+   "verdict": "STILL GOOD",
+   "why": "edge still there; market steady",
+   "snapshots": {
+    "morning": "2026-12-30T12:23+00:00",
+    "latest": "2026-12-30T15:47+00:00"
+   }
+  },
+  {
+   "id": "2026-12-30-bos-chi-ml",
+   "league": "nba",
+   "espnId": "401910222",
+   "pick": "Chicago Bulls ML +450 (BetMGM)",
+   "game": "Boston Celtics at Chicago Bulls",
+   "start": "2026-12-31T01:00+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "betmgm",
+    "line": null,
+    "price": 450
+   },
+   "side": "home",
+   "market": "h2h",
+   "home": "Chicago Bulls",
+   "away": "Boston Celtics",
+   "now": {
+    "book": "kalshi",
+    "line": null,
+    "price": 488,
+    "at": "2026-12-30T15:47+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": -0.0003,
+   "edgeMorning": 0.0041,
+   "edgeNow": 0.0056,
+   "verdict": "STILL GOOD",
+   "why": "edge still there; market steady",
+   "snapshots": {
+    "morning": "2026-12-30T12:23+00:00",
+    "latest": "2026-12-30T15:47+00:00"
+   }
+  },
+  {
+   "id": "2026-12-30-stet-ualr-m75",
+   "league": "cbb",
+   "espnId": "401922245",
+   "pick": "Little Rock -7.5 -105 (FanDuel)",
+   "game": "Stetson Hatters at Arkansas-Little Rock Trojans",
+   "start": "2026-12-31T01:00+00:00",
    "edgeTier": "edge",
    "top3": true,
    "number1": true,
    "morning": {
-    "book": "betmgm",
-    "line": 6,
-    "price": -110
+    "book": "fanduel",
+    "line": -7.5,
+    "price": -105
+   },
+   "side": "home",
+   "market": "spreads",
+   "home": "Arkansas-Little Rock Trojans",
+   "away": "Stetson Hatters",
+   "now": {
+    "book": "fanduel",
+    "line": -8.5,
+    "price": -105,
+    "at": "2026-12-30T15:47+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": null,
+   "edgeMorning": 0.0101,
+   "edgeNow": 0.0293,
+   "verdict": "STILL GOOD",
+   "why": "edge still there; market steady",
+   "snapshots": {
+    "morning": "2026-12-30T12:23+00:00",
+    "latest": "2026-12-30T15:47+00:00"
+   }
+  },
+  {
+   "id": "2026-12-30-cit-uncg-u1415",
+   "league": "cbb",
+   "espnId": "401911834",
+   "pick": "Citadel-UNCG Under 141.5 at Kalshi 48c (+101 after fee)",
+   "game": "The Citadel Bulldogs at UNC Greensboro Spartans",
+   "start": "2026-12-31T00:00+00:00",
+   "edgeTier": "edge",
+   "top3": false,
+   "number1": false,
+   "morning": {
+    "book": "kalshi",
+    "line": 141.5,
+    "price": 101
    },
    "side": "under",
    "market": "totals",
-   "home": "Montr\u00e9al Canadiens",
-   "away": "Columbus Blue Jackets",
+   "home": "UNC Greensboro Spartans",
+   "away": "The Citadel Bulldogs",
    "now": {
-    "book": "betmgm",
-    "line": 6.0,
-    "price": -120,
-    "at": "2026-12-29T15:45+00:00"
+    "book": "kalshi",
+    "line": 141.5,
+    "price": 100,
+    "at": "2026-12-30T15:47+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": -0.0249,
-   "edgeMorning": 0.0085,
-   "edgeNow": -0.0261,
+   "pinnacleMove": -0.0022,
+   "edgeMorning": 0.0025,
+   "edgeNow": -0.0197,
    "verdict": "SKIP",
    "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-29T12:23+00:00",
-    "latest": "2026-12-29T15:45+00:00"
+    "morning": "2026-12-30T12:23+00:00",
+    "latest": "2026-12-30T15:47+00:00"
    }
   },
   {
-   "id": "2026-12-29-utsa-minn-m225",
-   "league": "cbb",
-   "espnId": "401916312",
-   "pick": "Minnesota -22.5 at Kalshi 47c (+105 after fee)",
-   "game": "UTSA Roadrunners at Minnesota Golden Gophers",
-   "start": "2026-12-30T01:00+00:00",
+   "id": "2026-12-30-nop-det-ml",
+   "league": "nba",
+   "espnId": "401910220",
+   "pick": "New Orleans Pelicans ML at Kalshi 24c (+296 after fee)",
+   "game": "New Orleans Pelicans at Detroit Pistons",
+   "start": "2026-12-31T00:00+00:00",
    "edgeTier": "edge",
    "top3": false,
    "number1": false,
    "morning": {
     "book": "kalshi",
-    "line": -22.5,
-    "price": 105
-   },
-   "side": "home",
-   "market": "spreads",
-   "home": "Minnesota Golden Gophers",
-   "away": "UTSA Roadrunners",
-   "now": {
-    "book": "kalshi",
-    "line": -22.5,
-    "price": 108,
-    "at": "2026-12-29T15:45+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": 0.0022,
-   "edgeMorning": 0.0043,
-   "edgeNow": -0.0043,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-29T12:23+00:00",
-    "latest": "2026-12-29T15:45+00:00"
-   }
-  },
-  {
-   "id": "2026-12-29-sdak-iowa-p225",
-   "league": "cbb",
-   "espnId": "401920731",
-   "pick": "South Dakota +22.5 -102 (FanDuel)",
-   "game": "South Dakota Coyotes at Iowa Hawkeyes",
-   "start": "2026-12-30T01:30+00:00",
-   "edgeTier": "edge",
-   "top3": true,
-   "number1": false,
-   "morning": {
-    "book": "fanduel",
-    "line": 22.5,
-    "price": -102
+    "line": null,
+    "price": 296
    },
    "side": "away",
-   "market": "spreads",
-   "home": "Iowa Hawkeyes",
-   "away": "South Dakota Coyotes",
+   "market": "h2h",
+   "home": "Detroit Pistons",
+   "away": "New Orleans Pelicans",
    "now": {
-    "book": "fanduel",
-    "line": 21.5,
-    "price": -102,
-    "at": "2026-12-29T15:45+00:00"
+    "book": "kalshi",
+    "line": null,
+    "price": 317,
+    "at": "2026-12-30T15:47+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": 0.0073,
-   "edgeMorning": 0.0041,
-   "edgeNow": -0.0035,
+   "pinnacleMove": -0.0047,
+   "edgeMorning": 0.0019,
+   "edgeNow": -0.0026,
    "verdict": "SKIP",
    "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-29T12:23+00:00",
-    "latest": "2026-12-29T15:45+00:00"
+    "morning": "2026-12-30T12:23+00:00",
+    "latest": "2026-12-30T15:47+00:00"
    }
   },
   {
-   "id": "2026-12-29-phi-sac-ml",
+   "id": "2026-12-30-hou-gsw-ml",
    "league": "nba",
-   "espnId": "401910218",
-   "pick": "Sacramento Kings ML +300 (FanDuel)",
-   "game": "Philadelphia 76ers at Sacramento Kings",
-   "start": "2026-12-30T03:00+00:00",
+   "espnId": "401910225",
+   "pick": "Golden State Warriors ML +240 (FanDuel)",
+   "game": "Houston Rockets at Golden State Warriors",
+   "start": "2026-12-31T03:00+00:00",
    "edgeTier": "edge",
    "top3": false,
    "number1": false,
    "morning": {
     "book": "fanduel",
     "line": null,
-    "price": 300
+    "price": 240
    },
    "side": "home",
    "market": "h2h",
-   "home": "Sacramento Kings",
-   "away": "Philadelphia 76ers",
+   "home": "Golden State Warriors",
+   "away": "Houston Rockets",
    "now": {
-    "book": "draftkings",
+    "book": "fanduel",
     "line": null,
-    "price": 313,
-    "at": "2026-12-29T15:45+00:00"
+    "price": 240,
+    "at": "2026-12-30T15:47+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": -0.0192,
-   "edgeMorning": 0.0027,
-   "edgeNow": -0.0087,
+   "pinnacleMove": -0.0044,
+   "edgeMorning": 0.0025,
+   "edgeNow": -0.0019,
    "verdict": "SKIP",
    "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-29T12:23+00:00",
-    "latest": "2026-12-29T15:45+00:00"
+    "morning": "2026-12-30T12:23+00:00",
+    "latest": "2026-12-30T15:47+00:00"
    }
   }
  ],
