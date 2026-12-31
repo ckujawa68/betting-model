@@ -21364,9 +21364,9 @@
   "betType": "spread",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 3.5,
+  "closeMinutesBefore": 11,
+  "clv": 1.0,
   "condition": "",
   "confident": false,
   "date": "2026-12-30",
@@ -21390,7 +21390,7 @@
   "factors": [
    "underdog"
   ],
-  "final": null,
+  "final": "Akron Zips 81, Massachusetts Minutemen 70",
   "game": "Akron Zips at Massachusetts Minutemen",
   "labMatches": [],
   "league": "NCAAB",
@@ -21399,8 +21399,8 @@
   "line": 4.5,
   "linePick": 4.5,
   "linePickTime": "2026-12-30T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "variance-close",
+  "margin": -6.5,
   "modelEdge": 0.4,
   "modelFairSpread": 4.1,
   "noVigHomeProb": null,
@@ -21412,9 +21412,20 @@
   "pick": "Massachusetts +4.5 -110 (FanDuel)",
   "pickDate": "2026-12-30",
   "pinnacleFairProb": null,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "whatHappened": "Akron won 81-70; UMass lost by 11, 6.5 points past our +4.5. The number was better than the close (DraftKings via ESPN, 11 min before start, +3.5), so the price was right and the game was not.",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "FanDuel's +4.5 beat the close of +3.5 (CLV +1)"
+    }
+   ],
+   "lesson": "Better number, bad result: one of many; keeps the soft-book-lag CLV record positive."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 207,
   "side": "Massachusetts Minutemen",
   "similar": [
@@ -21471,9 +21482,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 445.0,
+  "closeMinutesBefore": 7,
+  "clv": 5.0,
   "condition": "",
   "confident": false,
   "date": "2026-12-30",
@@ -21498,7 +21509,7 @@
    "soft-book-lag",
    "underdog"
   ],
-  "final": null,
+  "final": "Boston Celtics 115, Chicago Bulls 100",
   "game": "Boston Celtics at Chicago Bulls",
   "labMatches": [],
   "league": "NBA",
@@ -21507,8 +21518,8 @@
   "line": null,
   "linePick": 450,
   "linePickTime": "2026-12-30T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "variance-close",
+  "margin": -15.0,
   "noVigHomeProb": null,
   "number1": false,
   "odds": 450,
@@ -21518,9 +21529,20 @@
   "pick": "Chicago Bulls ML +450 (BetMGM)",
   "pickDate": "2026-12-30",
   "pinnacleFairProb": 0.1859,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "whatHappened": "Boston won 115-100. A +450 dog loses about 4 times in 5; the price held to the close (+445 DraftKings via ESPN, 7 min before).",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "BetMGM +450 vs close +445 (CLV +5c)"
+    }
+   ],
+   "lesson": "Long-shot ML: judge by CLV, not single results (H32 group a case)."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 208,
   "side": "Chicago Bulls",
   "similar": [
@@ -21577,9 +21599,9 @@
   "betType": "total",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 142.5,
+  "closeMinutesBefore": 1,
+  "clv": -1.0,
   "condition": "",
   "confident": false,
   "date": "2026-12-30",
@@ -21604,7 +21626,7 @@
    "soft-book-lag",
    "market-lean"
   ],
-  "final": null,
+  "final": "The Citadel Bulldogs 69, UNC Greensboro Spartans 77",
   "game": "The Citadel Bulldogs at UNC Greensboro Spartans",
   "labMatches": [],
   "league": "NCAAB",
@@ -21613,8 +21635,8 @@
   "line": 141.5,
   "linePick": 141.5,
   "linePickTime": "2026-12-30T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "line-moved-against",
+  "margin": -4.5,
   "modelEdge": null,
   "modelFairSpread": -8.3,
   "noVigHomeProb": null,
@@ -21626,9 +21648,20 @@
   "pick": "Citadel-UNCG Under 141.5 at Kalshi 48c (+101 after fee)",
   "pickDate": "2026-12-30",
   "pinnacleFairProb": 0.5,
-  "postmortem": null,
+  "postmortem": {
+   "category": "line value lost (closing line moved against us)",
+   "whatHappened": "UNCG won 77-69, 146 points, over our Under 141.5 by 4.5. The market went up to 142.5 by tip (DraftKings via ESPN, 1 min before).",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": false,
+     "note": "Total closed 142.5, a point above our 141.5 (CLV -1)"
+    }
+   ],
+   "lesson": "Another Kalshi total that lost the close (H29: Kalshi spread/total prices keep losing CLV)."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 211,
   "side": "Under",
   "similar": [
@@ -21685,9 +21718,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 184.0,
+  "closeMinutesBefore": 6,
+  "clv": 56.0,
   "condition": "",
   "confident": false,
   "date": "2026-12-30",
@@ -21712,7 +21745,7 @@
    "soft-book-lag",
    "underdog"
   ],
-  "final": null,
+  "final": "Houston Rockets 105, Golden State Warriors 106",
   "game": "Houston Rockets at Golden State Warriors",
   "labMatches": [],
   "league": "NBA",
@@ -21722,7 +21755,7 @@
   "linePick": 240,
   "linePickTime": "2026-12-30T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 1.0,
   "noVigHomeProb": null,
   "number1": false,
   "odds": 240,
@@ -21732,9 +21765,20 @@
   "pick": "Golden State Warriors ML +240 (FanDuel)",
   "pickDate": "2026-12-30",
   "pinnacleFairProb": 0.2966,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read",
+   "whatHappened": "Golden State beat Houston 106-105. The Warriors moved from +240 to +184 by tip (DraftKings via ESPN, 6 min before), a big CLV win on top of the result.",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "FanDuel +240 vs close +184 (CLV +56c)"
+    }
+   ],
+   "lesson": ""
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 210,
   "side": "Golden State Warriors",
   "similar": [
@@ -21791,9 +21835,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 332.0,
+  "closeMinutesBefore": 1,
+  "clv": -36.0,
   "condition": "",
   "confident": false,
   "date": "2026-12-30",
@@ -21819,7 +21863,7 @@
    "underdog",
    "lab"
   ],
-  "final": null,
+  "final": "New Orleans Pelicans 97, Detroit Pistons 115",
   "game": "New Orleans Pelicans at Detroit Pistons",
   "labMatches": [
    {
@@ -21833,8 +21877,8 @@
   "line": null,
   "linePick": 296,
   "linePickTime": "2026-12-30T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "line-moved-against",
+  "margin": -18.0,
   "noVigHomeProb": null,
   "number1": false,
   "odds": 296,
@@ -21844,9 +21888,20 @@
   "pick": "New Orleans Pelicans ML at Kalshi 24c (+296 after fee)",
   "pickDate": "2026-12-30",
   "pinnacleFairProb": 0.2547,
-  "postmortem": null,
+  "postmortem": {
+   "category": "line value lost (closing line moved against us)",
+   "whatHappened": "Detroit won 115-97. The Pelicans drifted to +332 (DraftKings via ESPN, 1 min before), so Kalshi's 24c was not a lagging price; after the fee it was worse than the close.",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": false,
+     "note": "Kalshi +296 after fee vs close +332 (CLV -36c)"
+    }
+   ],
+   "lesson": "Kalshi ML after fee lost CLV; H32 group (a) case."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 212,
   "side": "New Orleans Pelicans",
   "similar": [
@@ -21903,9 +21958,9 @@
   "betType": "spread",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": -7.5,
+  "closeMinutesBefore": 7,
+  "clv": 0.0,
   "condition": "",
   "confident": true,
   "date": "2026-12-30",
@@ -21930,7 +21985,7 @@
    "line-move",
    "soft-book-lag"
   ],
-  "final": null,
+  "final": "Stetson Hatters 88, Little Rock Trojans 90",
   "game": "Stetson Hatters at Arkansas-Little Rock Trojans",
   "labMatches": [],
   "league": "NCAAB",
@@ -21939,8 +21994,8 @@
   "line": -7.5,
   "linePick": -7.5,
   "linePickTime": "2026-12-30T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "variance-close",
+  "margin": -5.5,
   "modelEdge": -1.9,
   "modelFairSpread": -5.6,
   "noVigHomeProb": null,
@@ -21952,9 +22007,20 @@
   "pick": "Little Rock -7.5 -105 (FanDuel)",
   "pickDate": "2026-12-30",
   "pinnacleFairProb": null,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "whatHappened": "Little Rock won 90-88, by 2, 5.5 short of -7.5. The line closed at -7.5 (DraftKings via ESPN, 7 min before), so the morning move to -8.5 reversed.",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "FanDuel -7.5 equaled the close (CLV 0); DraftKings had been -8.5 in the morning"
+    }
+   ],
+   "lesson": "Line-move-follow at 7:23 AM reversed by the close; no edge at the close."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 206,
   "side": "Arkansas-Little Rock Trojans",
   "similar": [
@@ -22011,9 +22077,9 @@
   "betType": "total",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 168.5,
+  "closeMinutesBefore": 3,
+  "clv": 2.0,
   "condition": "",
   "confident": false,
   "date": "2026-12-30",
@@ -22038,7 +22104,7 @@
    "soft-book-lag",
    "line-move"
   ],
-  "final": null,
+  "final": "Toledo Rockets 61, Michigan Wolverines 86",
   "game": "Toledo Rockets at Michigan Wolverines",
   "labMatches": [],
   "league": "NCAAB",
@@ -22047,8 +22113,8 @@
   "line": 166.5,
   "linePick": 166.5,
   "linePickTime": "2026-12-30T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "our-cold-shooting",
+  "margin": -19.5,
   "modelEdge": null,
   "modelFairSpread": -20.7,
   "noVigHomeProb": null,
@@ -22060,9 +22126,20 @@
   "pick": "Toledo-Michigan Over 166.5 -110 (FanDuel)",
   "pickDate": "2026-12-30",
   "pinnacleFairProb": 0.5152,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "whatHappened": "Michigan won 86-61, 147 points, 19.5 under the line; Toledo scored only 61. The market agreed with us (closed 168.5, DraftKings via ESPN, 3 min before).",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "Total closed 168.5, two points above our 166.5 (CLV +2)"
+    }
+   ],
+   "lesson": "Good number, game went cold."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 209,
   "side": "Over",
   "similar": [
@@ -22109,5 +22186,568 @@
   "why": "EDGE +0.3%. Stake 0.5u. FanDuel still has 166.5 while Pinnacle is at 167 (Over -117) and DraftKings 167.5; total up from 163.5 at the open. Pinnacle moved to 166.5 gives 52.7% vs 52.4% needed. Michigan's coach said starting bigs Thiam and Estrella should return (scout lead from one Yahoo report, not independently confirmed; not priced, the market has it either way). Our CBB model's fair total is 165.0 (disagrees). Best number: Over 166.5; skip at 167.5. Bet now (noon ET start, total rising). Best price: FanDuel Over 166.5 -110 (DraftKings 167.5 -109).",
   "id": "2026-12-30-tol-mich-o1665",
   "gameKey": "cbb|401925736"
+ },
+ {
+  "date": "2026-12-31",
+  "sport": "nba",
+  "league": "NBA",
+  "betType": "moneyline",
+  "line": null,
+  "bestLine": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "result": "pending",
+  "final": null,
+  "margin": null,
+  "lossReason": "",
+  "postmortem": null,
+  "checkAt": "",
+  "waitingOn": "",
+  "condition": "",
+  "decision": "",
+  "decisionNote": "",
+  "edgeTier": "edge",
+  "betTiming": "now",
+  "sportsDataHomeProb": null,
+  "priorRate": null,
+  "blendedRate": null,
+  "src": "picks",
+  "pickDate": "2026-12-31",
+  "linePickTime": "2026-12-31T06:23[America/Chicago]",
+  "top3": true,
+  "number1": false,
+  "game": "Los Angeles Lakers at New Orleans Pelicans",
+  "start": "2026-12-31T19:10[America/Chicago]",
+  "pick": "New Orleans Pelicans ML +530 (FanDuel)",
+  "side": "New Orleans Pelicans",
+  "odds": 530,
+  "oppOdds": -750,
+  "linePick": 530,
+  "openLine": 447,
+  "espnId": "401910232",
+  "oddsEventId": "676fea61db81a60da331758e3f6c434b",
+  "estCover": 0.1698,
+  "edge": 0.0111,
+  "stakeRec": 0.75,
+  "confident": false,
+  "bestBook": "fanduel",
+  "bestOdds": 530,
+  "bestContractPrice": null,
+  "pinnacleFairProb": 0.1698,
+  "noVigHomeProb": 0.1659,
+  "leanSide": "none",
+  "leanSize": 0.39,
+  "labMatches": [],
+  "factors": [
+   "soft-book-lag",
+   "underdog",
+   "rest-spot"
+  ],
+  "situation": {
+   "role": "underdog",
+   "band": "dog +150+",
+   "venue": "home",
+   "timing": "midseason"
+  },
+  "estParts": {
+   "blended": 0,
+   "marketBase": 0.1698,
+   "modelAdj": 0,
+   "outsideAdj": 0,
+   "infoAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0,
+   "labAdj": 0,
+   "notes": "Pinnacle no-vig ML 17.0% (Pelicans +467 / Lakers -627, 7:23 AM ET); its +12 spread implies about 17% too (H32 group b). Market-only (H27 arm)."
+  },
+  "why": "EDGE +1.1%. Stake 0.75u. FanDuel's +530 is above Pinnacle's fair 17.0% (break-even 15.9%); DraftKings +479 and Kalshi 15c after fee are no better. Pelicans on a back-to-back after a ninth straight loss; Michael Porter Jr. and Saddiq Bey questionable (illness), so not flagged confident; Luka is off the Lakers' report. All public and in Pinnacle's price. FanDuel price from the 7:23 AM ET snapshot, not re-checked on FanDuel. Best number: +530; still playable at +500; skip at +480 or shorter. Bet now (app above Pinnacle's fair price). Best price: FanDuel +530; DraftKings +479.",
+  "similar": [
+   {
+    "id": "2026-12-27-phi-lac-ml",
+    "result": "loss",
+    "why": "fanduel +310, home, CLV -71c, line-moved-against"
+   },
+   {
+    "id": "2026-12-27-was-cle-ml",
+    "result": "loss",
+    "why": "fanduel +420, away, CLV +107c, variance-close"
+   },
+   {
+    "id": "2026-12-28-gsw-phx-ml",
+    "result": "loss",
+    "why": "fanduel +320, away, CLV +43c, variance-close"
+   },
+   {
+    "id": "2026-12-29-phi-sac-ml",
+    "result": "loss",
+    "why": "fanduel +300, home, CLV -67c, line-moved-against"
+   },
+   {
+    "id": "2026-12-30-bos-chi-ml",
+    "result": "loss",
+    "why": "betmgm +450, home, CLV +5.0c, variance-close"
+   },
+   {
+    "id": "2026-12-30-hou-gsw-ml",
+    "result": "win",
+    "why": "fanduel +240, home, CLV +56.0c"
+   }
+  ],
+  "sheetRow": 215,
+  "ts": 1798720700085,
+  "id": "2026-12-31-lal-nop-ml",
+  "gameKey": "nba|401910232"
+ },
+ {
+  "date": "2026-12-31",
+  "sport": "nba",
+  "league": "NBA",
+  "betType": "moneyline",
+  "line": null,
+  "bestLine": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "result": "pending",
+  "final": null,
+  "margin": null,
+  "lossReason": "",
+  "postmortem": null,
+  "checkAt": "",
+  "waitingOn": "",
+  "condition": "",
+  "decision": "",
+  "decisionNote": "",
+  "edgeTier": "edge",
+  "betTiming": "now",
+  "sportsDataHomeProb": null,
+  "priorRate": null,
+  "blendedRate": null,
+  "src": "picks",
+  "pickDate": "2026-12-31",
+  "linePickTime": "2026-12-31T06:23[America/Chicago]",
+  "top3": false,
+  "number1": false,
+  "game": "San Antonio Spurs at Charlotte Hornets",
+  "start": "2026-12-31T12:10[America/Chicago]",
+  "pick": "Charlotte Hornets ML at Kalshi 23c (+313 after fee)",
+  "side": "Charlotte Hornets",
+  "odds": 313,
+  "oppOdds": -355,
+  "linePick": 313,
+  "openLine": 289,
+  "espnId": "401910226",
+  "oddsEventId": "387a0bb14c3c956ac5d8064d804c8442",
+  "estCover": 0.2475,
+  "edge": 0.0051,
+  "stakeRec": 0.5,
+  "confident": false,
+  "bestBook": "kalshi",
+  "bestOdds": 313,
+  "bestContractPrice": 23,
+  "pinnacleFairProb": 0.2475,
+  "noVigHomeProb": 0.2483,
+  "leanSide": "none",
+  "leanSize": 0.09,
+  "labMatches": [
+   {
+    "id": "L030",
+    "stage": "forward-testing"
+   }
+  ],
+  "factors": [
+   "soft-book-lag",
+   "underdog",
+   "line-move",
+   "lab"
+  ],
+  "situation": {
+   "role": "underdog",
+   "band": "dog +150+",
+   "venue": "home",
+   "timing": "midseason"
+  },
+  "estParts": {
+   "blended": 0,
+   "marketBase": 0.2475,
+   "modelAdj": 0,
+   "outsideAdj": 0,
+   "infoAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0,
+   "labAdj": 0,
+   "notes": "Pinnacle no-vig ML 24.75% (Hornets +290 / Spurs -354, 7:23 AM ET); its +9 spread implies about 23.6-24.4%. Market-only (H27 arm)."
+  },
+  "why": "EDGE +0.5%. Stake 0.5u. Kalshi YES on Charlotte at 23c costs 24.2c after its fee vs Pinnacle's fair 24.75%; FanDuel +310 is almost the same (+0.4%). Spurs without De'Aaron Fox and Keldon Johnson (hamstrings, NBA report), Wembanyama back; the spread moved from Spurs -9.5 to -8.5 overnight, toward Charlotte. Matches lab angle L030 (forward-testing, Hornets spread side; tag only). Kalshi price from the 7:23 AM ET snapshot, not re-checked. Best number: 23c (or FanDuel +310); skip at 24c or below +300. Bet now (app above Pinnacle's fair price; line moving our way). Best price: Kalshi 23c (+313 after fee); FanDuel +310, DraftKings +287.",
+  "similar": [
+   {
+    "id": "2026-12-26-mem-lac-ml",
+    "result": "loss",
+    "why": "kalshi +296, home, CLV -15c, line-moved-against"
+   },
+   {
+    "id": "2026-12-27-phi-lac-ml",
+    "result": "loss",
+    "why": "fanduel +310, home, CLV -71c, line-moved-against"
+   },
+   {
+    "id": "2026-12-29-phi-sac-ml",
+    "result": "loss",
+    "why": "fanduel +300, home, CLV -67c, line-moved-against"
+   },
+   {
+    "id": "2026-12-30-bos-chi-ml",
+    "result": "loss",
+    "why": "betmgm +450, home, CLV +5.0c, variance-close"
+   },
+   {
+    "id": "2026-12-30-hou-gsw-ml",
+    "result": "win",
+    "why": "fanduel +240, home, CLV +56.0c"
+   },
+   {
+    "id": "2026-12-30-nop-det-ml",
+    "result": "loss",
+    "why": "kalshi +296, away, CLV -36.0c, line-moved-against"
+   }
+  ],
+  "sheetRow": 216,
+  "ts": 1798720700085,
+  "id": "2026-12-31-sas-cha-ml",
+  "gameKey": "nba|401910226"
+ },
+ {
+  "date": "2026-12-31",
+  "sport": "nba",
+  "league": "NBA",
+  "betType": "moneyline",
+  "line": null,
+  "bestLine": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "result": "pending",
+  "final": null,
+  "margin": null,
+  "lossReason": "",
+  "postmortem": null,
+  "checkAt": "",
+  "waitingOn": "",
+  "condition": "",
+  "decision": "",
+  "decisionNote": "",
+  "edgeTier": "edge",
+  "betTiming": "now",
+  "sportsDataHomeProb": null,
+  "priorRate": null,
+  "blendedRate": null,
+  "src": "picks",
+  "pickDate": "2026-12-31",
+  "linePickTime": "2026-12-31T06:23[America/Chicago]",
+  "top3": false,
+  "number1": false,
+  "game": "Brooklyn Nets at Sacramento Kings",
+  "start": "2026-12-31T17:10[America/Chicago]",
+  "pick": "Sacramento Kings ML +176 (FanDuel)",
+  "side": "Sacramento Kings",
+  "odds": 176,
+  "oppOdds": -210,
+  "linePick": 176,
+  "openLine": 148,
+  "espnId": "401910231",
+  "oddsEventId": "b7ccf8b2dade04b0ca055b43a1591b9b",
+  "estCover": 0.3672,
+  "edge": 0.0049,
+  "stakeRec": 0.5,
+  "confident": false,
+  "bestBook": "fanduel",
+  "bestOdds": 176,
+  "bestContractPrice": null,
+  "pinnacleFairProb": 0.3672,
+  "noVigHomeProb": 0.3635,
+  "leanSide": "none",
+  "leanSize": 0.37,
+  "labMatches": [],
+  "factors": [
+   "soft-book-lag",
+   "underdog"
+  ],
+  "situation": {
+   "role": "underdog",
+   "band": "dog +150+",
+   "venue": "home",
+   "timing": "midseason"
+  },
+  "estParts": {
+   "blended": 0,
+   "marketBase": 0.3672,
+   "modelAdj": 0,
+   "outsideAdj": 0,
+   "infoAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0,
+   "labAdj": 0,
+   "notes": "Pinnacle no-vig ML 36.7% (Kings +164 / Nets -188, 7:23 AM ET). Market-only (H27 arm). H32 caution: its +5 spread implies about 34.5-35.5%."
+  },
+  "why": "EDGE +0.5%. Stake 0.5u. FanDuel's +176 is above Pinnacle's fair 36.7% (break-even 36.2%); DraftKings +164. The Kings drifted from +148 to +164 overnight (Keegan Murray and De'Andre Hunter questionable), and FanDuel has not followed all the way: a lagging app, but the move is against Sacramento. H32 caution: Pinnacle's ML is rich next to its +5 spread. FanDuel price from the 7:23 AM ET snapshot, not re-checked. Best number: +176; still playable at +175; skip at +170 or shorter. Bet now (app above Pinnacle's fair price). Best price: FanDuel +176; DraftKings +164.",
+  "similar": [
+   {
+    "id": "2026-12-27-phi-lac-ml",
+    "result": "loss",
+    "why": "fanduel +310, home, CLV -71c, line-moved-against"
+   },
+   {
+    "id": "2026-12-27-was-cle-ml",
+    "result": "loss",
+    "why": "fanduel +420, away, CLV +107c, variance-close"
+   },
+   {
+    "id": "2026-12-28-gsw-phx-ml",
+    "result": "loss",
+    "why": "fanduel +320, away, CLV +43c, variance-close"
+   },
+   {
+    "id": "2026-12-29-phi-sac-ml",
+    "result": "loss",
+    "why": "fanduel +300, home, CLV -67c, line-moved-against"
+   },
+   {
+    "id": "2026-12-30-bos-chi-ml",
+    "result": "loss",
+    "why": "betmgm +450, home, CLV +5.0c, variance-close"
+   },
+   {
+    "id": "2026-12-30-hou-gsw-ml",
+    "result": "win",
+    "why": "fanduel +240, home, CLV +56.0c"
+   }
+  ],
+  "sheetRow": 217,
+  "ts": 1798720700085,
+  "id": "2026-12-31-bkn-sac-ml",
+  "gameKey": "nba|401910231"
+ },
+ {
+  "date": "2026-12-31",
+  "sport": "nba",
+  "league": "NBA",
+  "betType": "moneyline",
+  "line": null,
+  "bestLine": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "result": "pending",
+  "final": null,
+  "margin": null,
+  "lossReason": "",
+  "postmortem": null,
+  "checkAt": "",
+  "waitingOn": "",
+  "condition": "",
+  "decision": "",
+  "decisionNote": "",
+  "edgeTier": "edge",
+  "betTiming": "now",
+  "sportsDataHomeProb": null,
+  "priorRate": null,
+  "blendedRate": null,
+  "src": "picks",
+  "pickDate": "2026-12-31",
+  "linePickTime": "2026-12-31T06:23[America/Chicago]",
+  "top3": true,
+  "number1": false,
+  "game": "Milwaukee Bucks at Atlanta Hawks",
+  "start": "2026-12-31T14:10[America/Chicago]",
+  "pick": "Milwaukee Bucks ML at Kalshi 20c (+373 after fee)",
+  "side": "Milwaukee Bucks",
+  "odds": 373,
+  "oppOdds": -426,
+  "linePick": 373,
+  "openLine": 333,
+  "espnId": "401910227",
+  "oddsEventId": "1cb16ad5e5d0dd34d9655220b5be52a7",
+  "estCover": 0.229,
+  "edge": 0.0178,
+  "stakeRec": 0.75,
+  "confident": true,
+  "bestBook": "kalshi",
+  "bestOdds": 373,
+  "bestContractPrice": 20,
+  "pinnacleFairProb": 0.229,
+  "noVigHomeProb": 0.7822,
+  "leanSide": "none",
+  "leanSize": 1.12,
+  "labMatches": [],
+  "factors": [
+   "soft-book-lag",
+   "underdog"
+  ],
+  "situation": {
+   "role": "underdog",
+   "band": "dog +150+",
+   "venue": "away",
+   "timing": "midseason"
+  },
+  "estParts": {
+   "blended": 0,
+   "marketBase": 0.229,
+   "modelAdj": 0,
+   "outsideAdj": 0,
+   "infoAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0,
+   "labAdj": 0,
+   "notes": "Pinnacle no-vig ML 22.9% (Bucks +321 / Hawks -399, 7:23 AM ET). Market-only (H27 arm). H32 caution: Pinnacle's -10.5 spread implies about 20-22%."
+  },
+  "why": "EDGE +1.8%. Stake 0.75u. Kalshi YES on the Bucks at 20c costs 21.1c after its fee vs Pinnacle's fair 22.9%; sportsbooks deal +325 to +350. Hawks without Jalen Johnson and four others; Bucks without Myles Turner, Kuzma day-to-day (scout leads, all on public reports before the price). Lab angle L030 (forward-testing, not bet) is on the Hawks spread, the other side. H32 caution: Pinnacle's ML is rich next to its -10.5 spread. Kalshi price from the 7:23 AM ET snapshot, not re-checked on Kalshi. Best number: 20c; still playable at 21c; skip at 22c. Bet now (app above Pinnacle's fair price). Best price: Kalshi 20c (+373 after fee); FanDuel +350, DraftKings +341.",
+  "similar": [
+   {
+    "id": "2026-12-27-ind-den-ml",
+    "result": "loss",
+    "why": "fanduel +360, away, CLV -35c, line-moved-against"
+   },
+   {
+    "id": "2026-12-27-mil-orl-ml",
+    "result": "loss",
+    "why": "fanduel +265, away, CLV -5c, model-wrong-on-team"
+   },
+   {
+    "id": "2026-12-27-okc-hou-ml",
+    "result": "win",
+    "why": "betmgm +850, away, CLV +10c"
+   },
+   {
+    "id": "2026-12-27-was-cle-ml",
+    "result": "loss",
+    "why": "fanduel +420, away, CLV +107c, variance-close"
+   },
+   {
+    "id": "2026-12-28-gsw-phx-ml",
+    "result": "loss",
+    "why": "fanduel +320, away, CLV +43c, variance-close"
+   },
+   {
+    "id": "2026-12-30-nop-det-ml",
+    "result": "loss",
+    "why": "kalshi +296, away, CLV -36.0c, line-moved-against"
+   }
+  ],
+  "sheetRow": 214,
+  "ts": 1798720700085,
+  "id": "2026-12-31-mil-atl-ml",
+  "gameKey": "nba|401910227"
+ },
+ {
+  "date": "2026-12-31",
+  "sport": "nba",
+  "league": "NBA",
+  "betType": "moneyline",
+  "line": null,
+  "bestLine": null,
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "result": "pending",
+  "final": null,
+  "margin": null,
+  "lossReason": "",
+  "postmortem": null,
+  "checkAt": "",
+  "waitingOn": "",
+  "condition": "",
+  "decision": "",
+  "decisionNote": "",
+  "edgeTier": "edge",
+  "betTiming": "now",
+  "sportsDataHomeProb": null,
+  "priorRate": null,
+  "blendedRate": null,
+  "src": "picks",
+  "pickDate": "2026-12-31",
+  "linePickTime": "2026-12-31T06:23[America/Chicago]",
+  "top3": true,
+  "number1": true,
+  "game": "Los Angeles Clippers at Cleveland Cavaliers",
+  "start": "2026-12-31T14:10[America/Chicago]",
+  "pick": "Los Angeles Clippers ML at Kalshi 17c (+456 after fee)",
+  "side": "Los Angeles Clippers",
+  "odds": 456,
+  "oppOdds": -525,
+  "linePick": 456,
+  "openLine": 407,
+  "espnId": "401910228",
+  "oddsEventId": "66abf40b523ff6a4121e1f6b3576635e",
+  "estCover": 0.1999,
+  "edge": 0.02,
+  "stakeRec": 1.0,
+  "confident": true,
+  "bestBook": "kalshi",
+  "bestOdds": 456,
+  "bestContractPrice": 17,
+  "pinnacleFairProb": 0.1999,
+  "noVigHomeProb": 0.8105,
+  "leanSide": "none",
+  "leanSize": 1.04,
+  "labMatches": [],
+  "factors": [
+   "soft-book-lag",
+   "underdog"
+  ],
+  "situation": {
+   "role": "underdog",
+   "band": "dog +150+",
+   "venue": "away",
+   "timing": "midseason"
+  },
+  "estParts": {
+   "blended": 0,
+   "marketBase": 0.1999,
+   "modelAdj": 0,
+   "outsideAdj": 0,
+   "infoAdj": 0,
+   "similarAdj": 0,
+   "uncertaintyAdj": 0,
+   "labAdj": 0,
+   "notes": "Pinnacle no-vig ML 20.0% (Clippers +382 / Cavs -490, 7:23 AM ET snapshot). Market-only (H27 arm). H32 caution: Pinnacle's -11.5 spread implies about 18-20% (SD 12.5-13.5), so its ML is a little rich for the dog."
+  },
+  "why": "EDGE +2.0%. Stake 1.0u. Kalshi YES on the Clippers at 17c costs 18.0c after its fee vs Pinnacle's fair 20.0%; every sportsbook is +382 to +430 and Kalshi's market prices Cleveland higher (84c) than anyone else. Cavs' Darius Garland (ankle) questionable, Clippers without Beal and Jordan Miller; all public before Pinnacle's price. H32 caution: Pinnacle's ML is slightly rich next to its -11.5 spread. Kalshi price from the 7:23 AM ET snapshot, not re-checked on Kalshi (DraftKings confirmed unchanged at +407 on ESPN's feed 7:34 AM ET). Best number: 17c; still playable at 18c; skip at 19c. Bet now (app above Pinnacle's fair price). Best price: Kalshi 17c (+456 after fee); DraftKings +407.",
+  "similar": [
+   {
+    "id": "2026-12-27-ind-den-ml",
+    "result": "loss",
+    "why": "fanduel +360, away, CLV -35c, line-moved-against"
+   },
+   {
+    "id": "2026-12-27-mil-orl-ml",
+    "result": "loss",
+    "why": "fanduel +265, away, CLV -5c, model-wrong-on-team"
+   },
+   {
+    "id": "2026-12-27-okc-hou-ml",
+    "result": "win",
+    "why": "betmgm +850, away, CLV +10c"
+   },
+   {
+    "id": "2026-12-27-was-cle-ml",
+    "result": "loss",
+    "why": "fanduel +420, away, CLV +107c, variance-close"
+   },
+   {
+    "id": "2026-12-28-gsw-phx-ml",
+    "result": "loss",
+    "why": "fanduel +320, away, CLV +43c, variance-close"
+   },
+   {
+    "id": "2026-12-30-nop-det-ml",
+    "result": "loss",
+    "why": "kalshi +296, away, CLV -36.0c, line-moved-against"
+   }
+  ],
+  "sheetRow": 213,
+  "ts": 1798720700085,
+  "id": "2026-12-31-lac-cle-ml",
+  "gameKey": "nba|401910228"
  }
 ]

@@ -7814,5 +7814,58 @@
    }
   },
   "checked": "2026-12-31"
+ },
+ {
+  "sport": "cbb",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "low_major",
+   "rest_adv2"
+  ],
+  "title": "Rested low-major dogs (2+ extra days) at conference openers",
+  "story": "Low-major lines are set from ratings and get little sharp money; around conference openers after the holiday break, rest gaps of 2+ days are common and books may not price them. A rested low-major dog against a team that just played should cover more than the line implies.",
+  "id": "L100",
+  "source": "story",
+  "since": "2026-12-31",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "low_major",
+   "weekday",
+   "tot_high"
+  ],
+  "title": "High weekday low-major totals go under",
+  "story": "Weekday low-major totals are a thin market where early public over money and pace narratives push high totals up; with little sharp correction before tip, the highest posted totals in these games may be inflated and the under should win more than the price implies.",
+  "id": "L101",
+  "source": "story",
+  "since": "2026-12-31",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "tot_low",
+   "weekday"
+  ],
+  "title": "Low weekday NHL totals go over",
+  "story": "NHL unders at 5.5 attract sharp money on goalie news while weekday games draw less public over money than weekends, so books may shade weekday low totals toward the under; the over at a low weekday total may be the cheap side.",
+  "id": "L102",
+  "source": "story",
+  "since": "2026-12-31",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
