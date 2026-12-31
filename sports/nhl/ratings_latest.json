@@ -1,9 +1,9 @@
 {
  "model": "nhl-ratings-v1",
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "season": "2026-27",
- "gamesUsed": 628,
- "hca": 0.175,
+ "gamesUsed": 633,
+ "hca": 0.174,
  "prior": "2025-26 (history, 1498 games)",
  "ratings": [
   {
@@ -16,7 +16,11 @@
   },
   {
    "team": "EDM",
-   "rating": 0.38
+   "rating": 0.41
+  },
+  {
+   "team": "WSH",
+   "rating": 0.33
   },
   {
    "team": "DAL",
@@ -25,10 +29,6 @@
   {
    "team": "MIN",
    "rating": 0.32
-  },
-  {
-   "team": "WSH",
-   "rating": 0.31
   },
   {
    "team": "OTT",
@@ -52,7 +52,7 @@
   },
   {
    "team": "BUF",
-   "rating": 0.18
+   "rating": 0.17
   },
   {
    "team": "MTL",
@@ -64,7 +64,7 @@
   },
   {
    "team": "BOS",
-   "rating": 0.03
+   "rating": 0.0
   },
   {
    "team": "UTA",
@@ -83,12 +83,12 @@
    "rating": -0.04
   },
   {
-   "team": "NYI",
-   "rating": -0.09
-  },
-  {
    "team": "CBJ",
    "rating": -0.1
+  },
+  {
+   "team": "NYI",
+   "rating": -0.11
   },
   {
    "team": "NYR",
@@ -112,7 +112,7 @@
   },
   {
    "team": "SEA",
-   "rating": -0.3
+   "rating": -0.33
   },
   {
    "team": "TOR",
@@ -132,7 +132,7 @@
   },
   {
    "team": "VAN",
-   "rating": -0.99
+   "rating": -0.96
   }
  ]
 }

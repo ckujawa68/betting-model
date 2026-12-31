@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:23+00:00",
+ "updated": "2026-12-31T12:29+00:00",
  "about": "Market scoreboard: every model and pick track scored against the market's no-vig line.\n\nFor each graded bet we know three things:\n  p  the track's own probability that its side wins (estCover for real and practice picks,\n     Phi(edge / sigma) for the college basketball models),\n  q  the market's no-vig probability for the same side at the price taken,\n  y  whether it won (pushes and voids are left out of the probability scores).\nScores per track:\n  logLoss vs marketLogLoss on the same bets; skill = marketLogLoss - logLoss (positive = the track's\n  probabilities beat the market's; negative = the market was the better forecaster),\n  brier, and closing-line value: points (spreads and totals), share that beat the close, and CLV as\n  probability (points x the cover-probability slope at the line, phi(0) / sigma for the sport).\n\nThe college basketball models are also scored on EVERY game on the morning board (data/model_board),\nnot only the games they bet, which is the fairest test of a fair line: the champion (cbb-ratings-v1)\nand the market-blended challenger (cbb-blend-v1) on the same games.\n\nMarket price: both sides from the odds snapshot when the pick has them (model picks and the board);\notherwise the price taken with a standard two-way margin removed (MARGIN), marked \"assumed\".",
  "reading": "skill > 0 means the track's probabilities beat the market's no-vig line on the same bets. A track that only says 50% scores the same as the market. Small samples swing a lot: about 400 scored bets are needed before a skill of +0.005 means much.",
  "tracks": [
@@ -143,63 +143,63 @@
    "id": "model-board-raw",
    "label": "CBB ratings model, every game",
    "kind": "board",
-   "graded": 593,
-   "w": 283,
-   "l": 310,
+   "graded": 629,
+   "w": 302,
+   "l": 327,
    "p": 0,
-   "hit": 0.477,
-   "units": -52.88,
+   "hit": 0.48,
+   "units": -52.65,
    "pending": 0,
-   "scored": 593,
-   "logLoss": 0.7281,
-   "marketLogLoss": 0.693,
-   "skill": -0.035,
-   "brier": 0.2663,
-   "marketBrier": 0.2499,
+   "scored": 629,
+   "logLoss": 0.73,
+   "marketLogLoss": 0.6928,
+   "skill": -0.0371,
+   "brier": 0.2672,
+   "marketBrier": 0.2498,
    "avgSaid": 0.603,
    "avgMarket": 0.5,
    "marketFrom": {
-    "snapshot": 562,
+    "snapshot": 598,
     "assumed": 31
    },
    "clv": {
-    "n": 470,
-    "avgPts": -0.06,
+    "n": 506,
+    "avgPts": -0.05,
     "beatClose": 0.247,
-    "avgProb": -0.0022,
+    "avgProb": -0.0017,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "50%-53%",
-     "n": 99,
+     "n": 104,
      "said": 0.514,
-     "hit": 0.455
+     "hit": 0.481
     },
     {
      "bin": "53%-56%",
-     "n": 99,
+     "n": 104,
      "said": 0.546,
-     "hit": 0.424
+     "hit": 0.433
     },
     {
      "bin": "56%-60%",
-     "n": 133,
+     "n": 141,
      "said": 0.58,
-     "hit": 0.466
+     "hit": 0.475
     },
     {
      "bin": "60%-70%",
-     "n": 200,
-     "said": 0.648,
-     "hit": 0.51
+     "n": 216,
+     "said": 0.647,
+     "hit": 0.5
     },
     {
      "bin": "70%-100%",
-     "n": 62,
-     "said": 0.745,
-     "hit": 0.516
+     "n": 64,
+     "said": 0.744,
+     "hit": 0.5
     }
    ],
    "note": "Champion cbb-ratings-v1 on every game on the morning board, its side of each. Probability = Phi(edge / sigma)."
@@ -208,39 +208,39 @@
    "id": "model-board-blend",
    "label": "CBB market blend, every game",
    "kind": "board",
-   "graded": 562,
-   "w": 268,
-   "l": 294,
+   "graded": 598,
+   "w": 287,
+   "l": 311,
    "p": 0,
-   "hit": 0.477,
-   "units": -50.52,
+   "hit": 0.48,
+   "units": -50.29,
    "pending": 0,
-   "scored": 562,
-   "logLoss": 0.6934,
-   "marketLogLoss": 0.693,
-   "skill": -0.0004,
-   "brier": 0.2501,
-   "marketBrier": 0.2499,
+   "scored": 598,
+   "logLoss": 0.6936,
+   "marketLogLoss": 0.6928,
+   "skill": -0.0008,
+   "brier": 0.2502,
+   "marketBrier": 0.2498,
    "avgSaid": 0.509,
    "avgMarket": 0.5,
    "marketFrom": {
-    "snapshot": 562,
+    "snapshot": 598,
     "assumed": 0
    },
    "clv": {
-    "n": 439,
-    "avgPts": -0.06,
+    "n": 475,
+    "avgPts": -0.04,
     "beatClose": 0.257,
-    "avgProb": -0.0021,
+    "avgProb": -0.0016,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "50%-53%",
-     "n": 562,
+     "n": 598,
      "said": 0.509,
-     "hit": 0.477
+     "hit": 0.48
     }
    ],
    "note": "Challenger cbb-blend-v1 on the same games: w x model + (1 - w) x posted line."
@@ -249,29 +249,29 @@
    "id": "model-picks-raw",
    "label": "CBB ratings model, its bets",
    "kind": "picks",
-   "graded": 339,
-   "w": 166,
-   "l": 173,
+   "graded": 363,
+   "w": 174,
+   "l": 189,
    "p": 0,
-   "hit": 0.49,
-   "units": -22.98,
-   "pending": 39,
-   "scored": 323,
-   "logLoss": 0.7628,
-   "marketLogLoss": 0.6938,
-   "skill": -0.069,
-   "brier": 0.2822,
-   "marketBrier": 0.2503,
-   "avgSaid": 0.669,
+   "hit": 0.479,
+   "units": -31.73,
+   "pending": 15,
+   "scored": 347,
+   "logLoss": 0.7699,
+   "marketLogLoss": 0.6941,
+   "skill": -0.0758,
+   "brier": 0.2855,
+   "marketBrier": 0.2505,
+   "avgSaid": 0.667,
    "avgMarket": 0.502,
    "marketFrom": {
-    "snapshot": 323,
+    "snapshot": 347,
     "assumed": 0
    },
    "clv": {
-    "n": 339,
+    "n": 363,
     "avgPts": 0.27,
-    "beatClose": 0.221,
+    "beatClose": 0.229,
     "avgProb": 0.0098,
     "centsN": 0,
     "avgCents": null
@@ -279,15 +279,15 @@
    "calibration": [
     {
      "bin": "60%-70%",
-     "n": 250,
+     "n": 271,
      "said": 0.647,
-     "hit": 0.48
+     "hit": 0.472
     },
     {
      "bin": "70%-100%",
-     "n": 73,
-     "said": 0.742,
-     "hit": 0.521
+     "n": 76,
+     "said": 0.741,
+     "hit": 0.5
     }
    ],
    "note": "Model-only picks at |edge| >= 3."
@@ -322,50 +322,50 @@
    "id": "nba-board-raw",
    "label": "NBA ratings model, every game",
    "kind": "board",
-   "graded": 17,
-   "w": 6,
-   "l": 11,
+   "graded": 23,
+   "w": 8,
+   "l": 15,
    "p": 0,
-   "hit": 0.353,
-   "units": -5.5,
+   "hit": 0.348,
+   "units": -7.63,
    "pending": 0,
-   "scored": 17,
-   "logLoss": 0.778,
-   "marketLogLoss": 0.6984,
-   "skill": -0.0796,
-   "brier": 0.2906,
-   "marketBrier": 0.2526,
-   "avgSaid": 0.569,
-   "avgMarket": 0.501,
+   "scored": 23,
+   "logLoss": 0.7675,
+   "marketLogLoss": 0.7007,
+   "skill": -0.0667,
+   "brier": 0.2857,
+   "marketBrier": 0.2538,
+   "avgSaid": 0.566,
+   "avgMarket": 0.502,
    "marketFrom": {
-    "snapshot": 17,
+    "snapshot": 23,
     "assumed": 0
    },
    "clv": {
-    "n": 7,
-    "avgPts": 0.57,
-    "beatClose": 0.286,
-    "avgProb": 0.019,
+    "n": 13,
+    "avgPts": 0.62,
+    "beatClose": 0.385,
+    "avgProb": 0.0205,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "50%-53%",
-     "n": 4,
-     "said": 0.513,
-     "hit": 0.25
+     "n": 5,
+     "said": 0.512,
+     "hit": 0.2
     },
     {
      "bin": "53%-56%",
-     "n": 5,
-     "said": 0.546,
-     "hit": 0.6
+     "n": 7,
+     "said": 0.547,
+     "hit": 0.571
     },
     {
      "bin": "56%-60%",
-     "n": 6,
-     "said": 0.59,
+     "n": 9,
+     "said": 0.587,
      "hit": 0.333
     },
     {
@@ -387,39 +387,39 @@
    "id": "nba-board-blend",
    "label": "NBA market blend, every game",
    "kind": "board",
-   "graded": 17,
-   "w": 6,
-   "l": 11,
+   "graded": 23,
+   "w": 8,
+   "l": 15,
    "p": 0,
-   "hit": 0.353,
-   "units": -5.5,
+   "hit": 0.348,
+   "units": -7.63,
    "pending": 0,
-   "scored": 17,
-   "logLoss": 0.698,
-   "marketLogLoss": 0.6984,
-   "skill": 0.0003,
-   "brier": 0.2524,
-   "marketBrier": 0.2526,
+   "scored": 23,
+   "logLoss": 0.6974,
+   "marketLogLoss": 0.7007,
+   "skill": 0.0033,
+   "brier": 0.2521,
+   "marketBrier": 0.2538,
    "avgSaid": 0.505,
-   "avgMarket": 0.501,
+   "avgMarket": 0.502,
    "marketFrom": {
-    "snapshot": 17,
+    "snapshot": 23,
     "assumed": 0
    },
    "clv": {
-    "n": 7,
-    "avgPts": 0.57,
-    "beatClose": 0.286,
-    "avgProb": 0.019,
+    "n": 13,
+    "avgPts": 0.62,
+    "beatClose": 0.385,
+    "avgProb": 0.0205,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "50%-53%",
-     "n": 17,
+     "n": 23,
      "said": 0.505,
-     "hit": 0.353
+     "hit": 0.348
     }
    ],
    "note": "Challenger nba-blend-v1 on every game on the morning board, its side of each."
@@ -428,39 +428,39 @@
    "id": "nba-picks-raw",
    "label": "NBA ratings model, its bets",
    "kind": "picks",
-   "graded": 10,
+   "graded": 11,
    "w": 2,
-   "l": 8,
+   "l": 9,
    "p": 0,
-   "hit": 0.2,
-   "units": -6.21,
-   "pending": 1,
-   "scored": 10,
-   "logLoss": 0.8748,
-   "marketLogLoss": 0.7,
-   "skill": -0.1748,
-   "brier": 0.3384,
-   "marketBrier": 0.2534,
-   "avgSaid": 0.613,
+   "hit": 0.182,
+   "units": -7.21,
+   "pending": 0,
+   "scored": 11,
+   "logLoss": 0.8781,
+   "marketLogLoss": 0.7018,
+   "skill": -0.1763,
+   "brier": 0.3401,
+   "marketBrier": 0.2543,
+   "avgSaid": 0.611,
    "avgMarket": 0.505,
    "marketFrom": {
-    "snapshot": 10,
+    "snapshot": 11,
     "assumed": 0
    },
    "clv": {
-    "n": 10,
-    "avgPts": 0.1,
-    "beatClose": 0.3,
-    "avgProb": 0.0033,
+    "n": 11,
+    "avgPts": 0.09,
+    "beatClose": 0.273,
+    "avgProb": 0.003,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "56%-60%",
-     "n": 6,
-     "said": 0.594,
-     "hit": 0.333
+     "n": 7,
+     "said": 0.595,
+     "hit": 0.286
     },
     {
      "bin": "60%-70%",

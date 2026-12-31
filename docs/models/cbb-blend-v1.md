@@ -1,6 +1,6 @@
 # College basketball market blend (`cbb-blend-v1`)
 
-*Challenger, CBB. Card rebuilt 2026-12-30.*
+*Challenger, CBB. Card rebuilt 2026-12-31.*
 
 ## What it does
 The ratings model shrunk toward the posted line: fair spread = w x model + (1 - w) x posted spread.
@@ -20,8 +20,8 @@ Walk-forward, 24,509 games (2018-19 to 2023-24), against closing spreads.
 - Blend edges of 1+ point: 78-49 (61.4%, ROI +17.3% at -110)
 
 ## Live record
-- Its bets: 0-0, +0.00 units, 0 pending
-- Every game on the board: 562 scored, log loss 0.6934 vs market 0.693 (skill -0.0004)
+- Its bets: 0-0, +0.00 units, 1 pending
+- Every game on the board: 598 scored, log loss 0.6936 vs market 0.6928 (skill -0.0008)
 
 ## Limits
 Fitted on closing lines; morning lines may deserve a larger weight. From January it almost never bets.

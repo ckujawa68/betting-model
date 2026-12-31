@@ -1,0 +1,111 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2026-12-31",
+ "builtAt": "2026-12-31T12:27+00:00",
+ "fair": [
+  {
+   "gameId": "401893035",
+   "startUtc": "2026-12-31T19:00Z",
+   "homeName": "Ottawa Senators",
+   "awayName": "Pittsburgh Penguins",
+   "date": "2026-12-31",
+   "home": "OTT",
+   "away": "PIT",
+   "fairHomeMargin": 0.71,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.6218,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893036",
+   "startUtc": "2026-12-31T19:00Z",
+   "homeName": "Detroit Red Wings",
+   "awayName": "Carolina Hurricanes",
+   "date": "2026-12-31",
+   "home": "DET",
+   "away": "CAR",
+   "fairHomeMargin": -1.14,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.3095,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893037",
+   "startUtc": "2026-12-31T19:00Z",
+   "homeName": "Tampa Bay Lightning",
+   "awayName": "Montreal Canadiens",
+   "date": "2026-12-31",
+   "home": "TBL",
+   "away": "MTL",
+   "fairHomeMargin": 0.34,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5585,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893038",
+   "startUtc": "2026-12-31T19:00Z",
+   "homeName": "Columbus Blue Jackets",
+   "awayName": "Washington Capitals",
+   "date": "2026-12-31",
+   "home": "CBJ",
+   "away": "WSH",
+   "fairHomeMargin": -0.26,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.4554,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893039",
+   "startUtc": "2026-12-31T20:00Z",
+   "homeName": "Vegas Golden Knights",
+   "awayName": "St. Louis Blues",
+   "date": "2026-12-31",
+   "home": "VGK",
+   "away": "STL",
+   "fairHomeMargin": 0.39,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.5667,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401891812",
+   "startUtc": "2026-12-31T23:00Z",
+   "homeName": "Utah Mammoth",
+   "awayName": "Colorado Avalanche",
+   "date": "2026-12-31",
+   "home": "UTA",
+   "away": "COL",
+   "fairHomeMargin": -0.58,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.3997,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893040",
+   "startUtc": "2027-01-01T01:00Z",
+   "homeName": "Calgary Flames",
+   "awayName": "Winnipeg Jets",
+   "date": "2026-12-31",
+   "home": "CGY",
+   "away": "WPG",
+   "fairHomeMargin": -0.36,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.4386,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893041",
+   "startUtc": "2027-01-01T02:00Z",
+   "homeName": "Dallas Stars",
+   "awayName": "New York Rangers",
+   "date": "2026-12-31",
+   "home": "DAL",
+   "away": "NYR",
+   "fairHomeMargin": 0.61,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.604,
+   "sigma": 2.3
+  }
+ ]
+}
