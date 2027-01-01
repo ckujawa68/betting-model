@@ -1,0 +1,85 @@
+{
+ "model": "nba-ratings-v1",
+ "asof": "2027-01-01",
+ "builtAt": "2027-01-01T12:27+00:00",
+ "fair": [
+  {
+   "gameId": "401910235",
+   "startUtc": "2027-01-01T22:00Z",
+   "homeName": "Washington Wizards",
+   "awayName": "San Antonio Spurs",
+   "date": "2027-01-01",
+   "home": "WAS",
+   "away": "SAS",
+   "fairHomeMargin": -13.54,
+   "fairHomeSpread": 13.5,
+   "homeWinProb": 0.1469,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910236",
+   "startUtc": "2027-01-02T00:30Z",
+   "homeName": "Detroit Pistons",
+   "awayName": "Orlando Magic",
+   "date": "2027-01-01",
+   "home": "DET",
+   "away": "ORL",
+   "fairHomeMargin": 4.71,
+   "fairHomeSpread": -4.7,
+   "homeWinProb": 0.6424,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910237",
+   "startUtc": "2027-01-02T00:30Z",
+   "homeName": "Toronto Raptors",
+   "awayName": "LA Clippers",
+   "date": "2027-01-01",
+   "home": "TOR",
+   "away": "LAC",
+   "fairHomeMargin": 5.75,
+   "fairHomeSpread": -5.7,
+   "homeWinProb": 0.6721,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910238",
+   "startUtc": "2027-01-02T01:00Z",
+   "homeName": "Milwaukee Bucks",
+   "awayName": "Philadelphia 76ers",
+   "date": "2027-01-01",
+   "home": "MIL",
+   "away": "PHI",
+   "fairHomeMargin": -5.95,
+   "fairHomeSpread": 5.9,
+   "homeWinProb": 0.3224,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910239",
+   "startUtc": "2027-01-02T01:30Z",
+   "homeName": "Houston Rockets",
+   "awayName": "Dallas Mavericks",
+   "date": "2027-01-01",
+   "home": "HOU",
+   "away": "DAL",
+   "fairHomeMargin": 6.08,
+   "fairHomeSpread": -6.1,
+   "homeWinProb": 0.6813,
+   "sigma": 12.901
+  },
+  {
+   "gameId": "401910240",
+   "startUtc": "2027-01-02T02:30Z",
+   "homeName": "Utah Jazz",
+   "awayName": "Boston Celtics",
+   "date": "2027-01-01",
+   "home": "UTA",
+   "away": "BOS",
+   "fairHomeMargin": -12.05,
+   "fairHomeSpread": 12.1,
+   "homeWinProb": 0.1751,
+   "sigma": 12.901
+  }
+ ]
+}

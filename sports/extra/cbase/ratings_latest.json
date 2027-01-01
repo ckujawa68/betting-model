@@ -1,317 +1,365 @@
 {
  "model": "cbase-ratings-v0",
- "asof": "2026-12-31",
- "season": "2026",
- "gamesUsed": 5363,
- "hca": 0.69,
- "prior": null,
+ "asof": "2027-01-01",
+ "season": "2027",
+ "gamesUsed": 0,
+ "hca": 0.15,
+ "prior": "2026 (5363 games)",
  "ratings": [
   {
    "team": "Georgia Tech Yellow Jackets",
-   "rating": 0.64
+   "rating": 1.04
   },
   {
    "team": "Georgia Bulldogs",
-   "rating": 0.48
-  },
-  {
-   "team": "North Carolina Tar Heels",
-   "rating": 0.45
+   "rating": 0.8
   },
   {
    "team": "Mississippi State Bulldogs",
-   "rating": 0.44
+   "rating": 0.75
   },
   {
-   "team": "UCLA Bruins",
-   "rating": 0.42
-  },
-  {
-   "team": "USC Trojans",
-   "rating": 0.42
+   "team": "North Carolina Tar Heels",
+   "rating": 0.74
   },
   {
    "team": "Texas Longhorns",
-   "rating": 0.41
+   "rating": 0.7
+  },
+  {
+   "team": "UCLA Bruins",
+   "rating": 0.7
+  },
+  {
+   "team": "USC Trojans",
+   "rating": 0.69
   },
   {
    "team": "West Virginia Mountaineers",
-   "rating": 0.4
+   "rating": 0.65
   },
   {
    "team": "Auburn Tigers",
-   "rating": 0.35
-  },
-  {
-   "team": "Jacksonville State Gamecocks",
-   "rating": 0.33
-  },
-  {
-   "team": "Oregon State Beavers",
-   "rating": 0.33
-  },
-  {
-   "team": "Campbell Fighting Camels",
-   "rating": 0.32
+   "rating": 0.62
   },
   {
    "team": "Wake Forest Demon Deacons",
-   "rating": 0.32
+   "rating": 0.55
   },
   {
    "team": "Texas A&M Aggies",
-   "rating": 0.3
+   "rating": 0.54
+  },
+  {
+   "team": "Jacksonville State Gamecocks",
+   "rating": 0.53
+  },
+  {
+   "team": "Oregon State Beavers",
+   "rating": 0.52
+  },
+  {
+   "team": "Campbell Fighting Camels",
+   "rating": 0.5
   },
   {
    "team": "UTSA Roadrunners",
-   "rating": 0.3
+   "rating": 0.49
   },
   {
    "team": "East Carolina Pirates",
-   "rating": 0.29
-  },
-  {
-   "team": "Arizona State Sun Devils",
-   "rating": 0.28
-  },
-  {
-   "team": "Florida State Seminoles",
-   "rating": 0.26
-  },
-  {
-   "team": "Northeastern Huskies",
-   "rating": 0.26
-  },
-  {
-   "team": "Oregon Ducks",
-   "rating": 0.26
-  },
-  {
-   "team": "Florida Gators",
-   "rating": 0.25
-  },
-  {
-   "team": "Gonzaga Bulldogs",
-   "rating": 0.25
-  },
-  {
-   "team": "Minnesota Golden Gophers",
-   "rating": 0.25
+   "rating": 0.48
   },
   {
    "team": "Oklahoma Sooners",
-   "rating": 0.25
+   "rating": 0.48
   },
   {
-   "team": "Southern Miss Golden Eagles",
-   "rating": 0.25
+   "team": "Arizona State Sun Devils",
+   "rating": 0.47
   },
   {
-   "team": "Liberty Flames",
-   "rating": 0.24
+   "team": "Oregon Ducks",
+   "rating": 0.47
   },
   {
-   "team": "UC Santa Barbara Gauchos",
-   "rating": 0.24
+   "team": "Florida State Seminoles",
+   "rating": 0.46
+  },
+  {
+   "team": "Florida Gators",
+   "rating": 0.45
+  },
+  {
+   "team": "Minnesota Golden Gophers",
+   "rating": 0.43
   },
   {
    "team": "Nebraska Cornhuskers",
-   "rating": 0.23
+   "rating": 0.43
   },
   {
-   "team": "Oklahoma State Cowboys",
-   "rating": 0.23
+   "team": "Northeastern Huskies",
+   "rating": 0.41
   },
   {
-   "team": "California Baptist Lancers",
-   "rating": 0.22
+   "team": "Southern Miss Golden Eagles",
+   "rating": 0.41
   },
   {
    "team": "Arkansas Razorbacks",
-   "rating": 0.21
+   "rating": 0.4
+  },
+  {
+   "team": "Gonzaga Bulldogs",
+   "rating": 0.4
+  },
+  {
+   "team": "Liberty Flames",
+   "rating": 0.4
+  },
+  {
+   "team": "California Baptist Lancers",
+   "rating": 0.39
+  },
+  {
+   "team": "Oklahoma State Cowboys",
+   "rating": 0.39
+  },
+  {
+   "team": "UC Santa Barbara Gauchos",
+   "rating": 0.39
   },
   {
    "team": "Cincinnati Bearcats",
-   "rating": 0.21
-  },
-  {
-   "team": "Tennessee Volunteers",
-   "rating": 0.21
+   "rating": 0.37
   },
   {
    "team": "Kansas Jayhawks",
-   "rating": 0.2
-  },
-  {
-   "team": "Miami Hurricanes",
-   "rating": 0.2
+   "rating": 0.37
   },
   {
    "team": "Ole Miss Rebels",
-   "rating": 0.19
+   "rating": 0.37
+  },
+  {
+   "team": "Tennessee Volunteers",
+   "rating": 0.37
+  },
+  {
+   "team": "Miami Hurricanes",
+   "rating": 0.35
   },
   {
    "team": "Vanderbilt Commodores",
-   "rating": 0.19
+   "rating": 0.35
   },
   {
    "team": "Iowa Hawkeyes",
-   "rating": 0.18
-  },
-  {
-   "team": "Troy Trojans",
-   "rating": 0.18
+   "rating": 0.33
   },
   {
    "team": "UCF Knights",
-   "rating": 0.18
+   "rating": 0.33
   },
   {
-   "team": "UConn Huskies",
-   "rating": 0.18
-  },
-  {
-   "team": "App State Mountaineers",
-   "rating": 0.17
-  },
-  {
-   "team": "Arkansas State Red Wolves",
-   "rating": 0.16
-  },
-  {
-   "team": "Coastal Carolina Chanticleers",
-   "rating": 0.16
-  },
-  {
-   "team": "Dallas Baptist Patriots",
-   "rating": 0.15
-  },
-  {
-   "team": "Notre Dame Fighting Irish",
-   "rating": 0.15
+   "team": "Troy Trojans",
+   "rating": 0.31
   },
   {
    "team": "Pittsburgh Panthers",
-   "rating": 0.15
+   "rating": 0.29
   },
   {
-   "team": "Purdue Boilermakers",
-   "rating": 0.15
-  },
-  {
-   "team": "Virginia Cavaliers",
-   "rating": 0.15
-  },
-  {
-   "team": "Missouri State Bears",
-   "rating": 0.14
-  },
-  {
-   "team": "TCU Horned Frogs",
-   "rating": 0.14
+   "team": "UConn Huskies",
+   "rating": 0.29
   },
   {
    "team": "Alabama Crimson Tide",
-   "rating": 0.13
+   "rating": 0.27
   },
   {
-   "team": "Louisville Cardinals",
-   "rating": 0.13
+   "team": "App State Mountaineers",
+   "rating": 0.27
   },
   {
-   "team": "Boston College Eagles",
-   "rating": 0.12
+   "team": "Arkansas State Red Wolves",
+   "rating": 0.27
   },
   {
-   "team": "Cal Poly Mustangs",
-   "rating": 0.12
+   "team": "Coastal Carolina Chanticleers",
+   "rating": 0.27
   },
   {
-   "team": "Florida Gulf Coast Eagles",
-   "rating": 0.12
+   "team": "Notre Dame Fighting Irish",
+   "rating": 0.27
+  },
+  {
+   "team": "Virginia Cavaliers",
+   "rating": 0.27
+  },
+  {
+   "team": "Dallas Baptist Patriots",
+   "rating": 0.26
+  },
+  {
+   "team": "Missouri State Bears",
+   "rating": 0.26
+  },
+  {
+   "team": "Purdue Boilermakers",
+   "rating": 0.26
+  },
+  {
+   "team": "TCU Horned Frogs",
+   "rating": 0.25
   },
   {
    "team": "Kansas State Wildcats",
-   "rating": 0.12
+   "rating": 0.24
+  },
+  {
+   "team": "Louisville Cardinals",
+   "rating": 0.24
+  },
+  {
+   "team": "Boston College Eagles",
+   "rating": 0.23
   },
   {
    "team": "NC State Wolfpack",
-   "rating": 0.12
+   "rating": 0.23
   },
   {
-   "team": "Saint Mary's Gaels",
-   "rating": 0.12
-  },
-  {
-   "team": "St. John's Red Storm",
-   "rating": 0.12
-  },
-  {
-   "team": "Ohio State Buckeyes",
-   "rating": 0.11
-  },
-  {
-   "team": "South Alabama Jaguars",
-   "rating": 0.11
-  },
-  {
-   "team": "UNC Wilmington Seahawks",
-   "rating": 0.1
+   "team": "Cal Poly Mustangs",
+   "rating": 0.2
   },
   {
    "team": "Kentucky Wildcats",
-   "rating": 0.09
+   "rating": 0.2
+  },
+  {
+   "team": "Ohio State Buckeyes",
+   "rating": 0.2
   },
   {
    "team": "LSU Tigers",
-   "rating": 0.09
+   "rating": 0.19
   },
   {
-   "team": "North Alabama Lions",
-   "rating": 0.09
+   "team": "St. John's Red Storm",
+   "rating": 0.19
   },
   {
    "team": "Clemson Tigers",
-   "rating": 0.08
+   "rating": 0.18
   },
   {
-   "team": "Creighton Bluejays",
-   "rating": 0.08
+   "team": "Saint Mary's Gaels",
+   "rating": 0.18
+  },
+  {
+   "team": "South Alabama Jaguars",
+   "rating": 0.18
+  },
+  {
+   "team": "UNC Wilmington Seahawks",
+   "rating": 0.17
+  },
+  {
+   "team": "Florida Gulf Coast Eagles",
+   "rating": 0.15
   },
   {
    "team": "Louisiana Ragin' Cajuns",
-   "rating": 0.08
-  },
-  {
-   "team": "Illinois Fighting Illini",
-   "rating": 0.07
-  },
-  {
-   "team": "Maryland Terrapins",
-   "rating": 0.07
+   "rating": 0.15
   },
   {
    "team": "Morehead State Eagles",
-   "rating": 0.07
+   "rating": 0.15
   },
   {
-   "team": "South Florida Bulls",
-   "rating": 0.07
+   "team": "Illinois Fighting Illini",
+   "rating": 0.14
   },
   {
-   "team": "Wichita State Shockers",
-   "rating": 0.07
+   "team": "Maryland Terrapins",
+   "rating": 0.14
   },
   {
-   "team": "Charlotte 49ers",
-   "rating": 0.06
-  },
-  {
-   "team": "Louisiana Tech Bulldogs",
-   "rating": 0.06
+   "team": "Creighton Bluejays",
+   "rating": 0.13
   },
   {
    "team": "Michigan Wolverines",
+   "rating": 0.13
+  },
+  {
+   "team": "Michigan State Spartans",
+   "rating": 0.12
+  },
+  {
+   "team": "South Florida Bulls",
+   "rating": 0.12
+  },
+  {
+   "team": "Charlotte 49ers",
+   "rating": 0.11
+  },
+  {
+   "team": "Louisiana Tech Bulldogs",
+   "rating": 0.11
+  },
+  {
+   "team": "North Alabama Lions",
+   "rating": 0.11
+  },
+  {
+   "team": "The Citadel Bulldogs",
+   "rating": 0.11
+  },
+  {
+   "team": "Wichita State Shockers",
+   "rating": 0.11
+  },
+  {
+   "team": "Hofstra Pride",
+   "rating": 0.1
+  },
+  {
+   "team": "Rice Owls",
+   "rating": 0.1
+  },
+  {
+   "team": "Air Force Falcons",
+   "rating": 0.09
+  },
+  {
+   "team": "Hawai'i Rainbow Warriors",
+   "rating": 0.09
+  },
+  {
+   "team": "Longwood Lancers",
+   "rating": 0.08
+  },
+  {
+   "team": "Western Kentucky Hilltoppers",
+   "rating": 0.08
+  },
+  {
+   "team": "Indiana Hoosiers",
+   "rating": 0.07
+  },
+  {
+   "team": "Washington Huskies",
+   "rating": 0.07
+  },
+  {
+   "team": "California Golden Bears",
+   "rating": 0.06
+  },
+  {
+   "team": "East Tennessee State Buccaneers",
    "rating": 0.06
   },
   {
@@ -319,60 +367,48 @@
    "rating": 0.06
   },
   {
-   "team": "Hawai'i Rainbow Warriors",
-   "rating": 0.05
-  },
-  {
-   "team": "Michigan State Spartans",
-   "rating": 0.05
-  },
-  {
-   "team": "Rice Owls",
-   "rating": 0.05
-  },
-  {
-   "team": "The Citadel Bulldogs",
-   "rating": 0.05
-  },
-  {
-   "team": "Western Kentucky Hilltoppers",
-   "rating": 0.05
-  },
-  {
-   "team": "Hofstra Pride",
-   "rating": 0.04
-  },
-  {
-   "team": "Longwood Lancers",
-   "rating": 0.04
-  },
-  {
-   "team": "Air Force Falcons",
-   "rating": 0.03
-  },
-  {
-   "team": "Portland Pilots",
-   "rating": 0.03
-  },
-  {
-   "team": "Southern Indiana Screaming Eagles",
-   "rating": 0.03
-  },
-  {
-   "team": "Washington Huskies",
-   "rating": 0.03
+   "team": "South Carolina Upstate Spartans",
+   "rating": 0.06
   },
   {
    "team": "BYU Cougars",
-   "rating": 0.02
+   "rating": 0.05
   },
   {
-   "team": "East Tennessee State Buccaneers",
-   "rating": 0.02
+   "team": "High Point Panthers",
+   "rating": 0.05
   },
   {
-   "team": "Indiana Hoosiers",
-   "rating": 0.02
+   "team": "Northern Illinois Huskies",
+   "rating": 0.05
+  },
+  {
+   "team": "Sacramento State Hornets",
+   "rating": 0.05
+  },
+  {
+   "team": "Southern Indiana Screaming Eagles",
+   "rating": 0.05
+  },
+  {
+   "team": "Wofford Terriers",
+   "rating": 0.05
+  },
+  {
+   "team": "Portland Pilots",
+   "rating": 0.04
+  },
+  {
+   "team": "UC San Diego Tritons",
+   "rating": 0.04
+  },
+  {
+   "team": "UL Monroe Warhawks",
+   "rating": 0.04
+  },
+  {
+   "team": "Kent State Golden Flashes",
+   "rating": 0.03
   },
   {
    "team": "Jacksonville Dolphins",
@@ -383,7 +419,7 @@
    "rating": 0.02
   },
   {
-   "team": "Northern Illinois Huskies",
+   "team": "Rider Broncs",
    "rating": 0.02
   },
   {
@@ -391,83 +427,63 @@
    "rating": 0.02
   },
   {
-   "team": "South Carolina Upstate Spartans",
+   "team": "Utah Utes",
    "rating": 0.02
   },
   {
-   "team": "UC San Diego Tritons",
-   "rating": 0.02
-  },
-  {
-   "team": "UL Monroe Warhawks",
-   "rating": 0.02
-  },
-  {
-   "team": "Wofford Terriers",
-   "rating": 0.02
-  },
-  {
-   "team": "California Golden Bears",
+   "team": "Cal State Fullerton Titans",
    "rating": 0.01
   },
   {
-   "team": "High Point Panthers",
+   "team": "Lindenwood Lions",
    "rating": 0.01
   },
   {
-   "team": "Kent State Golden Flashes",
+   "team": "Mercer Bears",
    "rating": 0.01
   },
   {
-   "team": "Rider Broncs",
+   "team": "NJIT Highlanders",
    "rating": 0.01
   },
   {
-   "team": "Sacramento State Hornets",
+   "team": "Tarleton State Texans",
    "rating": 0.01
   },
   {
-   "team": "Austin Peay Governors",
-   "rating": -0.0
+   "team": "Texas State Bobcats",
+   "rating": 0.01
   },
   {
-   "team": "Charleston Southern Buccaneers",
-   "rating": -0.0
+   "team": "Wright State Raiders",
+   "rating": 0.01
   },
   {
    "team": "Eastern Illinois Panthers",
-   "rating": 0.0
+   "rating": -0.0
   },
   {
    "team": "Fairfield Stags",
    "rating": 0.0
   },
   {
-   "team": "Hawai\u02bbi Pacific Sea Warriors",
+   "team": "Maine Black Bears",
    "rating": -0.0
   },
   {
-   "team": "Lindenwood Lions",
-   "rating": 0.0
-  },
-  {
-   "team": "Mercer Bears",
+   "team": "Stanford Cardinal",
    "rating": -0.0
-  },
-  {
-   "team": "NJIT Highlanders",
-   "rating": 0.0
   },
   {
    "team": "Toledo Rockets",
+   "rating": 0.0
+  },
+  {
+   "team": "UC Irvine Anteaters",
    "rating": -0.0
   },
   {
-   "team": "Utah Utes",
-   "rating": -0.0
-  },
-  {
-   "team": "Washburn Ichabods",
+   "team": "Virginia Tech Hokies",
    "rating": -0.0
   },
   {
@@ -479,31 +495,7 @@
    "rating": -0.0
   },
   {
-   "team": "Brown Bears",
-   "rating": -0.01
-  },
-  {
-   "team": "Cal State Fullerton Titans",
-   "rating": -0.01
-  },
-  {
-   "team": "Cal State Los Angeles Golden Eagles",
-   "rating": -0.01
-  },
-  {
-   "team": "Loras Duhawks",
-   "rating": -0.01
-  },
-  {
-   "team": "Maine Black Bears",
-   "rating": -0.01
-  },
-  {
-   "team": "McNeese Cowboys",
-   "rating": -0.01
-  },
-  {
-   "team": "Oakland City Mighty Oaks",
+   "team": "Hawai\u02bbi Pacific Sea Warriors",
    "rating": -0.01
   },
   {
@@ -511,139 +503,75 @@
    "rating": -0.01
   },
   {
-   "team": "Saint Louis Billikens",
-   "rating": -0.01
-  },
-  {
-   "team": "San Diego State Aztecs",
-   "rating": -0.01
-  },
-  {
-   "team": "Tarleton State Texans",
-   "rating": -0.01
-  },
-  {
-   "team": "Texas Southern Tigers",
-   "rating": -0.01
-  },
-  {
-   "team": "Texas State Bobcats",
-   "rating": -0.01
-  },
-  {
-   "team": "UC Irvine Anteaters",
-   "rating": -0.01
-  },
-  {
-   "team": "Wright State Raiders",
-   "rating": -0.01
-  },
-  {
-   "team": "Cal State Northridge Matadors",
-   "rating": -0.02
-  },
-  {
-   "team": "Central Michigan Chippewas",
-   "rating": -0.02
-  },
-  {
-   "team": "Chaminade",
-   "rating": -0.02
-  },
-  {
-   "team": "Dayton Flyers",
-   "rating": -0.02
-  },
-  {
-   "team": "Hawai\u02bbi Hilo Vulcans",
-   "rating": -0.02
-  },
-  {
-   "team": "Kentucky State Kentucky S",
-   "rating": -0.02
-  },
-  {
-   "team": "Long Island University Sharks",
-   "rating": -0.02
-  },
-  {
-   "team": "Miami (OH) RedHawks",
-   "rating": -0.02
-  },
-  {
-   "team": "Quinnipiac Bobcats",
-   "rating": -0.02
-  },
-  {
    "team": "Rutgers Scarlet Knights",
-   "rating": -0.02
-  },
-  {
-   "team": "SE Louisiana Lions",
-   "rating": -0.02
-  },
-  {
-   "team": "Southeast Missouri State Redhawks",
-   "rating": -0.02
-  },
-  {
-   "team": "Stanford Cardinal",
-   "rating": -0.02
-  },
-  {
-   "team": "Stonehill Skyhawks",
-   "rating": -0.02
+   "rating": -0.01
   },
   {
    "team": "Texas Tech Red Raiders",
-   "rating": -0.02
-  },
-  {
-   "team": "UMBC Retrievers",
-   "rating": -0.02
-  },
-  {
-   "team": "University Of British Columbia University",
-   "rating": -0.02
+   "rating": -0.01
   },
   {
    "team": "VCU Rams",
+   "rating": -0.01
+  },
+  {
+   "team": "Washburn Ichabods",
+   "rating": -0.01
+  },
+  {
+   "team": "Austin Peay Governors",
    "rating": -0.02
   },
   {
-   "team": "VMI Keydets",
+   "team": "Brown Bears",
    "rating": -0.02
   },
   {
-   "team": "Wartburg Knights",
+   "team": "Cal State Los Angeles Golden Eagles",
    "rating": -0.02
   },
   {
-   "team": "Army Black Knights",
+   "team": "Charleston Southern Buccaneers",
+   "rating": -0.02
+  },
+  {
+   "team": "Saint Louis Billikens",
+   "rating": -0.02
+  },
+  {
+   "team": "San Diego State Aztecs",
+   "rating": -0.02
+  },
+  {
+   "team": "Stony Brook Seawolves",
+   "rating": -0.02
+  },
+  {
+   "team": "Texas Southern Tigers",
+   "rating": -0.02
+  },
+  {
+   "team": "Cal State Northridge Matadors",
    "rating": -0.03
   },
   {
-   "team": "Central Connecticut Blue Devils",
+   "team": "Loras Duhawks",
    "rating": -0.03
   },
   {
-   "team": "Cornell Big Red",
+   "team": "McNeese Cowboys",
    "rating": -0.03
   },
   {
-   "team": "Dartmouth Big Green",
+   "team": "Miami (OH) RedHawks",
    "rating": -0.03
   },
   {
-   "team": "Florida A&M Rattlers",
+   "team": "Oakland City Mighty Oaks",
    "rating": -0.03
   },
   {
-   "team": "Manhattan Jaspers",
-   "rating": -0.03
-  },
-  {
-   "team": "Massachusetts Minutemen",
+   "team": "SE Louisiana Lions",
    "rating": -0.03
   },
   {
@@ -651,111 +579,55 @@
    "rating": -0.03
   },
   {
-   "team": "San Jos\u00e9 State Spartans",
+   "team": "Southeast Missouri State Redhawks",
    "rating": -0.03
-  },
-  {
-   "team": "Stony Brook Seawolves",
-   "rating": -0.03
-  },
-  {
-   "team": "Utah Tech Trailblazers",
-   "rating": -0.03
-  },
-  {
-   "team": "Virginia Tech Hokies",
-   "rating": -0.03
-  },
-  {
-   "team": "Bucknell Bison",
-   "rating": -0.04
-  },
-  {
-   "team": "Central Arkansas Bears",
-   "rating": -0.04
-  },
-  {
-   "team": "Charleston Cougars",
-   "rating": -0.04
-  },
-  {
-   "team": "Fordham Rams",
-   "rating": -0.04
-  },
-  {
-   "team": "Fresno State Bulldogs",
-   "rating": -0.04
-  },
-  {
-   "team": "George Mason Patriots",
-   "rating": -0.04
-  },
-  {
-   "team": "Georgia State Panthers",
-   "rating": -0.04
-  },
-  {
-   "team": "Maryland Eastern Shore Hawks",
-   "rating": -0.04
-  },
-  {
-   "team": "Navy Midshipmen",
-   "rating": -0.04
-  },
-  {
-   "team": "New Mexico Lobos",
-   "rating": -0.04
-  },
-  {
-   "team": "Southern Illinois Salukis",
-   "rating": -0.04
-  },
-  {
-   "team": "Tulane Green Wave",
-   "rating": -0.04
   },
   {
    "team": "UAB Blazers",
-   "rating": -0.04
+   "rating": -0.03
   },
   {
-   "team": "UC Davis Aggies",
-   "rating": -0.04
-  },
-  {
-   "team": "UT Rio Grande Valley Vaqueros",
-   "rating": -0.04
-  },
-  {
-   "team": "Western Carolina Catamounts",
-   "rating": -0.04
-  },
-  {
-   "team": "Wisconsin Platteville Pioneers",
-   "rating": -0.04
+   "team": "VMI Keydets",
+   "rating": -0.03
   },
   {
    "team": "Baylor Bears",
+   "rating": -0.04
+  },
+  {
+   "team": "Central Michigan Chippewas",
+   "rating": -0.04
+  },
+  {
+   "team": "Hawai\u02bbi Hilo Vulcans",
+   "rating": -0.04
+  },
+  {
+   "team": "Long Island University Sharks",
+   "rating": -0.04
+  },
+  {
+   "team": "Quinnipiac Bobcats",
+   "rating": -0.04
+  },
+  {
+   "team": "University Of British Columbia University",
+   "rating": -0.04
+  },
+  {
+   "team": "Wartburg Knights",
+   "rating": -0.04
+  },
+  {
+   "team": "Chaminade",
    "rating": -0.05
   },
   {
-   "team": "Bryant Bulldogs",
+   "team": "Dartmouth Big Green",
    "rating": -0.05
   },
   {
-   "team": "Columbia Lions",
-   "rating": -0.05
-  },
-  {
-   "team": "George Washington Revolutionaries",
-   "rating": -0.05
-  },
-  {
-   "team": "Harvard Crimson",
-   "rating": -0.05
-  },
-  {
-   "team": "Jackson State Tigers",
+   "team": "Dayton Flyers",
    "rating": -0.05
   },
   {
@@ -763,263 +635,111 @@
    "rating": -0.05
   },
   {
-   "team": "LSU New Orleans Privateers",
+   "team": "Kentucky State Kentucky S",
    "rating": -0.05
   },
   {
-   "team": "Lamar Cardinals",
+   "team": "San Jos\u00e9 State Spartans",
    "rating": -0.05
   },
   {
-   "team": "Marshall Thundering Herd",
+   "team": "Stonehill Skyhawks",
    "rating": -0.05
   },
   {
-   "team": "Mercyhurst Lakers",
+   "team": "Tulane Green Wave",
    "rating": -0.05
   },
   {
-   "team": "Merrimack Warriors",
+   "team": "UMBC Retrievers",
    "rating": -0.05
   },
   {
-   "team": "Middle Tennessee Blue Raiders",
+   "team": "Western Carolina Catamounts",
    "rating": -0.05
   },
   {
-   "team": "Pennsylvania Quakers",
-   "rating": -0.05
-  },
-  {
-   "team": "Saint Martin's Saints",
-   "rating": -0.05
-  },
-  {
-   "team": "Saint Peter's Peacocks",
-   "rating": -0.05
-  },
-  {
-   "team": "Stetson Hatters",
-   "rating": -0.05
-  },
-  {
-   "team": "Winthrop Eagles",
-   "rating": -0.05
-  },
-  {
-   "team": "Akron Zips",
+   "team": "Army Black Knights",
    "rating": -0.06
   },
   {
-   "team": "Alcorn State Braves",
+   "team": "Cornell Big Red",
    "rating": -0.06
   },
   {
-   "team": "Delaware State Hornets",
+   "team": "Florida A&M Rattlers",
    "rating": -0.06
   },
   {
-   "team": "Florida Atlantic Owls",
+   "team": "Manhattan Jaspers",
    "rating": -0.06
   },
   {
-   "team": "Houston Christian Huskies",
+   "team": "Massachusetts Minutemen",
    "rating": -0.06
-  },
-  {
-   "team": "Lehigh Mountain Hawks",
-   "rating": -0.06
-  },
-  {
-   "team": "Little Rock Trojans",
-   "rating": -0.06
-  },
-  {
-   "team": "Mississippi Valley State Delta Devils",
-   "rating": -0.06
-  },
-  {
-   "team": "Niagara Purple Eagles",
-   "rating": -0.06
-  },
-  {
-   "team": "Northern Colorado Bears",
-   "rating": -0.06
-  },
-  {
-   "team": "Omaha Mavericks",
-   "rating": -0.06
-  },
-  {
-   "team": "Pacific Tigers",
-   "rating": -0.06
-  },
-  {
-   "team": "Rhode Island Rams",
-   "rating": -0.06
-  },
-  {
-   "team": "SIU Edwardsville Cougars",
-   "rating": -0.06
-  },
-  {
-   "team": "Sacred Heart Pioneers",
-   "rating": -0.06
-  },
-  {
-   "team": "St. Bonaventure Bonnies",
-   "rating": -0.06
-  },
-  {
-   "team": "Stephen F. Austin Lumberjacks",
-   "rating": -0.06
-  },
-  {
-   "team": "UNLV Rebels",
-   "rating": -0.06
-  },
-  {
-   "team": "Valparaiso Beacons",
-   "rating": -0.06
-  },
-  {
-   "team": "Binghamton Bearcats",
-   "rating": -0.07
-  },
-  {
-   "team": "Gardner-Webb Runnin' Bulldogs",
-   "rating": -0.07
-  },
-  {
-   "team": "Holy Cross Crusaders",
-   "rating": -0.07
-  },
-  {
-   "team": "Incarnate Word Cardinals",
-   "rating": -0.07
-  },
-  {
-   "team": "La Salle Explorers",
-   "rating": -0.07
-  },
-  {
-   "team": "Marist Red Foxes",
-   "rating": -0.07
-  },
-  {
-   "team": "Mount St. Mary's Mountaineers",
-   "rating": -0.07
-  },
-  {
-   "team": "Old Dominion Monarchs",
-   "rating": -0.07
-  },
-  {
-   "team": "Texas A&M-Corpus Christi Islanders",
-   "rating": -0.07
-  },
-  {
-   "team": "UIC Flames",
-   "rating": -0.07
-  },
-  {
-   "team": "Washington State Cougars",
-   "rating": -0.07
-  },
-  {
-   "team": "Western Michigan Broncos",
-   "rating": -0.07
-  },
-  {
-   "team": "Alabama A&M Bulldogs",
-   "rating": -0.08
-  },
-  {
-   "team": "Alabama State Hornets",
-   "rating": -0.08
-  },
-  {
-   "team": "Arkansas-Pine Bluff Golden Lions",
-   "rating": -0.08
-  },
-  {
-   "team": "Bethune-Cookman Wildcats",
-   "rating": -0.08
-  },
-  {
-   "team": "Bowling Green Falcons",
-   "rating": -0.08
-  },
-  {
-   "team": "Canisius Golden Griffins",
-   "rating": -0.08
-  },
-  {
-   "team": "Fairleigh Dickinson Knights",
-   "rating": -0.08
-  },
-  {
-   "team": "Houston Cougars",
-   "rating": -0.08
-  },
-  {
-   "team": "Illinois State Redbirds",
-   "rating": -0.08
-  },
-  {
-   "team": "Indiana State Sycamores",
-   "rating": -0.08
-  },
-  {
-   "team": "Milwaukee Panthers",
-   "rating": -0.08
   },
   {
    "team": "Missouri Tigers",
+   "rating": -0.06
+  },
+  {
+   "team": "UC Davis Aggies",
+   "rating": -0.06
+  },
+  {
+   "team": "UT Rio Grande Valley Vaqueros",
+   "rating": -0.06
+  },
+  {
+   "team": "Utah Tech Trailblazers",
+   "rating": -0.06
+  },
+  {
+   "team": "Central Connecticut Blue Devils",
+   "rating": -0.07
+  },
+  {
+   "team": "Charleston Cougars",
+   "rating": -0.07
+  },
+  {
+   "team": "Georgia State Panthers",
+   "rating": -0.07
+  },
+  {
+   "team": "LSU New Orleans Privateers",
+   "rating": -0.07
+  },
+  {
+   "team": "Lamar Cardinals",
+   "rating": -0.07
+  },
+  {
+   "team": "Columbia Lions",
    "rating": -0.08
   },
   {
-   "team": "Murray State Racers",
+   "team": "Florida Atlantic Owls",
    "rating": -0.08
   },
   {
-   "team": "North Dakota State Bison",
+   "team": "Fordham Rams",
    "rating": -0.08
   },
   {
-   "team": "Northwestern State Demons",
+   "team": "Fresno State Bulldogs",
    "rating": -0.08
   },
   {
-   "team": "Ohio Bobcats",
+   "team": "Marshall Thundering Herd",
    "rating": -0.08
   },
   {
-   "team": "Oral Roberts Golden Eagles",
+   "team": "Navy Midshipmen",
    "rating": -0.08
   },
   {
-   "team": "Princeton Tigers",
-   "rating": -0.08
-  },
-  {
-   "team": "Sam Houston Bearkats",
-   "rating": -0.08
-  },
-  {
-   "team": "Siena Saints",
-   "rating": -0.08
-  },
-  {
-   "team": "Southwest Mustangs",
-   "rating": -0.08
-  },
-  {
-   "team": "UMass Lowell River Hawks",
-   "rating": -0.08
-  },
-  {
-   "team": "UT Martin Skyhawks",
+   "team": "Pennsylvania Quakers",
    "rating": -0.08
   },
   {
@@ -1027,272 +747,552 @@
    "rating": -0.08
   },
   {
-   "team": "Abilene Christian Wildcats",
+   "team": "Bucknell Bison",
    "rating": -0.09
   },
   {
-   "team": "Belmont Bruins",
+   "team": "Central Arkansas Bears",
    "rating": -0.09
   },
   {
-   "team": "Davidson Wildcats",
+   "team": "George Mason Patriots",
    "rating": -0.09
   },
   {
-   "team": "Evansville Purple Aces",
+   "team": "Harvard Crimson",
    "rating": -0.09
   },
   {
-   "team": "Grand Canyon Lopes",
+   "team": "Jackson State Tigers",
    "rating": -0.09
   },
   {
-   "team": "Norfolk State Spartans",
+   "team": "Little Rock Trojans",
    "rating": -0.09
   },
   {
-   "team": "Saint Joseph's Hawks",
+   "team": "Maryland Eastern Shore Hawks",
    "rating": -0.09
   },
   {
-   "team": "UAlbany Great Danes",
+   "team": "Middle Tennessee Blue Raiders",
    "rating": -0.09
   },
   {
-   "team": "UNC Asheville Bulldogs",
+   "team": "Winthrop Eagles",
    "rating": -0.09
   },
   {
-   "team": "Utah Valley Wolverines",
+   "team": "Wisconsin Platteville Pioneers",
    "rating": -0.09
   },
   {
-   "team": "Ball State Cardinals",
+   "team": "Bryant Bulldogs",
    "rating": -0.1
   },
   {
-   "team": "Eastern Michigan Eagles",
+   "team": "Houston Cougars",
    "rating": -0.1
   },
   {
-   "team": "Georgetown Hoyas",
+   "team": "Mercyhurst Lakers",
    "rating": -0.1
   },
   {
-   "team": "Lipscomb Bisons",
+   "team": "Merrimack Warriors",
    "rating": -0.1
   },
   {
-   "team": "UNC Greensboro Spartans",
+   "team": "New Mexico Lobos",
    "rating": -0.1
   },
   {
-   "team": "UT Arlington Mavericks",
+   "team": "Omaha Mavericks",
    "rating": -0.1
   },
   {
-   "team": "Western Illinois Leathernecks",
+   "team": "Saint Martin's Saints",
    "rating": -0.1
   },
   {
-   "team": "Nevada Wolf Pack",
+   "team": "Saint Peter's Peacocks",
+   "rating": -0.1
+  },
+  {
+   "team": "Southern Illinois Salukis",
+   "rating": -0.1
+  },
+  {
+   "team": "Stetson Hatters",
+   "rating": -0.1
+  },
+  {
+   "team": "Washington State Cougars",
+   "rating": -0.1
+  },
+  {
+   "team": "George Washington Revolutionaries",
    "rating": -0.11
+  },
+  {
+   "team": "Houston Christian Huskies",
+   "rating": -0.11
+  },
+  {
+   "team": "Mississippi Valley State Delta Devils",
+   "rating": -0.11
+  },
+  {
+   "team": "Old Dominion Monarchs",
+   "rating": -0.11
+  },
+  {
+   "team": "Rhode Island Rams",
+   "rating": -0.11
+  },
+  {
+   "team": "UNLV Rebels",
+   "rating": -0.11
+  },
+  {
+   "team": "Valparaiso Beacons",
+   "rating": -0.11
+  },
+  {
+   "team": "Incarnate Word Cardinals",
+   "rating": -0.12
+  },
+  {
+   "team": "Lehigh Mountain Hawks",
+   "rating": -0.12
+  },
+  {
+   "team": "Niagara Purple Eagles",
+   "rating": -0.12
+  },
+  {
+   "team": "Northern Colorado Bears",
+   "rating": -0.12
+  },
+  {
+   "team": "SIU Edwardsville Cougars",
+   "rating": -0.12
+  },
+  {
+   "team": "Sacred Heart Pioneers",
+   "rating": -0.12
+  },
+  {
+   "team": "Sam Houston Bearkats",
+   "rating": -0.12
+  },
+  {
+   "team": "Texas A&M-Corpus Christi Islanders",
+   "rating": -0.12
+  },
+  {
+   "team": "UIC Flames",
+   "rating": -0.12
+  },
+  {
+   "team": "Akron Zips",
+   "rating": -0.13
+  },
+  {
+   "team": "Alcorn State Braves",
+   "rating": -0.13
+  },
+  {
+   "team": "Delaware State Hornets",
+   "rating": -0.13
+  },
+  {
+   "team": "Gardner-Webb Runnin' Bulldogs",
+   "rating": -0.13
+  },
+  {
+   "team": "Holy Cross Crusaders",
+   "rating": -0.13
+  },
+  {
+   "team": "Indiana State Sycamores",
+   "rating": -0.13
+  },
+  {
+   "team": "Marist Red Foxes",
+   "rating": -0.13
+  },
+  {
+   "team": "Milwaukee Panthers",
+   "rating": -0.13
+  },
+  {
+   "team": "North Dakota State Bison",
+   "rating": -0.13
+  },
+  {
+   "team": "St. Bonaventure Bonnies",
+   "rating": -0.13
+  },
+  {
+   "team": "Stephen F. Austin Lumberjacks",
+   "rating": -0.13
+  },
+  {
+   "team": "Western Michigan Broncos",
+   "rating": -0.13
+  },
+  {
+   "team": "Alabama State Hornets",
+   "rating": -0.14
+  },
+  {
+   "team": "Binghamton Bearcats",
+   "rating": -0.14
+  },
+  {
+   "team": "Bowling Green Falcons",
+   "rating": -0.14
+  },
+  {
+   "team": "Illinois State Redbirds",
+   "rating": -0.14
+  },
+  {
+   "team": "Oral Roberts Golden Eagles",
+   "rating": -0.14
+  },
+  {
+   "team": "Pacific Tigers",
+   "rating": -0.14
   },
   {
    "team": "South Carolina Gamecocks",
-   "rating": -0.11
+   "rating": -0.14
   },
   {
-   "team": "Southern Jaguars",
-   "rating": -0.11
+   "team": "Alabama A&M Bulldogs",
+   "rating": -0.15
   },
   {
-   "team": "Arizona Wildcats",
-   "rating": -0.12
+   "team": "Arkansas-Pine Bluff Golden Lions",
+   "rating": -0.15
   },
   {
-   "team": "Cal State Bakersfield Roadrunners",
-   "rating": -0.12
+   "team": "Bethune-Cookman Wildcats",
+   "rating": -0.15
+  },
+  {
+   "team": "Evansville Purple Aces",
+   "rating": -0.15
+  },
+  {
+   "team": "La Salle Explorers",
+   "rating": -0.15
+  },
+  {
+   "team": "Mount St. Mary's Mountaineers",
+   "rating": -0.15
+  },
+  {
+   "team": "Murray State Racers",
+   "rating": -0.15
+  },
+  {
+   "team": "Siena Saints",
+   "rating": -0.15
+  },
+  {
+   "team": "UMass Lowell River Hawks",
+   "rating": -0.15
+  },
+  {
+   "team": "Fairleigh Dickinson Knights",
+   "rating": -0.16
   },
   {
    "team": "Memphis Tigers",
-   "rating": -0.12
+   "rating": -0.16
   },
   {
-   "team": "Oakland Golden Grizzlies",
-   "rating": -0.12
+   "team": "Northwestern State Demons",
+   "rating": -0.16
   },
   {
-   "team": "Prairie View A&M Panthers",
-   "rating": -0.12
+   "team": "Ohio Bobcats",
+   "rating": -0.16
   },
   {
-   "team": "Radford Highlanders",
-   "rating": -0.12
+   "team": "Princeton Tigers",
+   "rating": -0.16
   },
   {
-   "team": "Richmond Spiders",
-   "rating": -0.12
+   "team": "Southwest Mustangs",
+   "rating": -0.16
   },
   {
-   "team": "Towson Tigers",
-   "rating": -0.12
+   "team": "UT Martin Skyhawks",
+   "rating": -0.16
   },
   {
-   "team": "Wagner Seahawks",
-   "rating": -0.12
+   "team": "Abilene Christian Wildcats",
+   "rating": -0.17
   },
   {
-   "team": "Youngstown State Penguins",
-   "rating": -0.12
+   "team": "Arizona Wildcats",
+   "rating": -0.17
   },
   {
-   "team": "Coppin State Eagles",
-   "rating": -0.13
-  },
-  {
-   "team": "Grambling Tigers",
-   "rating": -0.13
-  },
-  {
-   "team": "Lafayette Leopards",
-   "rating": -0.13
-  },
-  {
-   "team": "Nicholls Colonels",
-   "rating": -0.13
-  },
-  {
-   "team": "South Dakota State Jackrabbits",
-   "rating": -0.13
-  },
-  {
-   "team": "St. Thomas Tommies",
-   "rating": -0.13
-  },
-  {
-   "team": "Villanova Wildcats",
-   "rating": -0.13
-  },
-  {
-   "team": "Le Moyne Dolphins",
-   "rating": -0.14
-  },
-  {
-   "team": "New Haven Chargers",
-   "rating": -0.14
-  },
-  {
-   "team": "San Diego Toreros",
-   "rating": -0.14
-  },
-  {
-   "team": "Seattle U Redhawks",
-   "rating": -0.14
-  },
-  {
-   "team": "Tennessee Tech Golden Eagles",
-   "rating": -0.14
-  },
-  {
-   "team": "William & Mary Tribe",
-   "rating": -0.14
-  },
-  {
-   "team": "Bradley Braves",
-   "rating": -0.15
+   "team": "Canisius Golden Griffins",
+   "rating": -0.17
   },
   {
    "team": "Duke Blue Devils",
-   "rating": -0.15
+   "rating": -0.17
+  },
+  {
+   "team": "Grand Canyon Lopes",
+   "rating": -0.17
+  },
+  {
+   "team": "Lipscomb Bisons",
+   "rating": -0.17
+  },
+  {
+   "team": "UAlbany Great Danes",
+   "rating": -0.17
+  },
+  {
+   "team": "UNC Greensboro Spartans",
+   "rating": -0.17
+  },
+  {
+   "team": "UT Arlington Mavericks",
+   "rating": -0.17
+  },
+  {
+   "team": "Belmont Bruins",
+   "rating": -0.18
+  },
+  {
+   "team": "Davidson Wildcats",
+   "rating": -0.18
+  },
+  {
+   "team": "Nevada Wolf Pack",
+   "rating": -0.18
+  },
+  {
+   "team": "Towson Tigers",
+   "rating": -0.18
+  },
+  {
+   "team": "Utah Valley Wolverines",
+   "rating": -0.18
+  },
+  {
+   "team": "Georgetown Hoyas",
+   "rating": -0.19
+  },
+  {
+   "team": "Oakland Golden Grizzlies",
+   "rating": -0.19
+  },
+  {
+   "team": "Saint Joseph's Hawks",
+   "rating": -0.19
+  },
+  {
+   "team": "UNC Asheville Bulldogs",
+   "rating": -0.19
+  },
+  {
+   "team": "Western Illinois Leathernecks",
+   "rating": -0.19
+  },
+  {
+   "team": "Ball State Cardinals",
+   "rating": -0.2
+  },
+  {
+   "team": "Cal State Bakersfield Roadrunners",
+   "rating": -0.2
+  },
+  {
+   "team": "Eastern Michigan Eagles",
+   "rating": -0.2
+  },
+  {
+   "team": "Norfolk State Spartans",
+   "rating": -0.2
+  },
+  {
+   "team": "Southern Jaguars",
+   "rating": -0.22
+  },
+  {
+   "team": "Youngstown State Penguins",
+   "rating": -0.22
   },
   {
    "team": "Florida International Panthers",
-   "rating": -0.15
+   "rating": -0.23
   },
   {
-   "team": "Northern Kentucky Norse",
-   "rating": -0.15
+   "team": "Radford Highlanders",
+   "rating": -0.23
   },
   {
-   "team": "Pepperdine Waves",
-   "rating": -0.15
+   "team": "San Diego Toreros",
+   "rating": -0.23
   },
   {
-   "team": "Elon Phoenix",
-   "rating": -0.17
+   "team": "South Dakota State Jackrabbits",
+   "rating": -0.23
   },
   {
-   "team": "New Mexico State Aggies",
-   "rating": -0.17
+   "team": "Villanova Wildcats",
+   "rating": -0.23
   },
   {
-   "team": "Northwestern Wildcats",
-   "rating": -0.17
-  },
-  {
-   "team": "Presbyterian Blue Hose",
-   "rating": -0.17
-  },
-  {
-   "team": "Penn State Nittany Lions",
-   "rating": -0.18
-  },
-  {
-   "team": "San Francisco Dons",
-   "rating": -0.18
-  },
-  {
-   "team": "Delaware Blue Hens",
-   "rating": -0.19
-  },
-  {
-   "team": "Eastern Kentucky Colonels",
-   "rating": -0.19
-  },
-  {
-   "team": "Butler Bulldogs",
-   "rating": -0.2
-  },
-  {
-   "team": "James Madison Dukes",
-   "rating": -0.2
-  },
-  {
-   "team": "Long Beach State Beach",
-   "rating": -0.2
-  },
-  {
-   "team": "Bellarmine Knights",
-   "rating": -0.21
-  },
-  {
-   "team": "Seton Hall Pirates",
+   "team": "Nicholls Colonels",
    "rating": -0.24
   },
   {
-   "team": "West Georgia Wolves",
+   "team": "Northwestern Wildcats",
+   "rating": -0.24
+  },
+  {
+   "team": "Prairie View A&M Panthers",
+   "rating": -0.24
+  },
+  {
+   "team": "Richmond Spiders",
+   "rating": -0.24
+  },
+  {
+   "team": "Seattle U Redhawks",
+   "rating": -0.24
+  },
+  {
+   "team": "Wagner Seahawks",
+   "rating": -0.24
+  },
+  {
+   "team": "Lafayette Leopards",
+   "rating": -0.25
+  },
+  {
+   "team": "Pepperdine Waves",
+   "rating": -0.25
+  },
+  {
+   "team": "St. Thomas Tommies",
+   "rating": -0.25
+  },
+  {
+   "team": "William & Mary Tribe",
+   "rating": -0.25
+  },
+  {
+   "team": "Coppin State Eagles",
+   "rating": -0.26
+  },
+  {
+   "team": "Grambling Tigers",
+   "rating": -0.26
+  },
+  {
+   "team": "New Mexico State Aggies",
+   "rating": -0.26
+  },
+  {
+   "team": "Tennessee Tech Golden Eagles",
+   "rating": -0.26
+  },
+  {
+   "team": "Penn State Nittany Lions",
    "rating": -0.27
   },
   {
-   "team": "Georgia Southern Eagles",
+   "team": "New Haven Chargers",
+   "rating": -0.28
+  },
+  {
+   "team": "Bradley Braves",
+   "rating": -0.29
+  },
+  {
+   "team": "Elon Phoenix",
+   "rating": -0.29
+  },
+  {
+   "team": "Le Moyne Dolphins",
+   "rating": -0.29
+  },
+  {
+   "team": "Delaware Blue Hens",
+   "rating": -0.3
+  },
+  {
+   "team": "Northern Kentucky Norse",
+   "rating": -0.3
+  },
+  {
+   "team": "San Francisco Dons",
+   "rating": -0.31
+  },
+  {
+   "team": "Eastern Kentucky Colonels",
+   "rating": -0.32
+  },
+  {
+   "team": "James Madison Dukes",
+   "rating": -0.32
+  },
+  {
+   "team": "Presbyterian Blue Hose",
+   "rating": -0.32
+  },
+  {
+   "team": "Butler Bulldogs",
    "rating": -0.33
   },
   {
-   "team": "UC Riverside Highlanders",
-   "rating": -0.35
+   "team": "Long Beach State Beach",
+   "rating": -0.33
   },
   {
-   "team": "North Carolina A&T Aggies",
+   "team": "Bellarmine Knights",
    "rating": -0.36
+  },
+  {
+   "team": "Seton Hall Pirates",
+   "rating": -0.42
+  },
+  {
+   "team": "West Georgia Wolves",
+   "rating": -0.44
+  },
+  {
+   "team": "Georgia Southern Eagles",
+   "rating": -0.51
   },
   {
    "team": "Queens University Royals",
-   "rating": -0.36
+   "rating": -0.59
+  },
+  {
+   "team": "UC Riverside Highlanders",
+   "rating": -0.59
+  },
+  {
+   "team": "North Carolina A&T Aggies",
+   "rating": -0.6
   },
   {
    "team": "Loyola Marymount Lions",
-   "rating": -0.41
+   "rating": -0.66
   }
  ]
 }

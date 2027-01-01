@@ -1,0 +1,72 @@
+{
+ "model": "nhl-ratings-v1",
+ "asof": "2027-01-01",
+ "builtAt": "2027-01-01T12:27+00:00",
+ "fair": [
+  {
+   "gameId": "401893042",
+   "startUtc": "2027-01-01T19:00Z",
+   "homeName": "Nashville Predators",
+   "awayName": "Florida Panthers",
+   "date": "2027-01-01",
+   "home": "NSH",
+   "away": "FLA",
+   "fairHomeMargin": -0.1,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.4834,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893043",
+   "startUtc": "2027-01-01T20:00Z",
+   "homeName": "Chicago Blackhawks",
+   "awayName": "Boston Bruins",
+   "date": "2027-01-01",
+   "home": "CHI",
+   "away": "BOS",
+   "fairHomeMargin": -0.65,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.3895,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893044",
+   "startUtc": "2027-01-01T21:00Z",
+   "homeName": "Anaheim Ducks",
+   "awayName": "New Jersey Devils",
+   "date": "2027-01-01",
+   "home": "ANA",
+   "away": "NJD",
+   "fairHomeMargin": -0.25,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.4567,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893045",
+   "startUtc": "2027-01-01T21:00Z",
+   "homeName": "San Jose Sharks",
+   "awayName": "Philadelphia Flyers",
+   "date": "2027-01-01",
+   "home": "SJS",
+   "away": "PHI",
+   "fairHomeMargin": -0.3,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.4483,
+   "sigma": 2.3
+  },
+  {
+   "gameId": "401893046",
+   "startUtc": "2027-01-01T23:00Z",
+   "homeName": "Pittsburgh Penguins",
+   "awayName": "Minnesota Wild",
+   "date": "2027-01-01",
+   "home": "PIT",
+   "away": "MIN",
+   "fairHomeMargin": -0.41,
+   "fairHomeSpread": null,
+   "homeWinProb": 0.4289,
+   "sigma": 2.3
+  }
+ ]
+}
