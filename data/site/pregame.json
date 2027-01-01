@@ -1,186 +1,186 @@
 {
- "builtAt": "2026-12-31T16:51+00:00",
- "date": "2026-12-31",
- "target": "2026-12-31T18:10+00:00",
+ "builtAt": "2027-01-01T20:40+00:00",
+ "date": "2027-01-01",
+ "target": "2027-01-01T22:00+00:00",
  "picks": [
   {
-   "id": "2026-12-31-lac-cle-ml",
+   "id": "2027-01-01-chso-long-p35",
+   "league": "cbb",
+   "espnId": "401924031",
+   "pick": "Charleston Southern +3.5 -110 (FanDuel)",
+   "game": "Charleston Southern Buccaneers at Longwood Lancers",
+   "start": "2027-01-01T22:00+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": 3.5,
+    "price": -110
+   },
+   "side": "away",
+   "market": "spreads",
+   "home": "Longwood Lancers",
+   "away": "Charleston Southern Buccaneers",
+   "now": {
+    "book": "kalshi",
+    "line": 3.5,
+    "price": 113,
+    "at": "2027-01-01T20:40+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": null,
+   "edgeMorning": 0.0102,
+   "edgeNow": 0.0175,
+   "verdict": "STILL GOOD",
+   "why": "edge still there; market steady",
+   "snapshots": {
+    "morning": "2027-01-01T12:23+00:00",
+    "latest": "2027-01-01T20:40+00:00"
+   }
+  },
+  {
+   "id": "2027-01-01-sas-was-ml",
    "league": "nba",
-   "espnId": "401910228",
-   "pick": "Los Angeles Clippers ML at Kalshi 17c (+456 after fee)",
-   "game": "Los Angeles Clippers at Cleveland Cavaliers",
-   "start": "2026-12-31T20:10+00:00",
+   "espnId": "401910235",
+   "pick": "Washington Wizards ML at Kalshi 14c (+574 after fee)",
+   "game": "San Antonio Spurs at Washington Wizards",
+   "start": "2027-01-01T22:10+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "kalshi",
+    "line": null,
+    "price": 574
+   },
+   "side": "home",
+   "market": "h2h",
+   "home": "Washington Wizards",
+   "away": "San Antonio Spurs",
+   "now": {
+    "book": "fanduel",
+    "line": null,
+    "price": 450,
+    "at": "2027-01-01T20:40+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": null,
+   "edgeMorning": 0.0059,
+   "edgeNow": 0.0172,
+   "verdict": "STILL GOOD",
+   "why": "edge still there; market steady",
+   "snapshots": {
+    "morning": "2027-01-01T12:23+00:00",
+    "latest": "2027-01-01T20:40+00:00"
+   }
+  },
+  {
+   "id": "2027-01-01-lac-tor-ml",
+   "league": "nba",
+   "espnId": "401910237",
+   "pick": "Los Angeles Clippers ML +295 (FanDuel)",
+   "game": "Los Angeles Clippers at Toronto Raptors",
+   "start": "2027-01-02T00:40+00:00",
+   "edgeTier": "edge",
+   "top3": false,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": null,
+    "price": 295
+   },
+   "side": "away",
+   "market": "h2h",
+   "home": "Toronto Raptors",
+   "away": "Los Angeles Clippers",
+   "now": {
+    "book": "fanduel",
+    "line": null,
+    "price": 315,
+    "at": "2027-01-01T20:40+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": null,
+   "edgeMorning": 0.0039,
+   "edgeNow": 0.0127,
+   "verdict": "STILL GOOD",
+   "why": "edge still there; market steady",
+   "snapshots": {
+    "morning": "2027-01-01T12:23+00:00",
+    "latest": "2027-01-01T20:40+00:00"
+   }
+  },
+  {
+   "id": "2027-01-01-orl-det-ml",
+   "league": "nba",
+   "espnId": "401910236",
+   "pick": "Orlando Magic ML +215 (FanDuel)",
+   "game": "Orlando Magic at Detroit Pistons",
+   "start": "2027-01-02T00:40+00:00",
+   "edgeTier": "fill",
+   "top3": false,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": null,
+    "price": 215
+   },
+   "side": "away",
+   "market": "h2h",
+   "home": "Detroit Pistons",
+   "away": "Orlando Magic",
+   "now": {
+    "book": "draftkings",
+    "line": null,
+    "price": 212,
+    "at": "2027-01-01T20:40+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": null,
+   "edgeMorning": -0.0005,
+   "edgeNow": 0.008,
+   "verdict": "STILL GOOD",
+   "why": "edge still there; market steady",
+   "snapshots": {
+    "morning": "2027-01-01T12:23+00:00",
+    "latest": "2027-01-01T20:40+00:00"
+   }
+  },
+  {
+   "id": "2027-01-01-dal-hou-ml",
+   "league": "nba",
+   "espnId": "401910239",
+   "pick": "Dallas Mavericks ML +775 (BetMGM)",
+   "game": "Dallas Mavericks at Houston Rockets",
+   "start": "2027-01-02T01:40+00:00",
    "edgeTier": "edge",
    "top3": true,
    "number1": true,
    "morning": {
-    "book": "kalshi",
+    "book": "betmgm",
     "line": null,
-    "price": 456
+    "price": 775
    },
    "side": "away",
    "market": "h2h",
-   "home": "Cleveland Cavaliers",
-   "away": "Los Angeles Clippers",
+   "home": "Houston Rockets",
+   "away": "Dallas Mavericks",
    "now": {
-    "book": "kalshi",
+    "book": "betmgm",
     "line": null,
-    "price": 456,
-    "at": "2026-12-31T16:51+00:00"
+    "price": 525,
+    "at": "2027-01-01T20:40+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": -0.0037,
-   "edgeMorning": 0.02,
-   "edgeNow": 0.006,
-   "verdict": "STILL GOOD",
-   "why": "edge still there; market steady",
-   "snapshots": {
-    "morning": "2026-12-31T12:23+00:00",
-    "latest": "2026-12-31T16:51+00:00"
-   }
-  },
-  {
-   "id": "2026-12-31-sas-cha-ml",
-   "league": "nba",
-   "espnId": "401910226",
-   "pick": "Charlotte Hornets ML at Kalshi 23c (+313 after fee)",
-   "game": "San Antonio Spurs at Charlotte Hornets",
-   "start": "2026-12-31T18:10+00:00",
-   "edgeTier": "edge",
-   "top3": false,
-   "number1": false,
-   "morning": {
-    "book": "kalshi",
-    "line": null,
-    "price": 313
-   },
-   "side": "home",
-   "market": "h2h",
-   "home": "Charlotte Hornets",
-   "away": "San Antonio Spurs",
-   "now": {
-    "book": "kalshi",
-    "line": null,
-    "price": 335,
-    "at": "2026-12-31T16:51+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0075,
-   "edgeMorning": 0.0051,
-   "edgeNow": -0.0023,
+   "pinnacleMove": 0.0095,
+   "edgeMorning": 0.0166,
+   "edgeNow": -0.0197,
    "verdict": "SKIP",
    "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2026-12-31T12:23+00:00",
-    "latest": "2026-12-31T16:51+00:00"
-   }
-  },
-  {
-   "id": "2026-12-31-mil-atl-ml",
-   "league": "nba",
-   "espnId": "401910227",
-   "pick": "Milwaukee Bucks ML at Kalshi 20c (+373 after fee)",
-   "game": "Milwaukee Bucks at Atlanta Hawks",
-   "start": "2026-12-31T20:10+00:00",
-   "edgeTier": "edge",
-   "top3": true,
-   "number1": false,
-   "morning": {
-    "book": "kalshi",
-    "line": null,
-    "price": 373
-   },
-   "side": "away",
-   "market": "h2h",
-   "home": "Atlanta Hawks",
-   "away": "Milwaukee Bucks",
-   "now": {
-    "book": "kalshi",
-    "line": null,
-    "price": 400,
-    "at": "2026-12-31T16:51+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": -0.0131,
-   "edgeMorning": 0.0178,
-   "edgeNow": 0.0048,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-31T12:23+00:00",
-    "latest": "2026-12-31T16:51+00:00"
-   }
-  },
-  {
-   "id": "2026-12-31-bkn-sac-ml",
-   "league": "nba",
-   "espnId": "401910231",
-   "pick": "Sacramento Kings ML +176 (FanDuel)",
-   "game": "Brooklyn Nets at Sacramento Kings",
-   "start": "2026-12-31T23:10+00:00",
-   "edgeTier": "edge",
-   "top3": false,
-   "number1": false,
-   "morning": {
-    "book": "fanduel",
-    "line": null,
-    "price": 176
-   },
-   "side": "home",
-   "market": "h2h",
-   "home": "Sacramento Kings",
-   "away": "Brooklyn Nets",
-   "now": {
-    "book": "fanduel",
-    "line": null,
-    "price": 168,
-    "at": "2026-12-31T16:51+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": 0.0031,
-   "edgeMorning": 0.0049,
-   "edgeNow": -0.0029,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-31T12:23+00:00",
-    "latest": "2026-12-31T16:51+00:00"
-   }
-  },
-  {
-   "id": "2026-12-31-lal-nop-ml",
-   "league": "nba",
-   "espnId": "401910232",
-   "pick": "New Orleans Pelicans ML +530 (FanDuel)",
-   "game": "Los Angeles Lakers at New Orleans Pelicans",
-   "start": "2027-01-01T01:10+00:00",
-   "edgeTier": "edge",
-   "top3": true,
-   "number1": false,
-   "morning": {
-    "book": "fanduel",
-    "line": null,
-    "price": 530
-   },
-   "side": "home",
-   "market": "h2h",
-   "home": "New Orleans Pelicans",
-   "away": "Los Angeles Lakers",
-   "now": {
-    "book": "kalshi",
-    "line": null,
-    "price": 456,
-    "at": "2026-12-31T16:51+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": 0.0187,
-   "edgeMorning": 0.0111,
-   "edgeNow": -0.0017,
-   "verdict": "SKIP",
-   "why": "edge gone at the best current price",
-   "snapshots": {
-    "morning": "2026-12-31T12:23+00:00",
-    "latest": "2026-12-31T16:51+00:00"
+    "morning": "2027-01-01T12:23+00:00",
+    "latest": "2027-01-01T20:40+00:00"
    }
   }
  ],

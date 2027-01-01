@@ -613,3 +613,433 @@ snapshot_utc,sport,event_id,commence_utc,home,away,book,market,outcome,point,pri
 2027-01-01T12:23+00:00,soccer_epl,78e49eb1ce1717190332ff4e7c3292dd,2027-01-07T20:00:00Z,Manchester United,Newcastle United,draftkings,h2h,Manchester United,,100,2027-01-01T12:21:46Z
 2027-01-01T12:23+00:00,soccer_epl,78e49eb1ce1717190332ff4e7c3292dd,2027-01-07T20:00:00Z,Manchester United,Newcastle United,draftkings,h2h,Newcastle United,,240,2027-01-01T12:21:46Z
 2027-01-01T12:23+00:00,soccer_epl,78e49eb1ce1717190332ff4e7c3292dd,2027-01-07T20:00:00Z,Manchester United,Newcastle United,draftkings,h2h,Draw,,275,2027-01-01T12:21:46Z
+2027-01-01T20:40+00:00,basketball_ncaab,7368957faaec1b4bf8524ebfb168a02f,2027-01-01T19:00:00Z,Winthrop Eagles,Gardner-Webb Bulldogs,draftkings,spreads,Gardner-Webb Bulldogs,10.5,-125,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7368957faaec1b4bf8524ebfb168a02f,2027-01-01T19:00:00Z,Winthrop Eagles,Gardner-Webb Bulldogs,draftkings,spreads,Winthrop Eagles,-10.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7368957faaec1b4bf8524ebfb168a02f,2027-01-01T19:00:00Z,Winthrop Eagles,Gardner-Webb Bulldogs,draftkings,totals,Over,158.5,-120,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7368957faaec1b4bf8524ebfb168a02f,2027-01-01T19:00:00Z,Winthrop Eagles,Gardner-Webb Bulldogs,draftkings,totals,Under,158.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7368957faaec1b4bf8524ebfb168a02f,2027-01-01T19:00:00Z,Winthrop Eagles,Gardner-Webb Bulldogs,fanduel,spreads,Gardner-Webb Bulldogs,10.5,-132,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7368957faaec1b4bf8524ebfb168a02f,2027-01-01T19:00:00Z,Winthrop Eagles,Gardner-Webb Bulldogs,fanduel,spreads,Winthrop Eagles,-10.5,100,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7368957faaec1b4bf8524ebfb168a02f,2027-01-01T19:00:00Z,Winthrop Eagles,Gardner-Webb Bulldogs,fanduel,totals,Over,158.5,-128,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7368957faaec1b4bf8524ebfb168a02f,2027-01-01T19:00:00Z,Winthrop Eagles,Gardner-Webb Bulldogs,fanduel,totals,Under,158.5,-104,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7d65fa032a7a74195bb104295a1f07c5,2027-01-01T19:00:00Z,Manhattan Jaspers,Merrimack Warriors,fanduel,spreads,Manhattan Jaspers,6.5,-125,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7d65fa032a7a74195bb104295a1f07c5,2027-01-01T19:00:00Z,Manhattan Jaspers,Merrimack Warriors,fanduel,spreads,Merrimack Warriors,-6.5,-106,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7d65fa032a7a74195bb104295a1f07c5,2027-01-01T19:00:00Z,Manhattan Jaspers,Merrimack Warriors,fanduel,totals,Over,136.5,-122,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7d65fa032a7a74195bb104295a1f07c5,2027-01-01T19:00:00Z,Manhattan Jaspers,Merrimack Warriors,fanduel,totals,Under,136.5,-108,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7d65fa032a7a74195bb104295a1f07c5,2027-01-01T19:00:00Z,Manhattan Jaspers,Merrimack Warriors,draftkings,spreads,Manhattan Jaspers,6.5,-120,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7d65fa032a7a74195bb104295a1f07c5,2027-01-01T19:00:00Z,Manhattan Jaspers,Merrimack Warriors,draftkings,spreads,Merrimack Warriors,-6.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7d65fa032a7a74195bb104295a1f07c5,2027-01-01T19:00:00Z,Manhattan Jaspers,Merrimack Warriors,draftkings,totals,Over,136.5,-125,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7d65fa032a7a74195bb104295a1f07c5,2027-01-01T19:00:00Z,Manhattan Jaspers,Merrimack Warriors,draftkings,totals,Under,136.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,8ac5a8398bd1a495f71ebd50357ecf93,2027-01-01T19:00:00Z,Sacred Heart Pioneers,Niagara Purple Eagles,fanduel,spreads,Niagara Purple Eagles,12.5,100,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,8ac5a8398bd1a495f71ebd50357ecf93,2027-01-01T19:00:00Z,Sacred Heart Pioneers,Niagara Purple Eagles,fanduel,spreads,Sacred Heart Pioneers,-12.5,-132,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,8ac5a8398bd1a495f71ebd50357ecf93,2027-01-01T19:00:00Z,Sacred Heart Pioneers,Niagara Purple Eagles,fanduel,totals,Over,157.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,8ac5a8398bd1a495f71ebd50357ecf93,2027-01-01T19:00:00Z,Sacred Heart Pioneers,Niagara Purple Eagles,fanduel,totals,Under,157.5,-130,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,8ac5a8398bd1a495f71ebd50357ecf93,2027-01-01T19:00:00Z,Sacred Heart Pioneers,Niagara Purple Eagles,draftkings,spreads,Niagara Purple Eagles,13.5,-125,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,8ac5a8398bd1a495f71ebd50357ecf93,2027-01-01T19:00:00Z,Sacred Heart Pioneers,Niagara Purple Eagles,draftkings,spreads,Sacred Heart Pioneers,-13.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,8ac5a8398bd1a495f71ebd50357ecf93,2027-01-01T19:00:00Z,Sacred Heart Pioneers,Niagara Purple Eagles,draftkings,totals,Over,157.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,8ac5a8398bd1a495f71ebd50357ecf93,2027-01-01T19:00:00Z,Sacred Heart Pioneers,Niagara Purple Eagles,draftkings,totals,Under,157.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,f46cf046471187472bcfddb6cfd70b0b,2027-01-01T19:00:00Z,Quinnipiac Bobcats,Saint Peter's Peacocks,fanduel,spreads,Quinnipiac Bobcats,-4.5,-118,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,f46cf046471187472bcfddb6cfd70b0b,2027-01-01T19:00:00Z,Quinnipiac Bobcats,Saint Peter's Peacocks,fanduel,spreads,Saint Peter's Peacocks,4.5,-112,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,f46cf046471187472bcfddb6cfd70b0b,2027-01-01T19:00:00Z,Quinnipiac Bobcats,Saint Peter's Peacocks,fanduel,totals,Over,128.5,-125,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,f46cf046471187472bcfddb6cfd70b0b,2027-01-01T19:00:00Z,Quinnipiac Bobcats,Saint Peter's Peacocks,fanduel,totals,Under,128.5,-106,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,f46cf046471187472bcfddb6cfd70b0b,2027-01-01T19:00:00Z,Quinnipiac Bobcats,Saint Peter's Peacocks,draftkings,spreads,Quinnipiac Bobcats,-4.5,-120,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,f46cf046471187472bcfddb6cfd70b0b,2027-01-01T19:00:00Z,Quinnipiac Bobcats,Saint Peter's Peacocks,draftkings,spreads,Saint Peter's Peacocks,4.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,f46cf046471187472bcfddb6cfd70b0b,2027-01-01T19:00:00Z,Quinnipiac Bobcats,Saint Peter's Peacocks,draftkings,totals,Over,128.5,-120,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,f46cf046471187472bcfddb6cfd70b0b,2027-01-01T19:00:00Z,Quinnipiac Bobcats,Saint Peter's Peacocks,draftkings,totals,Under,128.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,306adbec2cbf01e7840bccf442acfb2d,2027-01-01T19:00:00Z,South Carolina Upstate Spartans,UNC Asheville Bulldogs,draftkings,spreads,South Carolina Upstate Spartans,-3.5,-140,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,306adbec2cbf01e7840bccf442acfb2d,2027-01-01T19:00:00Z,South Carolina Upstate Spartans,UNC Asheville Bulldogs,draftkings,spreads,UNC Asheville Bulldogs,3.5,110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,306adbec2cbf01e7840bccf442acfb2d,2027-01-01T19:00:00Z,South Carolina Upstate Spartans,UNC Asheville Bulldogs,draftkings,totals,Over,144.5,-135,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,306adbec2cbf01e7840bccf442acfb2d,2027-01-01T19:00:00Z,South Carolina Upstate Spartans,UNC Asheville Bulldogs,draftkings,totals,Under,144.5,105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,306adbec2cbf01e7840bccf442acfb2d,2027-01-01T19:00:00Z,South Carolina Upstate Spartans,UNC Asheville Bulldogs,fanduel,spreads,South Carolina Upstate Spartans,-3.5,-108,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,306adbec2cbf01e7840bccf442acfb2d,2027-01-01T19:00:00Z,South Carolina Upstate Spartans,UNC Asheville Bulldogs,fanduel,spreads,UNC Asheville Bulldogs,3.5,-122,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,8c4029dc5c2b1627434fddf5d274ec73,2027-01-01T19:02:28Z,Marist Red Foxes,Canisius Golden Griffins,draftkings,spreads,Canisius Golden Griffins,16.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,8c4029dc5c2b1627434fddf5d274ec73,2027-01-01T19:02:28Z,Marist Red Foxes,Canisius Golden Griffins,draftkings,spreads,Marist Red Foxes,-16.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,8c4029dc5c2b1627434fddf5d274ec73,2027-01-01T19:02:28Z,Marist Red Foxes,Canisius Golden Griffins,draftkings,totals,Over,136.5,-125,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,8c4029dc5c2b1627434fddf5d274ec73,2027-01-01T19:02:28Z,Marist Red Foxes,Canisius Golden Griffins,draftkings,totals,Under,136.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,706ddd597f8bd6c7e362ef0d510b126f,2027-01-01T20:03:18Z,Siena Saints,Iona Gaels,draftkings,spreads,Iona Gaels,10.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,706ddd597f8bd6c7e362ef0d510b126f,2027-01-01T20:03:18Z,Siena Saints,Iona Gaels,draftkings,spreads,Siena Saints,-10.5,-120,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,706ddd597f8bd6c7e362ef0d510b126f,2027-01-01T20:03:18Z,Siena Saints,Iona Gaels,draftkings,totals,Over,166.5,-120,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,706ddd597f8bd6c7e362ef0d510b126f,2027-01-01T20:03:18Z,Siena Saints,Iona Gaels,draftkings,totals,Under,166.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,9eb85c17dc63339be5ac93ef340d328c,2027-01-01T21:00:00Z,Murray St Racers,Drake Bulldogs,fanduel,spreads,Drake Bulldogs,15.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9eb85c17dc63339be5ac93ef340d328c,2027-01-01T21:00:00Z,Murray St Racers,Drake Bulldogs,fanduel,spreads,Murray St Racers,-15.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9eb85c17dc63339be5ac93ef340d328c,2027-01-01T21:00:00Z,Murray St Racers,Drake Bulldogs,fanduel,totals,Over,156.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9eb85c17dc63339be5ac93ef340d328c,2027-01-01T21:00:00Z,Murray St Racers,Drake Bulldogs,fanduel,totals,Under,156.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9eb85c17dc63339be5ac93ef340d328c,2027-01-01T21:00:00Z,Murray St Racers,Drake Bulldogs,draftkings,spreads,Drake Bulldogs,15.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,9eb85c17dc63339be5ac93ef340d328c,2027-01-01T21:00:00Z,Murray St Racers,Drake Bulldogs,draftkings,spreads,Murray St Racers,-15.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,9eb85c17dc63339be5ac93ef340d328c,2027-01-01T21:00:00Z,Murray St Racers,Drake Bulldogs,draftkings,totals,Over,156.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,9eb85c17dc63339be5ac93ef340d328c,2027-01-01T21:00:00Z,Murray St Racers,Drake Bulldogs,draftkings,totals,Under,156.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,68af42c668fabc145b027991b4bf6b3b,2027-01-01T21:00:00Z,Radford Highlanders,Presbyterian Blue Hose,draftkings,spreads,Presbyterian Blue Hose,1.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,68af42c668fabc145b027991b4bf6b3b,2027-01-01T21:00:00Z,Radford Highlanders,Presbyterian Blue Hose,draftkings,spreads,Radford Highlanders,-1.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,68af42c668fabc145b027991b4bf6b3b,2027-01-01T21:00:00Z,Radford Highlanders,Presbyterian Blue Hose,draftkings,totals,Over,139.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,68af42c668fabc145b027991b4bf6b3b,2027-01-01T21:00:00Z,Radford Highlanders,Presbyterian Blue Hose,draftkings,totals,Under,139.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,68af42c668fabc145b027991b4bf6b3b,2027-01-01T21:00:00Z,Radford Highlanders,Presbyterian Blue Hose,fanduel,spreads,Presbyterian Blue Hose,1.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,68af42c668fabc145b027991b4bf6b3b,2027-01-01T21:00:00Z,Radford Highlanders,Presbyterian Blue Hose,fanduel,spreads,Radford Highlanders,-1.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,68af42c668fabc145b027991b4bf6b3b,2027-01-01T21:00:00Z,Radford Highlanders,Presbyterian Blue Hose,fanduel,totals,Over,138.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,68af42c668fabc145b027991b4bf6b3b,2027-01-01T21:00:00Z,Radford Highlanders,Presbyterian Blue Hose,fanduel,totals,Under,138.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,fanduel,spreads,Belmont Bruins,1.5,-112,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,fanduel,spreads,UIC Flames,-1.5,-108,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,fanduel,totals,Over,135.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,fanduel,totals,Under,135.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,draftkings,spreads,Belmont Bruins,1.5,-112,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,draftkings,spreads,UIC Flames,-1.5,-108,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,draftkings,totals,Over,136.5,-107,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,be0c477711bf07b464662259c000e141,2027-01-01T22:00:00Z,Belmont Bruins,UIC Flames,draftkings,totals,Under,136.5,-113,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,draftkings,spreads,Charleston Southern Buccaneers,4.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,draftkings,spreads,Longwood Lancers,-4.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,draftkings,totals,Over,162.5,-113,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,draftkings,totals,Under,162.5,-107,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,fanduel,spreads,Charleston Southern Buccaneers,4.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,fanduel,spreads,Longwood Lancers,-4.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,fanduel,totals,Over,162.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,fanduel,totals,Under,162.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,fanduel,spreads,Fairfield Stags,-9.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,fanduel,spreads,Rider Broncs,9.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,fanduel,totals,Over,138.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,fanduel,totals,Under,138.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,draftkings,spreads,Fairfield Stags,-9.5,-104,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,draftkings,spreads,Rider Broncs,9.5,-116,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,draftkings,totals,Over,138.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,ccf526641364c7061383bd004a3f12f7,2027-01-02T00:00:00Z,Rider Broncs,Fairfield Stags,draftkings,totals,Under,138.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e3fb371cf52adbb3dc076d5a23db40c0,2027-01-02T17:00:00Z,Iowa State Cyclones,Arizona Wildcats,draftkings,spreads,Arizona Wildcats,1.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e3fb371cf52adbb3dc076d5a23db40c0,2027-01-02T17:00:00Z,Iowa State Cyclones,Arizona Wildcats,draftkings,spreads,Iowa State Cyclones,-1.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e3fb371cf52adbb3dc076d5a23db40c0,2027-01-02T17:00:00Z,Iowa State Cyclones,Arizona Wildcats,draftkings,totals,Over,150.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e3fb371cf52adbb3dc076d5a23db40c0,2027-01-02T17:00:00Z,Iowa State Cyclones,Arizona Wildcats,draftkings,totals,Under,150.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e3fb371cf52adbb3dc076d5a23db40c0,2027-01-02T17:00:00Z,Iowa State Cyclones,Arizona Wildcats,fanduel,spreads,Arizona Wildcats,2.5,-106,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e3fb371cf52adbb3dc076d5a23db40c0,2027-01-02T17:00:00Z,Iowa State Cyclones,Arizona Wildcats,fanduel,spreads,Iowa State Cyclones,-2.5,-114,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e3fb371cf52adbb3dc076d5a23db40c0,2027-01-02T17:00:00Z,Iowa State Cyclones,Arizona Wildcats,fanduel,totals,Over,150.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e3fb371cf52adbb3dc076d5a23db40c0,2027-01-02T17:00:00Z,Iowa State Cyclones,Arizona Wildcats,fanduel,totals,Under,150.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,316c4961586b5dde357ac8f18e0b3703,2027-01-02T17:00:00Z,Baylor Bears,Kansas St Wildcats,fanduel,spreads,Baylor Bears,-15.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,316c4961586b5dde357ac8f18e0b3703,2027-01-02T17:00:00Z,Baylor Bears,Kansas St Wildcats,fanduel,spreads,Kansas St Wildcats,15.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,316c4961586b5dde357ac8f18e0b3703,2027-01-02T17:00:00Z,Baylor Bears,Kansas St Wildcats,fanduel,totals,Over,152.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,316c4961586b5dde357ac8f18e0b3703,2027-01-02T17:00:00Z,Baylor Bears,Kansas St Wildcats,fanduel,totals,Under,152.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,316c4961586b5dde357ac8f18e0b3703,2027-01-02T17:00:00Z,Baylor Bears,Kansas St Wildcats,draftkings,spreads,Baylor Bears,-15.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,316c4961586b5dde357ac8f18e0b3703,2027-01-02T17:00:00Z,Baylor Bears,Kansas St Wildcats,draftkings,spreads,Kansas St Wildcats,15.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,316c4961586b5dde357ac8f18e0b3703,2027-01-02T17:00:00Z,Baylor Bears,Kansas St Wildcats,draftkings,totals,Over,152.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,316c4961586b5dde357ac8f18e0b3703,2027-01-02T17:00:00Z,Baylor Bears,Kansas St Wildcats,draftkings,totals,Under,152.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,af1e6d5a721eed6166795064118e8faa,2027-01-02T17:00:00Z,Campbell Fighting Camels,Towson Tigers,fanduel,spreads,Campbell Fighting Camels,-1.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,af1e6d5a721eed6166795064118e8faa,2027-01-02T17:00:00Z,Campbell Fighting Camels,Towson Tigers,fanduel,spreads,Towson Tigers,1.5,-120,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,af1e6d5a721eed6166795064118e8faa,2027-01-02T17:00:00Z,Campbell Fighting Camels,Towson Tigers,fanduel,totals,Over,138.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,af1e6d5a721eed6166795064118e8faa,2027-01-02T17:00:00Z,Campbell Fighting Camels,Towson Tigers,fanduel,totals,Under,138.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,18a16e48c24998ab3ca114cfaf4a1c2f,2027-01-02T17:00:00Z,Cincinnati Bearcats,Texas Tech Red Raiders,fanduel,spreads,Cincinnati Bearcats,-1.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,18a16e48c24998ab3ca114cfaf4a1c2f,2027-01-02T17:00:00Z,Cincinnati Bearcats,Texas Tech Red Raiders,fanduel,spreads,Texas Tech Red Raiders,1.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,18a16e48c24998ab3ca114cfaf4a1c2f,2027-01-02T17:00:00Z,Cincinnati Bearcats,Texas Tech Red Raiders,fanduel,totals,Over,138.5,-108,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,18a16e48c24998ab3ca114cfaf4a1c2f,2027-01-02T17:00:00Z,Cincinnati Bearcats,Texas Tech Red Raiders,fanduel,totals,Under,138.5,-112,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,18a16e48c24998ab3ca114cfaf4a1c2f,2027-01-02T17:00:00Z,Cincinnati Bearcats,Texas Tech Red Raiders,draftkings,spreads,Cincinnati Bearcats,-1.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,18a16e48c24998ab3ca114cfaf4a1c2f,2027-01-02T17:00:00Z,Cincinnati Bearcats,Texas Tech Red Raiders,draftkings,spreads,Texas Tech Red Raiders,1.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,18a16e48c24998ab3ca114cfaf4a1c2f,2027-01-02T17:00:00Z,Cincinnati Bearcats,Texas Tech Red Raiders,draftkings,totals,Over,137.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,18a16e48c24998ab3ca114cfaf4a1c2f,2027-01-02T17:00:00Z,Cincinnati Bearcats,Texas Tech Red Raiders,draftkings,totals,Under,137.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,374c5029567a4f56a3141cb34e564bb6,2027-01-02T17:00:00Z,Syracuse Orange,Georgia Tech Yellow Jackets,fanduel,spreads,Georgia Tech Yellow Jackets,15.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,374c5029567a4f56a3141cb34e564bb6,2027-01-02T17:00:00Z,Syracuse Orange,Georgia Tech Yellow Jackets,fanduel,spreads,Syracuse Orange,-15.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,374c5029567a4f56a3141cb34e564bb6,2027-01-02T17:00:00Z,Syracuse Orange,Georgia Tech Yellow Jackets,fanduel,totals,Over,150.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,374c5029567a4f56a3141cb34e564bb6,2027-01-02T17:00:00Z,Syracuse Orange,Georgia Tech Yellow Jackets,fanduel,totals,Under,150.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,374c5029567a4f56a3141cb34e564bb6,2027-01-02T17:00:00Z,Syracuse Orange,Georgia Tech Yellow Jackets,draftkings,spreads,Georgia Tech Yellow Jackets,15.5,-112,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,374c5029567a4f56a3141cb34e564bb6,2027-01-02T17:00:00Z,Syracuse Orange,Georgia Tech Yellow Jackets,draftkings,spreads,Syracuse Orange,-15.5,-108,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,374c5029567a4f56a3141cb34e564bb6,2027-01-02T17:00:00Z,Syracuse Orange,Georgia Tech Yellow Jackets,draftkings,totals,Over,151.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,374c5029567a4f56a3141cb34e564bb6,2027-01-02T17:00:00Z,Syracuse Orange,Georgia Tech Yellow Jackets,draftkings,totals,Under,151.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,85f375e17d4bfc1dfc027094c97ffb32,2027-01-02T17:00:00Z,Iowa Hawkeyes,Ohio State Buckeyes,fanduel,spreads,Iowa Hawkeyes,-3.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,85f375e17d4bfc1dfc027094c97ffb32,2027-01-02T17:00:00Z,Iowa Hawkeyes,Ohio State Buckeyes,fanduel,spreads,Ohio State Buckeyes,3.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,85f375e17d4bfc1dfc027094c97ffb32,2027-01-02T17:00:00Z,Iowa Hawkeyes,Ohio State Buckeyes,fanduel,totals,Over,143.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,85f375e17d4bfc1dfc027094c97ffb32,2027-01-02T17:00:00Z,Iowa Hawkeyes,Ohio State Buckeyes,fanduel,totals,Under,143.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,85f375e17d4bfc1dfc027094c97ffb32,2027-01-02T17:00:00Z,Iowa Hawkeyes,Ohio State Buckeyes,draftkings,spreads,Iowa Hawkeyes,-3.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,85f375e17d4bfc1dfc027094c97ffb32,2027-01-02T17:00:00Z,Iowa Hawkeyes,Ohio State Buckeyes,draftkings,spreads,Ohio State Buckeyes,3.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,85f375e17d4bfc1dfc027094c97ffb32,2027-01-02T17:00:00Z,Iowa Hawkeyes,Ohio State Buckeyes,draftkings,totals,Over,143.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,85f375e17d4bfc1dfc027094c97ffb32,2027-01-02T17:00:00Z,Iowa Hawkeyes,Ohio State Buckeyes,draftkings,totals,Under,143.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,35789e9ee7a023ad37b0402edfd5369a,2027-01-02T17:00:00Z,Purdue Boilermakers,Rutgers Scarlet Knights,fanduel,spreads,Purdue Boilermakers,-7.5,-120,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,35789e9ee7a023ad37b0402edfd5369a,2027-01-02T17:00:00Z,Purdue Boilermakers,Rutgers Scarlet Knights,fanduel,spreads,Rutgers Scarlet Knights,7.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,35789e9ee7a023ad37b0402edfd5369a,2027-01-02T17:00:00Z,Purdue Boilermakers,Rutgers Scarlet Knights,fanduel,totals,Over,149.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,35789e9ee7a023ad37b0402edfd5369a,2027-01-02T17:00:00Z,Purdue Boilermakers,Rutgers Scarlet Knights,fanduel,totals,Under,149.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,35789e9ee7a023ad37b0402edfd5369a,2027-01-02T17:00:00Z,Purdue Boilermakers,Rutgers Scarlet Knights,draftkings,spreads,Purdue Boilermakers,-7.5,-118,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,35789e9ee7a023ad37b0402edfd5369a,2027-01-02T17:00:00Z,Purdue Boilermakers,Rutgers Scarlet Knights,draftkings,spreads,Rutgers Scarlet Knights,7.5,-103,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,35789e9ee7a023ad37b0402edfd5369a,2027-01-02T17:00:00Z,Purdue Boilermakers,Rutgers Scarlet Knights,draftkings,totals,Over,149.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,35789e9ee7a023ad37b0402edfd5369a,2027-01-02T17:00:00Z,Purdue Boilermakers,Rutgers Scarlet Knights,draftkings,totals,Under,149.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,09ef376782057816e748d9eeb6a8bf58,2027-01-02T17:00:00Z,Xavier Musketeers,Seton Hall Pirates,fanduel,spreads,Seton Hall Pirates,7.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,09ef376782057816e748d9eeb6a8bf58,2027-01-02T17:00:00Z,Xavier Musketeers,Seton Hall Pirates,fanduel,spreads,Xavier Musketeers,-7.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,09ef376782057816e748d9eeb6a8bf58,2027-01-02T17:00:00Z,Xavier Musketeers,Seton Hall Pirates,fanduel,totals,Over,140.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,09ef376782057816e748d9eeb6a8bf58,2027-01-02T17:00:00Z,Xavier Musketeers,Seton Hall Pirates,fanduel,totals,Under,140.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,09ef376782057816e748d9eeb6a8bf58,2027-01-02T17:00:00Z,Xavier Musketeers,Seton Hall Pirates,draftkings,spreads,Seton Hall Pirates,7.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,09ef376782057816e748d9eeb6a8bf58,2027-01-02T17:00:00Z,Xavier Musketeers,Seton Hall Pirates,draftkings,spreads,Xavier Musketeers,-7.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,09ef376782057816e748d9eeb6a8bf58,2027-01-02T17:00:00Z,Xavier Musketeers,Seton Hall Pirates,draftkings,totals,Over,140.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,09ef376782057816e748d9eeb6a8bf58,2027-01-02T17:00:00Z,Xavier Musketeers,Seton Hall Pirates,draftkings,totals,Under,140.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,d49279669b2b5b78b0cf974c3efb4647,2027-01-02T17:30:00Z,VCU Rams,Duquesne Dukes,fanduel,spreads,Duquesne Dukes,14.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d49279669b2b5b78b0cf974c3efb4647,2027-01-02T17:30:00Z,VCU Rams,Duquesne Dukes,fanduel,spreads,VCU Rams,-14.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d49279669b2b5b78b0cf974c3efb4647,2027-01-02T17:30:00Z,VCU Rams,Duquesne Dukes,fanduel,totals,Over,144.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d49279669b2b5b78b0cf974c3efb4647,2027-01-02T17:30:00Z,VCU Rams,Duquesne Dukes,fanduel,totals,Under,144.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d49279669b2b5b78b0cf974c3efb4647,2027-01-02T17:30:00Z,VCU Rams,Duquesne Dukes,draftkings,spreads,Duquesne Dukes,14.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,d49279669b2b5b78b0cf974c3efb4647,2027-01-02T17:30:00Z,VCU Rams,Duquesne Dukes,draftkings,spreads,VCU Rams,-14.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,d49279669b2b5b78b0cf974c3efb4647,2027-01-02T17:30:00Z,VCU Rams,Duquesne Dukes,draftkings,totals,Over,145.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,d49279669b2b5b78b0cf974c3efb4647,2027-01-02T17:30:00Z,VCU Rams,Duquesne Dukes,draftkings,totals,Under,145.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,b90d3916e51cb36fb3c4bb793e03ed5e,2027-01-02T18:00:00Z,NC State Wolfpack,Clemson Tigers,fanduel,spreads,Clemson Tigers,7.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b90d3916e51cb36fb3c4bb793e03ed5e,2027-01-02T18:00:00Z,NC State Wolfpack,Clemson Tigers,fanduel,spreads,NC State Wolfpack,-7.5,-120,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b90d3916e51cb36fb3c4bb793e03ed5e,2027-01-02T18:00:00Z,NC State Wolfpack,Clemson Tigers,fanduel,totals,Over,140.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b90d3916e51cb36fb3c4bb793e03ed5e,2027-01-02T18:00:00Z,NC State Wolfpack,Clemson Tigers,fanduel,totals,Under,140.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b90d3916e51cb36fb3c4bb793e03ed5e,2027-01-02T18:00:00Z,NC State Wolfpack,Clemson Tigers,draftkings,spreads,Clemson Tigers,7.5,-102,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,b90d3916e51cb36fb3c4bb793e03ed5e,2027-01-02T18:00:00Z,NC State Wolfpack,Clemson Tigers,draftkings,spreads,NC State Wolfpack,-7.5,-119,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,b90d3916e51cb36fb3c4bb793e03ed5e,2027-01-02T18:00:00Z,NC State Wolfpack,Clemson Tigers,draftkings,totals,Over,140.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,b90d3916e51cb36fb3c4bb793e03ed5e,2027-01-02T18:00:00Z,NC State Wolfpack,Clemson Tigers,draftkings,totals,Under,140.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,036407d4d14118ccc3abb7b63231dd6e,2027-01-02T18:00:00Z,Ole Miss Rebels,Georgia Bulldogs,fanduel,spreads,Georgia Bulldogs,8.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,036407d4d14118ccc3abb7b63231dd6e,2027-01-02T18:00:00Z,Ole Miss Rebels,Georgia Bulldogs,fanduel,spreads,Ole Miss Rebels,-8.5,-120,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,036407d4d14118ccc3abb7b63231dd6e,2027-01-02T18:00:00Z,Ole Miss Rebels,Georgia Bulldogs,fanduel,totals,Over,149.5,-112,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,036407d4d14118ccc3abb7b63231dd6e,2027-01-02T18:00:00Z,Ole Miss Rebels,Georgia Bulldogs,fanduel,totals,Under,149.5,-108,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,036407d4d14118ccc3abb7b63231dd6e,2027-01-02T18:00:00Z,Ole Miss Rebels,Georgia Bulldogs,draftkings,spreads,Georgia Bulldogs,8.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,036407d4d14118ccc3abb7b63231dd6e,2027-01-02T18:00:00Z,Ole Miss Rebels,Georgia Bulldogs,draftkings,spreads,Ole Miss Rebels,-8.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,036407d4d14118ccc3abb7b63231dd6e,2027-01-02T18:00:00Z,Ole Miss Rebels,Georgia Bulldogs,draftkings,totals,Over,148.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,036407d4d14118ccc3abb7b63231dd6e,2027-01-02T18:00:00Z,Ole Miss Rebels,Georgia Bulldogs,draftkings,totals,Under,148.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,76fde23562ea5850000d0b6569713241,2027-01-02T18:30:00Z,Kansas Jayhawks,West Virginia Mountaineers,draftkings,spreads,Kansas Jayhawks,-8.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,76fde23562ea5850000d0b6569713241,2027-01-02T18:30:00Z,Kansas Jayhawks,West Virginia Mountaineers,draftkings,spreads,West Virginia Mountaineers,8.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,76fde23562ea5850000d0b6569713241,2027-01-02T18:30:00Z,Kansas Jayhawks,West Virginia Mountaineers,draftkings,totals,Over,146.5,-112,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,76fde23562ea5850000d0b6569713241,2027-01-02T18:30:00Z,Kansas Jayhawks,West Virginia Mountaineers,draftkings,totals,Under,146.5,-107,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,76fde23562ea5850000d0b6569713241,2027-01-02T18:30:00Z,Kansas Jayhawks,West Virginia Mountaineers,fanduel,spreads,Kansas Jayhawks,-7.5,-104,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,76fde23562ea5850000d0b6569713241,2027-01-02T18:30:00Z,Kansas Jayhawks,West Virginia Mountaineers,fanduel,spreads,West Virginia Mountaineers,7.5,-118,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,76fde23562ea5850000d0b6569713241,2027-01-02T18:30:00Z,Kansas Jayhawks,West Virginia Mountaineers,fanduel,totals,Over,146.5,-114,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,76fde23562ea5850000d0b6569713241,2027-01-02T18:30:00Z,Kansas Jayhawks,West Virginia Mountaineers,fanduel,totals,Under,146.5,-106,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b14c5a3b46e119078f8ef2183fa16b35,2027-01-02T19:00:00Z,DePaul Blue Demons,Providence Friars,fanduel,spreads,DePaul Blue Demons,-1.5,100,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b14c5a3b46e119078f8ef2183fa16b35,2027-01-02T19:00:00Z,DePaul Blue Demons,Providence Friars,fanduel,spreads,Providence Friars,1.5,-122,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b14c5a3b46e119078f8ef2183fa16b35,2027-01-02T19:00:00Z,DePaul Blue Demons,Providence Friars,fanduel,totals,Over,136.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b14c5a3b46e119078f8ef2183fa16b35,2027-01-02T19:00:00Z,DePaul Blue Demons,Providence Friars,fanduel,totals,Under,136.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b14c5a3b46e119078f8ef2183fa16b35,2027-01-02T19:00:00Z,DePaul Blue Demons,Providence Friars,draftkings,spreads,DePaul Blue Demons,1.5,-121,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,b14c5a3b46e119078f8ef2183fa16b35,2027-01-02T19:00:00Z,DePaul Blue Demons,Providence Friars,draftkings,spreads,Providence Friars,-1.5,100,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,b14c5a3b46e119078f8ef2183fa16b35,2027-01-02T19:00:00Z,DePaul Blue Demons,Providence Friars,draftkings,totals,Over,136.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,b14c5a3b46e119078f8ef2183fa16b35,2027-01-02T19:00:00Z,DePaul Blue Demons,Providence Friars,draftkings,totals,Under,136.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,1e0da31aa5da7d131bbf46884ea14104,2027-01-02T19:00:00Z,Indiana Hoosiers,USC Trojans,draftkings,spreads,Indiana Hoosiers,-6.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,1e0da31aa5da7d131bbf46884ea14104,2027-01-02T19:00:00Z,Indiana Hoosiers,USC Trojans,draftkings,spreads,USC Trojans,6.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,1e0da31aa5da7d131bbf46884ea14104,2027-01-02T19:00:00Z,Indiana Hoosiers,USC Trojans,draftkings,totals,Over,154.5,-113,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,1e0da31aa5da7d131bbf46884ea14104,2027-01-02T19:00:00Z,Indiana Hoosiers,USC Trojans,draftkings,totals,Under,154.5,-107,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,1e0da31aa5da7d131bbf46884ea14104,2027-01-02T19:00:00Z,Indiana Hoosiers,USC Trojans,fanduel,spreads,Indiana Hoosiers,-6.5,-120,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,1e0da31aa5da7d131bbf46884ea14104,2027-01-02T19:00:00Z,Indiana Hoosiers,USC Trojans,fanduel,spreads,USC Trojans,6.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,1e0da31aa5da7d131bbf46884ea14104,2027-01-02T19:00:00Z,Indiana Hoosiers,USC Trojans,fanduel,totals,Over,154.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,1e0da31aa5da7d131bbf46884ea14104,2027-01-02T19:00:00Z,Indiana Hoosiers,USC Trojans,fanduel,totals,Under,154.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,dd4c69807089784556c3138f4d80c32f,2027-01-02T19:00:00Z,Pittsburgh Panthers,Miami Hurricanes,fanduel,spreads,Miami Hurricanes,-5.5,-112,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,dd4c69807089784556c3138f4d80c32f,2027-01-02T19:00:00Z,Pittsburgh Panthers,Miami Hurricanes,fanduel,spreads,Pittsburgh Panthers,5.5,-108,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,dd4c69807089784556c3138f4d80c32f,2027-01-02T19:00:00Z,Pittsburgh Panthers,Miami Hurricanes,fanduel,totals,Over,150.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,dd4c69807089784556c3138f4d80c32f,2027-01-02T19:00:00Z,Pittsburgh Panthers,Miami Hurricanes,fanduel,totals,Under,150.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,dd4c69807089784556c3138f4d80c32f,2027-01-02T19:00:00Z,Pittsburgh Panthers,Miami Hurricanes,draftkings,spreads,Miami Hurricanes,-6.5,-103,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,dd4c69807089784556c3138f4d80c32f,2027-01-02T19:00:00Z,Pittsburgh Panthers,Miami Hurricanes,draftkings,spreads,Pittsburgh Panthers,6.5,-118,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,dd4c69807089784556c3138f4d80c32f,2027-01-02T19:00:00Z,Pittsburgh Panthers,Miami Hurricanes,draftkings,totals,Over,150.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,dd4c69807089784556c3138f4d80c32f,2027-01-02T19:00:00Z,Pittsburgh Panthers,Miami Hurricanes,draftkings,totals,Under,150.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,40691a8b116eff5b082934bd7a5dbe18,2027-01-02T19:00:00Z,Michigan Wolverines,Washington Huskies,fanduel,spreads,Michigan Wolverines,-12.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,40691a8b116eff5b082934bd7a5dbe18,2027-01-02T19:00:00Z,Michigan Wolverines,Washington Huskies,fanduel,spreads,Washington Huskies,12.5,-118,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,40691a8b116eff5b082934bd7a5dbe18,2027-01-02T19:00:00Z,Michigan Wolverines,Washington Huskies,fanduel,totals,Over,162.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,40691a8b116eff5b082934bd7a5dbe18,2027-01-02T19:00:00Z,Michigan Wolverines,Washington Huskies,fanduel,totals,Under,162.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,40691a8b116eff5b082934bd7a5dbe18,2027-01-02T19:00:00Z,Michigan Wolverines,Washington Huskies,draftkings,spreads,Michigan Wolverines,-11.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,40691a8b116eff5b082934bd7a5dbe18,2027-01-02T19:00:00Z,Michigan Wolverines,Washington Huskies,draftkings,spreads,Washington Huskies,11.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,40691a8b116eff5b082934bd7a5dbe18,2027-01-02T19:00:00Z,Michigan Wolverines,Washington Huskies,draftkings,totals,Over,162.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,40691a8b116eff5b082934bd7a5dbe18,2027-01-02T19:00:00Z,Michigan Wolverines,Washington Huskies,draftkings,totals,Under,162.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7c9760bc3e0e0dfa4a30398154cd1f58,2027-01-02T19:00:00Z,Penn State Nittany Lions,Oregon Ducks,fanduel,spreads,Oregon Ducks,-2.5,-104,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7c9760bc3e0e0dfa4a30398154cd1f58,2027-01-02T19:00:00Z,Penn State Nittany Lions,Oregon Ducks,fanduel,spreads,Penn State Nittany Lions,2.5,-118,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7c9760bc3e0e0dfa4a30398154cd1f58,2027-01-02T19:00:00Z,Penn State Nittany Lions,Oregon Ducks,fanduel,totals,Over,154.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7c9760bc3e0e0dfa4a30398154cd1f58,2027-01-02T19:00:00Z,Penn State Nittany Lions,Oregon Ducks,fanduel,totals,Under,154.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7c9760bc3e0e0dfa4a30398154cd1f58,2027-01-02T19:00:00Z,Penn State Nittany Lions,Oregon Ducks,draftkings,spreads,Oregon Ducks,-1.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7c9760bc3e0e0dfa4a30398154cd1f58,2027-01-02T19:00:00Z,Penn State Nittany Lions,Oregon Ducks,draftkings,spreads,Penn State Nittany Lions,1.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7c9760bc3e0e0dfa4a30398154cd1f58,2027-01-02T19:00:00Z,Penn State Nittany Lions,Oregon Ducks,draftkings,totals,Over,154.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7c9760bc3e0e0dfa4a30398154cd1f58,2027-01-02T19:00:00Z,Penn State Nittany Lions,Oregon Ducks,draftkings,totals,Under,154.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7997e9c222b145c841ff19c2c23b3e7b,2027-01-02T19:15:00Z,Duke Blue Devils,California Golden Bears,fanduel,spreads,California Golden Bears,16.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7997e9c222b145c841ff19c2c23b3e7b,2027-01-02T19:15:00Z,Duke Blue Devils,California Golden Bears,fanduel,spreads,Duke Blue Devils,-16.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7997e9c222b145c841ff19c2c23b3e7b,2027-01-02T19:15:00Z,Duke Blue Devils,California Golden Bears,fanduel,totals,Over,145.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7997e9c222b145c841ff19c2c23b3e7b,2027-01-02T19:15:00Z,Duke Blue Devils,California Golden Bears,fanduel,totals,Under,145.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,7997e9c222b145c841ff19c2c23b3e7b,2027-01-02T19:15:00Z,Duke Blue Devils,California Golden Bears,draftkings,spreads,California Golden Bears,16.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7997e9c222b145c841ff19c2c23b3e7b,2027-01-02T19:15:00Z,Duke Blue Devils,California Golden Bears,draftkings,spreads,Duke Blue Devils,-16.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7997e9c222b145c841ff19c2c23b3e7b,2027-01-02T19:15:00Z,Duke Blue Devils,California Golden Bears,draftkings,totals,Over,145.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,7997e9c222b145c841ff19c2c23b3e7b,2027-01-02T19:15:00Z,Duke Blue Devils,California Golden Bears,draftkings,totals,Under,145.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,43a86cff0e52568723c063b52ae4f333,2027-01-02T19:30:00Z,Davidson Wildcats,Dayton Flyers,fanduel,spreads,Davidson Wildcats,-4.5,-120,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,43a86cff0e52568723c063b52ae4f333,2027-01-02T19:30:00Z,Davidson Wildcats,Dayton Flyers,fanduel,spreads,Dayton Flyers,4.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,43a86cff0e52568723c063b52ae4f333,2027-01-02T19:30:00Z,Davidson Wildcats,Dayton Flyers,fanduel,totals,Over,137.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,43a86cff0e52568723c063b52ae4f333,2027-01-02T19:30:00Z,Davidson Wildcats,Dayton Flyers,fanduel,totals,Under,137.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,eddc3ecf9aded7eb536550bbf5d8c081,2027-01-02T20:30:00Z,LSU Tigers,South Carolina Gamecocks,fanduel,spreads,LSU Tigers,-12.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,eddc3ecf9aded7eb536550bbf5d8c081,2027-01-02T20:30:00Z,LSU Tigers,South Carolina Gamecocks,fanduel,spreads,South Carolina Gamecocks,12.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,eddc3ecf9aded7eb536550bbf5d8c081,2027-01-02T20:30:00Z,LSU Tigers,South Carolina Gamecocks,fanduel,totals,Over,150.5,-114,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,eddc3ecf9aded7eb536550bbf5d8c081,2027-01-02T20:30:00Z,LSU Tigers,South Carolina Gamecocks,fanduel,totals,Under,150.5,-106,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,eddc3ecf9aded7eb536550bbf5d8c081,2027-01-02T20:30:00Z,LSU Tigers,South Carolina Gamecocks,draftkings,spreads,LSU Tigers,-12.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,eddc3ecf9aded7eb536550bbf5d8c081,2027-01-02T20:30:00Z,LSU Tigers,South Carolina Gamecocks,draftkings,spreads,South Carolina Gamecocks,12.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,eddc3ecf9aded7eb536550bbf5d8c081,2027-01-02T20:30:00Z,LSU Tigers,South Carolina Gamecocks,draftkings,totals,Over,149.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,eddc3ecf9aded7eb536550bbf5d8c081,2027-01-02T20:30:00Z,LSU Tigers,South Carolina Gamecocks,draftkings,totals,Under,149.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,87d77c9f6714e930e3b453e245a6a4a1,2027-01-02T20:30:00Z,Wake Forest Demon Deacons,Virginia Tech Hokies,fanduel,spreads,Virginia Tech Hokies,1.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,87d77c9f6714e930e3b453e245a6a4a1,2027-01-02T20:30:00Z,Wake Forest Demon Deacons,Virginia Tech Hokies,fanduel,spreads,Wake Forest Demon Deacons,-1.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,87d77c9f6714e930e3b453e245a6a4a1,2027-01-02T20:30:00Z,Wake Forest Demon Deacons,Virginia Tech Hokies,fanduel,totals,Over,152.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,87d77c9f6714e930e3b453e245a6a4a1,2027-01-02T20:30:00Z,Wake Forest Demon Deacons,Virginia Tech Hokies,fanduel,totals,Under,152.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,87d77c9f6714e930e3b453e245a6a4a1,2027-01-02T20:30:00Z,Wake Forest Demon Deacons,Virginia Tech Hokies,draftkings,spreads,Virginia Tech Hokies,1.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,87d77c9f6714e930e3b453e245a6a4a1,2027-01-02T20:30:00Z,Wake Forest Demon Deacons,Virginia Tech Hokies,draftkings,spreads,Wake Forest Demon Deacons,-1.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,87d77c9f6714e930e3b453e245a6a4a1,2027-01-02T20:30:00Z,Wake Forest Demon Deacons,Virginia Tech Hokies,draftkings,totals,Over,152.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,87d77c9f6714e930e3b453e245a6a4a1,2027-01-02T20:30:00Z,Wake Forest Demon Deacons,Virginia Tech Hokies,draftkings,totals,Under,152.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,5748e2238abba91fd89f64d2ed943789,2027-01-02T20:45:00Z,Nebraska Cornhuskers,Michigan St Spartans,fanduel,spreads,Michigan St Spartans,3.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,5748e2238abba91fd89f64d2ed943789,2027-01-02T20:45:00Z,Nebraska Cornhuskers,Michigan St Spartans,fanduel,spreads,Nebraska Cornhuskers,-3.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,5748e2238abba91fd89f64d2ed943789,2027-01-02T20:45:00Z,Nebraska Cornhuskers,Michigan St Spartans,fanduel,totals,Over,149.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,5748e2238abba91fd89f64d2ed943789,2027-01-02T20:45:00Z,Nebraska Cornhuskers,Michigan St Spartans,fanduel,totals,Under,149.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,5748e2238abba91fd89f64d2ed943789,2027-01-02T20:45:00Z,Nebraska Cornhuskers,Michigan St Spartans,draftkings,spreads,Michigan St Spartans,3.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,5748e2238abba91fd89f64d2ed943789,2027-01-02T20:45:00Z,Nebraska Cornhuskers,Michigan St Spartans,draftkings,spreads,Nebraska Cornhuskers,-3.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,5748e2238abba91fd89f64d2ed943789,2027-01-02T20:45:00Z,Nebraska Cornhuskers,Michigan St Spartans,draftkings,totals,Over,150.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,5748e2238abba91fd89f64d2ed943789,2027-01-02T20:45:00Z,Nebraska Cornhuskers,Michigan St Spartans,draftkings,totals,Under,150.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,9462bb29f21cdab13bebea22ef84f355,2027-01-02T21:00:00Z,Arkansas Razorbacks,Missouri Tigers,fanduel,spreads,Arkansas Razorbacks,-7.5,-104,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9462bb29f21cdab13bebea22ef84f355,2027-01-02T21:00:00Z,Arkansas Razorbacks,Missouri Tigers,fanduel,spreads,Missouri Tigers,7.5,-118,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9462bb29f21cdab13bebea22ef84f355,2027-01-02T21:00:00Z,Arkansas Razorbacks,Missouri Tigers,fanduel,totals,Over,153.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9462bb29f21cdab13bebea22ef84f355,2027-01-02T21:00:00Z,Arkansas Razorbacks,Missouri Tigers,fanduel,totals,Under,153.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9462bb29f21cdab13bebea22ef84f355,2027-01-02T21:00:00Z,Arkansas Razorbacks,Missouri Tigers,draftkings,spreads,Arkansas Razorbacks,-7.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,9462bb29f21cdab13bebea22ef84f355,2027-01-02T21:00:00Z,Arkansas Razorbacks,Missouri Tigers,draftkings,spreads,Missouri Tigers,7.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,9462bb29f21cdab13bebea22ef84f355,2027-01-02T21:00:00Z,Arkansas Razorbacks,Missouri Tigers,draftkings,totals,Over,153.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,9462bb29f21cdab13bebea22ef84f355,2027-01-02T21:00:00Z,Arkansas Razorbacks,Missouri Tigers,draftkings,totals,Under,153.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,1fe7d025f68b899e68bafe98caa4b716,2027-01-02T21:00:00Z,Boston College Eagles,North Carolina Tar Heels,fanduel,spreads,Boston College Eagles,1.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,1fe7d025f68b899e68bafe98caa4b716,2027-01-02T21:00:00Z,Boston College Eagles,North Carolina Tar Heels,fanduel,spreads,North Carolina Tar Heels,-1.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,1fe7d025f68b899e68bafe98caa4b716,2027-01-02T21:00:00Z,Boston College Eagles,North Carolina Tar Heels,fanduel,totals,Over,145.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,1fe7d025f68b899e68bafe98caa4b716,2027-01-02T21:00:00Z,Boston College Eagles,North Carolina Tar Heels,fanduel,totals,Under,145.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,1fe7d025f68b899e68bafe98caa4b716,2027-01-02T21:00:00Z,Boston College Eagles,North Carolina Tar Heels,draftkings,spreads,Boston College Eagles,1.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,1fe7d025f68b899e68bafe98caa4b716,2027-01-02T21:00:00Z,Boston College Eagles,North Carolina Tar Heels,draftkings,spreads,North Carolina Tar Heels,-1.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,1fe7d025f68b899e68bafe98caa4b716,2027-01-02T21:00:00Z,Boston College Eagles,North Carolina Tar Heels,draftkings,totals,Over,146.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,1fe7d025f68b899e68bafe98caa4b716,2027-01-02T21:00:00Z,Boston College Eagles,North Carolina Tar Heels,draftkings,totals,Under,146.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,2365f5b3d396ce5c8b12ee4e0fd47c36,2027-01-02T21:00:00Z,Oklahoma Sooners,Kentucky Wildcats,fanduel,spreads,Kentucky Wildcats,-1.5,-106,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,2365f5b3d396ce5c8b12ee4e0fd47c36,2027-01-02T21:00:00Z,Oklahoma Sooners,Kentucky Wildcats,fanduel,spreads,Oklahoma Sooners,1.5,-114,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,2365f5b3d396ce5c8b12ee4e0fd47c36,2027-01-02T21:00:00Z,Oklahoma Sooners,Kentucky Wildcats,fanduel,totals,Over,142.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,2365f5b3d396ce5c8b12ee4e0fd47c36,2027-01-02T21:00:00Z,Oklahoma Sooners,Kentucky Wildcats,fanduel,totals,Under,142.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,2365f5b3d396ce5c8b12ee4e0fd47c36,2027-01-02T21:00:00Z,Oklahoma Sooners,Kentucky Wildcats,draftkings,spreads,Kentucky Wildcats,-1.5,-108,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,2365f5b3d396ce5c8b12ee4e0fd47c36,2027-01-02T21:00:00Z,Oklahoma Sooners,Kentucky Wildcats,draftkings,spreads,Oklahoma Sooners,1.5,-112,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,2365f5b3d396ce5c8b12ee4e0fd47c36,2027-01-02T21:00:00Z,Oklahoma Sooners,Kentucky Wildcats,draftkings,totals,Over,142.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,2365f5b3d396ce5c8b12ee4e0fd47c36,2027-01-02T21:00:00Z,Oklahoma Sooners,Kentucky Wildcats,draftkings,totals,Under,142.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,556a9716c939ffd1e78fe7b76cf1c805,2027-01-02T21:00:00Z,UCF Knights,Utah Utes,fanduel,spreads,UCF Knights,-11.5,-106,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,556a9716c939ffd1e78fe7b76cf1c805,2027-01-02T21:00:00Z,UCF Knights,Utah Utes,fanduel,spreads,Utah Utes,11.5,-114,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,556a9716c939ffd1e78fe7b76cf1c805,2027-01-02T21:00:00Z,UCF Knights,Utah Utes,fanduel,totals,Over,148.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,556a9716c939ffd1e78fe7b76cf1c805,2027-01-02T21:00:00Z,UCF Knights,Utah Utes,fanduel,totals,Under,148.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,556a9716c939ffd1e78fe7b76cf1c805,2027-01-02T21:00:00Z,UCF Knights,Utah Utes,draftkings,spreads,UCF Knights,-11.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,556a9716c939ffd1e78fe7b76cf1c805,2027-01-02T21:00:00Z,UCF Knights,Utah Utes,draftkings,spreads,Utah Utes,11.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,556a9716c939ffd1e78fe7b76cf1c805,2027-01-02T21:00:00Z,UCF Knights,Utah Utes,draftkings,totals,Over,148.5,-107,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,556a9716c939ffd1e78fe7b76cf1c805,2027-01-02T21:00:00Z,UCF Knights,Utah Utes,draftkings,totals,Under,148.5,-112,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,0efd92f2b73699430fb881f4e35d91f2,2027-01-02T22:00:00Z,San José St Spartans,Hawai'i Rainbow Warriors,fanduel,spreads,Hawai'i Rainbow Warriors,3.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,0efd92f2b73699430fb881f4e35d91f2,2027-01-02T22:00:00Z,San José St Spartans,Hawai'i Rainbow Warriors,fanduel,spreads,San José St Spartans,-3.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,0efd92f2b73699430fb881f4e35d91f2,2027-01-02T22:00:00Z,San José St Spartans,Hawai'i Rainbow Warriors,fanduel,totals,Over,146.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,0efd92f2b73699430fb881f4e35d91f2,2027-01-02T22:00:00Z,San José St Spartans,Hawai'i Rainbow Warriors,fanduel,totals,Under,146.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,f5c7e1f73ed8fccc4d8db8bc92a8c0e3,2027-01-02T23:00:00Z,Mississippi St Bulldogs,Alabama Crimson Tide,fanduel,spreads,Alabama Crimson Tide,1.5,-118,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,f5c7e1f73ed8fccc4d8db8bc92a8c0e3,2027-01-02T23:00:00Z,Mississippi St Bulldogs,Alabama Crimson Tide,fanduel,spreads,Mississippi St Bulldogs,-1.5,-104,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,f5c7e1f73ed8fccc4d8db8bc92a8c0e3,2027-01-02T23:00:00Z,Mississippi St Bulldogs,Alabama Crimson Tide,fanduel,totals,Over,165.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,f5c7e1f73ed8fccc4d8db8bc92a8c0e3,2027-01-02T23:00:00Z,Mississippi St Bulldogs,Alabama Crimson Tide,fanduel,totals,Under,165.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,f5c7e1f73ed8fccc4d8db8bc92a8c0e3,2027-01-02T23:00:00Z,Mississippi St Bulldogs,Alabama Crimson Tide,draftkings,spreads,Alabama Crimson Tide,-1.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,f5c7e1f73ed8fccc4d8db8bc92a8c0e3,2027-01-02T23:00:00Z,Mississippi St Bulldogs,Alabama Crimson Tide,draftkings,spreads,Mississippi St Bulldogs,1.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,f5c7e1f73ed8fccc4d8db8bc92a8c0e3,2027-01-02T23:00:00Z,Mississippi St Bulldogs,Alabama Crimson Tide,draftkings,totals,Over,164.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,f5c7e1f73ed8fccc4d8db8bc92a8c0e3,2027-01-02T23:00:00Z,Mississippi St Bulldogs,Alabama Crimson Tide,draftkings,totals,Under,164.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,d09c21f35215b283f7dbe83fbef42919,2027-01-02T23:00:00Z,Texas Longhorns,Florida Gators,fanduel,spreads,Florida Gators,1.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d09c21f35215b283f7dbe83fbef42919,2027-01-02T23:00:00Z,Texas Longhorns,Florida Gators,fanduel,spreads,Texas Longhorns,-1.5,-120,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d09c21f35215b283f7dbe83fbef42919,2027-01-02T23:00:00Z,Texas Longhorns,Florida Gators,fanduel,totals,Over,155.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d09c21f35215b283f7dbe83fbef42919,2027-01-02T23:00:00Z,Texas Longhorns,Florida Gators,fanduel,totals,Under,155.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d09c21f35215b283f7dbe83fbef42919,2027-01-02T23:00:00Z,Texas Longhorns,Florida Gators,draftkings,spreads,Florida Gators,2.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,d09c21f35215b283f7dbe83fbef42919,2027-01-02T23:00:00Z,Texas Longhorns,Florida Gators,draftkings,spreads,Texas Longhorns,-2.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,d09c21f35215b283f7dbe83fbef42919,2027-01-02T23:00:00Z,Texas Longhorns,Florida Gators,draftkings,totals,Over,153.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,d09c21f35215b283f7dbe83fbef42919,2027-01-02T23:00:00Z,Texas Longhorns,Florida Gators,draftkings,totals,Under,153.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,aac5de0752db9e44754b1d923ec2ac6f,2027-01-02T23:00:00Z,Louisville Cardinals,Stanford Cardinal,fanduel,spreads,Louisville Cardinals,-11.5,-106,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,aac5de0752db9e44754b1d923ec2ac6f,2027-01-02T23:00:00Z,Louisville Cardinals,Stanford Cardinal,fanduel,spreads,Stanford Cardinal,11.5,-114,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,aac5de0752db9e44754b1d923ec2ac6f,2027-01-02T23:00:00Z,Louisville Cardinals,Stanford Cardinal,fanduel,totals,Over,139.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,aac5de0752db9e44754b1d923ec2ac6f,2027-01-02T23:00:00Z,Louisville Cardinals,Stanford Cardinal,fanduel,totals,Under,139.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,aac5de0752db9e44754b1d923ec2ac6f,2027-01-02T23:00:00Z,Louisville Cardinals,Stanford Cardinal,draftkings,spreads,Louisville Cardinals,-11.5,-103,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,aac5de0752db9e44754b1d923ec2ac6f,2027-01-02T23:00:00Z,Louisville Cardinals,Stanford Cardinal,draftkings,spreads,Stanford Cardinal,11.5,-118,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,aac5de0752db9e44754b1d923ec2ac6f,2027-01-02T23:00:00Z,Louisville Cardinals,Stanford Cardinal,draftkings,totals,Over,139.5,-113,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,aac5de0752db9e44754b1d923ec2ac6f,2027-01-02T23:00:00Z,Louisville Cardinals,Stanford Cardinal,draftkings,totals,Under,139.5,-107,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e144b91f0f0dead74eea7de88215275e,2027-01-02T23:00:00Z,Maryland Terrapins,UCLA Bruins,fanduel,spreads,Maryland Terrapins,5.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e144b91f0f0dead74eea7de88215275e,2027-01-02T23:00:00Z,Maryland Terrapins,UCLA Bruins,fanduel,spreads,UCLA Bruins,-5.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e144b91f0f0dead74eea7de88215275e,2027-01-02T23:00:00Z,Maryland Terrapins,UCLA Bruins,fanduel,totals,Over,147.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e144b91f0f0dead74eea7de88215275e,2027-01-02T23:00:00Z,Maryland Terrapins,UCLA Bruins,fanduel,totals,Under,147.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e144b91f0f0dead74eea7de88215275e,2027-01-02T23:00:00Z,Maryland Terrapins,UCLA Bruins,draftkings,spreads,Maryland Terrapins,5.5,-114,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e144b91f0f0dead74eea7de88215275e,2027-01-02T23:00:00Z,Maryland Terrapins,UCLA Bruins,draftkings,spreads,UCLA Bruins,-5.5,-106,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e144b91f0f0dead74eea7de88215275e,2027-01-02T23:00:00Z,Maryland Terrapins,UCLA Bruins,draftkings,totals,Over,147.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e144b91f0f0dead74eea7de88215275e,2027-01-02T23:00:00Z,Maryland Terrapins,UCLA Bruins,draftkings,totals,Under,147.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,d26e3e111bc725e8c13489f67d564f90,2027-01-02T23:00:00Z,Virginia Cavaliers,SMU Mustangs,fanduel,spreads,SMU Mustangs,13.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d26e3e111bc725e8c13489f67d564f90,2027-01-02T23:00:00Z,Virginia Cavaliers,SMU Mustangs,fanduel,spreads,Virginia Cavaliers,-13.5,-120,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d26e3e111bc725e8c13489f67d564f90,2027-01-02T23:00:00Z,Virginia Cavaliers,SMU Mustangs,fanduel,totals,Over,150.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,d26e3e111bc725e8c13489f67d564f90,2027-01-02T23:00:00Z,Virginia Cavaliers,SMU Mustangs,fanduel,totals,Under,150.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,60d511e98eaf4dc9be9e7525d5397841,2027-01-03T00:00:00Z,Pacific Tigers,Santa Clara Broncos,fanduel,spreads,Pacific Tigers,5.5,-120,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,60d511e98eaf4dc9be9e7525d5397841,2027-01-03T00:00:00Z,Pacific Tigers,Santa Clara Broncos,fanduel,spreads,Santa Clara Broncos,-5.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,60d511e98eaf4dc9be9e7525d5397841,2027-01-03T00:00:00Z,Pacific Tigers,Santa Clara Broncos,fanduel,totals,Over,151.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,60d511e98eaf4dc9be9e7525d5397841,2027-01-03T00:00:00Z,Pacific Tigers,Santa Clara Broncos,fanduel,totals,Under,151.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,456bb0877daa3aa8d29f99a0192c5f62,2027-01-03T01:00:00Z,Oklahoma St Cowboys,Colorado Buffaloes,fanduel,spreads,Colorado Buffaloes,12.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,456bb0877daa3aa8d29f99a0192c5f62,2027-01-03T01:00:00Z,Oklahoma St Cowboys,Colorado Buffaloes,fanduel,spreads,Oklahoma St Cowboys,-12.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,456bb0877daa3aa8d29f99a0192c5f62,2027-01-03T01:00:00Z,Oklahoma St Cowboys,Colorado Buffaloes,fanduel,totals,Over,155.5,-106,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,456bb0877daa3aa8d29f99a0192c5f62,2027-01-03T01:00:00Z,Oklahoma St Cowboys,Colorado Buffaloes,fanduel,totals,Under,155.5,-114,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,456bb0877daa3aa8d29f99a0192c5f62,2027-01-03T01:00:00Z,Oklahoma St Cowboys,Colorado Buffaloes,draftkings,spreads,Colorado Buffaloes,12.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,456bb0877daa3aa8d29f99a0192c5f62,2027-01-03T01:00:00Z,Oklahoma St Cowboys,Colorado Buffaloes,draftkings,spreads,Oklahoma St Cowboys,-12.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,456bb0877daa3aa8d29f99a0192c5f62,2027-01-03T01:00:00Z,Oklahoma St Cowboys,Colorado Buffaloes,draftkings,totals,Over,154.5,-113,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,456bb0877daa3aa8d29f99a0192c5f62,2027-01-03T01:00:00Z,Oklahoma St Cowboys,Colorado Buffaloes,draftkings,totals,Under,154.5,-107,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,bfa9e10a76265eed807082cd868e6030,2027-01-03T01:00:00Z,Houston Cougars,TCU Horned Frogs,fanduel,spreads,Houston Cougars,-13.5,-104,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,bfa9e10a76265eed807082cd868e6030,2027-01-03T01:00:00Z,Houston Cougars,TCU Horned Frogs,fanduel,spreads,TCU Horned Frogs,13.5,-118,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,bfa9e10a76265eed807082cd868e6030,2027-01-03T01:00:00Z,Houston Cougars,TCU Horned Frogs,fanduel,totals,Over,143.5,-112,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,bfa9e10a76265eed807082cd868e6030,2027-01-03T01:00:00Z,Houston Cougars,TCU Horned Frogs,fanduel,totals,Under,143.5,-108,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,bfa9e10a76265eed807082cd868e6030,2027-01-03T01:00:00Z,Houston Cougars,TCU Horned Frogs,draftkings,spreads,Houston Cougars,-13.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,bfa9e10a76265eed807082cd868e6030,2027-01-03T01:00:00Z,Houston Cougars,TCU Horned Frogs,draftkings,spreads,TCU Horned Frogs,13.5,-110,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,bfa9e10a76265eed807082cd868e6030,2027-01-03T01:00:00Z,Houston Cougars,TCU Horned Frogs,draftkings,totals,Over,143.5,-112,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,bfa9e10a76265eed807082cd868e6030,2027-01-03T01:00:00Z,Houston Cougars,TCU Horned Frogs,draftkings,totals,Under,143.5,-108,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,9b0a93c59de918b4b9abf3cc2fb7aeba,2027-01-03T01:00:00Z,Wisconsin Badgers,Illinois Fighting Illini,fanduel,spreads,Illinois Fighting Illini,-14.5,-102,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9b0a93c59de918b4b9abf3cc2fb7aeba,2027-01-03T01:00:00Z,Wisconsin Badgers,Illinois Fighting Illini,fanduel,spreads,Wisconsin Badgers,14.5,-120,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9b0a93c59de918b4b9abf3cc2fb7aeba,2027-01-03T01:00:00Z,Wisconsin Badgers,Illinois Fighting Illini,fanduel,totals,Over,167.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,9b0a93c59de918b4b9abf3cc2fb7aeba,2027-01-03T01:00:00Z,Wisconsin Badgers,Illinois Fighting Illini,fanduel,totals,Under,167.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e4ddabb2629fa9bd35287c3711a98e98,2027-01-03T01:00:00Z,Tennessee Volunteers,Vanderbilt Commodores,draftkings,spreads,Tennessee Volunteers,2.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e4ddabb2629fa9bd35287c3711a98e98,2027-01-03T01:00:00Z,Tennessee Volunteers,Vanderbilt Commodores,draftkings,spreads,Vanderbilt Commodores,-2.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e4ddabb2629fa9bd35287c3711a98e98,2027-01-03T01:00:00Z,Tennessee Volunteers,Vanderbilt Commodores,draftkings,totals,Over,145.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e4ddabb2629fa9bd35287c3711a98e98,2027-01-03T01:00:00Z,Tennessee Volunteers,Vanderbilt Commodores,draftkings,totals,Under,145.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,e4ddabb2629fa9bd35287c3711a98e98,2027-01-03T01:00:00Z,Tennessee Volunteers,Vanderbilt Commodores,fanduel,spreads,Tennessee Volunteers,3.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e4ddabb2629fa9bd35287c3711a98e98,2027-01-03T01:00:00Z,Tennessee Volunteers,Vanderbilt Commodores,fanduel,spreads,Vanderbilt Commodores,-3.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e4ddabb2629fa9bd35287c3711a98e98,2027-01-03T01:00:00Z,Tennessee Volunteers,Vanderbilt Commodores,fanduel,totals,Over,145.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,e4ddabb2629fa9bd35287c3711a98e98,2027-01-03T01:00:00Z,Tennessee Volunteers,Vanderbilt Commodores,fanduel,totals,Under,145.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,46bd50afb2f3735587a95f3fd0e879d9,2027-01-03T01:30:00Z,Texas A&M Aggies,Auburn Tigers,fanduel,spreads,Auburn Tigers,3.5,-104,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,46bd50afb2f3735587a95f3fd0e879d9,2027-01-03T01:30:00Z,Texas A&M Aggies,Auburn Tigers,fanduel,spreads,Texas A&M Aggies,-3.5,-118,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,46bd50afb2f3735587a95f3fd0e879d9,2027-01-03T01:30:00Z,Texas A&M Aggies,Auburn Tigers,fanduel,totals,Over,165.5,-106,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,46bd50afb2f3735587a95f3fd0e879d9,2027-01-03T01:30:00Z,Texas A&M Aggies,Auburn Tigers,fanduel,totals,Under,165.5,-114,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,6f17e65c6e261052cd7c774ee3d67fef,2027-01-03T03:00:00Z,Arizona St Sun Devils,BYU Cougars,fanduel,spreads,Arizona St Sun Devils,1.5,-108,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,6f17e65c6e261052cd7c774ee3d67fef,2027-01-03T03:00:00Z,Arizona St Sun Devils,BYU Cougars,fanduel,spreads,BYU Cougars,-1.5,-112,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,6f17e65c6e261052cd7c774ee3d67fef,2027-01-03T03:00:00Z,Arizona St Sun Devils,BYU Cougars,fanduel,totals,Over,152.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,6f17e65c6e261052cd7c774ee3d67fef,2027-01-03T03:00:00Z,Arizona St Sun Devils,BYU Cougars,fanduel,totals,Under,152.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,6f17e65c6e261052cd7c774ee3d67fef,2027-01-03T03:00:00Z,Arizona St Sun Devils,BYU Cougars,draftkings,spreads,Arizona St Sun Devils,1.5,-109,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,6f17e65c6e261052cd7c774ee3d67fef,2027-01-03T03:00:00Z,Arizona St Sun Devils,BYU Cougars,draftkings,spreads,BYU Cougars,-1.5,-111,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,6f17e65c6e261052cd7c774ee3d67fef,2027-01-03T03:00:00Z,Arizona St Sun Devils,BYU Cougars,draftkings,totals,Over,151.5,-105,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,6f17e65c6e261052cd7c774ee3d67fef,2027-01-03T03:00:00Z,Arizona St Sun Devils,BYU Cougars,draftkings,totals,Under,151.5,-115,2027-01-01T20:39:50Z
+2027-01-01T20:40+00:00,basketball_ncaab,1ac26b28f70f9f479999a3212edfe283,2027-01-03T03:00:00Z,Sacramento St Hornets,CSU Bakersfield Roadrunners,fanduel,spreads,CSU Bakersfield Roadrunners,2.5,-112,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,1ac26b28f70f9f479999a3212edfe283,2027-01-03T03:00:00Z,Sacramento St Hornets,CSU Bakersfield Roadrunners,fanduel,spreads,Sacramento St Hornets,-2.5,-108,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,1ac26b28f70f9f479999a3212edfe283,2027-01-03T03:00:00Z,Sacramento St Hornets,CSU Bakersfield Roadrunners,fanduel,totals,Over,153.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,1ac26b28f70f9f479999a3212edfe283,2027-01-03T03:00:00Z,Sacramento St Hornets,CSU Bakersfield Roadrunners,fanduel,totals,Under,153.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b4f65ea38b41e00243222d3e41e27112,2027-01-03T03:00:00Z,Seattle Redhawks,Loyola Marymount Lions,fanduel,spreads,Loyola Marymount Lions,12.5,-115,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b4f65ea38b41e00243222d3e41e27112,2027-01-03T03:00:00Z,Seattle Redhawks,Loyola Marymount Lions,fanduel,spreads,Seattle Redhawks,-12.5,-105,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b4f65ea38b41e00243222d3e41e27112,2027-01-03T03:00:00Z,Seattle Redhawks,Loyola Marymount Lions,fanduel,totals,Over,143.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,b4f65ea38b41e00243222d3e41e27112,2027-01-03T03:00:00Z,Seattle Redhawks,Loyola Marymount Lions,fanduel,totals,Under,143.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,da0d9cea49ca019f2b1e1cb7e6c111bb,2027-01-03T03:00:00Z,Saint Mary's Gaels,San Diego Toreros,fanduel,spreads,Saint Mary's Gaels,-10.5,-118,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,da0d9cea49ca019f2b1e1cb7e6c111bb,2027-01-03T03:00:00Z,Saint Mary's Gaels,San Diego Toreros,fanduel,spreads,San Diego Toreros,10.5,-104,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,da0d9cea49ca019f2b1e1cb7e6c111bb,2027-01-03T03:00:00Z,Saint Mary's Gaels,San Diego Toreros,fanduel,totals,Over,152.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_ncaab,da0d9cea49ca019f2b1e1cb7e6c111bb,2027-01-03T03:00:00Z,Saint Mary's Gaels,San Diego Toreros,fanduel,totals,Under,152.5,-110,2027-01-01T20:39:39Z
+2027-01-01T20:40+00:00,basketball_nba,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,h2h,San Antonio Spurs,,-600,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,h2h,Washington Wizards,,450,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,spreads,San Antonio Spurs,-11.5,-118,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,fanduel,spreads,Washington Wizards,11.5,-104,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,h2h,San Antonio Spurs,,-544,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,h2h,Washington Wizards,,410,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,spreads,San Antonio Spurs,-11.5,-112,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,Washington Wizards,San Antonio Spurs,draftkings,spreads,Washington Wizards,11.5,-108,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,h2h,Detroit Pistons,,-245,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,h2h,Orlando Magic,,200,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,spreads,Detroit Pistons,-6.5,-112,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,fanduel,spreads,Orlando Magic,6.5,-108,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,h2h,Detroit Pistons,,-259,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,h2h,Orlando Magic,,212,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,spreads,Detroit Pistons,-6.5,-112,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Detroit Pistons,Orlando Magic,draftkings,spreads,Orlando Magic,6.5,-108,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,h2h,Los Angeles Clippers,,315,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,h2h,Toronto Raptors,,-400,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,spreads,Los Angeles Clippers,9.5,-105,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,fanduel,spreads,Toronto Raptors,-9.5,-115,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,h2h,Los Angeles Clippers,,302,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,h2h,Toronto Raptors,,-382,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,spreads,Los Angeles Clippers,9.5,-112,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Toronto Raptors,Los Angeles Clippers,draftkings,spreads,Toronto Raptors,-9.5,-108,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,h2h,Milwaukee Bucks,,440,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,h2h,Philadelphia 76ers,,-590,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,spreads,Milwaukee Bucks,12.5,-118,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,spreads,Philadelphia 76ers,-12.5,-104,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,h2h,Milwaukee Bucks,,411,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,h2h,Philadelphia 76ers,,-545,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,spreads,Milwaukee Bucks,12.5,-114,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,spreads,Philadelphia 76ers,-12.5,-106,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,h2h,Dallas Mavericks,,520,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,h2h,Houston Rockets,,-720,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,spreads,Dallas Mavericks,13.5,-114,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,spreads,Houston Rockets,-13.5,-106,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,h2h,Dallas Mavericks,,510,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,h2h,Houston Rockets,,-710,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,spreads,Dallas Mavericks,13.5,-112,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,spreads,Houston Rockets,-13.5,-108,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,h2h,Boston Celtics,,-295,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,h2h,Utah Jazz,,240,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,spreads,Boston Celtics,-7.5,-110,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,spreads,Utah Jazz,7.5,-110,2027-01-01T20:39:49Z
+2027-01-01T20:40+00:00,basketball_nba,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,h2h,Boston Celtics,,-298,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,h2h,Utah Jazz,,242,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,spreads,Boston Celtics,-8.5,-106,2027-01-01T20:39:33Z
+2027-01-01T20:40+00:00,basketball_nba,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,spreads,Utah Jazz,8.5,-114,2027-01-01T20:39:33Z
