@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T18:51+00:00",
+ "updated": "2027-01-01T19:06+00:00",
  "rule": "proven: 200+ graded bets, units above 0 and closing-line value t of 2 or more on 100+ closes. promising: 50+ graded and closing-line value t of 1.5 or more on 30+ closes. failing: 100+ graded and return below -8%, or closing-line value t of -1.5 or less on 30+ closes. Everything else: unproven. A hot streak never changes a status.",
  "about": "Every mechanical model with its own graded record. Closing-line value (CLV) is points better than DraftKings' closing line , counted only when the close was confirmed 60 minutes or less before the start. The three RULE rows are walk-forward tests of how to choose a model each day.",
  "trueCloses": {
-  "games": 874,
+  "games": 873,
   "withTrueClose": 609,
-  "share": 0.697
+  "share": 0.698
  },
  "hotNow": "fade-claude-edge",
  "bestClvNow": "claude-edge",
@@ -107,7 +107,7 @@
    },
    {
     "date": "2026-12-31",
-    "model": "lag-other"
+    "model": "claude-edge"
    },
    {
     "date": "2027-01-01",
@@ -150,9 +150,9 @@
    "last10": "WLWLWLWWWL",
    "streak": "L1",
    "clv": {
-    "n": 221,
-    "avg": 0.507,
-    "t": 4.72
+    "n": 217,
+    "avg": 0.488,
+    "t": 4.56
    },
    "unitsT": -0.23,
    "status": "promising",
@@ -279,9 +279,9 @@
    "last10": "WLLWLLLWWW",
    "streak": "W3",
    "clv": {
-    "n": 83,
-    "avg": 0.108,
-    "t": 0.66
+    "n": 80,
+    "avg": 0.113,
+    "t": 0.69
    },
    "unitsT": -0.7,
    "status": "unproven",
@@ -580,9 +580,9 @@
    "last10": "LLWLLLLLLL",
    "streak": "L7",
    "clv": {
-    "n": 107,
-    "avg": 0.15,
-    "t": 1.51
+    "n": 105,
+    "avg": 0.171,
+    "t": 1.73
    },
    "unitsT": -2.17,
    "status": "failing",
@@ -752,9 +752,9 @@
    "last10": "WWLWWWWWWW",
    "streak": "W7",
    "clv": {
-    "n": 107,
-    "avg": -0.15,
-    "t": -1.51
+    "n": 105,
+    "avg": -0.171,
+    "t": -1.73
    },
    "unitsT": 0.25,
    "status": "failing",
@@ -795,57 +795,14 @@
    "last10": "LLWLLWWWWL",
    "streak": "L1",
    "clv": {
-    "n": 818,
-    "avg": 0.181,
-    "t": 3.24
+    "n": 807,
+    "avg": 0.176,
+    "t": 3.14
    },
    "unitsT": -2.09,
    "status": "promising",
    "first": "2026-11-24",
    "lastBet": "2027-01-01"
-  },
-  {
-   "id": "meta-clv",
-   "label": "RULE: follow the best closing-line value",
-   "kind": "rule",
-   "all": {
-    "n": 159,
-    "w": 71.0,
-    "l": 88.0,
-    "p": 0,
-    "units": -8.71,
-    "roi": -0.0548,
-    "rate": 0.4465
-   },
-   "last14": {
-    "n": 159,
-    "w": 71.0,
-    "l": 88.0,
-    "p": 0,
-    "units": -8.71,
-    "roi": -0.0548,
-    "rate": 0.4465
-   },
-   "last7": {
-    "n": 147,
-    "w": 67.0,
-    "l": 80.0,
-    "p": 0,
-    "units": -5.36,
-    "roi": -0.0365,
-    "rate": 0.4558
-   },
-   "last10": "WLLWLWWWWL",
-   "streak": "L1",
-   "clv": {
-    "n": 121,
-    "avg": 0.339,
-    "t": 2.35
-   },
-   "unitsT": -0.56,
-   "status": "promising",
-   "first": "2026-12-22",
-   "lastBet": "2026-12-31"
   },
   {
    "id": "meta-hot",
@@ -888,6 +845,49 @@
    "unitsT": 0.76,
    "status": "unproven",
    "first": "2026-11-28",
+   "lastBet": "2026-12-31"
+  },
+  {
+   "id": "meta-clv",
+   "label": "RULE: follow the best closing-line value",
+   "kind": "rule",
+   "all": {
+    "n": 120,
+    "w": 49.0,
+    "l": 71.0,
+    "p": 0,
+    "units": -14.4,
+    "roi": -0.12,
+    "rate": 0.4083
+   },
+   "last14": {
+    "n": 120,
+    "w": 49.0,
+    "l": 71.0,
+    "p": 0,
+    "units": -14.4,
+    "roi": -0.12,
+    "rate": 0.4083
+   },
+   "last7": {
+    "n": 108,
+    "w": 45.0,
+    "l": 63.0,
+    "p": 0,
+    "units": -11.05,
+    "roi": -0.1023,
+    "rate": 0.4167
+   },
+   "last10": "WLWLWLLLLL",
+   "streak": "L5",
+   "clv": {
+    "n": 86,
+    "avg": 0.36,
+    "t": 2.02
+   },
+   "unitsT": -1.03,
+   "status": "failing",
+   "first": "2026-12-22",
    "lastBet": "2026-12-31"
   }
  ]
