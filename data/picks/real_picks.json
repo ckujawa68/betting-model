@@ -22819,9 +22819,9 @@
   "betType": "spread",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 4.5,
+  "closeMinutesBefore": 11,
+  "clv": -1,
   "condition": "",
   "confident": true,
   "date": "2027-01-01",
@@ -22847,7 +22847,7 @@
    "underdog",
    "line-move"
   ],
-  "final": null,
+  "final": "Longwood Lancers 71, Charleston Southern Buccaneers 75",
   "game": "Charleston Southern Buccaneers at Longwood Lancers",
   "labMatches": [],
   "league": "NCAAB",
@@ -22857,7 +22857,7 @@
   "linePick": 3.5,
   "linePickTime": "2027-01-01T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 7.5,
   "modelEdge": null,
   "modelFairSpread": null,
   "noVigHomeProb": null,
@@ -22869,9 +22869,20 @@
   "pick": "Charleston Southern +3.5 -110 (FanDuel)",
   "pickDate": "2027-01-01",
   "pinnacleFairProb": null,
-  "postmortem": null,
+  "postmortem": {
+   "category": "won, lost line value",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": false,
+     "note": "FanDuel +3.5 looked stale vs 2.5 elsewhere, but the market went back to 4.5 by tip-off."
+    }
+   ],
+   "lesson": "A morning steam move with no news can reverse; the cover was luck against the close.",
+   "whatHappened": "Charleston Southern won 75-71 outright, covering +3.5 by 7.5. Longwood closed -4.5 (ESPN DraftKings, 11 min before start): CLV -1.0; the morning steam toward Charleston Southern reversed."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 219,
   "side": "Charleston Southern Buccaneers",
   "similar": [
@@ -22918,7 +22929,7 @@
   "stakeRec": 0.75,
   "start": "2027-01-01T16:00[America/Chicago]",
   "top3": true,
-  "ts": "2027-01-01T12:45:00Z",
+  "ts": "2027-01-02T12:45:00Z",
   "waitingOn": "",
   "why": "FanDuel still has +3.5 after the market moved from Longwood -5.5 to -2.5 this morning (scout: big step about 4:45 AM ET, no confirmed news); BetOnline and three other apps are at 2.5, DraftKings now -2.5. A full point of soft-book lag, with 3 a common margin. Line moved toward us since the open. FanDuel via snapshot 7:23 AM ET. Best number: +3.5; still playable at +3 -105, skip at +2.5.",
   "id": "2027-01-01-chso-long-p35",
@@ -22933,9 +22944,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 530,
+  "closeMinutesBefore": 13,
+  "clv": 245,
   "condition": "",
   "confident": true,
   "date": "2027-01-01",
@@ -22962,7 +22973,7 @@
    "line-move",
    "injury-condition"
   ],
-  "final": null,
+  "final": "Houston Rockets 104, Dallas Mavericks 114",
   "game": "Dallas Mavericks at Houston Rockets",
   "labMatches": [],
   "league": "NBA",
@@ -22972,7 +22983,7 @@
   "linePick": 775,
   "linePickTime": "2027-01-01T06:23[America/Chicago]",
   "lossReason": "",
-  "margin": null,
+  "margin": 10,
   "modelEdge": null,
   "modelFairSpread": null,
   "noVigHomeProb": 0.8571,
@@ -22984,9 +22995,20 @@
   "pick": "Dallas Mavericks ML +775 (BetMGM)",
   "pickDate": "2027-01-01",
   "pinnacleFairProb": 0.1429,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "BetMGM was still on the old +740/+775 after the market moved to about +570; the close confirmed it."
+    }
+   ],
+   "lesson": "A stale app price after a big market move is the cleanest soft-book-lag spot; the win itself is mostly luck at 13%.",
+   "whatHappened": "Dallas won 114-104 outright at BetMGM +775. DraftKings closed +530 (ESPN, 13 min before start): CLV +245 cents."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "win",
   "sheetRow": 218,
   "side": "Dallas Mavericks",
   "similar": [
@@ -23033,7 +23055,7 @@
   "stakeRec": 0.75,
   "start": "2027-01-01T19:40[America/Chicago]",
   "top3": true,
-  "ts": "2027-01-01T12:45:00Z",
+  "ts": "2027-01-02T12:45:00Z",
   "waitingOn": "",
   "why": "BetMGM +775 lags the market: Houston opened -16.5 / Mavs +740 Thursday night and the sharp books moved toward Dallas (Pinnacle +574, fair 14.3%; DraftKings +585); BetMGM is still on the old number. Flagg, Gafford and Martin are doubtful and Irving, Washington and Lively out, all known before Pinnacle's price; priced in as -0.5 pt uncertainty plus -0.7 pt because Pinnacle's ML is a bit rich next to its -15 spread (H32). DraftKings +585 via snapshot 7:23 AM ET. Best number: +775; still playable at +700, skip at +650.",
   "id": "2027-01-01-dal-hou-ml",
@@ -23048,9 +23070,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 310,
+  "closeMinutesBefore": 9,
+  "clv": -15,
   "condition": "",
   "confident": false,
   "date": "2027-01-01",
@@ -23076,7 +23098,7 @@
    "underdog",
    "rest-spot"
   ],
-  "final": null,
+  "final": "Toronto Raptors 130, LA Clippers 95",
   "game": "Los Angeles Clippers at Toronto Raptors",
   "labMatches": [],
   "league": "NBA",
@@ -23085,8 +23107,8 @@
   "line": null,
   "linePick": 295,
   "linePickTime": "2027-01-01T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "line-moved-against",
+  "margin": -35,
   "modelEdge": null,
   "modelFairSpread": null,
   "noVigHomeProb": 0.7429,
@@ -23098,9 +23120,25 @@
   "pick": "Los Angeles Clippers ML +295 (FanDuel)",
   "pickDate": "2027-01-01",
   "pinnacleFairProb": null,
-  "postmortem": null,
+  "postmortem": {
+   "category": "line value lost (closing line moved against us)",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": false,
+     "note": "FanDuel +295 was not better than the close."
+    },
+    {
+     "factor": "rest-spot",
+     "held": false,
+     "note": "Clippers on a road back-to-back were blown out; the market had priced it."
+    }
+   ],
+   "lesson": "Consensus-referenced NBA ML dogs without Pinnacle keep losing the close; treat them as weaker than Pinnacle-referenced ones.",
+   "whatHappened": "Toronto won 130-95. DraftKings closed Clippers +310 (9 min before): CLV -15 cents, the market moved away from LA."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 221,
   "side": "Los Angeles Clippers",
   "similar": [
@@ -23147,7 +23185,7 @@
   "stakeRec": 0.5,
   "start": "2027-01-01T18:40[America/Chicago]",
   "top3": false,
-  "ts": "2027-01-01T12:45:00Z",
+  "ts": "2027-01-02T12:45:00Z",
   "waitingOn": "",
   "why": "FanDuel +295 is the best price on the board (Kalshi +280 after fee, BetMGM +270, DraftKings +262). Clippers on a road back-to-back after losing at Cleveland, Kawhi out; Toronto without Barnes, Quickley and Poeltl questionable. All public before the price. DraftKings +262 via snapshot 7:23 AM ET. Best number: +295; still playable at +285, skip at +275.",
   "id": "2027-01-01-lac-tor-ml",
@@ -23162,9 +23200,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 212,
+  "closeMinutesBefore": 9,
+  "clv": 3,
   "condition": "",
   "confident": false,
   "date": "2027-01-01",
@@ -23190,7 +23228,7 @@
    "underdog",
    "rest-spot"
   ],
-  "final": null,
+  "final": "Detroit Pistons 119, Orlando Magic 104",
   "game": "Orlando Magic at Detroit Pistons",
   "labMatches": [],
   "league": "NBA",
@@ -23199,8 +23237,8 @@
   "line": null,
   "linePick": 215,
   "linePickTime": "2027-01-01T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "variance-close",
+  "margin": -15,
   "modelEdge": null,
   "modelFairSpread": null,
   "noVigHomeProb": 0.683,
@@ -23212,9 +23250,20 @@
   "pick": "Orlando Magic ML +215 (FanDuel)",
   "pickDate": "2027-01-01",
   "pinnacleFairProb": null,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "Small, price slightly beat the close."
+    }
+   ],
+   "lesson": "Fill picks are coin flips at the market price; stake stays at the minimum.",
+   "whatHappened": "Detroit won 119-104. DraftKings closed Magic +212 (9 min before): CLV +3 cents. Fill pick, about zero edge."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 222,
   "side": "Orlando Magic",
   "similar": [
@@ -23261,7 +23310,7 @@
   "stakeRec": 0.25,
   "start": "2027-01-01T18:40[America/Chicago]",
   "top3": false,
-  "ts": "2027-01-01T12:45:00Z",
+  "ts": "2027-01-02T12:45:00Z",
   "waitingOn": "",
   "why": "BEST AVAILABLE, NO EDGE: FanDuel +215 is above the consensus fair price (+1.0% in ROI terms) but level with DraftKings' no-vig price, so about zero edge. Magic on a back-to-back without Banchero and Wagner; Detroit without Cunningham. DraftKings +203 via snapshot 7:23 AM ET. Best number: +215; still playable at +210, skip at +200.",
   "id": "2027-01-01-orl-det-ml",
@@ -23276,9 +23325,9 @@
   "betType": "moneyline",
   "blendedRate": null,
   "checkAt": "",
-  "closeLine": null,
-  "closeMinutesBefore": null,
-  "clv": null,
+  "closeLine": 424,
+  "closeMinutesBefore": 11,
+  "clv": 150,
   "condition": "",
   "confident": false,
   "date": "2027-01-01",
@@ -23305,7 +23354,7 @@
    "rest-spot",
    "line-move"
   ],
-  "final": null,
+  "final": "Washington Wizards 101, San Antonio Spurs 120",
   "game": "San Antonio Spurs at Washington Wizards",
   "labMatches": [],
   "league": "NBA",
@@ -23314,8 +23363,8 @@
   "line": null,
   "linePick": 574,
   "linePickTime": "2027-01-01T06:23[America/Chicago]",
-  "lossReason": "",
-  "margin": null,
+  "lossReason": "variance-close",
+  "margin": -19,
   "modelEdge": null,
   "modelFairSpread": null,
   "noVigHomeProb": 0.1543,
@@ -23327,9 +23376,20 @@
   "pick": "Washington Wizards ML at Kalshi 14c (+574 after fee)",
   "pickDate": "2027-01-01",
   "pinnacleFairProb": null,
-  "postmortem": null,
+  "postmortem": {
+   "category": "good read, bad luck (variance)",
+   "factorCheck": [
+    {
+     "factor": "soft-book-lag",
+     "held": true,
+     "note": "Price far better than the close."
+    }
+   ],
+   "lesson": "Long-shot moneyline dogs lose most nights even with strong closing value; judge them by CLV over many bets.",
+   "whatHappened": "Spurs won 120-101. DraftKings closed Wizards +424 (11 min before): the 14c Kalshi price (+574 after fee) beat the close by 150 cents."
+  },
   "priorRate": null,
-  "result": "pending",
+  "result": "loss",
   "sheetRow": 220,
   "side": "Washington Wizards",
   "similar": [
@@ -23376,10 +23436,593 @@
   "stakeRec": 0.5,
   "start": "2027-01-01T16:10[America/Chicago]",
   "top3": true,
-  "ts": "2027-01-01T12:45:00Z",
+  "ts": "2027-01-02T12:45:00Z",
   "waitingOn": "",
   "why": "Kalshi's Wizards contract at 14c (+574 after its fee) beats every book (FanDuel +570, DraftKings +522). Spurs on the second night of a back-to-back after winning at Charlotte; Spurs ML eased from -940 to -740 overnight. Washington is thin (Porzingis out, Sarr doubtful, Davis trade just approved), all priced in. DraftKings +522 via snapshot 7:23 AM ET. Best number: 14c; still playable at 15c, skip at 16c.",
   "id": "2027-01-01-sas-was-ml",
   "gameKey": "nba|401910235"
+ },
+ {
+  "bestBook": "draftkings",
+  "bestContractPrice": null,
+  "bestLine": 147.5,
+  "bestOdds": -110,
+  "betTiming": "now",
+  "betType": "total",
+  "blendedRate": null,
+  "checkAt": "",
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": true,
+  "date": "2027-01-02",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.015,
+  "edgeTier": "edge",
+  "espnId": "401917961",
+  "estCover": 0.5388,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5438,
+   "modelAdj": 0,
+   "notes": "No Pinnacle line. marketBase: consensus fair 54.4% for Under 147.5 (the scanner; BetOnline 146 with the Under -115, ESPN Bet 146.5, every other app 147.5), moved to 147.5 by the landing-rate table (H24 caution).",
+   "outsideAdj": 0,
+   "similarAdj": -0.005,
+   "similarNote": "CBB soft-book-lag unders 3-5, three lost the close (2 Kalshi, 1 FanDuel): -0.5 pt.",
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "pace-total"
+  ],
+  "final": null,
+  "game": "Austin Peay Governors at West Florida Argonauts",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "none",
+  "leanSize": null,
+  "line": 147.5,
+  "linePick": 147.5,
+  "linePickTime": "2027-01-02T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": null,
+  "modelFairSpread": null,
+  "noVigHomeProb": null,
+  "number1": true,
+  "odds": -110,
+  "oddsEventId": "e9658e2b547e7b05b09ea929e9036a1e",
+  "openLine": 147.5,
+  "oppOdds": -110,
+  "pick": "Under 147.5 -110 (DraftKings)",
+  "pickDate": "2027-01-02",
+  "pinnacleFairProb": null,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 223,
+  "side": "Under",
+  "similar": [
+   {
+    "id": "2026-12-30-cit-uncg-u1415",
+    "result": "loss",
+    "why": "kalshi 141.5, CLV -1, line-moved-against"
+   },
+   {
+    "id": "2026-12-22-mer-tntc-u1795",
+    "result": "loss",
+    "why": "kalshi 179.5, CLV -2, line-moved-against"
+   },
+   {
+    "id": "2026-12-22-sju-psu-u1495",
+    "result": "win",
+    "why": "fanduel 149.5, CLV 2, win"
+   },
+   {
+    "id": "2026-12-19-uncg-etsu-u1435",
+    "result": "win",
+    "why": "fanduel 143.5, CLV 0, win"
+   },
+   {
+    "id": "2026-12-17-gb-und-u1485",
+    "result": "loss",
+    "why": "fanduel 148.5, CLV -3, line-moved-against"
+   },
+   {
+    "id": "2026-12-15-etamu-uca-u1445",
+    "result": "loss",
+    "why": "fanduel 144.5, CLV 1, opponent-hot-shooting"
+   }
+  ],
+  "situation": {
+   "band": "mid",
+   "role": "under",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.75,
+  "start": "2027-01-02T13:00[America/Chicago]",
+  "top3": true,
+  "ts": "2027-01-02T13:05:00Z",
+  "waitingOn": "",
+  "why": "EDGE +1.5%. DraftKings Under 147.5 -110 via snapshot 7:23 AM ET (ESPN hourly confirms 147.5 -110 at 7:19 AM ET, unchanged since it opened at 12:22 AM ET). BetOnline, the sharpest book with a line here (no Pinnacle), is at 146 with the Under -115 and ESPN Bet at 146.5, so the consensus fair price for Under 147.5 is 54.4%; DraftKings, FanDuel and BetMGM have not moved. Cut 0.5 pt because our earlier CBB app-lag unders went 3-5 with three losing the close. No injury news found. Best number: 147.5; still playable at 147; skip at 146.5. Bet now (apps lagging the sharp number).",
+  "id": "2027-01-02-apsu-uwf-u1475",
+  "gameKey": "cbb|401917961"
+ },
+ {
+  "bestBook": "fanduel",
+  "bestContractPrice": null,
+  "bestLine": 165.5,
+  "bestOdds": -110,
+  "betTiming": "now",
+  "betType": "total",
+  "blendedRate": null,
+  "checkAt": "",
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2027-01-02",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0042,
+  "edgeTier": "edge",
+  "espnId": "401922238",
+  "estCover": 0.528,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.533,
+   "modelAdj": 0,
+   "notes": "No Pinnacle line. marketBase: consensus fair 53.3% for Over 165.5 (BetOnline 167, DraftKings and BetMGM 166.5, FanDuel 165.5), converted from 167 (H24 caution). DraftKings moved 162.5 -> 166.5 since the open.",
+   "outsideAdj": 0,
+   "similarAdj": -0.005,
+   "similarNote": "CBB soft-book-lag overs 3-4, two lost the close: -0.5 pt.",
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "line-move",
+   "pace-total",
+   "own-model"
+  ],
+  "final": null,
+  "game": "Eastern Kentucky Colonels at Queens University Royals",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "none",
+  "leanSize": null,
+  "line": 165.5,
+  "linePick": 165.5,
+  "linePickTime": "2027-01-02T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": 0.3,
+  "modelFairSpread": -11.8,
+  "noVigHomeProb": null,
+  "number1": false,
+  "odds": -110,
+  "oddsEventId": "1a89684295980c82e58a9ffc5cb0b803",
+  "openLine": 162.5,
+  "oppOdds": -110,
+  "pick": "Over 165.5 -110 (FanDuel)",
+  "pickDate": "2027-01-02",
+  "pinnacleFairProb": null,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 224,
+  "side": "Over",
+  "similar": [
+   {
+    "id": "2026-12-30-tol-mich-o1665",
+    "result": "loss",
+    "why": "fanduel 166.5, CLV 2, our-cold-shooting"
+   },
+   {
+    "id": "2026-12-29-uva-clem-o1405",
+    "result": "loss",
+    "why": "fanduel 140.5, CLV -1, line-moved-against"
+   },
+   {
+    "id": "2026-12-20-uci-haw-o1425",
+    "result": "loss",
+    "why": "kalshi 142.5, CLV -2, line-moved-against"
+   },
+   {
+    "id": "2026-12-19-app-latech-o1295",
+    "result": "loss",
+    "why": "fanduel 129.5, CLV 2, our-cold-shooting"
+   },
+   {
+    "id": "2026-12-15-drex-pitt-o1365",
+    "result": "win",
+    "why": "draftkings 136.5, CLV 3, win"
+   },
+   {
+    "id": "2026-12-11-wyo-csu-o1485",
+    "result": "win",
+    "why": "fanduel 148.5, CLV 1, win"
+   }
+  ],
+  "situation": {
+   "band": "high",
+   "role": "over",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2027-01-02T13:00[America/Chicago]",
+  "top3": true,
+  "ts": "2027-01-02T13:05:00Z",
+  "waitingOn": "",
+  "why": "EDGE +0.4%. FanDuel Over 165.5 -110 via snapshot 7:23 AM ET; DraftKings is 166.5 -112. The total has climbed from 162.5 at the open to 166.5 on DraftKings and 167 at BetOnline, and FanDuel is a point behind: consensus fair 53.3% for Over 165.5. Our CBB ratings model has a fair total of 168.2 (agrees; second opinion only). Cut 0.5 pt for our earlier app-lag overs (3-4, two lost the close). Best number: 165.5; still playable at 166; skip at 166.5. Bet now (line moving our way).",
+  "id": "2027-01-02-eku-queens-o1655",
+  "gameKey": "cbb|401922238"
+ },
+ {
+  "bestBook": "fanduel",
+  "bestContractPrice": null,
+  "bestLine": null,
+  "bestOdds": 240,
+  "betTiming": "now",
+  "betType": "moneyline",
+  "blendedRate": null,
+  "checkAt": "",
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2027-01-02",
+  "decision": "",
+  "decisionNote": "",
+  "edge": -0.0017,
+  "edgeTier": "fill",
+  "espnId": "401910246",
+  "estCover": 0.2924,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.2974,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle no-vig 29.7% (Bulls +225 / Lakers -266). Our NBA fair line has Chicago at 38.5% (agrees; not counted). Giddey and Kessler questionable.",
+   "outsideAdj": 0,
+   "similarAdj": -0.005,
+   "similarNote": "NBA soft-book-lag ML dogs under +300 lost the close more often than not: -0.5 pt.",
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "underdog",
+   "own-model",
+   "lab"
+  ],
+  "final": null,
+  "game": "Los Angeles Lakers at Chicago Bulls",
+  "labMatches": [
+   {
+    "id": "L030",
+    "side": "other (Lakers spread)",
+    "stage": "forward-testing"
+   }
+  ],
+  "league": "NBA",
+  "leanSide": "none",
+  "leanSize": 0.0072,
+  "line": null,
+  "linePick": 240,
+  "linePickTime": "2027-01-02T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": null,
+  "modelFairSpread": 3.8,
+  "noVigHomeProb": 0.2977,
+  "number1": false,
+  "odds": 240,
+  "oddsEventId": "9d23a2619260a71988e5161681c994de",
+  "openLine": 255,
+  "oppOdds": -295,
+  "pick": "Chicago Bulls ML +240 (FanDuel)",
+  "pickDate": "2027-01-02",
+  "pinnacleFairProb": 0.2974,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 227,
+  "side": "Chicago Bulls",
+  "similar": [
+   {
+    "id": "2026-12-31-bkn-sac-ml",
+    "result": "loss",
+    "why": "fanduel 176, CLV 6, variance-close"
+   },
+   {
+    "id": "2026-12-30-hou-gsw-ml",
+    "result": "win",
+    "why": "fanduel 240, CLV 56, win"
+   },
+   {
+    "id": "2026-12-30-nop-det-ml",
+    "result": "loss",
+    "why": "kalshi 296, CLV -36, line-moved-against"
+   },
+   {
+    "id": "2026-12-27-mil-orl-ml",
+    "result": "loss",
+    "why": "fanduel 265, CLV -5, model-wrong-on-team"
+   },
+   {
+    "id": "2026-12-25-okc-min-ml",
+    "result": "win",
+    "why": "draftkings 170, CLV 25, win"
+   },
+   {
+    "id": "2026-12-25-sas-nyk-ml",
+    "result": "loss",
+    "why": "fanduel 180, CLV 25, variance-close"
+   }
+  ],
+  "situation": {
+   "band": "dog +150+",
+   "role": "underdog",
+   "timing": "midseason",
+   "venue": "home"
+  },
+  "sport": "nba",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.25,
+  "start": "2027-01-02T19:10[America/Chicago]",
+  "top3": false,
+  "ts": "2027-01-02T13:05:00Z",
+  "waitingOn": "",
+  "why": "BEST AVAILABLE, NO EDGE (-0.2%). FanDuel +240 is above Pinnacle's fair 29.7% before our 0.5-pt cut for NBA app-lag dogs, and the best of the four apps (Kalshi +257 is +240 after its fee, DraftKings +231). Josh Giddey questionable for Chicago, Walker Kessler questionable for LA. Our NBA fair line has the Lakers by only 3.8 (market 7.5). Lab angle L030 (forward-testing) likes the Lakers spread, the other side: tag only. Filler to reach 5 picks. Best number: +240; skip below +230. Bet now or not at all.",
+  "id": "2027-01-02-lal-chi-ml",
+  "gameKey": "nba|401910246"
+ },
+ {
+  "bestBook": "fanduel",
+  "bestContractPrice": null,
+  "bestLine": 134.5,
+  "bestOdds": -110,
+  "betTiming": "now",
+  "betType": "total",
+  "blendedRate": null,
+  "checkAt": "",
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2027-01-02",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0037,
+  "edgeTier": "edge",
+  "espnId": "401925668",
+  "estCover": 0.5275,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.5325,
+   "modelAdj": 0,
+   "notes": "No Pinnacle line. marketBase: consensus fair 53.25% for Over 134.5 (BetOnline 134.5 with the Over -125; DraftKings and BetMGM 135.5).",
+   "outsideAdj": 0,
+   "similarAdj": -0.005,
+   "similarNote": "CBB soft-book-lag overs 3-4, two lost the close: -0.5 pt.",
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "pace-total",
+   "own-model"
+  ],
+  "final": null,
+  "game": "Mississippi Valley State Delta Devils at Alabama State Hornets",
+  "labMatches": [],
+  "league": "NCAAM",
+  "leanSide": "none",
+  "leanSize": null,
+  "line": 134.5,
+  "linePick": 134.5,
+  "linePickTime": "2027-01-02T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": -3.7,
+  "modelFairSpread": 0.2,
+  "noVigHomeProb": null,
+  "number1": false,
+  "odds": -110,
+  "oddsEventId": "1f5d47ef99a7a38fe673e780d19362ec",
+  "openLine": 136.5,
+  "oppOdds": -110,
+  "pick": "Over 134.5 -110 (FanDuel)",
+  "pickDate": "2027-01-02",
+  "pinnacleFairProb": null,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 225,
+  "side": "Over",
+  "similar": [
+   {
+    "id": "2026-12-30-tol-mich-o1665",
+    "result": "loss",
+    "why": "fanduel 166.5, CLV 2, our-cold-shooting"
+   },
+   {
+    "id": "2026-12-29-uva-clem-o1405",
+    "result": "loss",
+    "why": "fanduel 140.5, CLV -1, line-moved-against"
+   },
+   {
+    "id": "2026-12-20-uci-haw-o1425",
+    "result": "loss",
+    "why": "kalshi 142.5, CLV -2, line-moved-against"
+   },
+   {
+    "id": "2026-12-19-app-latech-o1295",
+    "result": "loss",
+    "why": "fanduel 129.5, CLV 2, our-cold-shooting"
+   },
+   {
+    "id": "2026-12-15-drex-pitt-o1365",
+    "result": "win",
+    "why": "draftkings 136.5, CLV 3, win"
+   },
+   {
+    "id": "2026-12-11-wyo-csu-o1485",
+    "result": "win",
+    "why": "fanduel 148.5, CLV 1, win"
+   }
+  ],
+  "situation": {
+   "band": "low",
+   "role": "over",
+   "timing": "early-season",
+   "venue": "home"
+  },
+  "sport": "cbb",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2027-01-02T15:00[America/Chicago]",
+  "top3": true,
+  "ts": "2027-01-02T13:05:00Z",
+  "waitingOn": "",
+  "why": "EDGE +0.4%. FanDuel Over 134.5 -110 via snapshot 7:23 AM ET. BetOnline deals the same 134.5 but charges -125 for the Over (fair about 53% Over), DraftKings and BetMGM are at 135.5: FanDuel is the cheap Over. Our CBB ratings model has a fair total of 141.7 (agrees by 7; second opinion only, not counted). The total has bounced 136.5 -> 133.5 -> 135.5 overnight. Cut 0.5 pt for our earlier app-lag overs. Best number: 134.5; skip at 135.5 -110 or higher. Bet now (app lagging the sharp price).",
+  "id": "2027-01-02-mvsu-alst-o1345",
+  "gameKey": "cbb|401925668"
+ },
+ {
+  "bestBook": "fanduel",
+  "bestContractPrice": null,
+  "bestLine": null,
+  "bestOdds": 172,
+  "betTiming": "now",
+  "betType": "moneyline",
+  "blendedRate": null,
+  "checkAt": "",
+  "closeLine": null,
+  "closeMinutesBefore": null,
+  "clv": null,
+  "condition": "",
+  "confident": false,
+  "date": "2027-01-02",
+  "decision": "",
+  "decisionNote": "",
+  "edge": 0.0004,
+  "edgeTier": "edge",
+  "espnId": "401910242",
+  "estCover": 0.368,
+  "estParts": {
+   "blended": 0,
+   "infoAdj": 0,
+   "labAdj": 0,
+   "marketBase": 0.373,
+   "modelAdj": 0,
+   "notes": "marketBase: Pinnacle no-vig 37.3% (Knicks +160 / Nuggets -183, 7:23 AM ET). Our NBA fair line has the Knicks at 43.7% (agrees; not counted). Anunoby questionable and Clarkson out are in Pinnacle's price.",
+   "outsideAdj": 0,
+   "similarAdj": -0.005,
+   "similarNote": "NBA soft-book-lag ML dogs under +300: 5-10, CLV -6.8 cents (n12), 7 NBA ML dog losses lost the close: -0.5 pt.",
+   "uncertaintyAdj": 0
+  },
+  "factors": [
+   "soft-book-lag",
+   "underdog",
+   "own-model",
+   "rest-spot"
+  ],
+  "final": null,
+  "game": "New York Knicks at Denver Nuggets",
+  "labMatches": [],
+  "league": "NBA",
+  "leanSide": "none",
+  "leanSize": 0.0037,
+  "line": null,
+  "linePick": 172,
+  "linePickTime": "2027-01-02T06:23[America/Chicago]",
+  "lossReason": "",
+  "margin": null,
+  "modelEdge": null,
+  "modelFairSpread": -2,
+  "noVigHomeProb": 0.6233,
+  "number1": false,
+  "odds": 172,
+  "oddsEventId": "8d6588822c9860e0e6caa1e7dc4f0d7f",
+  "openLine": 147,
+  "oppOdds": -205,
+  "pick": "New York Knicks ML +172 (FanDuel)",
+  "pickDate": "2027-01-02",
+  "pinnacleFairProb": 0.373,
+  "postmortem": null,
+  "priorRate": null,
+  "result": "pending",
+  "sheetRow": 226,
+  "side": "New York Knicks",
+  "similar": [
+   {
+    "id": "2026-12-31-bkn-sac-ml",
+    "result": "loss",
+    "why": "fanduel 176, CLV 6, variance-close"
+   },
+   {
+    "id": "2026-12-30-hou-gsw-ml",
+    "result": "win",
+    "why": "fanduel 240, CLV 56, win"
+   },
+   {
+    "id": "2026-12-30-nop-det-ml",
+    "result": "loss",
+    "why": "kalshi 296, CLV -36, line-moved-against"
+   },
+   {
+    "id": "2026-12-27-mil-orl-ml",
+    "result": "loss",
+    "why": "fanduel 265, CLV -5, model-wrong-on-team"
+   },
+   {
+    "id": "2026-12-25-okc-min-ml",
+    "result": "win",
+    "why": "draftkings 170, CLV 25, win"
+   },
+   {
+    "id": "2026-12-25-sas-nyk-ml",
+    "result": "loss",
+    "why": "fanduel 180, CLV 25, variance-close"
+   }
+  ],
+  "situation": {
+   "band": "dog +150+",
+   "role": "underdog",
+   "timing": "midseason",
+   "venue": "away"
+  },
+  "sport": "nba",
+  "sportsDataHomeProb": null,
+  "src": "picks",
+  "stakeRec": 0.5,
+  "start": "2027-01-02T16:10[America/Chicago]",
+  "top3": false,
+  "ts": "2027-01-02T13:05:00Z",
+  "waitingOn": "",
+  "why": "EDGE +0.04% (about zero). FanDuel +172 is the best price on the board (Kalshi +163 before its fee, BetMGM +160, DraftKings +155) and beats Pinnacle's fair 37.3%, but only by a hair after a 0.5-pt cut for our NBA app-lag dogs. Knicks on the third game of a western trip at altitude, OG Anunoby questionable, Jordan Clarkson out (scout, NBA report; already in the price). Our NBA fair line has Denver -2 (the market -4.5), agreeing with New York. Best number: +172; still playable at +170; skip at +165. Bet now (app above the sharp price).",
+  "id": "2027-01-02-nyk-den-ml",
+  "gameKey": "nba|401910242"
  }
 ]
