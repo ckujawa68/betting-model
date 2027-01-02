@@ -1,186 +1,186 @@
 {
- "builtAt": "2027-01-01T20:40+00:00",
- "date": "2027-01-01",
- "target": "2027-01-01T22:00+00:00",
+ "builtAt": "2027-01-02T17:50+00:00",
+ "date": "2027-01-02",
+ "target": "2027-01-02T19:00+00:00",
  "picks": [
   {
-   "id": "2027-01-01-chso-long-p35",
+   "id": "2027-01-02-apsu-uwf-u1475",
    "league": "cbb",
-   "espnId": "401924031",
-   "pick": "Charleston Southern +3.5 -110 (FanDuel)",
-   "game": "Charleston Southern Buccaneers at Longwood Lancers",
-   "start": "2027-01-01T22:00+00:00",
+   "espnId": "401917961",
+   "pick": "Under 147.5 -110 (DraftKings)",
+   "game": "Austin Peay Governors at West Florida Argonauts",
+   "start": "2027-01-02T19:00+00:00",
    "edgeTier": "edge",
    "top3": true,
-   "number1": false,
+   "number1": true,
    "morning": {
-    "book": "fanduel",
-    "line": 3.5,
+    "book": "draftkings",
+    "line": 147.5,
     "price": -110
    },
-   "side": "away",
-   "market": "spreads",
-   "home": "Longwood Lancers",
-   "away": "Charleston Southern Buccaneers",
+   "side": "under",
+   "market": "totals",
+   "home": "West Florida Argonauts",
+   "away": "Austin Peay Governors",
    "now": {
-    "book": "kalshi",
-    "line": 3.5,
-    "price": 113,
-    "at": "2027-01-01T20:40+00:00"
+    "book": "draftkings",
+    "line": 144.5,
+    "price": -109,
+    "at": "2027-01-02T17:50+00:00"
    },
    "draftkingsNow": null,
    "pinnacleMove": null,
-   "edgeMorning": 0.0102,
-   "edgeNow": 0.0175,
+   "edgeMorning": 0.015,
+   "edgeNow": 0.0136,
    "verdict": "STILL GOOD",
    "why": "edge still there; market steady",
    "snapshots": {
-    "morning": "2027-01-01T12:23+00:00",
-    "latest": "2027-01-01T20:40+00:00"
+    "morning": "2027-01-02T12:23+00:00",
+    "latest": "2027-01-02T17:50+00:00"
    }
   },
   {
-   "id": "2027-01-01-sas-was-ml",
-   "league": "nba",
-   "espnId": "401910235",
-   "pick": "Washington Wizards ML at Kalshi 14c (+574 after fee)",
-   "game": "San Antonio Spurs at Washington Wizards",
-   "start": "2027-01-01T22:10+00:00",
+   "id": "2027-01-02-mvsu-alst-o1345",
+   "league": "cbb",
+   "espnId": "401925668",
+   "pick": "Over 134.5 -110 (FanDuel)",
+   "game": "Mississippi Valley State Delta Devils at Alabama State Hornets",
+   "start": "2027-01-02T21:00+00:00",
    "edgeTier": "edge",
    "top3": true,
    "number1": false,
    "morning": {
-    "book": "kalshi",
-    "line": null,
-    "price": 574
-   },
-   "side": "home",
-   "market": "h2h",
-   "home": "Washington Wizards",
-   "away": "San Antonio Spurs",
-   "now": {
     "book": "fanduel",
-    "line": null,
-    "price": 450,
-    "at": "2027-01-01T20:40+00:00"
+    "line": 134.5,
+    "price": -110
+   },
+   "side": "over",
+   "market": "totals",
+   "home": "Alabama St Hornets",
+   "away": "Miss Valley St Delta Devils",
+   "now": {
+    "book": "draftkings",
+    "line": 133.5,
+    "price": -109,
+    "at": "2027-01-02T17:50+00:00"
    },
    "draftkingsNow": null,
    "pinnacleMove": null,
-   "edgeMorning": 0.0059,
-   "edgeNow": 0.0172,
+   "edgeMorning": 0.0037,
+   "edgeNow": 0.0146,
    "verdict": "STILL GOOD",
    "why": "edge still there; market steady",
    "snapshots": {
-    "morning": "2027-01-01T12:23+00:00",
-    "latest": "2027-01-01T20:40+00:00"
+    "morning": "2027-01-02T12:23+00:00",
+    "latest": "2027-01-02T17:50+00:00"
    }
   },
   {
-   "id": "2027-01-01-lac-tor-ml",
+   "id": "2027-01-02-eku-queens-o1655",
+   "league": "cbb",
+   "espnId": "401922238",
+   "pick": "Over 165.5 -110 (FanDuel)",
+   "game": "Eastern Kentucky Colonels at Queens University Royals",
+   "start": "2027-01-02T19:00+00:00",
+   "edgeTier": "edge",
+   "top3": true,
+   "number1": false,
+   "morning": {
+    "book": "fanduel",
+    "line": 165.5,
+    "price": -110
+   },
+   "side": "over",
+   "market": "totals",
+   "home": "Queens University Royals",
+   "away": "Eastern Kentucky Colonels",
+   "now": {
+    "book": "draftkings",
+    "line": 166.5,
+    "price": -105,
+    "at": "2027-01-02T17:50+00:00"
+   },
+   "draftkingsNow": null,
+   "pinnacleMove": null,
+   "edgeMorning": 0.0042,
+   "edgeNow": 0.0006,
+   "verdict": "SKIP",
+   "why": "edge gone at the best current price",
+   "snapshots": {
+    "morning": "2027-01-02T12:23+00:00",
+    "latest": "2027-01-02T17:50+00:00"
+   }
+  },
+  {
+   "id": "2027-01-02-nyk-den-ml",
    "league": "nba",
-   "espnId": "401910237",
-   "pick": "Los Angeles Clippers ML +295 (FanDuel)",
-   "game": "Los Angeles Clippers at Toronto Raptors",
-   "start": "2027-01-02T00:40+00:00",
+   "espnId": "401910242",
+   "pick": "New York Knicks ML +172 (FanDuel)",
+   "game": "New York Knicks at Denver Nuggets",
+   "start": "2027-01-02T22:10+00:00",
    "edgeTier": "edge",
    "top3": false,
    "number1": false,
    "morning": {
     "book": "fanduel",
     "line": null,
-    "price": 295
+    "price": 172
    },
    "side": "away",
    "market": "h2h",
-   "home": "Toronto Raptors",
-   "away": "Los Angeles Clippers",
+   "home": "Denver Nuggets",
+   "away": "New York Knicks",
    "now": {
     "book": "fanduel",
     "line": null,
-    "price": 315,
-    "at": "2027-01-01T20:40+00:00"
+    "price": 144,
+    "at": "2027-01-02T17:50+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": null,
-   "edgeMorning": 0.0039,
-   "edgeNow": 0.0127,
-   "verdict": "STILL GOOD",
-   "why": "edge still there; market steady",
+   "pinnacleMove": 0.0347,
+   "edgeMorning": 0.0004,
+   "edgeNow": -0.0071,
+   "verdict": "SKIP",
+   "why": "edge gone at the best current price",
    "snapshots": {
-    "morning": "2027-01-01T12:23+00:00",
-    "latest": "2027-01-01T20:40+00:00"
+    "morning": "2027-01-02T12:23+00:00",
+    "latest": "2027-01-02T17:50+00:00"
    }
   },
   {
-   "id": "2027-01-01-orl-det-ml",
+   "id": "2027-01-02-lal-chi-ml",
    "league": "nba",
-   "espnId": "401910236",
-   "pick": "Orlando Magic ML +215 (FanDuel)",
-   "game": "Orlando Magic at Detroit Pistons",
-   "start": "2027-01-02T00:40+00:00",
+   "espnId": "401910246",
+   "pick": "Chicago Bulls ML +240 (FanDuel)",
+   "game": "Los Angeles Lakers at Chicago Bulls",
+   "start": "2027-01-03T01:10+00:00",
    "edgeTier": "fill",
    "top3": false,
    "number1": false,
    "morning": {
     "book": "fanduel",
     "line": null,
-    "price": 215
+    "price": 240
    },
-   "side": "away",
+   "side": "home",
    "market": "h2h",
-   "home": "Detroit Pistons",
-   "away": "Orlando Magic",
+   "home": "Chicago Bulls",
+   "away": "Los Angeles Lakers",
    "now": {
-    "book": "draftkings",
+    "book": "fanduel",
     "line": null,
-    "price": 212,
-    "at": "2027-01-01T20:40+00:00"
+    "price": 250,
+    "at": "2027-01-02T17:50+00:00"
    },
    "draftkingsNow": null,
-   "pinnacleMove": null,
-   "edgeMorning": -0.0005,
-   "edgeNow": 0.008,
-   "verdict": "STILL GOOD",
-   "why": "edge still there; market steady",
-   "snapshots": {
-    "morning": "2027-01-01T12:23+00:00",
-    "latest": "2027-01-01T20:40+00:00"
-   }
-  },
-  {
-   "id": "2027-01-01-dal-hou-ml",
-   "league": "nba",
-   "espnId": "401910239",
-   "pick": "Dallas Mavericks ML +775 (BetMGM)",
-   "game": "Dallas Mavericks at Houston Rockets",
-   "start": "2027-01-02T01:40+00:00",
-   "edgeTier": "edge",
-   "top3": true,
-   "number1": true,
-   "morning": {
-    "book": "betmgm",
-    "line": null,
-    "price": 775
-   },
-   "side": "away",
-   "market": "h2h",
-   "home": "Houston Rockets",
-   "away": "Dallas Mavericks",
-   "now": {
-    "book": "betmgm",
-    "line": null,
-    "price": 525,
-    "at": "2027-01-01T20:40+00:00"
-   },
-   "draftkingsNow": null,
-   "pinnacleMove": 0.0095,
-   "edgeMorning": 0.0166,
-   "edgeNow": -0.0197,
+   "pinnacleMove": -0.0149,
+   "edgeMorning": -0.0017,
+   "edgeNow": -0.0082,
    "verdict": "SKIP",
-   "why": "edge gone at the best current price",
+   "why": "still no edge (fill pick)",
    "snapshots": {
-    "morning": "2027-01-01T12:23+00:00",
-    "latest": "2027-01-01T20:40+00:00"
+    "morning": "2027-01-02T12:23+00:00",
+    "latest": "2027-01-02T17:50+00:00"
    }
   }
  ],
