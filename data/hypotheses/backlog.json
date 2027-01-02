@@ -8291,5 +8291,58 @@
    }
   },
   "checked": "2027-01-02"
+ },
+ {
+  "sport": "cbb",
+  "market": "total",
+  "bet": "over",
+  "when": [
+   "low_major",
+   "weekend",
+   "tot_high"
+  ],
+  "title": "Weekend low-major high totals go over",
+  "story": "On busy Saturdays sharp money and book attention go to the high-major slate, so low-major totals are set from stale pace numbers and move late; high totals in fast low-major games are shaded toward the under because the public rarely bets overs on games it does not watch.",
+  "id": "L106",
+  "source": "story",
+  "since": "2027-01-02",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nhl",
+  "market": "total",
+  "bet": "under",
+  "when": [
+   "tot_high",
+   "either_b2b"
+  ],
+  "title": "NHL high totals with a tired team go under",
+  "story": "A 6.5 total assumes normal pace; a team on the second night of a back-to-back plays fewer shifts in the offensive zone and often starts its backup goalie only when the number already accounts for it, so the total stays too high when the starter plays tired.",
+  "id": "L107",
+  "source": "story",
+  "since": "2027-01-02",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
+ },
+ {
+  "sport": "nba",
+  "market": "spread",
+  "bet": "team",
+  "when": [
+   "dog",
+   "steam_against",
+   "line_7_12"
+  ],
+  "title": "NBA big dogs after steam against them",
+  "story": "Injury and rest news moves NBA lines fast and the market may overreact on 7-12 point underdogs, pushing the number past fair by tip-off, so a big dog the market has moved against covers more often than its closing line says.",
+  "id": "L108",
+  "source": "story",
+  "since": "2027-01-02",
+  "status": "",
+  "createdBy": "picks-run",
+  "stage": "new"
  }
 ]
