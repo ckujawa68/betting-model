@@ -1,9 +1,9 @@
 {
  "model": "eng3-ratings-v0",
- "asof": "2027-01-01",
+ "asof": "2027-01-02",
  "season": "2026-27",
- "gamesUsed": 256,
- "hca": 0.26,
+ "gamesUsed": 265,
+ "hca": 0.243,
  "prior": "2025-26 (557 games)",
  "ratings": [
   {
@@ -23,24 +23,32 @@
    "rating": 0.44
   },
   {
-   "team": "Reading",
-   "rating": 0.36
-  },
-  {
    "team": "Cardiff City",
    "rating": 0.34
   },
   {
-   "team": "Milton Keynes Dons",
-   "rating": 0.27
+   "team": "Reading",
+   "rating": 0.32
   },
   {
-   "team": "Oxford United",
-   "rating": 0.24
+   "team": "Milton Keynes Dons",
+   "rating": 0.31
+  },
+  {
+   "team": "Leicester City",
+   "rating": 0.23
   },
   {
    "team": "Sheffield Wednesday",
-   "rating": 0.24
+   "rating": 0.23
+  },
+  {
+   "team": "Notts County",
+   "rating": 0.21
+  },
+  {
+   "team": "Oxford United",
+   "rating": 0.21
   },
   {
    "team": "Bolton Wanderers",
@@ -48,23 +56,15 @@
   },
   {
    "team": "Bradford City",
-   "rating": 0.2
-  },
-  {
-   "team": "Notts County",
    "rating": 0.19
   },
   {
-   "team": "Leicester City",
-   "rating": 0.17
-  },
-  {
    "team": "Leyton Orient",
-   "rating": 0.07
+   "rating": 0.1
   },
   {
    "team": "Wycombe Wanderers",
-   "rating": 0.06
+   "rating": -0.0
   },
   {
    "team": "Plymouth Argyle",
@@ -79,12 +79,16 @@
    "rating": -0.1
   },
   {
-   "team": "Doncaster Rovers",
-   "rating": -0.14
+   "team": "Stevenage",
+   "rating": -0.12
   },
   {
-   "team": "Stevenage",
-   "rating": -0.14
+   "team": "Doncaster Rovers",
+   "rating": -0.15
+  },
+  {
+   "team": "Peterborough United",
+   "rating": -0.19
   },
   {
    "team": "Port Vale",
@@ -96,23 +100,19 @@
   },
   {
    "team": "Wigan Athletic",
-   "rating": -0.23
-  },
-  {
-   "team": "Peterborough United",
-   "rating": -0.28
+   "rating": -0.22
   },
   {
    "team": "Rotherham United",
    "rating": -0.28
   },
   {
-   "team": "Barnsley",
+   "team": "Burton Albion",
    "rating": -0.31
   },
   {
-   "team": "Burton Albion",
-   "rating": -0.31
+   "team": "Barnsley",
+   "rating": -0.33
   },
   {
    "team": "Northampton Town",
@@ -123,12 +123,12 @@
    "rating": -0.42
   },
   {
-   "team": "AFC Wimbledon",
-   "rating": -0.57
+   "team": "Bromley",
+   "rating": -0.65
   },
   {
-   "team": "Bromley",
-   "rating": -0.63
+   "team": "AFC Wimbledon",
+   "rating": -0.66
   }
  ]
 }

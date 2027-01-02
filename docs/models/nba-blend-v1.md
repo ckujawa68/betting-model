@@ -1,6 +1,6 @@
 # NBA market blend (`nba-blend-v1`)
 
-*Challenger, NBA. Card rebuilt 2027-01-01.*
+*Challenger, NBA. Card rebuilt 2027-01-02.*
 
 ## What it does
 The NBA ratings model shrunk toward the posted spread.

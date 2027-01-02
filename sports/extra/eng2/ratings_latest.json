@@ -1,82 +1,82 @@
 {
  "model": "eng2-ratings-v0",
- "asof": "2027-01-01",
+ "asof": "2027-01-02",
  "season": "2026-27",
- "gamesUsed": 288,
- "hca": 0.289,
+ "gamesUsed": 300,
+ "hca": 0.314,
  "prior": "2025-26 (557 games)",
  "ratings": [
   {
    "team": "Middlesbrough",
-   "rating": 0.46
+   "rating": 0.6
+  },
+  {
+   "team": "West Ham United",
+   "rating": 0.43
   },
   {
    "team": "Coventry City",
    "rating": 0.42
   },
   {
-   "team": "West Ham United",
-   "rating": 0.42
-  },
-  {
    "team": "Norwich City",
-   "rating": 0.34
+   "rating": 0.39
   },
   {
-   "team": "Wolverhampton Wanderers",
-   "rating": 0.29
+   "team": "Southampton",
+   "rating": 0.28
   },
   {
    "team": "Ipswich Town",
    "rating": 0.27
   },
   {
-   "team": "Southampton",
+   "team": "Birmingham City",
    "rating": 0.26
   },
   {
-   "team": "Birmingham City",
-   "rating": 0.25
-  },
-  {
-   "team": "Sheffield United",
-   "rating": 0.2
-  },
-  {
-   "team": "Stoke City",
-   "rating": 0.15
+   "team": "Wolverhampton Wanderers",
+   "rating": 0.24
   },
   {
    "team": "Swansea City",
+   "rating": 0.17
+  },
+  {
+   "team": "Sheffield United",
    "rating": 0.14
   },
   {
+   "team": "Stoke City",
+   "rating": 0.13
+  },
+  {
    "team": "West Bromwich Albion",
-   "rating": 0.12
+   "rating": 0.13
   },
   {
    "team": "Hull City",
    "rating": 0.07
   },
   {
-   "team": "Wrexham",
-   "rating": 0.07
-  },
-  {
    "team": "Queens Park Rangers",
-   "rating": 0.04
-  },
-  {
-   "team": "Cardiff City",
-   "rating": -0.0
+   "rating": 0.06
   },
   {
    "team": "Millwall",
+   "rating": 0.05
+  },
+  {
+   "team": "Wrexham",
+   "rating": 0.03
+  },
+  {
+   "team": "Cardiff City",
    "rating": -0.01
   },
   {
    "team": "Bolton Wanderers",
-   "rating": -0.1
+   "rating": -0.06
   },
   {
    "team": "Leicester City",
@@ -92,31 +92,31 @@
   },
   {
    "team": "Blackburn Rovers",
-   "rating": -0.16
-  },
-  {
-   "team": "Preston North End",
-   "rating": -0.19
-  },
-  {
-   "team": "Charlton Athletic",
-   "rating": -0.24
+   "rating": -0.15
   },
   {
    "team": "Burnley",
-   "rating": -0.29
+   "rating": -0.23
+  },
+  {
+   "team": "Charlton Athletic",
+   "rating": -0.27
   },
   {
    "team": "Derby County",
-   "rating": -0.31
+   "rating": -0.32
+  },
+  {
+   "team": "Preston North End",
+   "rating": -0.32
   },
   {
    "team": "Lincoln City",
-   "rating": -0.37
+   "rating": -0.42
   },
   {
    "team": "Watford",
-   "rating": -0.42
+   "rating": -0.45
   },
   {
    "team": "Sheffield Wednesday",
@@ -124,7 +124,7 @@
   },
   {
    "team": "Bristol City",
-   "rating": -0.61
+   "rating": -0.62
   }
  ]
 }

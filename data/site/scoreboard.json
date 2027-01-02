@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:23+00:00",
+ "updated": "2027-01-02T12:28+00:00",
  "about": "Market scoreboard: every model and pick track scored against the market's no-vig line.\n\nFor each graded bet we know three things:\n  p  the track's own probability that its side wins (estCover for real and practice picks,\n     Phi(edge / sigma) for the college basketball models),\n  q  the market's no-vig probability for the same side at the price taken,\n  y  whether it won (pushes and voids are left out of the probability scores).\nScores per track:\n  logLoss vs marketLogLoss on the same bets; skill = marketLogLoss - logLoss (positive = the track's\n  probabilities beat the market's; negative = the market was the better forecaster),\n  brier, and closing-line value: points (spreads and totals), share that beat the close, and CLV as\n  probability (points x the cover-probability slope at the line, phi(0) / sigma for the sport).\n\nThe college basketball models are also scored on EVERY game on the morning board (data/model_board),\nnot only the games they bet, which is the fairest test of a fair line: the champion (cbb-ratings-v1)\nand the market-blended challenger (cbb-blend-v1) on the same games.\n\nMarket price: both sides from the odds snapshot when the pick has them (model picks and the board);\notherwise the price taken with a standard two-way margin removed (MARGIN), marked \"assumed\".",
  "reading": "skill > 0 means the track's probabilities beat the market's no-vig line on the same bets. A track that only says 50% scores the same as the market. Small samples swing a lot: about 400 scored bets are needed before a skill of +0.005 means much.",
  "tracks": [
@@ -143,45 +143,45 @@
    "id": "model-board-raw",
    "label": "CBB ratings model, every game",
    "kind": "board",
-   "graded": 669,
-   "w": 316,
-   "l": 353,
+   "graded": 681,
+   "w": 324,
+   "l": 357,
    "p": 0,
-   "hit": 0.472,
-   "units": -66.22,
+   "hit": 0.476,
+   "units": -63.11,
    "pending": 0,
-   "scored": 669,
-   "logLoss": 0.7351,
-   "marketLogLoss": 0.6928,
-   "skill": -0.0422,
-   "brier": 0.2694,
+   "scored": 681,
+   "logLoss": 0.7332,
+   "marketLogLoss": 0.6927,
+   "skill": -0.0404,
+   "brier": 0.2685,
    "marketBrier": 0.2498,
-   "avgSaid": 0.603,
-   "avgMarket": 0.5,
+   "avgSaid": 0.602,
+   "avgMarket": 0.501,
    "marketFrom": {
-    "snapshot": 638,
+    "snapshot": 650,
     "assumed": 31
    },
    "clv": {
-    "n": 509,
-    "avgPts": 0.01,
-    "beatClose": 0.236,
-    "avgProb": 0.0002,
+    "n": 521,
+    "avgPts": -0.0,
+    "beatClose": 0.232,
+    "avgProb": -0.0001,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "50%-53%",
-     "n": 113,
+     "n": 120,
      "said": 0.514,
-     "hit": 0.46
+     "hit": 0.458
     },
     {
      "bin": "53%-56%",
-     "n": 110,
+     "n": 113,
      "said": 0.546,
-     "hit": 0.445
+     "hit": 0.46
     },
     {
      "bin": "56%-60%",
@@ -191,15 +191,15 @@
     },
     {
      "bin": "60%-70%",
-     "n": 227,
+     "n": 228,
      "said": 0.647,
-     "hit": 0.493
+     "hit": 0.496
     },
     {
      "bin": "70%-100%",
-     "n": 68,
-     "said": 0.746,
-     "hit": 0.471
+     "n": 69,
+     "said": 0.745,
+     "hit": 0.478
     }
    ],
    "note": "Champion cbb-ratings-v1 on every game on the morning board, its side of each. Probability = Phi(edge / sigma)."
@@ -208,39 +208,39 @@
    "id": "model-board-blend",
    "label": "CBB market blend, every game",
    "kind": "board",
-   "graded": 638,
-   "w": 301,
-   "l": 337,
+   "graded": 649,
+   "w": 309,
+   "l": 340,
    "p": 0,
-   "hit": 0.472,
-   "units": -63.85,
+   "hit": 0.476,
+   "units": -59.75,
    "pending": 0,
-   "scored": 638,
+   "scored": 649,
    "logLoss": 0.694,
-   "marketLogLoss": 0.6928,
-   "skill": -0.0012,
+   "marketLogLoss": 0.6927,
+   "skill": -0.0013,
    "brier": 0.2504,
    "marketBrier": 0.2498,
-   "avgSaid": 0.509,
+   "avgSaid": 0.508,
    "avgMarket": 0.5,
    "marketFrom": {
-    "snapshot": 638,
+    "snapshot": 649,
     "assumed": 0
    },
    "clv": {
-    "n": 478,
-    "avgPts": 0.01,
-    "beatClose": 0.245,
-    "avgProb": 0.0005,
+    "n": 489,
+    "avgPts": 0.0,
+    "beatClose": 0.241,
+    "avgProb": 0.0001,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "50%-53%",
-     "n": 637,
-     "said": 0.509,
-     "hit": 0.473
+     "n": 648,
+     "said": 0.508,
+     "hit": 0.477
     },
     {
      "bin": "53%-56%",
@@ -255,45 +255,45 @@
    "id": "model-picks-raw",
    "label": "CBB ratings model, its bets",
    "kind": "picks",
-   "graded": 378,
-   "w": 178,
+   "graded": 380,
+   "w": 180,
    "l": 200,
    "p": 0,
-   "hit": 0.471,
-   "units": -39.21,
-   "pending": 54,
-   "scored": 362,
-   "logLoss": 0.7792,
-   "marketLogLoss": 0.6939,
-   "skill": -0.0853,
-   "brier": 0.2896,
-   "marketBrier": 0.2504,
+   "hit": 0.474,
+   "units": -37.47,
+   "pending": 52,
+   "scored": 364,
+   "logLoss": 0.7773,
+   "marketLogLoss": 0.6938,
+   "skill": -0.0835,
+   "brier": 0.2887,
+   "marketBrier": 0.2503,
    "avgSaid": 0.668,
    "avgMarket": 0.502,
    "marketFrom": {
-    "snapshot": 362,
+    "snapshot": 364,
     "assumed": 0
    },
    "clv": {
-    "n": 378,
+    "n": 380,
     "avgPts": 0.27,
-    "beatClose": 0.233,
-    "avgProb": 0.0099,
+    "beatClose": 0.232,
+    "avgProb": 0.0098,
     "centsN": 0,
     "avgCents": null
    },
    "calibration": [
     {
      "bin": "60%-70%",
-     "n": 282,
-     "said": 0.647,
-     "hit": 0.468
+     "n": 283,
+     "said": 0.646,
+     "hit": 0.47
     },
     {
      "bin": "70%-100%",
-     "n": 80,
-     "said": 0.743,
-     "hit": 0.475
+     "n": 81,
+     "said": 0.742,
+     "hit": 0.481
     }
    ],
    "note": "Model-only picks at |edge| >= 3."

@@ -1,22 +1,22 @@
 {
  "model": "chky-ratings-v0",
- "asof": "2027-01-01",
+ "asof": "2027-01-02",
  "season": "2026-27",
- "gamesUsed": 556,
- "hca": 0.378,
+ "gamesUsed": 567,
+ "hca": 0.377,
  "prior": "2025-26 (1148 games)",
  "ratings": [
   {
-   "team": "Quinnipiac Bobcats",
-   "rating": 0.78
-  },
-  {
    "team": "Dartmouth Big Green",
-   "rating": 0.76
+   "rating": 0.79
   },
   {
    "team": "Providence Friars",
-   "rating": 0.74
+   "rating": 0.79
+  },
+  {
+   "team": "Quinnipiac Bobcats",
+   "rating": 0.78
   },
   {
    "team": "Michigan Wolverines",
@@ -28,30 +28,30 @@
   },
   {
    "team": "Denver Pioneers",
-   "rating": 0.6
-  },
-  {
-   "team": "Minnesota Duluth Bulldogs",
-   "rating": 0.57
+   "rating": 0.63
   },
   {
    "team": "North Dakota Fighting Hawks",
-   "rating": 0.55
+   "rating": 0.61
+  },
+  {
+   "team": "Minnesota Duluth Bulldogs",
+   "rating": 0.58
   },
   {
    "team": "Western Michigan Broncos",
-   "rating": 0.52
+   "rating": 0.53
   },
   {
    "team": "Augustana (SD) Vikings",
    "rating": 0.41
   },
   {
-   "team": "Merrimack Warriors",
-   "rating": 0.37
+   "team": "Michigan State Spartans",
+   "rating": 0.38
   },
   {
-   "team": "Michigan State Spartans",
+   "team": "Merrimack Warriors",
    "rating": 0.37
   },
   {
@@ -63,31 +63,31 @@
    "rating": 0.27
   },
   {
+   "team": "Miami (OH) RedHawks",
+   "rating": 0.24
+  },
+  {
    "team": "Colorado College Tigers",
-   "rating": 0.22
+   "rating": 0.23
   },
   {
    "team": "Cornell Big Red",
    "rating": 0.2
   },
   {
-   "team": "Miami (OH) RedHawks",
-   "rating": 0.2
-  },
-  {
    "team": "Omaha Mavericks",
-   "rating": 0.18
+   "rating": 0.17
   },
   {
    "team": "Michigan Tech Huskies",
    "rating": 0.16
   },
   {
-   "team": "Bentley Falcons",
-   "rating": 0.15
+   "team": "Augustana University (SD) Vikings",
+   "rating": 0.12
   },
   {
-   "team": "Augustana University (SD) Vikings",
+   "team": "Bentley Falcons",
    "rating": 0.12
   },
   {
@@ -103,35 +103,39 @@
    "rating": 0.1
   },
   {
-   "team": "Princeton Tigers",
-   "rating": 0.06
-  },
-  {
    "team": "Maryville (Mo) Saints",
    "rating": 0.05
   },
   {
-   "team": "Sacred Heart Pioneers",
+   "team": "Princeton Tigers",
    "rating": 0.04
   },
   {
-   "team": "Bowling Green Falcons",
-   "rating": 0.02
+   "team": "Sacred Heart Pioneers",
+   "rating": 0.03
   },
   {
    "team": "Minnesota State Mavericks",
    "rating": 0.0
   },
   {
-   "team": "Maine Black Bears",
+   "team": "Union Dutchmen",
+   "rating": -0.0
+  },
+  {
+   "team": "Bowling Green Falcons",
    "rating": -0.01
   },
   {
-   "team": "Assumption Falcons",
-   "rating": -0.03
+   "team": "Harvard Crimson",
+   "rating": -0.02
   },
   {
    "team": "Ohio State Buckeyes",
+   "rating": -0.02
+  },
+  {
+   "team": "Assumption Falcons",
    "rating": -0.03
   },
   {
@@ -143,36 +147,28 @@
    "rating": -0.03
   },
   {
-   "team": "Union Dutchmen",
-   "rating": -0.03
-  },
-  {
-   "team": "Clarkson Golden Knights",
-   "rating": -0.04
+   "team": "Maine Black Bears",
+   "rating": -0.05
   },
   {
    "team": "Minnesota Golden Gophers",
    "rating": -0.05
   },
   {
+   "team": "Clarkson Golden Knights",
+   "rating": -0.09
+  },
+  {
    "team": "St. Thomas Tommies",
-   "rating": -0.06
-  },
-  {
-   "team": "Alaska Bulldogs",
-   "rating": -0.12
-  },
-  {
-   "team": "Yale Bulldogs",
-   "rating": -0.12
+   "rating": -0.11
   },
   {
    "team": "Arizona State Sun Devils",
    "rating": -0.13
   },
   {
-   "team": "Harvard Crimson",
-   "rating": -0.13
+   "team": "Alaska Bulldogs",
+   "rating": -0.16
   },
   {
    "team": "Bemidji State Beavers",
@@ -184,7 +180,7 @@
   },
   {
    "team": "Massachusetts Minutemen",
-   "rating": -0.2
+   "rating": -0.19
   },
   {
    "team": "UConn Huskies",
@@ -193,6 +189,14 @@
   {
    "team": "Vermont Catamounts",
    "rating": -0.2
+  },
+  {
+   "team": "Yale Bulldogs",
+   "rating": -0.22
+  },
+  {
+   "team": "St. Cloud State Huskies",
+   "rating": -0.23
   },
   {
    "team": "Long Island University Long Island University",
@@ -207,6 +211,10 @@
    "rating": -0.26
   },
   {
+   "team": "Notre Dame Fighting Irish",
+   "rating": -0.26
+  },
+  {
    "team": "Mercyhurst Lakers",
    "rating": -0.27
   },
@@ -215,16 +223,8 @@
    "rating": -0.27
   },
   {
-   "team": "St. Cloud State Huskies",
-   "rating": -0.28
-  },
-  {
    "team": "Lake Superior State Lakers",
    "rating": -0.29
-  },
-  {
-   "team": "Notre Dame Fighting Irish",
-   "rating": -0.3
   },
   {
    "team": "Rensselaer Engineers",
@@ -236,39 +236,39 @@
   },
   {
    "team": "Colgate Raiders",
-   "rating": -0.34
+   "rating": -0.35
   },
   {
    "team": "Lindenwood Lions",
-   "rating": -0.38
+   "rating": -0.37
+  },
+  {
+   "team": "UMass Lowell  River Hawks",
+   "rating": -0.4
   },
   {
    "team": "Holy Cross Crusaders",
    "rating": -0.41
   },
   {
-   "team": "Stonehill Stonehill",
-   "rating": -0.42
-  },
-  {
-   "team": "UMass Lowell  River Hawks",
-   "rating": -0.42
-  },
-  {
    "team": "St. Lawrence Saints",
    "rating": -0.46
+  },
+  {
+   "team": "Stonehill Stonehill",
+   "rating": -0.47
   },
   {
    "team": "Northern Michigan Wildcats",
    "rating": -0.5
   },
   {
-   "team": "Brown Bears",
-   "rating": -0.52
-  },
-  {
    "team": "Ferris State Bulldogs",
    "rating": -0.55
+  },
+  {
+   "team": "Brown Bears",
+   "rating": -0.56
   },
   {
    "team": "Alaska Anchorage Seawolves",
