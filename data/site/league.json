@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01T19:06+00:00",
+ "updated": "2027-01-02T12:23+00:00",
  "rule": "proven: 200+ graded bets, units above 0 and closing-line value t of 2 or more on 100+ closes. promising: 50+ graded and closing-line value t of 1.5 or more on 30+ closes. failing: 100+ graded and return below -8%, or closing-line value t of -1.5 or less on 30+ closes. Everything else: unproven. A hot streak never changes a status.",
  "about": "Every mechanical model with its own graded record. Closing-line value (CLV) is points better than DraftKings' closing line , counted only when the close was confirmed 60 minutes or less before the start. The three RULE rows are walk-forward tests of how to choose a model each day.",
  "trueCloses": {
-  "games": 873,
-  "withTrueClose": 609,
-  "share": 0.698
+  "games": 923,
+  "withTrueClose": 550,
+  "share": 0.596
  },
  "hotNow": "fade-claude-edge",
- "bestClvNow": "claude-edge",
+ "bestClvNow": "lag-other",
  "followed": {
   "meta-hot": [
    {
@@ -91,11 +91,11 @@
    },
    {
     "date": "2026-12-27",
-    "model": "claude-edge"
+    "model": "lag-other"
    },
    {
     "date": "2026-12-28",
-    "model": "claude-edge"
+    "model": "lag-other"
    },
    {
     "date": "2026-12-29",
@@ -107,11 +107,11 @@
    },
    {
     "date": "2026-12-31",
-    "model": "claude-edge"
+    "model": "lag-other"
    },
    {
     "date": "2027-01-01",
-    "model": "claude-edge"
+    "model": "lag-other"
    }
   ]
  },
@@ -130,29 +130,29 @@
     "rate": 0.481
    },
    "last14": {
-    "n": 482,
-    "w": 224.0,
-    "l": 258.0,
+    "n": 401,
+    "w": 190.0,
+    "l": 211.0,
     "p": 0,
-    "units": -6.44,
-    "roi": -0.0134,
-    "rate": 0.4647
+    "units": -3.54,
+    "roi": -0.0088,
+    "rate": 0.4738
    },
    "last7": {
-    "n": 203,
-    "w": 97.0,
-    "l": 106.0,
+    "n": 192,
+    "w": 89.0,
+    "l": 103.0,
     "p": 0,
-    "units": 0.56,
-    "roi": 0.0027,
-    "rate": 0.4778
+    "units": -7.64,
+    "roi": -0.0398,
+    "rate": 0.4635
    },
    "last10": "WLWLWLWWWL",
    "streak": "L1",
    "clv": {
-    "n": 217,
-    "avg": 0.488,
-    "t": 4.56
+    "n": 170,
+    "avg": 0.635,
+    "t": 5.09
    },
    "unitsT": -0.23,
    "status": "promising",
@@ -173,13 +173,13 @@
     "rate": 0.5
    },
    "last14": {
-    "n": 20,
-    "w": 7.0,
-    "l": 13.0,
+    "n": 15,
+    "w": 5.0,
+    "l": 10.0,
     "p": 0,
-    "units": -6.69,
-    "roi": -0.3346,
-    "rate": 0.35
+    "units": -5.51,
+    "roi": -0.3674,
+    "rate": 0.3333
    },
    "last7": {
     "n": 10,
@@ -193,9 +193,9 @@
    "last10": "LWWLLLLLLL",
    "streak": "L7",
    "clv": {
-    "n": 11,
-    "avg": 0.727,
-    "t": 1.79
+    "n": 10,
+    "avg": 0.8,
+    "t": 1.81
    },
    "unitsT": -0.42,
    "status": "unproven",
@@ -225,13 +225,13 @@
     "rate": 0.3684
    },
    "last7": {
-    "n": 9,
-    "w": 3.0,
-    "l": 6.0,
+    "n": 4,
+    "w": 2.0,
+    "l": 2.0,
     "p": 0,
-    "units": -3.19,
-    "roi": -0.3544,
-    "rate": 0.3333
+    "units": 0.15,
+    "roi": 0.0381,
+    "rate": 0.5
    },
    "last10": "LLLLWLWWLL",
    "streak": "L2",
@@ -259,29 +259,29 @@
     "rate": 0.484
    },
    "last14": {
-    "n": 163,
-    "w": 71.0,
-    "l": 92.0,
+    "n": 121,
+    "w": 54.0,
+    "l": 67.0,
     "p": 0,
-    "units": -23.34,
-    "roi": -0.1432,
-    "rate": 0.4356
+    "units": -14.59,
+    "roi": -0.1206,
+    "rate": 0.4463
    },
    "last7": {
-    "n": 57,
-    "w": 27.0,
-    "l": 30.0,
+    "n": 54,
+    "w": 25.0,
+    "l": 29.0,
     "p": 0,
-    "units": -3.89,
-    "roi": -0.0683,
-    "rate": 0.4737
+    "units": -4.73,
+    "roi": -0.0875,
+    "rate": 0.463
    },
    "last10": "WLLWLLLWWW",
    "streak": "W3",
    "clv": {
-    "n": 80,
-    "avg": 0.113,
-    "t": 0.69
+    "n": 67,
+    "avg": 0.149,
+    "t": 0.83
    },
    "unitsT": -0.7,
    "status": "unproven",
@@ -302,13 +302,13 @@
     "rate": 0.4979
    },
    "last14": {
-    "n": 146,
-    "w": 74.0,
-    "l": 72.0,
+    "n": 123,
+    "w": 63.0,
+    "l": 60.0,
     "p": 0,
-    "units": -4.03,
-    "roi": -0.0276,
-    "rate": 0.5068
+    "units": -2.23,
+    "roi": -0.0181,
+    "rate": 0.5122
    },
    "last7": {
     "n": 70,
@@ -322,9 +322,9 @@
    "last10": "WWLWLWWLLL",
    "streak": "L3",
    "clv": {
-    "n": 88,
-    "avg": 0.057,
-    "t": 0.34
+    "n": 74,
+    "avg": 0.122,
+    "t": 0.65
    },
    "unitsT": -0.76,
    "status": "unproven",
@@ -345,13 +345,13 @@
     "rate": 0.6525
    },
    "last14": {
-    "n": 50,
-    "w": 35.0,
-    "l": 15.0,
+    "n": 45,
+    "w": 33.0,
+    "l": 12.0,
     "p": 0,
-    "units": 3.16,
-    "roi": 0.0632,
-    "rate": 0.7
+    "units": 4.34,
+    "roi": 0.0965,
+    "rate": 0.7333
    },
    "last7": {
     "n": 24,
@@ -397,13 +397,13 @@
     "rate": 1.0
    },
    "last7": {
-    "n": 2,
-    "w": 2.0,
-    "l": 0.0,
+    "n": 0,
+    "w": 0,
+    "l": 0,
     "p": 0,
-    "units": 2.84,
-    "roi": 1.42,
-    "rate": 1.0
+    "units": 0,
+    "roi": null,
+    "rate": null
    },
    "last10": "LLLWLWWWWW",
    "streak": "W5",
@@ -474,22 +474,22 @@
     "rate": 0.3302
    },
    "last14": {
-    "n": 77,
-    "w": 27.0,
-    "l": 50.0,
+    "n": 66,
+    "w": 22.0,
+    "l": 44.0,
     "p": 0,
-    "units": 9.9,
-    "roi": 0.1286,
-    "rate": 0.3506
+    "units": 0.93,
+    "roi": 0.0141,
+    "rate": 0.3333
    },
    "last7": {
-    "n": 39,
-    "w": 16.0,
-    "l": 23.0,
+    "n": 34,
+    "w": 13.0,
+    "l": 21.0,
     "p": 0,
-    "units": 9.36,
-    "roi": 0.2401,
-    "rate": 0.4103
+    "units": 6.93,
+    "roi": 0.204,
+    "rate": 0.3824
    },
    "last10": "LWLLLWWLLL",
    "streak": "L3",
@@ -560,13 +560,13 @@
     "rate": 0.4697
    },
    "last14": {
-    "n": 168,
-    "w": 79.0,
-    "l": 89.0,
+    "n": 133,
+    "w": 58.0,
+    "l": 75.0,
     "p": 0,
-    "units": -17.54,
-    "roi": -0.1044,
-    "rate": 0.4702
+    "units": -22.64,
+    "roi": -0.1702,
+    "rate": 0.4361
    },
    "last7": {
     "n": 71,
@@ -580,9 +580,9 @@
    "last10": "LLWLLLLLLL",
    "streak": "L7",
    "clv": {
-    "n": 105,
-    "avg": 0.171,
-    "t": 1.73
+    "n": 77,
+    "avg": 0.195,
+    "t": 1.63
    },
    "unitsT": -2.17,
    "status": "failing",
@@ -603,13 +603,13 @@
     "rate": 0.3475
    },
    "last14": {
-    "n": 50,
-    "w": 15.0,
-    "l": 35.0,
+    "n": 45,
+    "w": 12.0,
+    "l": 33.0,
     "p": 0,
-    "units": -4.82,
-    "roi": -0.0965,
-    "rate": 0.3
+    "units": -8.85,
+    "roi": -0.1967,
+    "rate": 0.2667
    },
    "last7": {
     "n": 24,
@@ -646,13 +646,13 @@
     "rate": 0.466
    },
    "last14": {
-    "n": 59,
-    "w": 26.0,
-    "l": 33.0,
+    "n": 48,
+    "w": 23.0,
+    "l": 25.0,
     "p": 0,
-    "units": -8.5,
-    "roi": -0.1441,
-    "rate": 0.4407
+    "units": -3.25,
+    "roi": -0.0677,
+    "rate": 0.4792
    },
    "last7": {
     "n": 26,
@@ -666,9 +666,9 @@
    "last10": "LWWWWWWLLL",
    "streak": "L3",
    "clv": {
-    "n": 35,
-    "avg": 0.114,
-    "t": 0.43
+    "n": 29,
+    "avg": 0.103,
+    "t": 0.34
    },
    "unitsT": -1.09,
    "status": "failing",
@@ -689,29 +689,29 @@
     "rate": 0.4762
    },
    "last14": {
-    "n": 145,
-    "w": 61.0,
-    "l": 84.0,
-    "p": 2,
-    "units": -28.71,
-    "roi": -0.1953,
-    "rate": 0.4207
+    "n": 113,
+    "w": 48.0,
+    "l": 65.0,
+    "p": 1,
+    "units": -21.64,
+    "roi": -0.1899,
+    "rate": 0.4248
    },
    "last7": {
-    "n": 54,
-    "w": 20.0,
-    "l": 34.0,
+    "n": 50,
+    "w": 18.0,
+    "l": 32.0,
     "p": 1,
-    "units": -15.96,
-    "roi": -0.2903,
-    "rate": 0.3704
+    "units": -15.64,
+    "roi": -0.3066,
+    "rate": 0.36
    },
    "last10": "LLLLLWLLLW",
    "streak": "W1",
    "clv": {
-    "n": 82,
-    "avg": 0.043,
-    "t": 0.2
+    "n": 59,
+    "avg": 0.076,
+    "t": 0.32
    },
    "unitsT": -1.59,
    "status": "failing",
@@ -732,13 +732,13 @@
     "rate": 0.5303
    },
    "last14": {
-    "n": 168,
-    "w": 89.0,
-    "l": 79.0,
+    "n": 133,
+    "w": 75.0,
+    "l": 58.0,
     "p": 0,
-    "units": 1.91,
-    "roi": 0.0114,
-    "rate": 0.5298
+    "units": 10.18,
+    "roi": 0.0766,
+    "rate": 0.5639
    },
    "last7": {
     "n": 71,
@@ -752,14 +752,57 @@
    "last10": "WWLWWWWWWW",
    "streak": "W7",
    "clv": {
-    "n": 105,
-    "avg": -0.171,
-    "t": -1.73
+    "n": 77,
+    "avg": -0.195,
+    "t": -1.63
    },
    "unitsT": 0.25,
    "status": "failing",
    "first": "2026-12-03",
    "lastBet": "2026-12-31"
+  },
+  {
+   "id": "meta-clv",
+   "label": "RULE: follow the best closing-line value",
+   "kind": "rule",
+   "all": {
+    "n": 204,
+    "w": 93.0,
+    "l": 111.0,
+    "p": 0,
+    "units": -10.99,
+    "roi": -0.0539,
+    "rate": 0.4559
+   },
+   "last14": {
+    "n": 204,
+    "w": 93.0,
+    "l": 111.0,
+    "p": 0,
+    "units": -10.99,
+    "roi": -0.0539,
+    "rate": 0.4559
+   },
+   "last7": {
+    "n": 192,
+    "w": 89.0,
+    "l": 103.0,
+    "p": 0,
+    "units": -7.64,
+    "roi": -0.0398,
+    "rate": 0.4635
+   },
+   "last10": "WLWLWLWWWL",
+   "streak": "L1",
+   "clv": {
+    "n": 153,
+    "avg": 0.477,
+    "t": 3.82
+   },
+   "unitsT": -0.67,
+   "status": "promising",
+   "first": "2026-12-22",
+   "lastBet": "2027-01-01"
   },
   {
    "id": "meta-all",
@@ -775,29 +818,29 @@
     "rate": 0.4828
    },
    "last14": {
-    "n": 1556,
-    "w": 719.0,
-    "l": 837.0,
-    "p": 2,
-    "units": -90.89,
-    "roi": -0.0583,
-    "rate": 0.4621
+    "n": 1271,
+    "w": 594.0,
+    "l": 677.0,
+    "p": 1,
+    "units": -72.57,
+    "roi": -0.0571,
+    "rate": 0.4673
    },
    "last7": {
-    "n": 664,
-    "w": 313.0,
-    "l": 351.0,
+    "n": 634,
+    "w": 295.0,
+    "l": 339.0,
     "p": 1,
-    "units": -26.32,
-    "roi": -0.0396,
-    "rate": 0.4714
+    "units": -36.96,
+    "roi": -0.0582,
+    "rate": 0.4653
    },
    "last10": "LLWLLWWWWL",
    "streak": "L1",
    "clv": {
-    "n": 807,
-    "avg": 0.176,
-    "t": 3.14
+    "n": 647,
+    "avg": 0.23,
+    "t": 3.56
    },
    "unitsT": -2.09,
    "status": "promising",
@@ -818,13 +861,13 @@
     "rate": 0.6013
    },
    "last14": {
-    "n": 50,
-    "w": 35.0,
-    "l": 15.0,
+    "n": 45,
+    "w": 33.0,
+    "l": 12.0,
     "p": 0,
-    "units": 3.16,
-    "roi": 0.0632,
-    "rate": 0.7
+    "units": 4.34,
+    "roi": 0.0965,
+    "rate": 0.7333
    },
    "last7": {
     "n": 24,
@@ -845,49 +888,6 @@
    "unitsT": 0.76,
    "status": "unproven",
    "first": "2026-11-28",
-   "lastBet": "2026-12-31"
-  },
-  {
-   "id": "meta-clv",
-   "label": "RULE: follow the best closing-line value",
-   "kind": "rule",
-   "all": {
-    "n": 120,
-    "w": 49.0,
-    "l": 71.0,
-    "p": 0,
-    "units": -14.4,
-    "roi": -0.12,
-    "rate": 0.4083
-   },
-   "last14": {
-    "n": 120,
-    "w": 49.0,
-    "l": 71.0,
-    "p": 0,
-    "units": -14.4,
-    "roi": -0.12,
-    "rate": 0.4083
-   },
-   "last7": {
-    "n": 108,
-    "w": 45.0,
-    "l": 63.0,
-    "p": 0,
-    "units": -11.05,
-    "roi": -0.1023,
-    "rate": 0.4167
-   },
-   "last10": "WLWLWLLLLL",
-   "streak": "L5",
-   "clv": {
-    "n": 86,
-    "avg": 0.36,
-    "t": 2.02
-   },
-   "unitsT": -1.03,
-   "status": "failing",
-   "first": "2026-12-22",
    "lastBet": "2026-12-31"
   }
  ]
